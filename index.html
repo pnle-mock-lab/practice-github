@@ -1960,6 +1960,61 @@
 
     window.addEventListener('DOMContentLoaded', init);
   })();
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyAPIFKo4_cVxX7kdy0-oJxWFqc4ioSSymng_iljIHGxra8W3hHrXr7WWDBKx0kYLTLag/exec";
+
+function jsonpRequest(params) {
+  return new Promise((resolve, reject) => {
+    const cbName = "pnleCb_" + Date.now() + "_" + Math.floor(Math.random() * 10000);
+    const script = document.createElement("script");
+    const url = new URL(APPS_SCRIPT_URL);
+
+    Object.entries({ ...params, callback: cbName }).forEach(([k, v]) => {
+      if (v !== undefined && v !== null) url.searchParams.set(k, v);
+    });
+
+    const cleanup = () => {
+      delete window[cbName];
+      if (script.parentNode) script.parentNode.removeChild(script);
+    };
+
+    window[cbName] = (data) => {
+      cleanup();
+      resolve(data);
+    };
+
+    script.onerror = () => {
+      cleanup();
+      reject(new Error("Network error loading from Google Sheets"));
+    };
+
+    script.src = url.toString();
+    document.body.appendChild(script);
+  });
+}
+
+async function cloudRegisterAccount(username, pattern) {
+  await fetch(APPS_SCRIPT_URL, {
+    method: "POST",
+    mode: "no-cors",
+    body: JSON.stringify({ type: "register", username, pattern })
+  });
+}
+
+async function cloudCheckUser(username) {
+  return await jsonpRequest({ action: "login", username });
+}
+
+async function cloudSaveScore({ username, subject, score, total }) {
+  await fetch(APPS_SCRIPT_URL, {
+    method: "POST",
+    mode: "no-cors",
+    body: JSON.stringify({ type: "score", username, subject, score, total })
+  });
+}
+
+async function cloudGetScores(username = "") {
+  return await jsonpRequest({ action: "scores", username });
+}
   </script>
 </body>
 </html>
