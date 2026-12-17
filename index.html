@@ -2013,11 +2013,13 @@ function jsonpRequest(params) {
 }
 
 async function cloudRegisterAccount(username, pattern) {
+  console.log("SENDING TO SHEETS:", username, APPS_SCRIPT_URL);
   await fetch(APPS_SCRIPT_URL, {
     method: "POST",
     mode: "no-cors",
     body: JSON.stringify({ type: "register", username, pattern })
   });
+  console.log("FETCH FINISHED");
 }
 
 async function cloudCheckUser(username) {
