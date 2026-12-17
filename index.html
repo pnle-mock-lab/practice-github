@@ -753,22 +753,22 @@ if (user.patternHash !== patternHash) {
       }
     }
 
-    async function loginAs(username) {
-      currentUser = username;
-      localStorage.setItem(STORAGE_SESSION_KEY, username);
-      document.getElementById('auth-screen').classList.add('hidden');
-      document.getElementById('app-screen').classList.remove('hidden');
-      document.getElementById('current-user-label').textContent = usersDB[username].displayName;
-      clearPattern();
-      showDashboard();
-      if (typeof window.syncUserScoresFromCloud === 'function') {
-        await window.syncUserScoresFromCloud(username);
-        if (currentUser === username && !document.getElementById('dashboard-view').classList.contains('hidden')) {
-          renderDashboardHero();
-          renderHistory();
-        }
-      }
+async function loginAs(username) {
+  currentUser = username;
+  localStorage.setItem(STORAGE_SESSION_KEY, username);
+  document.getElementById('auth-screen').classList.add('hidden');
+  document.getElementById('app-screen').classList.remove('hidden');
+  document.getElementById('current-user-label').textContent = usersDB[username].displayName;
+  clearPattern();
+  showDashboard();
+  if (typeof window.syncUserScoresFromCloud === 'function') {
+    await window.syncUserScoresFromCloud(username);
+    if (currentUser === username && !document.getElementById('dashboard-view').classList.contains('hidden')) {
+      renderDashboardHero();
+      renderHistory();
     }
+  }
+}
     function logout() {
       stopTimer();
       currentUser = null;
@@ -2045,6 +2045,58 @@ async function cloudSaveScore({ username, subject, score, total, date = new Date
   });
   console.log("SCORE FETCH FINISHED");
 }
+
+async function cloudGetScores(username = "") {
+  return await jsonpRequest({ action: "scores", username });
+}
+
+window.syncUserScoresFromCloud = async function(username) {
+  try {
+    const rawUsers = localStorage.getItem("pnle_hub_users_v1");
+    const db = rawUsers ? JSON.parse(rawUsers) : {};
+    if (!db[username]) return;
+
+    const res = await cloudGetScores(username);
+    const rows = Array.isArray(res)
+      ? res
+      : (res && (res.scores || res.data || res.rows)) || [];
+
+    if (!Array.isArray(rows) || rows.length === 0) return;
+
+    const merged = { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [] };
+    rows.forEach((r) => {
+      const rowUser = String(r.username || r.Username || "").trim().toLowerCase();
+      if (rowUser && rowUser !== String(username).toLowerCase()) return;
+
+      const rawSubj = String(r.subject || r.Subject || r.npId || r.NP || "NP1").toUpperCase();
+      const subj = rawSubj.includes("5") || rawSubj.includes("V") ? "NP5"
+        : rawSubj.includes("4") || rawSubj.includes("IV") ? "NP4"
+        : rawSubj.includes("3") || rawSubj.includes("III") ? "NP3"
+        : rawSubj.includes("2") || rawSubj.includes("II") ? "NP2"
+        : "NP1";
+
+      const scoreNum = Number(r.score ?? r.Score ?? 0);
+      const totalNum = Number(r.total ?? r.Total ?? 100) || 100;
+      const answeredNum = Number(r.answered ?? r.Answered ?? totalNum);
+      const dateStr = r.date || r.Date || r.CreatedAt || r.createdAt || new Date().toISOString();
+
+      merged[subj].push({
+        date: dateStr,
+        score: Number.isNaN(scoreNum) ? 0 : scoreNum,
+        answered: Number.isNaN(answeredNum) ? totalNum : answeredNum,
+        total: totalNum
+      });
+    });
+
+    const hasCloudScores = Object.values(merged).some((arr) => arr.length > 0);
+    if (hasCloudScores) {
+      db[username].history = merged;
+      localStorage.setItem("pnle_hub_users_v1", JSON.stringify(db));
+    }
+  } catch (err) {
+    console.warn("Could not sync scores from cloud:", err);
+  }
+};
 
 async function cloudGetScores(username = "") {
   return await jsonpRequest({ action: "scores", username });
