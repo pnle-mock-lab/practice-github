@@ -2040,6 +2040,54 @@ async function cloudSaveScore({ username, subject, score, total }) {
 async function cloudGetScores(username = "") {
   return await jsonpRequest({ action: "scores", username });
 }
+
+window.syncCloudScoresIntoApp = async function(username) {
+  try {
+    const res = await cloudGetScores(username);
+    const rows = Array.isArray(res)
+      ? res
+      : (res && (res.scores || res.data || res.rows)) || [];
+    if (!Array.isArray(rows) || rows.length === 0) return;
+
+    const rawUsers = localStorage.getItem("pnle_hub_users_v1");
+    const db = rawUsers ? JSON.parse(rawUsers) : {};
+    if (!db[username]) return;
+
+    const grouped = { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [] };
+    rows.forEach((r) => {
+      const rowUser = String(r.username || r.Username || "").trim().toLowerCase();
+      if (rowUser && rowUser !== String(username).toLowerCase()) return;
+
+      const rawSubj = String(r.subject || r.Subject || r.npId || r.NP || "NP1").toUpperCase();
+      const subj = rawSubj.includes("5") || rawSubj.includes("V") ? "NP5"
+        : rawSubj.includes("4") || rawSubj.includes("IV") ? "NP4"
+        : rawSubj.includes("3") || rawSubj.includes("III") ? "NP3"
+        : rawSubj.includes("2") || rawSubj.includes("II") ? "NP2"
+        : "NP1";
+
+      const scoreVal = Number(r.score ?? r.Score ?? 0);
+      const totalVal = Number(r.total ?? r.Total ?? 100) || 100;
+      const answeredVal = Number(r.answered ?? r.Answered ?? totalVal);
+      const dateVal = r.date || r.Date || r.timestamp || r.Timestamp || new Date().toISOString();
+
+      grouped[subj].push({
+        date: dateVal,
+        score: Number.isNaN(scoreVal) ? 0 : scoreVal,
+        answered: Number.isNaN(answeredVal) ? totalVal : answeredVal,
+        total: totalVal
+      });
+    });
+
+    if (Object.values(grouped).some((arr) => arr.length > 0)) {
+      db[username].history = grouped;
+      localStorage.setItem("pnle_hub_users_v1", JSON.stringify(db));
+      const activeTabBtn = document.querySelector("#np-tabs button[class*='border-[#B7950B]']");
+      if (activeTabBtn) activeTabBtn.click();
+    }
+  } catch (err) {
+    console.warn("Score sync failed:", err);
+  }
+};
   </script>
 </body>
 </html>
