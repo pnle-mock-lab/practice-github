@@ -2043,20 +2043,31 @@ async function cloudGetScores(username = "") {
 
 window.syncCloudScoresIntoApp = async function(username) {
   try {
-    const res = await cloudGetScores(username);
+    const cleanUser = String(username || "").trim().toLowerCase();
+    if (!cleanUser) return;
+
+    const res = await cloudGetScores(cleanUser);
     const rows = Array.isArray(res)
       ? res
       : (res && (res.scores || res.data || res.rows)) || [];
+
     if (!Array.isArray(rows) || rows.length === 0) return;
 
     const rawUsers = localStorage.getItem("pnle_hub_users_v1");
     const db = rawUsers ? JSON.parse(rawUsers) : {};
-    if (!db[username]) return;
+    if (!db[cleanUser]) {
+      db[cleanUser] = {
+        displayName: username,
+        patternHash: "",
+        createdAt: new Date().toISOString(),
+        history: { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [] }
+      };
+    }
 
     const grouped = { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [] };
     rows.forEach((r) => {
       const rowUser = String(r.username || r.Username || "").trim().toLowerCase();
-      if (rowUser && rowUser !== String(username).toLowerCase()) return;
+      if (rowUser && rowUser !== cleanUser) return;
 
       const rawSubj = String(r.subject || r.Subject || r.npId || r.NP || "NP1").toUpperCase();
       const subj = rawSubj.includes("5") || rawSubj.includes("V") ? "NP5"
@@ -2079,7 +2090,7 @@ window.syncCloudScoresIntoApp = async function(username) {
     });
 
     if (Object.values(grouped).some((arr) => arr.length > 0)) {
-      db[username].history = grouped;
+      db[cleanUser].history = grouped;
       localStorage.setItem("pnle_hub_users_v1", JSON.stringify(db));
       const activeTabBtn = document.querySelector("#np-tabs button[class*='border-[#B7950B]']");
       if (activeTabBtn) activeTabBtn.click();
