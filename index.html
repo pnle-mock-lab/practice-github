@@ -688,7 +688,7 @@
       }
     }
 
-    function handleAuthSubmit() {
+    async function handleAuthSubmit() {
       const usernameRaw = document.getElementById('auth-username').value.trim();
       const username = usernameRaw.toLowerCase();
       const errBox = document.getElementById('auth-error');
@@ -720,20 +720,34 @@
           history: { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [] }
         };
         saveUsers();
+        cloudRegisterAccount(username, patternHash);
         loginAs(username);
         showToast(`Account created! Welcome, ${usernameRaw}.`, 'success');
       } else {
-        const user = usersDB[username];
-        if (!user) {
-          errBox.textContent = 'Account not found. Switch to "Create Account" to register this username.';
-          errBox.classList.remove('hidden');
-          return;
-        }
-        if (user.patternHash !== patternHash) {
-          errBox.textContent = 'Incorrect 9-dot pattern. Please clear and try again.';
-          errBox.classList.remove('hidden');
-          return;
-        }
+        let user = usersDB[username];
+if (!user) {
+  const cloudRes = await cloudCheckUser(username);
+  if (cloudRes && cloudRes.ok && cloudRes.exists) {
+    user = {
+      displayName: cloudRes.username || usernameRaw,
+      patternHash: cloudRes.pattern,
+      createdAt: new Date().toISOString(),
+      history: { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [] }
+    };
+    usersDB[username] = user;
+    saveUsers();
+  }
+}
+if (!user) {
+  errBox.textContent = 'Account not found. Switch to "Create Account" to register this username.';
+  errBox.classList.remove('hidden');
+  return;
+}
+if (user.patternHash !== patternHash) {
+  errBox.textContent = 'Incorrect 9-dot pattern. Please clear and try again.';
+  errBox.classList.remove('hidden');
+  return;
+}
         loginAs(username);
         showToast(`Welcome back, ${user.displayName}!`, 'success');
       }
@@ -1791,6 +1805,12 @@
           total
         });
         saveUsers();
+        cloudSaveScore({
+        username: currentUser || userData.displayName || '',
+        subject: currentExam.npId,
+        score: correct,
+        total
+      });
       }
 
       renderResultsView();
