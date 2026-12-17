@@ -720,7 +720,7 @@
           history: { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [] }
         };
         saveUsers();
-        cloudRegisterAccount(username, patternHash);
+        await cloudRegisterAccount(username, patternHash);
         loginAs(username);
         showToast(`Account created! Welcome, ${usernameRaw}.`, 'success');
       } else {
