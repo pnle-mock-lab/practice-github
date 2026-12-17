@@ -2046,6 +2046,16 @@ async function cloudSaveScore({ username, subject, score, total, date = new Date
   console.log("SCORE FETCH FINISHED");
 }
 
+    async function cloudSaveScore({ username, subject, score, total, date = new Date().toISOString(), answered = total }) {
+  console.log("SENDING SCORE TO SHEETS:", { username, subject, score, total, answered, date });
+  await fetch(APPS_SCRIPT_URL, {
+    method: "POST",
+    mode: "no-cors",
+    body: JSON.stringify({ type: "score", username, subject, score, total, answered, date })
+  });
+  console.log("SCORE FETCH FINISHED");
+}
+
 async function cloudGetScores(username = "") {
   return await jsonpRequest({ action: "scores", username });
 }
