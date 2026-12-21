@@ -1,0 +1,2622 @@
+[
+  {
+    "topic": "Diabetic Ketoacidosis (DKA) & Cerebral Edema",
+    "stemTemplate": "A {age}-year-old client from {barangay} with Type 1 diabetes presents with Kussmaul respirations, fruity breath, blood glucose 580 mg/dL, pH 7.18, HCO3− 11 mEq/L, and K+ 5.4 mEq/L.",
+    "items": [
+      {
+        "stem": "What is the PRIORITY initial intervention in DKA?",
+        "choices": [
+          {
+            "text": "Isotonic IV fluid resuscitation (0.9% NaCl) followed by IV regular insulin infusion once K+ is safe",
+            "isCorrect": true,
+            "rationale": "Restoring intravascular volume improves perfusion and lowers glucose/acidosis before insulin shifts K+."
+          },
+          {
+            "text": "Immediate IM long-acting glargine bolus",
+            "isCorrect": false,
+            "rationale": "Too slow and cannot be titrated."
+          },
+          {
+            "text": "Oral sodium bicarbonate tablets",
+            "isCorrect": false,
+            "rationale": "Not routine and unsafe with severe illness."
+          },
+          {
+            "text": "Withholding fluids until glucose <200 mg/dL",
+            "isCorrect": false,
+            "rationale": "Worsens shock and AKI."
+          }
+        ]
+      },
+      {
+        "stem": "Why must serum potassium be closely tracked once IV insulin starts?",
+        "choices": [
+          {
+            "text": "Insulin drives K+ into cells, risking rapid hypokalemia and fatal dysrhythmias",
+            "isCorrect": true,
+            "rationale": "Replace K+ when level falls into target range with adequate urine output."
+          },
+          {
+            "text": "Insulin causes potassium release from muscle",
+            "isCorrect": false,
+            "rationale": "Opposite effect."
+          },
+          {
+            "text": "K+ always rises dangerously with insulin",
+            "isCorrect": false,
+            "rationale": "It falls."
+          },
+          {
+            "text": "Potassium does not affect cardiac rhythm",
+            "isCorrect": false,
+            "rationale": "It critically governs excitability."
+          }
+        ]
+      },
+      {
+        "stem": "When blood glucose drops to ~200–250 mg/dL during DKA treatment, what fluid change is ordered?",
+        "choices": [
+          {
+            "text": "Add dextrose (e.g., D5 0.45% NaCl) while continuing insulin until anion gap closes",
+            "isCorrect": true,
+            "rationale": "Prevents hypoglycemia while clearing ketoacidosis."
+          },
+          {
+            "text": "Stop insulin immediately at glucose 250 mg/dL",
+            "isCorrect": false,
+            "rationale": "Causes rebound ketoacidosis."
+          },
+          {
+            "text": "Give 50% dextrose bolus every 5 minutes",
+            "isCorrect": false,
+            "rationale": "Excessive."
+          },
+          {
+            "text": "Switch to plain water PO",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding during DKA resuscitation suggests cerebral edema (especially in younger clients)?",
+        "choices": [
+          {
+            "text": "Sudden headache, altered mentation, bradycardia, vomiting, or unequal pupils",
+            "isCorrect": true,
+            "rationale": "Medical emergency requiring mannitol/hypertonic saline and neuro escalation."
+          },
+          {
+            "text": "Gradually clearing thirst",
+            "isCorrect": false,
+            "rationale": "Expected improvement."
+          },
+          {
+            "text": "Normalizing respiratory rate",
+            "isCorrect": false,
+            "rationale": "Expected."
+          },
+          {
+            "text": "Rising urine output",
+            "isCorrect": false,
+            "rationale": "Expected."
+          }
+        ]
+      },
+      {
+        "stem": "Which lab confirms resolution of ketoacidosis?",
+        "choices": [
+          {
+            "text": "Closed anion gap (and normalized pH/HCO3−/ketones)",
+            "isCorrect": true,
+            "rationale": "More reliable than glucose alone."
+          },
+          {
+            "text": "Glucose 190 mg/dL alone",
+            "isCorrect": false,
+            "rationale": "Ketoacidosis can still persist."
+          },
+          {
+            "text": "Mildly decreased sodium",
+            "isCorrect": false,
+            "rationale": "Non-specific."
+          },
+          {
+            "text": "Normal WBC",
+            "isCorrect": false,
+            "rationale": "Non-specific."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "HHS & Hyperosmolar Crisis",
+    "stemTemplate": "A {age}-year-old client with Type 2 diabetes has severe dehydration, lethargy, blood glucose 940 mg/dL, serum osmolality 348 mOsm/kg, pH 7.36, and minimal ketones.",
+    "items": [
+      {
+        "stem": "How does HHS differ clinically from DKA?",
+        "choices": [
+          {
+            "text": "Profound hyperglycemia and hyperosmolality without significant ketoacidosis/Kussmaul respirations",
+            "isCorrect": true,
+            "rationale": "Sufficient basal insulin prevents lipolysis/ketosis."
+          },
+          {
+            "text": "Severe metabolic acidosis with pH 7.0",
+            "isCorrect": false,
+            "rationale": "Typical of DKA."
+          },
+          {
+            "text": "Only occurs in children",
+            "isCorrect": false,
+            "rationale": "Typically older adults with T2DM."
+          },
+          {
+            "text": "Always presents with hypoglycemia",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          }
+        ]
+      },
+      {
+        "stem": "What is the MOST urgent initial priority in HHS?",
+        "choices": [
+          {
+            "text": "Aggressive isotonic IV fluid resuscitation and airway/neurologic monitoring",
+            "isCorrect": true,
+            "rationale": "Reverses severe hypovolemia and hyperosmolality."
+          },
+          {
+            "text": "High-dose oral metformin",
+            "isCorrect": false,
+            "rationale": "Contraindicated in acute crisis."
+          },
+          {
+            "text": "Rapid IV insulin bolus before fluids",
+            "isCorrect": false,
+            "rationale": "Can cause vascular collapse from fluid shift."
+          },
+          {
+            "text": "Immediate discharge with diet leaflet",
+            "isCorrect": false,
+            "rationale": "Life-threatening."
+          }
+        ]
+      },
+      {
+        "stem": "Why should serum osmolality and sodium be corrected gradually?",
+        "choices": [
+          {
+            "text": "Rapid shifts increase risk of cerebral edema and osmotic demyelination",
+            "isCorrect": true,
+            "rationale": "Monitor hourly neuro status and labs."
+          },
+          {
+            "text": "Prevents fever",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Increases urine ketones",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Lowers blood pressure",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which thrombosis risk is elevated in severe HHS?",
+        "choices": [
+          {
+            "text": "VTE/stroke due to hyperviscosity and severe dehydration",
+            "isCorrect": true,
+            "rationale": "Anticipate DVT prophylaxis per protocol."
+          },
+          {
+            "text": "Hemophilia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Aplastic anemia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Thrombocytopenia only",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which sick-day teaching prevents future HHS?",
+        "choices": [
+          {
+            "text": "Frequent glucose checks, maintain hydration, never skip insulin/meds without guidance, seek care early for infection/vomiting",
+            "isCorrect": true,
+            "rationale": "Infection is the most common precipitant."
+          },
+          {
+            "text": "Stop all fluids when ill",
+            "isCorrect": false,
+            "rationale": "Precipitates HHS."
+          },
+          {
+            "text": "Ignore lethargy",
+            "isCorrect": false,
+            "rationale": "Emergency."
+          },
+          {
+            "text": "Double sugary drinks",
+            "isCorrect": false,
+            "rationale": "Worsens hyperglycemia."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Thyroid Storm & Myxedema Coma",
+    "stemTemplate": "A {age}-year-old client with untreated Graves disease presents post-infection with temp 40.2°C, HR 168 bpm (AFib), agitation, vomiting, and diaphoresis.",
+    "items": [
+      {
+        "stem": "Which endocrine emergency is occurring?",
+        "choices": [
+          {
+            "text": "Thyroid storm (thyrotoxic crisis)",
+            "isCorrect": true,
+            "rationale": "Life-threatening hypermetabolic decompensation."
+          },
+          {
+            "text": "Myxedema coma",
+            "isCorrect": false,
+            "rationale": "Causes hypothermia, bradycardia, and hypoventilation."
+          },
+          {
+            "text": "Addisonian crisis",
+            "isCorrect": false,
+            "rationale": "Causes hypotension/hyperkalemia/hyponatremia."
+          },
+          {
+            "text": "SIADH",
+            "isCorrect": false,
+            "rationale": "Causes hyponatremia."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication sequence is classic for thyroid storm?",
+        "choices": [
+          {
+            "text": "Beta-blocker (e.g., propranolol), antithyroid drug (PTU/methimazole), iodine (given AFTER antithyroid), and corticosteroids",
+            "isCorrect": true,
+            "rationale": "Blocks adrenergic surge, synthesis, and release."
+          },
+          {
+            "text": "Give iodine alone before antithyroid drug",
+            "isCorrect": false,
+            "rationale": "Can fuel further hormone synthesis."
+          },
+          {
+            "text": "Administer high-dose levothyroxine",
+            "isCorrect": false,
+            "rationale": "Fatal."
+          },
+          {
+            "text": "Give aspirin for fever",
+            "isCorrect": false,
+            "rationale": "Displaces thyroid hormone from binding proteins; use acetaminophen/cooling."
+          }
+        ]
+      },
+      {
+        "stem": "Which cooling measure is safe in thyroid storm?",
+        "choices": [
+          {
+            "text": "Acetaminophen, cooling blankets, tepid sponges, quiet cool room (avoid salicylates)",
+            "isCorrect": true,
+            "rationale": "Salicylates worsen free thyroid hormone levels."
+          },
+          {
+            "text": "Aspirin 1,000 mg PO",
+            "isCorrect": false,
+            "rationale": "Contraindicated."
+          },
+          {
+            "text": "Heating pad",
+            "isCorrect": false,
+            "rationale": "Worsens hyperthermia."
+          },
+          {
+            "text": "Heavy wool blankets",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "In contrast, which signs define myxedema coma?",
+        "choices": [
+          {
+            "text": "Hypothermia, bradycardia, hypotension, hypoventilation, and severe lethargy/coma",
+            "isCorrect": true,
+            "rationale": "Treated with airway support, IV levothyroxine, and IV steroids."
+          },
+          {
+            "text": "Fever 40°C with tachycardia",
+            "isCorrect": false,
+            "rationale": "Thyroid storm."
+          },
+          {
+            "text": "Bounding pulse with tremor",
+            "isCorrect": false,
+            "rationale": "Hyperthyroidism."
+          },
+          {
+            "text": "Severe diarrhea",
+            "isCorrect": false,
+            "rationale": "Hyperthyroidism."
+          }
+        ]
+      },
+      {
+        "stem": "Why are IV corticosteroids often given in both thyroid storm and myxedema coma?",
+        "choices": [
+          {
+            "text": "Inhibits T4-to-T3 conversion in storm; covers possible adrenal insufficiency in myxedema coma",
+            "isCorrect": true,
+            "rationale": "Dual protective role."
+          },
+          {
+            "text": "Replaces insulin",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Treats urinary stones",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Cures cataracts",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Addisonian Crisis & SIADH vs. Diabetes Insipidus",
+    "stemTemplate": "A {age}-year-old client who abruptly stopped chronic prednisone develops BP 74/40 mmHg, severe weakness, vomiting, Na+ 126 mEq/L, and K+ 6.2 mEq/L.",
+    "items": [
+      {
+        "stem": "What emergency is occurring?",
+        "choices": [
+          {
+            "text": "Acute adrenal (Addisonian) crisis",
+            "isCorrect": true,
+            "rationale": "Deficient cortisol/aldosterone causes shock, hyponatremia, and hyperkalemia."
+          },
+          {
+            "text": "Cushing syndrome",
+            "isCorrect": false,
+            "rationale": "Cortisol excess."
+          },
+          {
+            "text": "Diabetes insipidus",
+            "isCorrect": false,
+            "rationale": "Hypernatremia with massive dilute urine."
+          },
+          {
+            "text": "Pheochromocytoma",
+            "isCorrect": false,
+            "rationale": "Paroxysmal severe hypertension."
+          }
+        ]
+      },
+      {
+        "stem": "What is the PRIORITY immediate treatment?",
+        "choices": [
+          {
+            "text": "IV isotonic saline/dextrose resuscitation and IV hydrocortisone STAT, cardiac monitoring for hyperkalemia",
+            "isCorrect": true,
+            "rationale": "Restores vascular tone and reverses shock."
+          },
+          {
+            "text": "Oral furosemide",
+            "isCorrect": false,
+            "rationale": "Worsens shock."
+          },
+          {
+            "text": "Restrict all fluids",
+            "isCorrect": false,
+            "rationale": "Fatal."
+          },
+          {
+            "text": "Give IV potassium",
+            "isCorrect": false,
+            "rationale": "Fatal with K+ 6.2."
+          }
+        ]
+      },
+      {
+        "stem": "How do you differentiate SIADH from Diabetes Insipidus (DI)?",
+        "choices": [
+          {
+            "text": "SIADH: low Na+, high urine osmolality, low urine output; DI: high Na+, very dilute urine, massive polyuria",
+            "isCorrect": true,
+            "rationale": "ADH excess vs. ADH deficiency/resistance."
+          },
+          {
+            "text": "Both cause massive dilute polyuria",
+            "isCorrect": false,
+            "rationale": "Only DI."
+          },
+          {
+            "text": "SIADH causes severe hypernatremia",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          },
+          {
+            "text": "DI causes fluid retention/edema",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          }
+        ]
+      },
+      {
+        "stem": "Which safety precaution is critical in SIADH with Na+ 118 mEq/L?",
+        "choices": [
+          {
+            "text": "Seizure precautions, fluid restriction, and slow controlled sodium correction",
+            "isCorrect": true,
+            "rationale": "Prevents osmotic demyelination syndrome."
+          },
+          {
+            "text": "Encourage 4 L of free water daily",
+            "isCorrect": false,
+            "rationale": "Worsens hyponatremia."
+          },
+          {
+            "text": "Rapidly normalize Na+ by 20 mEq/L in 2 hours",
+            "isCorrect": false,
+            "rationale": "Brainstem injury risk."
+          },
+          {
+            "text": "Skip neuro checks",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication treats central Diabetes Insipidus?",
+        "choices": [
+          {
+            "text": "Desmopressin (DDAVP)",
+            "isCorrect": true,
+            "rationale": "Synthetic ADH analog reducing polyuria."
+          },
+          {
+            "text": "Spironolactone",
+            "isCorrect": false,
+            "rationale": "Potassium-sparing diuretic."
+          },
+          {
+            "text": "Lactulose",
+            "isCorrect": false,
+            "rationale": "Hepatic encephalopathy."
+          },
+          {
+            "text": "Mannitol",
+            "isCorrect": false,
+            "rationale": "Osmotic diuretic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Acute Kidney Injury (AKI) & Hyperkalemia ECG",
+    "stemTemplate": "A {age}-year-old client post-contrast CT develops urine output 15 mL/hr, creatinine 4.2 mg/dL, K+ 6.8 mEq/L, and peaked T waves on telemetry.",
+    "items": [
+      {
+        "stem": "What is the FIRST immediate medication to stabilize the myocardium in severe hyperkalemia with ECG changes?",
+        "choices": [
+          {
+            "text": "IV calcium gluconate (or calcium chloride per line access)",
+            "isCorrect": true,
+            "rationale": "Stabilizes cardiac membrane within minutes; does not lower K+ itself."
+          },
+          {
+            "text": "Oral sodium polystyrene sulfonate alone",
+            "isCorrect": false,
+            "rationale": "Too slow for acute ECG changes."
+          },
+          {
+            "text": "IV potassium chloride",
+            "isCorrect": false,
+            "rationale": "Fatal."
+          },
+          {
+            "text": "Oral magnesium oxide",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which therapies rapidly SHIFT potassium intracellularly?",
+        "choices": [
+          {
+            "text": "IV regular insulin with dextrose, inhaled high-dose beta-agonist (albuterol), sodium bicarbonate if acidotic",
+            "isCorrect": true,
+            "rationale": "Temporarily lowers serum K+ while definitive removal is arranged."
+          },
+          {
+            "text": "IV normal saline 50 mL/hr alone",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Beta-blocker",
+            "isCorrect": false,
+            "rationale": "Worsens hyperkalemia."
+          },
+          {
+            "text": "ACE inhibitor",
+            "isCorrect": false,
+            "rationale": "Raises K+."
+          }
+        ]
+      },
+      {
+        "stem": "How is pre-renal AKI differentiated from post-renal AKI?",
+        "choices": [
+          {
+            "text": "Pre-renal: hypoperfusion/dehydration/shock; Post-renal: urinary tract obstruction (e.g., BPH, stone, kinked Foley)",
+            "isCorrect": true,
+            "rationale": "Check bladder scan/catheter patency early."
+          },
+          {
+            "text": "Pre-renal is always from stones",
+            "isCorrect": false,
+            "rationale": "Post-renal."
+          },
+          {
+            "text": "Post-renal is caused by hemorrhage",
+            "isCorrect": false,
+            "rationale": "Pre-renal."
+          },
+          {
+            "text": "They require identical surgery",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which nephrotoxic medications should be reviewed/held in AKI?",
+        "choices": [
+          {
+            "text": "NSAIDs, aminoglycosides, unnecessary contrast, ACEi/ARBs if unstable",
+            "isCorrect": true,
+            "rationale": "Protects remaining nephrons."
+          },
+          {
+            "text": "Acetaminophen within normal limits",
+            "isCorrect": false,
+            "rationale": "Preferred non-nephrotoxic analgesic."
+          },
+          {
+            "text": "Water",
+            "isCorrect": false,
+            "rationale": "Follow fluid balance."
+          },
+          {
+            "text": "Oxygen",
+            "isCorrect": false,
+            "rationale": "Supportive."
+          }
+        ]
+      },
+      {
+        "stem": "Which urgent indication prompts emergent hemodialysis (AEIOU)?",
+        "choices": [
+          {
+            "text": "Refractory Acidosis, Electrolytes (K+), Intoxications, fluid Overload, Uremia (pericarditis/encephalopathy)",
+            "isCorrect": true,
+            "rationale": "Classic mnemonic for urgent dialysis."
+          },
+          {
+            "text": "Mild thirst",
+            "isCorrect": false,
+            "rationale": "Not an indication."
+          },
+          {
+            "text": "Normal K+ 4.0",
+            "isCorrect": false,
+            "rationale": "Normal."
+          },
+          {
+            "text": "Urine output 80 mL/hr",
+            "isCorrect": false,
+            "rationale": "Adequate."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Hemodialysis, AV Fistula & Peritoneal Dialysis",
+    "stemTemplate": "A {age}-year-old client with end-stage renal disease (ESRD) has a left forearm AV fistula and is scheduled for morning hemodialysis.",
+    "items": [
+      {
+        "stem": "How does the nurse assess patency of an AV fistula?",
+        "choices": [
+          {
+            "text": "Palpate a thrill (buzzing vibration) and auscultate a bruit (whooshing sound)",
+            "isCorrect": true,
+            "rationale": "Absence indicates thrombosis—notify provider STAT."
+          },
+          {
+            "text": "Take BP on the left arm",
+            "isCorrect": false,
+            "rationale": "Contraindicated; risks thrombosis."
+          },
+          {
+            "text": "Insert an IV line into the fistula arm",
+            "isCorrect": false,
+            "rationale": "Contraindicated."
+          },
+          {
+            "text": "Draw routine labs from the fistula",
+            "isCorrect": false,
+            "rationale": "Contraindicated."
+          }
+        ]
+      },
+      {
+        "stem": "Why are morning antihypertensives often held before hemodialysis (per provider order)?",
+        "choices": [
+          {
+            "text": "Prevents severe intradialytic hypotension during ultrafiltration",
+            "isCorrect": true,
+            "rationale": "Always confirm specific medication holds."
+          },
+          {
+            "text": "Raises potassium",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Prevents clot lysis",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Increases urine output",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding during hemodialysis suggests disequilibrium syndrome?",
+        "choices": [
+          {
+            "text": "Headache, nausea, restlessness, confusion, or seizures from rapid urea shift",
+            "isCorrect": true,
+            "rationale": "Notify provider/dialysis nurse immediately."
+          },
+          {
+            "text": "Mild calm sleep",
+            "isCorrect": false,
+            "rationale": "Often benign."
+          },
+          {
+            "text": "Improved breathing",
+            "isCorrect": false,
+            "rationale": "Expected."
+          },
+          {
+            "text": "Normal BP",
+            "isCorrect": false,
+            "rationale": "Expected."
+          }
+        ]
+      },
+      {
+        "stem": "In peritoneal dialysis (PD), cloudy effluent with abdominal pain and fever indicates what?",
+        "choices": [
+          {
+            "text": "Peritonitis (requires prompt culture and antibiotic therapy)",
+            "isCorrect": true,
+            "rationale": "Strict aseptic technique prevents PD infections."
+          },
+          {
+            "text": "Normal drainage",
+            "isCorrect": false,
+            "rationale": "Effluent should be clear/straw-colored."
+          },
+          {
+            "text": "Constipation",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Hypoglycemia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "If PD outflow is sluggish or incomplete, what is the FIRST nursing check?",
+        "choices": [
+          {
+            "text": "Check for kinked tubing, verify clamp open, reposition client (side-to-side), assess for constipation",
+            "isCorrect": true,
+            "rationale": "Mechanical obstruction is the most common cause."
+          },
+          {
+            "text": "Pull the PD catheter out",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Force tap water into catheter",
+            "isCorrect": false,
+            "rationale": "Infection hazard."
+          },
+          {
+            "text": "Ignore retained fluid",
+            "isCorrect": false,
+            "rationale": "Causes overload."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Major Burns, Parkland Formula & Inhalation Injury",
+    "stemTemplate": "A {age}-year-old client from {barangay} trapped in a house fire arrives with singed nasal hairs, hoarse voice, soot in sputum, and deep partial-thickness burns over 35% TBSA.",
+    "items": [
+      {
+        "stem": "What is the PRIORITY immediate action for suspected inhalation injury?",
+        "choices": [
+          {
+            "text": "Early airway assessment and preparedness for endotracheal intubation before edema closes the glottis",
+            "isCorrect": true,
+            "rationale": "Hoarseness, stridor, and soot signal impending airway occlusion."
+          },
+          {
+            "text": "Apply cool butter to burns",
+            "isCorrect": false,
+            "rationale": "Increases infection and traps heat."
+          },
+          {
+            "text": "Give oral pain meds first",
+            "isCorrect": false,
+            "rationale": "Airway takes absolute priority."
+          },
+          {
+            "text": "Wait 4 hours to inspect airway",
+            "isCorrect": false,
+            "rationale": "Too late once edema peaks."
+          }
+        ]
+      },
+      {
+        "stem": "Which crystalloid is standard for Parkland formula resuscitation?",
+        "choices": [
+          {
+            "text": "Lactated Ringer’s (4 mL × kg × %TBSA; half in first 8 hr from TIME OF BURN, half over next 16 hr)",
+            "isCorrect": true,
+            "rationale": "Adjust rate to target urine output (~0.5 mL/kg/hr adults)."
+          },
+          {
+            "text": "D5W wide open",
+            "isCorrect": false,
+            "rationale": "Causes hyponatremia/edema."
+          },
+          {
+            "text": "Plain water PO",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Albumin bolus only at minute 1",
+            "isCorrect": false,
+            "rationale": "Not initial Parkland crystalloid."
+          }
+        ]
+      },
+      {
+        "stem": "Which sign indicates adequate burn fluid resuscitation?",
+        "choices": [
+          {
+            "text": "Urine output ≥0.5 mL/kg/hr (adult), clear mentation, stable MAP/HR",
+            "isCorrect": true,
+            "rationale": "Primary physiologic endpoint."
+          },
+          {
+            "text": "Urine output 5 mL/hr",
+            "isCorrect": false,
+            "rationale": "Inadequate perfusion."
+          },
+          {
+            "text": "Severe metabolic acidosis",
+            "isCorrect": false,
+            "rationale": "Hypoperfusion."
+          },
+          {
+            "text": "Heart rate 150 bpm",
+            "isCorrect": false,
+            "rationale": "Ongoing shock."
+          }
+        ]
+      },
+      {
+        "stem": "Which electrolyte shift dominates the first 24–48 hours (emergent phase) of major burns?",
+        "choices": [
+          {
+            "text": "Hyperkalemia (from cell lysis) and hyponatremia/hemoconcentration",
+            "isCorrect": true,
+            "rationale": "Monitor serial BMP/CBC and ECG."
+          },
+          {
+            "text": "Hypokalemia only",
+            "isCorrect": false,
+            "rationale": "More common in diuretic phase."
+          },
+          {
+            "text": "Severe hypercalcemia",
+            "isCorrect": false,
+            "rationale": "Not classic."
+          },
+          {
+            "text": "Low hematocrit from dilution initially",
+            "isCorrect": false,
+            "rationale": "Hemoconcentration occurs first."
+          }
+        ]
+      },
+      {
+        "stem": "Why are circumferential full-thickness chest/limb burns monitored closely?",
+        "choices": [
+          {
+            "text": "Eschar acts as a tourniquet causing compartment syndrome or restricted ventilation (may need escharotomy)",
+            "isCorrect": true,
+            "rationale": "Check distal pulses (5 Ps) and peak airway pressures."
+          },
+          {
+            "text": "They heal without scarring",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "They prevent infection",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "No dressing needed",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Trauma Primary Survey (ABCDE) & Triage",
+    "stemTemplate": "A {age}-year-old motorcycle crash victim arrives unresponsive with gurgling airway, asymmetrical chest rise, weak rapid pulse, and active thigh hemorrhage.",
+    "items": [
+      {
+        "stem": "In trauma primary survey, what is the FIRST sequence?",
+        "choices": [
+          {
+            "text": "Airway with C-spine protection, Breathing, Circulation/hemorrhage control, Disability (neuro), Exposure/environment",
+            "isCorrect": true,
+            "rationale": "Systematic life-threat identification."
+          },
+          {
+            "text": "Full medical history before looking at airway",
+            "isCorrect": false,
+            "rationale": "Fatal delay."
+          },
+          {
+            "text": "Obtain ankle X-ray first",
+            "isCorrect": false,
+            "rationale": "Secondary survey."
+          },
+          {
+            "text": "Complete discharge paperwork",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which action immediately controls severe exsanguinating extremity hemorrhage?",
+        "choices": [
+          {
+            "text": "Direct pressure and tourniquet application proximal to wound if life-threatening arterial bleed",
+            "isCorrect": true,
+            "rationale": "Stops lethal blood loss rapidly; document time applied."
+          },
+          {
+            "text": "Wait for lab results",
+            "isCorrect": false,
+            "rationale": "Fatal."
+          },
+          {
+            "text": "Apply warm wet towel loosely",
+            "isCorrect": false,
+            "rationale": "Ineffective."
+          },
+          {
+            "text": "Elevate limb alone",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          }
+        ]
+      },
+      {
+        "stem": "Which maneuver opens the airway when cervical spine injury is suspected?",
+        "choices": [
+          {
+            "text": "Jaw-thrust maneuver (maintaining inline C-spine stabilization)",
+            "isCorrect": true,
+            "rationale": "Avoids neck hyperextension."
+          },
+          {
+            "text": "Extreme head-tilt chin-lift",
+            "isCorrect": false,
+            "rationale": "Risks spinal cord injury."
+          },
+          {
+            "text": "Deep nasopharyngeal blind sweep",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Placing pillow under head",
+            "isCorrect": false,
+            "rationale": "Misaligns C-spine."
+          }
+        ]
+      },
+      {
+        "stem": "In disaster START triage, a client with RR 34/min, weak radial pulse, and unable to follow commands is tagged:",
+        "choices": [
+          {
+            "text": "Red (Immediate)",
+            "isCorrect": true,
+            "rationale": "Life-threatening but potentially salvageable with urgent care."
+          },
+          {
+            "text": "Green (Minor)",
+            "isCorrect": false,
+            "rationale": "Walking wounded."
+          },
+          {
+            "text": "Black (Expectant)",
+            "isCorrect": false,
+            "rationale": "No respirations even after airway repositioning."
+          },
+          {
+            "text": "Yellow (Delayed)",
+            "isCorrect": false,
+            "rationale": "Stable vitals, able to wait."
+          }
+        ]
+      },
+      {
+        "stem": "Why is active hypothermia prevention part of Exposure (E)?",
+        "choices": [
+          {
+            "text": "Hypothermia worsens coagulopathy and acidosis (the trauma lethal triad)",
+            "isCorrect": true,
+            "rationale": "Keep client warm after quick full inspection."
+          },
+          {
+            "text": "Prevents hair loss",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Replaces blood transfusion",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Lowers blood sugar",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Cardiac Tamponade & Beck Triad",
+    "stemTemplate": "A {age}-year-old client after blunt chest trauma develops JVD, muffled heart sounds, BP 82/60 mmHg, and pulsus paradoxus.",
+    "items": [
+      {
+        "stem": "Which life-threatening condition is present?",
+        "choices": [
+          {
+            "text": "Cardiac tamponade",
+            "isCorrect": true,
+            "rationale": "Fluid/blood in pericardial sac compresses ventricles and prevents filling."
+          },
+          {
+            "text": "Tension pneumothorax",
+            "isCorrect": false,
+            "rationale": "Usually absent breath sounds + tracheal deviation."
+          },
+          {
+            "text": "Asthma exacerbation",
+            "isCorrect": false,
+            "rationale": "Wheezing, not Beck triad."
+          },
+          {
+            "text": "Hypoglycemia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which triad describes cardiac tamponade?",
+        "choices": [
+          {
+            "text": "Beck triad: hypotension, jugular venous distension, muffled/distant heart sounds",
+            "isCorrect": true,
+            "rationale": "Classic exam finding."
+          },
+          {
+            "text": "Cushing triad",
+            "isCorrect": false,
+            "rationale": "Increased ICP."
+          },
+          {
+            "text": "Charcot triad",
+            "isCorrect": false,
+            "rationale": "Cholangitis."
+          },
+          {
+            "text": "Whipple triad",
+            "isCorrect": false,
+            "rationale": "Insulinoma/hypoglycemia."
+          }
+        ]
+      },
+      {
+        "stem": "What is the emergency definitive procedure?",
+        "choices": [
+          {
+            "text": "Emergent pericardiocentesis (or surgical pericardial window/thoracotomy)",
+            "isCorrect": true,
+            "rationale": "Rapidly relieves intrapericardial pressure."
+          },
+          {
+            "text": "High-dose beta-blocker",
+            "isCorrect": false,
+            "rationale": "Fatal."
+          },
+          {
+            "text": "Immediate discharge",
+            "isCorrect": false,
+            "rationale": "Fatal."
+          },
+          {
+            "text": "Routine nebulizer",
+            "isCorrect": false,
+            "rationale": "Ineffective."
+          }
+        ]
+      },
+      {
+        "stem": "What is pulsus paradoxus?",
+        "choices": [
+          {
+            "text": "Drop in systolic BP >10 mmHg during inspiration",
+            "isCorrect": true,
+            "rationale": "Reflects ventricular interdependence in tamponade."
+          },
+          {
+            "text": "Pulse rate >200 bpm",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Absent radial pulse on right only",
+            "isCorrect": false,
+            "rationale": "Dissection/thrombus."
+          },
+          {
+            "text": "Irregularly irregular pulse",
+            "isCorrect": false,
+            "rationale": "Atrial fibrillation."
+          }
+        ]
+      },
+      {
+        "stem": "While preparing for pericardiocentesis, what supports preload?",
+        "choices": [
+          {
+            "text": "IV crystalloid bolus as ordered, continuous ECG/BP monitoring, airway/oxygen",
+            "isCorrect": true,
+            "rationale": "Bridges cardiac output until drainage."
+          },
+          {
+            "text": "Furosemide IV bolus",
+            "isCorrect": false,
+            "rationale": "Drops preload catastrophically."
+          },
+          {
+            "text": "Nitroglycerin drip",
+            "isCorrect": false,
+            "rationale": "Drops preload."
+          },
+          {
+            "text": "Restricting IV access",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pulmonary Embolism (PE) & Anticoagulation",
+    "stemTemplate": "A {age}-year-old post-op client suddenly develops pleuritic chest pain, dyspnea, tachycardia (HR 122), SpO2 88%, and unilateral calf swelling.",
+    "items": [
+      {
+        "stem": "What is the nurse’s PRIORITY immediate action?",
+        "choices": [
+          {
+            "text": "Elevate HOB (high Fowler’s), apply supplemental oxygen, assess vitals/SpO2, notify provider STAT",
+            "isCorrect": true,
+            "rationale": "Addresses acute hypoxemia and initiates PE workup."
+          },
+          {
+            "text": "Massage the swollen calf",
+            "isCorrect": false,
+            "rationale": "Risks dislodging more thrombus."
+          },
+          {
+            "text": "Ambulate client in hall",
+            "isCorrect": false,
+            "rationale": "Worsens hypoxia/embolization."
+          },
+          {
+            "text": "Give oral cough syrup",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          }
+        ]
+      },
+      {
+        "stem": "Which diagnostic test is the standard imaging choice to confirm PE in stable clients with good renal function?",
+        "choices": [
+          {
+            "text": "CT pulmonary angiography (CTPA)",
+            "isCorrect": true,
+            "rationale": "Visualizes filling defects in pulmonary arteries."
+          },
+          {
+            "text": "Abdominal ultrasound",
+            "isCorrect": false,
+            "rationale": "Does not visualize pulmonary arteries."
+          },
+          {
+            "text": "Sputum culture",
+            "isCorrect": false,
+            "rationale": "For pneumonia."
+          },
+          {
+            "text": "EKG alone",
+            "isCorrect": false,
+            "rationale": "Non-specific (often sinus tach)."
+          }
+        ]
+      },
+      {
+        "stem": "Which lab monitors unfractionated heparin (UFH) infusion?",
+        "choices": [
+          {
+            "text": "aPTT (or anti-Xa per hospital protocol)",
+            "isCorrect": true,
+            "rationale": "Titrated to therapeutic range."
+          },
+          {
+            "text": "INR",
+            "isCorrect": false,
+            "rationale": "Monitors warfarin."
+          },
+          {
+            "text": "Serum amylase",
+            "isCorrect": false,
+            "rationale": "Pancreas."
+          },
+          {
+            "text": "HbA1c",
+            "isCorrect": false,
+            "rationale": "Diabetes."
+          }
+        ]
+      },
+      {
+        "stem": "What is the antidote for heparin overdose vs. warfarin overdose?",
+        "choices": [
+          {
+            "text": "Heparin: protamine sulfate; Warfarin: vitamin K (and PCC/FFP for severe bleed)",
+            "isCorrect": true,
+            "rationale": "High-yield pharmacology pair."
+          },
+          {
+            "text": "Heparin: naloxone; Warfarin: atropine",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Both reversed by flumazenil",
+            "isCorrect": false,
+            "rationale": "Benzodiazepine antidote."
+          },
+          {
+            "text": "Both reversed by aspirin",
+            "isCorrect": false,
+            "rationale": "Worsens bleeding."
+          }
+        ]
+      },
+      {
+        "stem": "Which non-pharmacologic intervention prevents DVT/PE post-op?",
+        "choices": [
+          {
+            "text": "Early ambulation, sequential compression devices (SCDs), hydration, leg exercises",
+            "isCorrect": true,
+            "rationale": "Counters Virchow triad (stasis)."
+          },
+          {
+            "text": "Strict bedrest for 14 days",
+            "isCorrect": false,
+            "rationale": "Increases clot risk."
+          },
+          {
+            "text": "Tight tourniquet on thigh",
+            "isCorrect": false,
+            "rationale": "Harmful."
+          },
+          {
+            "text": "Dehydration",
+            "isCorrect": false,
+            "rationale": "Increases viscosity."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Heart Failure & Acute Pulmonary Edema",
+    "stemTemplate": "A {age}-year-old client with HFrEF presents with severe dyspnea, orthopnea, pink frothy sputum, crackles throughout, JVD, and SpO2 84%.",
+    "items": [
+      {
+        "stem": "What is the immediate positioning and oxygenation action?",
+        "choices": [
+          {
+            "text": "High Fowler’s with legs dependent/dangling, high-flow oxygen (or BiPAP/CPAP as ordered), call rapid response",
+            "isCorrect": true,
+            "rationale": "Decreases venous return (preload) and relieves hypoxia."
+          },
+          {
+            "text": "Supine flat",
+            "isCorrect": false,
+            "rationale": "Worsens flooding of alveoli."
+          },
+          {
+            "text": "Trendelenburg",
+            "isCorrect": false,
+            "rationale": "Fatal respiratory distress."
+          },
+          {
+            "text": "Oral fluids 1 L now",
+            "isCorrect": false,
+            "rationale": "Worsens overload."
+          }
+        ]
+      },
+      {
+        "stem": "Which IV medication rapidly reduces preload and fluid congestion?",
+        "choices": [
+          {
+            "text": "IV loop diuretic (e.g., furosemide) and possibly IV nitroglycerin if BP allows",
+            "isCorrect": true,
+            "rationale": "Monitor urine output, K+, and BP."
+          },
+          {
+            "text": "IV normal saline 2 L bolus",
+            "isCorrect": false,
+            "rationale": "Worsens pulmonary edema."
+          },
+          {
+            "text": "Oral calcium supplement",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "NSAIDs",
+            "isCorrect": false,
+            "rationale": "Cause sodium/water retention."
+          }
+        ]
+      },
+      {
+        "stem": "Which daily self-monitoring sign signals early fluid retention at home?",
+        "choices": [
+          {
+            "text": "Weight gain ≥2–3 lb (1–1.5 kg) in 24 hours or ≥5 lb in a week",
+            "isCorrect": true,
+            "rationale": "Best early indicator of worsening HF."
+          },
+          {
+            "text": "Drinking 4 L of water daily",
+            "isCorrect": false,
+            "rationale": "Excessive."
+          },
+          {
+            "text": "Checking shoe size once a year",
+            "isCorrect": false,
+            "rationale": "Too late."
+          },
+          {
+            "text": "Weighing only when short of breath",
+            "isCorrect": false,
+            "rationale": "Too late."
+          }
+        ]
+      },
+      {
+        "stem": "Before administering digoxin, which parameter must be verified?",
+        "choices": [
+          {
+            "text": "Apical pulse for 1 full minute (hold if <60 bpm adult or per order) and serum K+",
+            "isCorrect": true,
+            "rationale": "Hypokalemia precipitates digoxin toxicity."
+          },
+          {
+            "text": "Blood glucose",
+            "isCorrect": false,
+            "rationale": "Not primary."
+          },
+          {
+            "text": "Respiratory rate only",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Pupil size",
+            "isCorrect": false,
+            "rationale": "Not primary."
+          }
+        ]
+      },
+      {
+        "stem": "Which symptoms suggest digoxin toxicity?",
+        "choices": [
+          {
+            "text": "Anorexia, nausea/vomiting, yellow-green visual halos (xanthopsia), bradycardia/dysrhythmias",
+            "isCorrect": true,
+            "rationale": "Hold dose, check digoxin level/K+, notify provider."
+          },
+          {
+            "text": "Increased appetite and hypertension",
+            "isCorrect": false,
+            "rationale": "Unlikely."
+          },
+          {
+            "text": "Runny nose",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Rash only",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Dysrhythmias: AFib, SVT, VT/VF & Defibrillation",
+    "stemTemplate": "A telemetry alarm shows a client is unresponsive with NO palpable pulse and chaotic irregular waveforms without identifiable QRS complexes (ventricular fibrillation).",
+    "items": [
+      {
+        "stem": "What is the IMMEDIATE action for witnessed/discovered VF arrest?",
+        "choices": [
+          {
+            "text": "Begin high-quality CPR immediately and deliver UNSYNCHRONIZED defibrillation as soon as pads are ready",
+            "isCorrect": true,
+            "rationale": "Early CPR + defibrillation maximizes survival."
+          },
+          {
+            "text": "Give oral amiodarone",
+            "isCorrect": false,
+            "rationale": "Ineffective."
+          },
+          {
+            "text": "Perform synchronized cardioversion",
+            "isCorrect": false,
+            "rationale": "No QRS to sync on in VF."
+          },
+          {
+            "text": "Check blood glucose for 5 minutes",
+            "isCorrect": false,
+            "rationale": "Delays resuscitation."
+          }
+        ]
+      },
+      {
+        "stem": "Which rhythms are SHOCKABLE in cardiac arrest?",
+        "choices": [
+          {
+            "text": "Ventricular fibrillation (VF) and pulseless ventricular tachycardia (pVT)",
+            "isCorrect": true,
+            "rationale": "Asystole and PEA are non-shockable."
+          },
+          {
+            "text": "Asystole and PEA",
+            "isCorrect": false,
+            "rationale": "Treat with CPR, epinephrine, and reversible causes (H’s & T’s)."
+          },
+          {
+            "text": "Sinus bradycardia",
+            "isCorrect": false,
+            "rationale": "Treat with atropine/pacing if unstable."
+          },
+          {
+            "text": "Normal sinus rhythm",
+            "isCorrect": false,
+            "rationale": "Normal."
+          }
+        ]
+      },
+      {
+        "stem": "Which drug is first-line to terminate stable regular narrow-complex SVT if vagal maneuvers fail?",
+        "choices": [
+          {
+            "text": "Rapid IV push adenosine followed immediately by NS flush",
+            "isCorrect": true,
+            "rationale": "Extremely short half-life (<10 sec); warn of brief chest tightness/asystole pause."
+          },
+          {
+            "text": "Slow oral metoprolol over 2 days",
+            "isCorrect": false,
+            "rationale": "Not acute first-line."
+          },
+          {
+            "text": "IV atropine",
+            "isCorrect": false,
+            "rationale": "Increases HR."
+          },
+          {
+            "text": "IV dextrose",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Why is long-term anticoagulation emphasized in atrial fibrillation?",
+        "choices": [
+          {
+            "text": "Stasis in the fibrillating atria causes mural thrombi and embolic stroke",
+            "isCorrect": true,
+            "rationale": "Based on CHA2DS2-VASc risk score."
+          },
+          {
+            "text": "Prevents kidney stones",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Stops coughing",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Replaces rate control",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which electrolyte deficiency strongly triggers Torsades de Pointes (polymorphic VT)?",
+        "choices": [
+          {
+            "text": "Hypomagnesemia (treat with IV magnesium sulfate)",
+            "isCorrect": true,
+            "rationale": "Corrects prolonged QT instability."
+          },
+          {
+            "text": "Hypernatremia",
+            "isCorrect": false,
+            "rationale": "Not primary."
+          },
+          {
+            "text": "Hyperuricemia",
+            "isCorrect": false,
+            "rationale": "Not primary."
+          },
+          {
+            "text": "Hyperglycemia",
+            "isCorrect": false,
+            "rationale": "Not primary."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Arterial vs. Venous Ulcers & Compartment Syndrome",
+    "stemTemplate": "A {age}-year-old client with a tibial fracture in a plaster cast reports severe escalating pain unrelieved by morphine, worsened by passive toe stretch, with pale tight calf.",
+    "items": [
+      {
+        "stem": "What emergency complication is developing?",
+        "choices": [
+          {
+            "text": "Acute compartment syndrome",
+            "isCorrect": true,
+            "rationale": "Increased pressure inside fascial compartment compromises perfusion and nerves."
+          },
+          {
+            "text": "Normal cast itchiness",
+            "isCorrect": false,
+            "rationale": "Benign."
+          },
+          {
+            "text": "Venous stasis dermatitis",
+            "isCorrect": false,
+            "rationale": "Chronic."
+          },
+          {
+            "text": "Cellulitis alone",
+            "isCorrect": false,
+            "rationale": "Does not classically cause acute pain on passive stretch post-fracture."
+          }
+        ]
+      },
+      {
+        "stem": "What is the FIRST immediate nursing action?",
+        "choices": [
+          {
+            "text": "Notify surgeon STAT to bivalve/loosen cast and dressings, place limb at HEART level (do not elevate above heart)",
+            "isCorrect": true,
+            "rationale": "Elevation reduces arterial inflow further; fasciotomy may be needed."
+          },
+          {
+            "text": "Elevate leg 45° above heart and give more morphine",
+            "isCorrect": false,
+            "rationale": "Worsens ischemia and masks symptoms."
+          },
+          {
+            "text": "Apply tight ACE wrap over cast",
+            "isCorrect": false,
+            "rationale": "Worsens pressure."
+          },
+          {
+            "text": "Ignore until morning",
+            "isCorrect": false,
+            "rationale": "Permanent necrosis in hours."
+          }
+        ]
+      },
+      {
+        "stem": "Which classic finding distinguishes arterial (PAD) from venous ulcers?",
+        "choices": [
+          {
+            "text": "Arterial: pale/cool, sharp punched-out edges, distal toes, severe pain relieved by dangling; Venous: brown/brawny skin, irregular medial malleolus, edema, relieved by elevation",
+            "isCorrect": true,
+            "rationale": "Opposite positioning rules."
+          },
+          {
+            "text": "Arterial ulcers are warm with severe edema",
+            "isCorrect": false,
+            "rationale": "Venous."
+          },
+          {
+            "text": "Venous ulcers should be dangled below heart",
+            "isCorrect": false,
+            "rationale": "Worsens edema."
+          },
+          {
+            "text": "Both have absent pulses always",
+            "isCorrect": false,
+            "rationale": "Venous typically has intact pulses."
+          }
+        ]
+      },
+      {
+        "stem": "Which symptom is the EARLIEST indicator of compartment syndrome?",
+        "choices": [
+          {
+            "text": "Severe pain out of proportion to injury, worsened by passive stretch",
+            "isCorrect": true,
+            "rationale": "Pulselessness and paralysis are LATE signs."
+          },
+          {
+            "text": "Absent pulses",
+            "isCorrect": false,
+            "rationale": "Late sign."
+          },
+          {
+            "text": "Gangrene",
+            "isCorrect": false,
+            "rationale": "Irreversible."
+          },
+          {
+            "text": "Mild warmth",
+            "isCorrect": false,
+            "rationale": "Non-specific."
+          }
+        ]
+      },
+      {
+        "stem": "What are the 6 Ps of acute arterial/neurovascular compromise?",
+        "choices": [
+          {
+            "text": "Pain, Pallor, Paresthesia, Paralysis, Pulselessness, Poikilothermia (coolness)",
+            "isCorrect": true,
+            "rationale": "Check regularly post-cast/orthopedic surgery."
+          },
+          {
+            "text": "Pain, Polyuria, Polydipsia, Polyphagia",
+            "isCorrect": false,
+            "rationale": "Diabetes."
+          },
+          {
+            "text": "Fever, rash, cough",
+            "isCorrect": false,
+            "rationale": "Infection."
+          },
+          {
+            "text": "None of the above",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Rhabdomyolysis & Crush Injury",
+    "stemTemplate": "A {age}-year-old client rescued after prolonged crush injury has severe muscle pain, weakness, dark tea-colored urine, CK 42,000 U/L, and K+ 5.9 mEq/L.",
+    "items": [
+      {
+        "stem": "What is the PRIMARY organ-protection priority in rhabdomyolysis?",
+        "choices": [
+          {
+            "text": "Aggressive IV crystalloid resuscitation to flush myoglobin and prevent AKI",
+            "isCorrect": true,
+            "rationale": "Target brisk urine output per protocol."
+          },
+          {
+            "text": "Strict fluid restriction",
+            "isCorrect": false,
+            "rationale": "Causes acute tubular necrosis."
+          },
+          {
+            "text": "High-dose NSAIDs",
+            "isCorrect": false,
+            "rationale": "Nephrotoxic."
+          },
+          {
+            "text": "Immediate discharge",
+            "isCorrect": false,
+            "rationale": "Life-threatening."
+          }
+        ]
+      },
+      {
+        "stem": "Why is hyperkalemia common in rhabdomyolysis?",
+        "choices": [
+          {
+            "text": "Massive skeletal muscle breakdown releases intracellular potassium",
+            "isCorrect": true,
+            "rationale": "Monitor telemetry and treat hyperkalemia promptly."
+          },
+          {
+            "text": "Loss of potassium in tears",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Insulin excess",
+            "isCorrect": false,
+            "rationale": "Lowers K+."
+          },
+          {
+            "text": "Low dietary bananas",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which urine characteristic is classic?",
+        "choices": [
+          {
+            "text": "Dark brown/reddish 'tea-colored' urine positive for blood on dipstick without RBCs on microscopy",
+            "isCorrect": true,
+            "rationale": "Indicates myoglobinuria."
+          },
+          {
+            "text": "Bright green urine",
+            "isCorrect": false,
+            "rationale": "Not typical."
+          },
+          {
+            "text": "Clear pale urine with oliguria",
+            "isCorrect": false,
+            "rationale": "Not classic."
+          },
+          {
+            "text": "Fruity odor",
+            "isCorrect": false,
+            "rationale": "DKA."
+          }
+        ]
+      },
+      {
+        "stem": "Which lab confirms severe muscle lysis?",
+        "choices": [
+          {
+            "text": "Markedly elevated creatine kinase (CK)",
+            "isCorrect": true,
+            "rationale": "Often >5× normal or tens of thousands."
+          },
+          {
+            "text": "Low AST/ALT",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Low serum uric acid",
+            "isCorrect": false,
+            "rationale": "Often high."
+          },
+          {
+            "text": "Normal troponin",
+            "isCorrect": false,
+            "rationale": "Cardiac marker."
+          }
+        ]
+      },
+      {
+        "stem": "Which additional electrolyte disturbance occurs early in rhabdomyolysis?",
+        "choices": [
+          {
+            "text": "Hyperphosphatemia and hypocalcemia (calcium binds damaged muscle)",
+            "isCorrect": true,
+            "rationale": "Monitor serial electrolytes."
+          },
+          {
+            "text": "Severe hypophosphatemia",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          },
+          {
+            "text": "Hypernatremia always",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Normal K+ guaranteed",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Bloodborne Exposures, Needlestick & HIV/PEP",
+    "stemTemplate": "While disposing of a used IV catheter from a client with unknown HIV status, a nursing student sustains a percutaneous needlestick injury.",
+    "items": [
+      {
+        "stem": "What is the IMMEDIATE first action?",
+        "choices": [
+          {
+            "text": "Wash site thoroughly with soap and water (flush mucous membranes with water/saline); do NOT squeeze/milk wound",
+            "isCorrect": true,
+            "rationale": "Reduces inoculum safely without tissue trauma."
+          },
+          {
+            "text": "Squeeze wound aggressively and pour bleach",
+            "isCorrect": false,
+            "rationale": "Damages tissue and may worsen exposure."
+          },
+          {
+            "text": "Hide incident and tell no one",
+            "isCorrect": false,
+            "rationale": "Misses critical PEP window."
+          },
+          {
+            "text": "Finish shift before washing",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "How soon should HIV post-exposure prophylaxis (PEP) ideally be evaluated/started?",
+        "choices": [
+          {
+            "text": "As soon as possible—ideally within 1–2 hours (and generally within 72 hours)",
+            "isCorrect": true,
+            "rationale": "Earlier initiation maximizes effectiveness."
+          },
+          {
+            "text": "After 2 weeks",
+            "isCorrect": false,
+            "rationale": "Too late."
+          },
+          {
+            "text": "Only after 6 months",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Never indicated for needlesticks",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "What is the rule for recapping needles?",
+        "choices": [
+          {
+            "text": "Never recap used needles; activate safety device and discard directly into puncture-resistant sharps container",
+            "isCorrect": true,
+            "rationale": "Core prevention rule."
+          },
+          {
+            "text": "Use two hands to recap quickly",
+            "isCorrect": false,
+            "rationale": "High injury risk."
+          },
+          {
+            "text": "Leave uncapped on bedside table",
+            "isCorrect": false,
+            "rationale": "Hazard to staff/patients."
+          },
+          {
+            "text": "Bend needle manually",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which infections are routinely assessed after occupational blood exposure?",
+        "choices": [
+          {
+            "text": "HIV, Hepatitis B (HBV), and Hepatitis C (HCV)",
+            "isCorrect": true,
+            "rationale": "Check source status and staff vaccination/titers."
+          },
+          {
+            "text": "Influenza only",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Tuberculosis only",
+            "isCorrect": false,
+            "rationale": "Airborne."
+          },
+          {
+            "text": "Strep throat",
+            "isCorrect": false,
+            "rationale": "Droplet."
+          }
+        ]
+      },
+      {
+        "stem": "How should the incident be documented?",
+        "choices": [
+          {
+            "text": "Complete occupational exposure/incident report per hospital protocol promptly",
+            "isCorrect": true,
+            "rationale": "Ensures follow-up labs and worker protection."
+          },
+          {
+            "text": "Write it only in a personal diary",
+            "isCorrect": false,
+            "rationale": "Inadequate."
+          },
+          {
+            "text": "Wait until graduation",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Ignore if bleeding was small",
+            "isCorrect": false,
+            "rationale": "Still a risk."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Organ Donation, Brain Death & End-of-Life Care",
+    "stemTemplate": "A {age}-year-old client with catastrophic TBI shows no brainstem reflexes, no spontaneous respirations on apnea test, and fixed dilated pupils.",
+    "items": [
+      {
+        "stem": "What is the nurse’s role regarding organ donation discussions?",
+        "choices": [
+          {
+            "text": "Follow institutional policy: notify organ procurement team, maintain physiologic stability if candidate, avoid pressuring family",
+            "isCorrect": true,
+            "rationale": "Separates clinical care from consent request."
+          },
+          {
+            "text": "Tell family they are legally forced to donate",
+            "isCorrect": false,
+            "rationale": "Unethical."
+          },
+          {
+            "text": "Unplug ventilator immediately without confirmation",
+            "isCorrect": false,
+            "rationale": "Violates protocol."
+          },
+          {
+            "text": "Guarantee exact recipient outcomes",
+            "isCorrect": false,
+            "rationale": "Inappropriate."
+          }
+        ]
+      },
+      {
+        "stem": "What confirms death by neurologic criteria (brain death)?",
+        "choices": [
+          {
+            "text": "Irreversible coma, absence of brainstem reflexes, and positive apnea test (no reversible confounders like hypothermia/sedatives)",
+            "isCorrect": true,
+            "rationale": "Follow legal/institutional physician certification."
+          },
+          {
+            "text": "Single low blood pressure",
+            "isCorrect": false,
+            "rationale": "Not brain death."
+          },
+          {
+            "text": "Temporary sedation",
+            "isCorrect": false,
+            "rationale": "Confounder."
+          },
+          {
+            "text": "Sleepiness",
+            "isCorrect": false,
+            "rationale": "Not brain death."
+          }
+        ]
+      },
+      {
+        "stem": "In end-of-life palliative care, what is the primary comfort goal?",
+        "choices": [
+          {
+            "text": "Relief of pain, dyspnea, agitation, and suffering while supporting family dignity and wishes",
+            "isCorrect": true,
+            "rationale": "Prioritizes comfort over curative interventions."
+          },
+          {
+            "text": "Withholding opioids despite severe pain",
+            "isCorrect": false,
+            "rationale": "Inadequate comfort care."
+          },
+          {
+            "text": "Forced tube feeding against advance directive",
+            "isCorrect": false,
+            "rationale": "Violates autonomy."
+          },
+          {
+            "text": "Ignoring family grief",
+            "isCorrect": false,
+            "rationale": "Insensitive."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding is a normal expected sign near the end of life (dying process)?",
+        "choices": [
+          {
+            "text": "Cheyne-Stokes respirations, cooling/mottled extremities, decreased oral intake, terminal secretions",
+            "isCorrect": true,
+            "rationale": "Educate family gently so they are not alarmed."
+          },
+          {
+            "text": "Sudden severe hypertension",
+            "isCorrect": false,
+            "rationale": "Unusual."
+          },
+          {
+            "text": "High urine output 3 L/hr",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          },
+          {
+            "text": "Rapidly rising oxygen saturation",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          }
+        ]
+      },
+      {
+        "stem": "What does a valid DNR (Do Not Resuscitate) order mean?",
+        "choices": [
+          {
+            "text": "No CPR/defibrillation/intubation in cardiac arrest; continue all comfort, pain, and non-arrest care unless specified otherwise",
+            "isCorrect": true,
+            "rationale": "DNR does NOT mean 'do not treat'."
+          },
+          {
+            "text": "Stop all pain meds and hygiene",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Refuse food and water automatically",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Immediate discharge",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "HIPAA/Data Privacy, Ethics & Delegation",
+    "stemTemplate": "On a busy medical-surgical unit, a nursing student receives handoff on 5 clients and is asked by a visitor for a patient’s HIV result.",
+    "items": [
+      {
+        "stem": "How should the nurse respond to the visitor?",
+        "choices": [
+          {
+            "text": "Politely decline to share protected health information without explicit client authorization/legal right",
+            "isCorrect": true,
+            "rationale": "Protects confidentiality and privacy."
+          },
+          {
+            "text": "Read the lab chart aloud at the desk",
+            "isCorrect": false,
+            "rationale": "Privacy breach."
+          },
+          {
+            "text": "Text the result to the visitor",
+            "isCorrect": false,
+            "rationale": "Breach."
+          },
+          {
+            "text": "Post on social media without names",
+            "isCorrect": false,
+            "rationale": "Still violates confidentiality rules."
+          }
+        ]
+      },
+      {
+        "stem": "Which task is SAFE to delegate to an unlicensed assistive personnel (UAP/nursing aide)?",
+        "choices": [
+          {
+            "text": "Vital signs on a stable client, bathing, ambulation, measuring routine I&O",
+            "isCorrect": true,
+            "rationale": "Non-invasive, predictable tasks with stable clients."
+          },
+          {
+            "text": "Initial admission assessment and care plan",
+            "isCorrect": false,
+            "rationale": "RN only."
+          },
+          {
+            "text": "IV push medication administration",
+            "isCorrect": false,
+            "rationale": "RN only."
+          },
+          {
+            "text": "Teaching insulin injection technique",
+            "isCorrect": false,
+            "rationale": "RN only."
+          }
+        ]
+      },
+      {
+        "stem": "What are the Five Rights of Delegation?",
+        "choices": [
+          {
+            "text": "Right task, right circumstance, right person, right direction/communication, right supervision/evaluation",
+            "isCorrect": true,
+            "rationale": "Core nursing leadership principle."
+          },
+          {
+            "text": "Right bed, right pillow, right TV",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Right shift, right pay",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Right doctor only",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "If a nurse notices an unsafe medication order (e.g., 10× overdose), what is the ethical duty?",
+        "choices": [
+          {
+            "text": "Hold the medication, clarify directly with the prescriber, escalate up chain of command if unresolved",
+            "isCorrect": true,
+            "rationale": "Nurse is legally accountable for safe administration."
+          },
+          {
+            "text": "Give it because the doctor wrote it",
+            "isCorrect": false,
+            "rationale": "Negligence."
+          },
+          {
+            "text": "Ignore the order silently",
+            "isCorrect": false,
+            "rationale": "Incomplete."
+          },
+          {
+            "text": "Guess half the dose",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which ethical principle reflects honoring a competent adult’s right to refuse treatment?",
+        "choices": [
+          {
+            "text": "Autonomy",
+            "isCorrect": true,
+            "rationale": "Self-determination."
+          },
+          {
+            "text": "Beneficence",
+            "isCorrect": false,
+            "rationale": "Doing good."
+          },
+          {
+            "text": "Nonmaleficence",
+            "isCorrect": false,
+            "rationale": "Avoiding harm."
+          },
+          {
+            "text": "Justice",
+            "isCorrect": false,
+            "rationale": "Fair distribution."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Acute Abdomen, Bowel Obstruction & Peritonitis",
+    "stemTemplate": "A {age}-year-old client with prior abdominal surgeries develops colicky pain, bilious vomiting, high-pitched tinkling bowel sounds, and rigid board-like abdomen.",
+    "items": [
+      {
+        "stem": "A rigid, board-like abdomen with rebound tenderness suggests what emergency?",
+        "choices": [
+          {
+            "text": "Peritonitis (possible bowel perforation/strangulation)",
+            "isCorrect": true,
+            "rationale": "Requires urgent surgical evaluation, IV fluids, NPO, broad-spectrum antibiotics."
+          },
+          {
+            "text": "Mild gas cramps",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Normal digestion",
+            "isCorrect": false,
+            "rationale": "False."
+          },
+          {
+            "text": "Simple UTI",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which bedside intervention decompresses an acute small bowel obstruction?",
+        "choices": [
+          {
+            "text": "NPO status and NG tube to low intermittent suction (plus IV fluids/electrolytes)",
+            "isCorrect": true,
+            "rationale": "Relieves distension, vomiting, and aspiration risk."
+          },
+          {
+            "text": "High-fiber bran muffin",
+            "isCorrect": false,
+            "rationale": "Worsens obstruction."
+          },
+          {
+            "text": "Oral laxative bolus",
+            "isCorrect": false,
+            "rationale": "Can cause perforation."
+          },
+          {
+            "text": "Warm enema in suspected perforation",
+            "isCorrect": false,
+            "rationale": "Contraindicated."
+          }
+        ]
+      },
+      {
+        "stem": "Which electrolyte/acid-base imbalance occurs with prolonged vomiting from SBO?",
+        "choices": [
+          {
+            "text": "Metabolic alkalosis with hypokalemia and hypochloremia",
+            "isCorrect": true,
+            "rationale": "Loss of gastric HCl and K+."
+          },
+          {
+            "text": "Metabolic acidosis with hyperkalemia",
+            "isCorrect": false,
+            "rationale": "More typical of severe diarrhea."
+          },
+          {
+            "text": "Respiratory alkalosis only",
+            "isCorrect": false,
+            "rationale": "Not primary."
+          },
+          {
+            "text": "Hypercalcemia",
+            "isCorrect": false,
+            "rationale": "Not primary."
+          }
+        ]
+      },
+      {
+        "stem": "What does sudden cessation of bowel sounds (silent abdomen) after tinkling suggest?",
+        "choices": [
+          {
+            "text": "Paralytic ileus or ischemic/infarcted bowel progression",
+            "isCorrect": true,
+            "rationale": "Requires urgent reassessment and provider notification."
+          },
+          {
+            "text": "Complete recovery",
+            "isCorrect": false,
+            "rationale": "Dangerous misinterpretation."
+          },
+          {
+            "text": "Hunger",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Normal sleep",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which vital-sign trend indicates worsening sepsis from perforation?",
+        "choices": [
+          {
+            "text": "Rising HR, falling BP, tachypnea, fever or hypothermia, oliguria",
+            "isCorrect": true,
+            "rationale": "Activate sepsis/surgical escalation."
+          },
+          {
+            "text": "Steady BP 120/80 and HR 72",
+            "isCorrect": false,
+            "rationale": "Reassuring."
+          },
+          {
+            "text": "Improving mentation",
+            "isCorrect": false,
+            "rationale": "Reassuring."
+          },
+          {
+            "text": "Soft non-tender abdomen",
+            "isCorrect": false,
+            "rationale": "Reassuring."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Electrolyte Emergencies: Na+, Ca2+, Mg2+",
+    "stemTemplate": "A {age}-year-old client post-thyroidectomy develops tingling around the mouth (perioral paresthesia), carpopedal spasm, and positive Chvostek sign.",
+    "items": [
+      {
+        "stem": "Which electrolyte emergency is occurring?",
+        "choices": [
+          {
+            "text": "Acute hypocalcemia (likely inadvertent parathyroid injury/removal)",
+            "isCorrect": true,
+            "rationale": "Risk of laryngospasm, tetany, and seizures."
+          },
+          {
+            "text": "Hypercalcemia",
+            "isCorrect": false,
+            "rationale": "Causes lethargy, stones, groans."
+          },
+          {
+            "text": "Hypernatremia",
+            "isCorrect": false,
+            "rationale": "Causes thirst/neuro signs."
+          },
+          {
+            "text": "Hypermagnesemia",
+            "isCorrect": false,
+            "rationale": "Causes diminished reflexes."
+          }
+        ]
+      },
+      {
+        "stem": "Which IV medication should be immediately available at bedside post-thyroidectomy?",
+        "choices": [
+          {
+            "text": "IV calcium gluconate (plus tracheostomy tray for airway/laryngospasm)",
+            "isCorrect": true,
+            "rationale": "Core safety precaution."
+          },
+          {
+            "text": "IV potassium chloride",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "IV insulin",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "IV heparin",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "How is Trousseau sign elicited?",
+        "choices": [
+          {
+            "text": "Inflating BP cuff above systolic BP for ~3 minutes causing carpal spasm",
+            "isCorrect": true,
+            "rationale": "Classic sign of latent tetany."
+          },
+          {
+            "text": "Tapping facial nerve",
+            "isCorrect": false,
+            "rationale": "Chvostek sign."
+          },
+          {
+            "text": "Stroking sole of foot",
+            "isCorrect": false,
+            "rationale": "Babinski reflex."
+          },
+          {
+            "text": "Listening to lungs",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding suggests severe hypermagnesemia (e.g., renal failure/excess MgSO4)?",
+        "choices": [
+          {
+            "text": "Loss of deep tendon reflexes (DTRs), respiratory depression, hypotension, bradycardia",
+            "isCorrect": true,
+            "rationale": "Antidote is IV calcium gluconate."
+          },
+          {
+            "text": "Hyperactive DTRs and tetany",
+            "isCorrect": false,
+            "rationale": "Hypomagnesemia/hypocalcemia."
+          },
+          {
+            "text": "Extreme hypertension",
+            "isCorrect": false,
+            "rationale": "Unlikely."
+          },
+          {
+            "text": "Polyuria",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "What post-thyroidectomy bedside check detects hematoma compressing the trachea?",
+        "choices": [
+          {
+            "text": "Inspect neck swelling/dressing, check behind neck for pooling blood, assess stridor/hoarseness/dyspnea",
+            "isCorrect": true,
+            "rationale": "Call surgeon STAT if airway threatened."
+          },
+          {
+            "text": "Only check ankles",
+            "isCorrect": false,
+            "rationale": "Inadequate."
+          },
+          {
+            "text": "Lay client flat",
+            "isCorrect": false,
+            "rationale": "Semi-Fowler’s supports airway."
+          },
+          {
+            "text": "Skip vitals for 12 hours",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "ABG Interpretation & Respiratory Failure",
+    "stemTemplate": "A {age}-year-old client with COPD exacerbation has ABG: pH 7.28, PaCO2 62 mmHg, HCO3− 28 mEq/L, PaO2 54 mmHg.",
+    "items": [
+      {
+        "stem": "How do you interpret this ABG?",
+        "choices": [
+          {
+            "text": "Uncompensated (or partially compensating) respiratory acidosis with hypoxemia",
+            "isCorrect": true,
+            "rationale": "Low pH, high PaCO2 indicates primary respiratory retention; HCO3− beginning to rise."
+          },
+          {
+            "text": "Metabolic alkalosis",
+            "isCorrect": false,
+            "rationale": "pH would be >7.45."
+          },
+          {
+            "text": "Respiratory alkalosis",
+            "isCorrect": false,
+            "rationale": "PaCO2 would be <35."
+          },
+          {
+            "text": "Normal ABG",
+            "isCorrect": false,
+            "rationale": "Clearly abnormal."
+          }
+        ]
+      },
+      {
+        "stem": "What is the typical oxygen saturation target in chronic CO2-retaining COPD?",
+        "choices": [
+          {
+            "text": "SpO2 88–92% (controlled O2 delivery, avoid excessive hyperoxia unless ordered)",
+            "isCorrect": true,
+            "rationale": "Balances oxygenation while avoiding worsening hypercapnia."
+          },
+          {
+            "text": "SpO2 100% on 15 L NRB always",
+            "isCorrect": false,
+            "rationale": "Can worsen V/Q mismatch and hypercapnia."
+          },
+          {
+            "text": "SpO2 70%",
+            "isCorrect": false,
+            "rationale": "Severe hypoxia."
+          },
+          {
+            "text": "No oxygen ever",
+            "isCorrect": false,
+            "rationale": "Hypoxia kills first."
+          }
+        ]
+      },
+      {
+        "stem": "Which non-invasive ventilatory support helps acute hypercapnic COPD exacerbation?",
+        "choices": [
+          {
+            "text": "BiPAP (non-invasive positive pressure ventilation)",
+            "isCorrect": true,
+            "rationale": "Improves ventilation and often avoids intubation."
+          },
+          {
+            "text": "Trendelenburg positioning",
+            "isCorrect": false,
+            "rationale": "Worsens breathing."
+          },
+          {
+            "text": "Sedative overdose",
+            "isCorrect": false,
+            "rationale": "Suppresses respiratory drive."
+          },
+          {
+            "text": "Oral cough suppressant",
+            "isCorrect": false,
+            "rationale": "Retains secretions."
+          }
+        ]
+      },
+      {
+        "stem": "Which ABG result indicates metabolic acidosis (e.g., DKA, sepsis, diarrhea)?",
+        "choices": [
+          {
+            "text": "pH 7.24, HCO3− 14 mEq/L, PaCO2 30 mmHg",
+            "isCorrect": true,
+            "rationale": "Low pH with low HCO3−; low PaCO2 is respiratory compensation."
+          },
+          {
+            "text": "pH 7.50, HCO3− 32 mEq/L",
+            "isCorrect": false,
+            "rationale": "Metabolic alkalosis."
+          },
+          {
+            "text": "pH 7.40, PaCO2 40, HCO3− 24",
+            "isCorrect": false,
+            "rationale": "Normal."
+          },
+          {
+            "text": "pH 7.52, PaCO2 24",
+            "isCorrect": false,
+            "rationale": "Respiratory alkalosis."
+          }
+        ]
+      },
+      {
+        "stem": "Which breathing pattern compensates for severe metabolic acidosis?",
+        "choices": [
+          {
+            "text": "Kussmaul respirations (deep, rapid breathing to blow off CO2)",
+            "isCorrect": true,
+            "rationale": "Classic compensatory response."
+          },
+          {
+            "text": "Apnea",
+            "isCorrect": false,
+            "rationale": "Worsens acidosis."
+          },
+          {
+            "text": "Shallow hypoventilation",
+            "isCorrect": false,
+            "rationale": "Retains CO2."
+          },
+          {
+            "text": "Slow sighing only",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          }
+        ]
+      }
+    ]
+  }
+];
