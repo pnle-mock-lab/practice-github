@@ -1,0 +1,2622 @@
+[
+  {
+    "topic": "Hyperemesis Gravidarum & Electrolyte Management",
+    "stemTemplate": "A {age}-year-old G1P0 at 10 weeks AOG in {barangay} presents with intractable vomiting, 6% weight loss, ketonuria, and sunken eyes.",
+    "items": [
+      {
+        "stem": "[Hyperemesis Gravidarum & Electrolyte Management] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Hyperemesis Gravidarum & Electrolyte Management",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hyperemesis Gravidarum & Electrolyte Management."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Hyperemesis Gravidarum & Electrolyte Management] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Hyperemesis Gravidarum & Electrolyte Management",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hyperemesis Gravidarum & Electrolyte Management."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Hyperemesis Gravidarum & Electrolyte Management] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Hyperemesis Gravidarum & Electrolyte Management",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hyperemesis Gravidarum & Electrolyte Management."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Hyperemesis Gravidarum & Electrolyte Management] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Hyperemesis Gravidarum & Electrolyte Management",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hyperemesis Gravidarum & Electrolyte Management."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Hyperemesis Gravidarum & Electrolyte Management] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Hyperemesis Gravidarum & Electrolyte Management",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hyperemesis Gravidarum & Electrolyte Management."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Ectopic Pregnancy & Tubal Rupture Triage",
+    "stemTemplate": "A {age}-year-old G2P1 at 7 weeks AOG in {barangay} arrives with sudden unilateral lower abdominal pain, spotting, shoulder-tip pain, and BP 86/54 mmHg.",
+    "items": [
+      {
+        "stem": "[Ectopic Pregnancy & Tubal Rupture Triage] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Ectopic Pregnancy & Tubal Rupture Triage",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Ectopic Pregnancy & Tubal Rupture Triage."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Ectopic Pregnancy & Tubal Rupture Triage] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Ectopic Pregnancy & Tubal Rupture Triage",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Ectopic Pregnancy & Tubal Rupture Triage."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Ectopic Pregnancy & Tubal Rupture Triage] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Ectopic Pregnancy & Tubal Rupture Triage",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Ectopic Pregnancy & Tubal Rupture Triage."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Ectopic Pregnancy & Tubal Rupture Triage] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Ectopic Pregnancy & Tubal Rupture Triage",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Ectopic Pregnancy & Tubal Rupture Triage."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Ectopic Pregnancy & Tubal Rupture Triage] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Ectopic Pregnancy & Tubal Rupture Triage",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Ectopic Pregnancy & Tubal Rupture Triage."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Preterm Labor & Tocolytic Safety",
+    "stemTemplate": "A {age}-year-old G2P1 at 30 weeks AOG in {barangay} presents with regular contractions every 4 minutes and cervical change to 3 cm.",
+    "items": [
+      {
+        "stem": "[Preterm Labor & Tocolytic Safety] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Preterm Labor & Tocolytic Safety",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Preterm Labor & Tocolytic Safety."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Preterm Labor & Tocolytic Safety] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Preterm Labor & Tocolytic Safety",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Preterm Labor & Tocolytic Safety."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Preterm Labor & Tocolytic Safety] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Preterm Labor & Tocolytic Safety",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Preterm Labor & Tocolytic Safety."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Preterm Labor & Tocolytic Safety] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Preterm Labor & Tocolytic Safety",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Preterm Labor & Tocolytic Safety."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Preterm Labor & Tocolytic Safety] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Preterm Labor & Tocolytic Safety",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Preterm Labor & Tocolytic Safety."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Prelabor Rupture of Membranes (PROM / PPROM)",
+    "stemTemplate": "A {age}-year-old G1P0 at 35 weeks AOG in {barangay} reports a gush of clear fluid 6 hours ago without regular contractions.",
+    "items": [
+      {
+        "stem": "[Prelabor Rupture of Membranes (PROM / PPROM)] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Prelabor Rupture of Membranes (PROM / PPROM)",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Prelabor Rupture of Membranes (PROM / PPROM)."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Prelabor Rupture of Membranes (PROM / PPROM)] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Prelabor Rupture of Membranes (PROM / PPROM)",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Prelabor Rupture of Membranes (PROM / PPROM)."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Prelabor Rupture of Membranes (PROM / PPROM)] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Prelabor Rupture of Membranes (PROM / PPROM)",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Prelabor Rupture of Membranes (PROM / PPROM)."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Prelabor Rupture of Membranes (PROM / PPROM)] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Prelabor Rupture of Membranes (PROM / PPROM)",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Prelabor Rupture of Membranes (PROM / PPROM)."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Prelabor Rupture of Membranes (PROM / PPROM)] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Prelabor Rupture of Membranes (PROM / PPROM)",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Prelabor Rupture of Membranes (PROM / PPROM)."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Oxytocin Augmentation & Uterine Tachysystole",
+    "stemTemplate": "A {age}-year-old G2P1 in {barangay} is receiving IV oxytocin augmentation; contractions now occur every 90 seconds lasting 95 seconds.",
+    "items": [
+      {
+        "stem": "[Oxytocin Augmentation & Uterine Tachysystole] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Oxytocin Augmentation & Uterine Tachysystole",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Oxytocin Augmentation & Uterine Tachysystole."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Oxytocin Augmentation & Uterine Tachysystole] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Oxytocin Augmentation & Uterine Tachysystole",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Oxytocin Augmentation & Uterine Tachysystole."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Oxytocin Augmentation & Uterine Tachysystole] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Oxytocin Augmentation & Uterine Tachysystole",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Oxytocin Augmentation & Uterine Tachysystole."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Oxytocin Augmentation & Uterine Tachysystole] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Oxytocin Augmentation & Uterine Tachysystole",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Oxytocin Augmentation & Uterine Tachysystole."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Oxytocin Augmentation & Uterine Tachysystole] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Oxytocin Augmentation & Uterine Tachysystole",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Oxytocin Augmentation & Uterine Tachysystole."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Epidural Analgesia & Intrapartum Care",
+    "stemTemplate": "A {age}-year-old primigravida in {barangay} receives lumbar epidural analgesia for active labor pain.",
+    "items": [
+      {
+        "stem": "[Epidural Analgesia & Intrapartum Care] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Epidural Analgesia & Intrapartum Care",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Epidural Analgesia & Intrapartum Care."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Epidural Analgesia & Intrapartum Care] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Epidural Analgesia & Intrapartum Care",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Epidural Analgesia & Intrapartum Care."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Epidural Analgesia & Intrapartum Care] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Epidural Analgesia & Intrapartum Care",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Epidural Analgesia & Intrapartum Care."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Epidural Analgesia & Intrapartum Care] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Epidural Analgesia & Intrapartum Care",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Epidural Analgesia & Intrapartum Care."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Epidural Analgesia & Intrapartum Care] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Epidural Analgesia & Intrapartum Care",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Epidural Analgesia & Intrapartum Care."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Shoulder Dystocia & Obstetric Maneuvers",
+    "stemTemplate": "During a delivery in {barangay} for a {age}-year-old G3P2, the fetal head delivers but retracts against the perineum (turtle sign).",
+    "items": [
+      {
+        "stem": "[Shoulder Dystocia & Obstetric Maneuvers] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Shoulder Dystocia & Obstetric Maneuvers",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Shoulder Dystocia & Obstetric Maneuvers."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Shoulder Dystocia & Obstetric Maneuvers] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Shoulder Dystocia & Obstetric Maneuvers",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Shoulder Dystocia & Obstetric Maneuvers."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Shoulder Dystocia & Obstetric Maneuvers] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Shoulder Dystocia & Obstetric Maneuvers",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Shoulder Dystocia & Obstetric Maneuvers."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Shoulder Dystocia & Obstetric Maneuvers] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Shoulder Dystocia & Obstetric Maneuvers",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Shoulder Dystocia & Obstetric Maneuvers."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Shoulder Dystocia & Obstetric Maneuvers] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Shoulder Dystocia & Obstetric Maneuvers",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Shoulder Dystocia & Obstetric Maneuvers."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Cesarean Birth Pre-Op & Post-Op Care",
+    "stemTemplate": "A {age}-year-old G1P0 in {barangay} is scheduled for a cesarean birth due to arrest of dilation.",
+    "items": [
+      {
+        "stem": "[Cesarean Birth Pre-Op & Post-Op Care] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Cesarean Birth Pre-Op & Post-Op Care",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Cesarean Birth Pre-Op & Post-Op Care."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Cesarean Birth Pre-Op & Post-Op Care] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Cesarean Birth Pre-Op & Post-Op Care",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Cesarean Birth Pre-Op & Post-Op Care."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Cesarean Birth Pre-Op & Post-Op Care] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Cesarean Birth Pre-Op & Post-Op Care",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Cesarean Birth Pre-Op & Post-Op Care."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Cesarean Birth Pre-Op & Post-Op Care] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Cesarean Birth Pre-Op & Post-Op Care",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Cesarean Birth Pre-Op & Post-Op Care."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Cesarean Birth Pre-Op & Post-Op Care] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Cesarean Birth Pre-Op & Post-Op Care",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Cesarean Birth Pre-Op & Post-Op Care."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Postpartum Depression & Maternity Blues",
+    "stemTemplate": "At a {barangay} postnatal visit, a {age}-year-old mother 5 weeks postpartum reports insomnia, tearfulness, guilt, and difficulty bonding.",
+    "items": [
+      {
+        "stem": "[Postpartum Depression & Maternity Blues] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Postpartum Depression & Maternity Blues",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Postpartum Depression & Maternity Blues."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Postpartum Depression & Maternity Blues] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Postpartum Depression & Maternity Blues",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Postpartum Depression & Maternity Blues."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Postpartum Depression & Maternity Blues] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Postpartum Depression & Maternity Blues",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Postpartum Depression & Maternity Blues."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Postpartum Depression & Maternity Blues] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Postpartum Depression & Maternity Blues",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Postpartum Depression & Maternity Blues."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Postpartum Depression & Maternity Blues] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Postpartum Depression & Maternity Blues",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Postpartum Depression & Maternity Blues."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Neonatal Thermoregulation & Cold Stress",
+    "stemTemplate": "In {barangay}, a {age}-hour-old low-birth-weight newborn has cool extremities, lethargy, and tachypnea.",
+    "items": [
+      {
+        "stem": "[Neonatal Thermoregulation & Cold Stress] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Neonatal Thermoregulation & Cold Stress",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Thermoregulation & Cold Stress."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Neonatal Thermoregulation & Cold Stress] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Neonatal Thermoregulation & Cold Stress",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Thermoregulation & Cold Stress."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Neonatal Thermoregulation & Cold Stress] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Neonatal Thermoregulation & Cold Stress",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Thermoregulation & Cold Stress."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Neonatal Thermoregulation & Cold Stress] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Neonatal Thermoregulation & Cold Stress",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Thermoregulation & Cold Stress."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Neonatal Thermoregulation & Cold Stress] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Neonatal Thermoregulation & Cold Stress",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Thermoregulation & Cold Stress."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Neonatal Sepsis & Infection Surveillance",
+    "stemTemplate": "A {age}-day-old infant in {barangay} presents with temperature instability (35.8°C), poor feeding, irritability, and mottled skin.",
+    "items": [
+      {
+        "stem": "[Neonatal Sepsis & Infection Surveillance] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Neonatal Sepsis & Infection Surveillance",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Sepsis & Infection Surveillance."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Neonatal Sepsis & Infection Surveillance] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Neonatal Sepsis & Infection Surveillance",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Sepsis & Infection Surveillance."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Neonatal Sepsis & Infection Surveillance] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Neonatal Sepsis & Infection Surveillance",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Sepsis & Infection Surveillance."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Neonatal Sepsis & Infection Surveillance] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Neonatal Sepsis & Infection Surveillance",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Sepsis & Infection Surveillance."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Neonatal Sepsis & Infection Surveillance] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Neonatal Sepsis & Infection Surveillance",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Sepsis & Infection Surveillance."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Bronchiolitis & RSV Care in Infants",
+    "stemTemplate": "A {age}-month-old infant in {barangay} presents with nasal congestion, wheezing, tachypnea, and poor oral intake during winter/rainy season.",
+    "items": [
+      {
+        "stem": "[Bronchiolitis & RSV Care in Infants] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Bronchiolitis & RSV Care in Infants",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Bronchiolitis & RSV Care in Infants."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Bronchiolitis & RSV Care in Infants] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Bronchiolitis & RSV Care in Infants",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Bronchiolitis & RSV Care in Infants."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Bronchiolitis & RSV Care in Infants] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Bronchiolitis & RSV Care in Infants",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Bronchiolitis & RSV Care in Infants."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Bronchiolitis & RSV Care in Infants] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Bronchiolitis & RSV Care in Infants",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Bronchiolitis & RSV Care in Infants."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Bronchiolitis & RSV Care in Infants] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Bronchiolitis & RSV Care in Infants",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Bronchiolitis & RSV Care in Infants."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pediatric Asthma Action Plan & Inhaler Technique",
+    "stemTemplate": "A {age}-year-old child in {barangay} with persistent asthma is seen for follow-up with a spacer and metered-dose inhaler.",
+    "items": [
+      {
+        "stem": "[Pediatric Asthma Action Plan & Inhaler Technique] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Pediatric Asthma Action Plan & Inhaler Technique",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Asthma Action Plan & Inhaler Technique."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Pediatric Asthma Action Plan & Inhaler Technique] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Pediatric Asthma Action Plan & Inhaler Technique",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Asthma Action Plan & Inhaler Technique."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Pediatric Asthma Action Plan & Inhaler Technique] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Pediatric Asthma Action Plan & Inhaler Technique",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Asthma Action Plan & Inhaler Technique."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Pediatric Asthma Action Plan & Inhaler Technique] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Pediatric Asthma Action Plan & Inhaler Technique",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Asthma Action Plan & Inhaler Technique."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Pediatric Asthma Action Plan & Inhaler Technique] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Pediatric Asthma Action Plan & Inhaler Technique",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Asthma Action Plan & Inhaler Technique."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pediatric Febrile Seizures & Parent Education",
+    "stemTemplate": "A {age}-month-old child in {barangay} has a brief generalized tonic-clonic seizure lasting 2 minutes during a rapid fever spike.",
+    "items": [
+      {
+        "stem": "[Pediatric Febrile Seizures & Parent Education] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Pediatric Febrile Seizures & Parent Education",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Febrile Seizures & Parent Education."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Pediatric Febrile Seizures & Parent Education] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Pediatric Febrile Seizures & Parent Education",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Febrile Seizures & Parent Education."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Pediatric Febrile Seizures & Parent Education] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Pediatric Febrile Seizures & Parent Education",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Febrile Seizures & Parent Education."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Pediatric Febrile Seizures & Parent Education] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Pediatric Febrile Seizures & Parent Education",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Febrile Seizures & Parent Education."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Pediatric Febrile Seizures & Parent Education] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Pediatric Febrile Seizures & Parent Education",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Febrile Seizures & Parent Education."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pediatric UTI & Pyelonephritis",
+    "stemTemplate": "A {age}-year-old child in {barangay} presents with dysuria, frequency, fever 38.9°C, and flank tenderness.",
+    "items": [
+      {
+        "stem": "[Pediatric UTI & Pyelonephritis] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Pediatric UTI & Pyelonephritis",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric UTI & Pyelonephritis."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Pediatric UTI & Pyelonephritis] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Pediatric UTI & Pyelonephritis",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric UTI & Pyelonephritis."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Pediatric UTI & Pyelonephritis] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Pediatric UTI & Pyelonephritis",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric UTI & Pyelonephritis."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Pediatric UTI & Pyelonephritis] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Pediatric UTI & Pyelonephritis",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric UTI & Pyelonephritis."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Pediatric UTI & Pyelonephritis] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Pediatric UTI & Pyelonephritis",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric UTI & Pyelonephritis."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Iron-Deficiency Anemia in Children",
+    "stemTemplate": "At {barangay} clinic, a {age}-month-old child has pallor, fatigue, hemoglobin 8.4 g/dL, and low ferritin.",
+    "items": [
+      {
+        "stem": "[Iron-Deficiency Anemia in Children] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Iron-Deficiency Anemia in Children",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Iron-Deficiency Anemia in Children."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Iron-Deficiency Anemia in Children] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Iron-Deficiency Anemia in Children",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Iron-Deficiency Anemia in Children."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Iron-Deficiency Anemia in Children] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Iron-Deficiency Anemia in Children",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Iron-Deficiency Anemia in Children."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Iron-Deficiency Anemia in Children] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Iron-Deficiency Anemia in Children",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Iron-Deficiency Anemia in Children."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Iron-Deficiency Anemia in Children] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Iron-Deficiency Anemia in Children",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Iron-Deficiency Anemia in Children."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Hospitalized Child & Separation Anxiety",
+    "stemTemplate": "A {age}-month-old toddler in {barangay} is admitted for observation and cries inconsolably whenever parents leave.",
+    "items": [
+      {
+        "stem": "[Hospitalized Child & Separation Anxiety] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Hospitalized Child & Separation Anxiety",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hospitalized Child & Separation Anxiety."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Hospitalized Child & Separation Anxiety] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Hospitalized Child & Separation Anxiety",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hospitalized Child & Separation Anxiety."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Hospitalized Child & Separation Anxiety] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Hospitalized Child & Separation Anxiety",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hospitalized Child & Separation Anxiety."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Hospitalized Child & Separation Anxiety] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Hospitalized Child & Separation Anxiety",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hospitalized Child & Separation Anxiety."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Hospitalized Child & Separation Anxiety] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Hospitalized Child & Separation Anxiety",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hospitalized Child & Separation Anxiety."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Adolescent Health & Confidentiality",
+    "stemTemplate": "A {age}-year-old adolescent in {barangay} visits the clinic alone asking about nutrition, sleep, and mood.",
+    "items": [
+      {
+        "stem": "[Adolescent Health & Confidentiality] Clinical priority question #1 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #1 for Adolescent Health & Confidentiality",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Adolescent Health & Confidentiality."
+          },
+          {
+            "text": "Delayed or non-prioritized action #1",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #1",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #1",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Adolescent Health & Confidentiality] Clinical priority question #2 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #2 for Adolescent Health & Confidentiality",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Adolescent Health & Confidentiality."
+          },
+          {
+            "text": "Delayed or non-prioritized action #2",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #2",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #2",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Adolescent Health & Confidentiality] Clinical priority question #3 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #3 for Adolescent Health & Confidentiality",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Adolescent Health & Confidentiality."
+          },
+          {
+            "text": "Delayed or non-prioritized action #3",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #3",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #3",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Adolescent Health & Confidentiality] Clinical priority question #4 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #4 for Adolescent Health & Confidentiality",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Adolescent Health & Confidentiality."
+          },
+          {
+            "text": "Delayed or non-prioritized action #4",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #4",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #4",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      },
+      {
+        "stem": "[Adolescent Health & Confidentiality] Clinical priority question #5 for this maternal-child scenario?",
+        "choices": [
+          {
+            "text": "Priority evidence-based nursing action #5 for Adolescent Health & Confidentiality",
+            "isCorrect": true,
+            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Adolescent Health & Confidentiality."
+          },
+          {
+            "text": "Delayed or non-prioritized action #5",
+            "isCorrect": false,
+            "rationale": "Fails to address the immediate clinical cue."
+          },
+          {
+            "text": "Contraindicated intervention #5",
+            "isCorrect": false,
+            "rationale": "Increases maternal or pediatric morbidity risk."
+          },
+          {
+            "text": "Premature discharge or omission #5",
+            "isCorrect": false,
+            "rationale": "Misses essential surveillance or teaching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Twin Gestation & Multiple Birth Surveillance",
+    "stemTemplate": "A {age}-year-old G2P1 at 31 weeks AOG in {barangay} carrying dichorionic diamniotic twins presents with shortness of breath and fundal height of 38 cm.",
+    "items": [
+      {
+        "stem": "Which antenatal complication is MORE common in multifetal gestation than singleton pregnancy?",
+        "choices": [
+          {
+            "text": "Preterm labor, gestational hypertension/preeclampsia, and anemia",
+            "isCorrect": true,
+            "rationale": "Increased uterine distension and placental mass elevate these risks."
+          },
+          {
+            "text": "Post-term gestation beyond 43 weeks",
+            "isCorrect": false,
+            "rationale": "Twins typically deliver earlier than term."
+          },
+          {
+            "text": "Complete absence of iron needs",
+            "isCorrect": false,
+            "rationale": "Iron requirements are higher."
+          },
+          {
+            "text": "Lower risk of postpartum hemorrhage",
+            "isCorrect": false,
+            "rationale": "Overdistension raises PPH risk."
+          }
+        ]
+      },
+      {
+        "stem": "During intrapartum monitoring of twins, what is a key nursing priority?",
+        "choices": [
+          {
+            "text": "Monitor both fetal heart rates simultaneously using separate transducers/channels",
+            "isCorrect": true,
+            "rationale": "Ensures each twin's baseline and decelerations are distinguished."
+          },
+          {
+            "text": "Use a single sensor for both fetuses",
+            "isCorrect": false,
+            "rationale": "Cannot reliably separate Twin A and Twin B."
+          },
+          {
+            "text": "Skip continuous monitoring in active labor",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Delay IV access until after delivery",
+            "isCorrect": false,
+            "rationale": "Establish early for PPH/anesthesia readiness."
+          }
+        ]
+      },
+      {
+        "stem": "After Twin A delivers vaginally, what happens to the fundal height and next step?",
+        "choices": [
+          {
+            "text": "Fundus drops and palpation/ultrasound confirms Twin B's lie and presentation before continuing",
+            "isCorrect": true,
+            "rationale": "Malpresentation or cord prolapse can occur after Twin A's birth."
+          },
+          {
+            "text": "Discharge mother immediately",
+            "isCorrect": false,
+            "rationale": "Twin B still requires delivery."
+          },
+          {
+            "text": "Apply heavy fundal pressure before checking lie",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Withhold uterotonics until both placentas are out",
+            "isCorrect": false,
+            "rationale": "Follow active management protocol."
+          }
+        ]
+      },
+      {
+        "stem": "Why is postpartum hemorrhage risk especially high after twin delivery?",
+        "choices": [
+          {
+            "text": "Uterine overdistension impairs post-delivery contraction (atony)",
+            "isCorrect": true,
+            "rationale": "Requires close fundal checks and uterotonic readiness."
+          },
+          {
+            "text": "Lower blood volume during pregnancy",
+            "isCorrect": false,
+            "rationale": "Plasma volume expansion is greater."
+          },
+          {
+            "text": "Absence of placental site",
+            "isCorrect": false,
+            "rationale": "Larger placental bed."
+          },
+          {
+            "text": "Faster involution",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which feeding support helps mothers nursing twins?",
+        "choices": [
+          {
+            "text": "Tandem feeding positions (e.g., double football hold), hydration, and realistic support",
+            "isCorrect": true,
+            "rationale": "Saves time and stimulates milk supply efficiently."
+          },
+          {
+            "text": "Telling her twins cannot be exclusively breastfed",
+            "isCorrect": false,
+            "rationale": "Many mothers successfully breastfeed multiples."
+          },
+          {
+            "text": "Strict fluid restriction",
+            "isCorrect": false,
+            "rationale": "Impairs maternal comfort."
+          },
+          {
+            "text": "Avoiding skin-to-skin",
+            "isCorrect": false,
+            "rationale": "Beneficial for both infants."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pediatric Foreign Body Aspiration & Airway Emergencies",
+    "stemTemplate": "In {barangay}, a {age}-month-old toddler suddenly chokes while eating peanuts, then develops persistent coughing and unilateral wheezing.",
+    "items": [
+      {
+        "stem": "Which immediate action is indicated for a conscious toddler with severe airway obstruction (ineffective cough/inability to speak)?",
+        "choices": [
+          {
+            "text": "Perform age-appropriate back blows and chest thrusts (or abdominal thrusts if >1 year per BLS)",
+            "isCorrect": true,
+            "rationale": "Relieves complete foreign-body obstruction."
+          },
+          {
+            "text": "Blind finger sweep into the throat",
+            "isCorrect": false,
+            "rationale": "Can push the object deeper into the larynx."
+          },
+          {
+            "text": "Offer water to wash it down",
+            "isCorrect": false,
+            "rationale": "Aspiration risk."
+          },
+          {
+            "text": "Wait 30 minutes to see if it passes",
+            "isCorrect": false,
+            "rationale": "Fatal delay."
+          }
+        ]
+      },
+      {
+        "stem": "Why can a retained bronchial foreign body cause unilateral wheezing or air trapping?",
+        "choices": [
+          {
+            "text": "Partial ball-valve obstruction traps air distal to the object",
+            "isCorrect": true,
+            "rationale": "Produces asymmetric breath sounds or hyperinflation on chest X-ray."
+          },
+          {
+            "text": "Complete bilateral lung collapse only",
+            "isCorrect": false,
+            "rationale": "Less typical initially."
+          },
+          {
+            "text": "Normal symmetric aeration",
+            "isCorrect": false,
+            "rationale": "Unlikely."
+          },
+          {
+            "text": "Isolated skin rash",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which definitive procedure removes a confirmed lower-airway foreign body?",
+        "choices": [
+          {
+            "text": "Rigid bronchoscopy under general anesthesia",
+            "isCorrect": true,
+            "rationale": "Allows controlled extraction and airway protection."
+          },
+          {
+            "text": "Routine oral antibiotics alone",
+            "isCorrect": false,
+            "rationale": "Does not remove mechanical obstruction."
+          },
+          {
+            "text": "Laxative therapy",
+            "isCorrect": false,
+            "rationale": "Ineffective."
+          },
+          {
+            "text": "Chest physiotherapy at home without evaluation",
+            "isCorrect": false,
+            "rationale": "Can dislodge into central airway."
+          }
+        ]
+      },
+      {
+        "stem": "Which food/item safety rule prevents aspiration in children under 4 years?",
+        "choices": [
+          {
+            "text": "Avoid whole nuts, hard candies, popcorn, and small coins; supervise meals seated",
+            "isCorrect": true,
+            "rationale": "Reduces choking hazards."
+          },
+          {
+            "text": "Allow running while eating grapes",
+            "isCorrect": false,
+            "rationale": "High choking risk."
+          },
+          {
+            "text": "Give balloons as infant toys",
+            "isCorrect": false,
+            "rationale": "Suffocation hazard."
+          },
+          {
+            "text": "Serve uncut whole hot dogs",
+            "isCorrect": false,
+            "rationale": "Classic airway plug."
+          }
+        ]
+      },
+      {
+        "stem": "After successful removal, which post-procedure assessment is essential?",
+        "choices": [
+          {
+            "text": "Airway patency, breath sounds, SpO2, stridor/edema signs, and gag reflex before feeds",
+            "isCorrect": true,
+            "rationale": "Monitors for post-instrumentation airway swelling."
+          },
+          {
+            "text": "Immediate discharge without vitals",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Skip oxygen monitoring",
+            "isCorrect": false,
+            "rationale": "Required."
+          },
+          {
+            "text": "Ignore hoarseness",
+            "isCorrect": false,
+            "rationale": "Can signal laryngeal edema."
+          }
+        ]
+      }
+    ]
+  }
+]
