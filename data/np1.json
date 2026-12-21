@@ -1,0 +1,1073 @@
+[
+  {
+    "topic": "Immunization & EPI Cold Chain",
+    "stemTemplate": "You are the Public Health Nurse (PHN) managing the Expanded Program on Immunization (EPI) at {barangay}. A {age}-month-old infant is brought by the mother for scheduled routine vaccines.",
+    "items": [
+      {
+        "stem": "Which vaccine must be stored in the freezer compartment at -15°C to -25°C to maintain potency?",
+        "choices": [
+          { "text": "Oral Polio Vaccine (OPV)", "isCorrect": true, "rationale": "OPV is the most heat-sensitive EPI vaccine and is stored in the freezer compartment (-15°C to -25°C)." },
+          { "text": "Hepatitis B vaccine", "isCorrect": false, "rationale": "Freeze-sensitive; inactivated if frozen. Store at +2°C to +8°C." },
+          { "text": "Pentavalent vaccine", "isCorrect": false, "rationale": "Toxoids and adjuvants are damaged by freezing; store at +2°C to +8°C." },
+          { "text": "Tetanus Toxoid (TT)", "isCorrect": false, "rationale": "Must never be frozen; store at +2°C to +8°C." }
+        ]
+      },
+      {
+        "stem": "The mother states the infant had a mild cold (37.6°C) yesterday and asks if vaccination should be postponed. What is the BEST nursing response?",
+        "choices": [
+          { "text": "Proceed with vaccination; mild upper respiratory infection without high fever is not a contraindication", "isCorrect": true, "rationale": "Mild illness or low-grade fever does not warrant deferring immunization." },
+          { "text": "Reschedule all vaccines for 4 weeks later", "isCorrect": false, "rationale": "Creates missed opportunities for immunization." },
+          { "text": "Give half-doses of all scheduled vaccines today", "isCorrect": false, "rationale": "Half-doses do not confer adequate protection." },
+          { "text": "Give oral antibiotics first for 7 days", "isCorrect": false, "rationale": "Antibiotics are not indicated for viral colds." }
+        ]
+      },
+      {
+        "stem": "Which route and site are correct when administering the Pentavalent vaccine to a 6-week-old infant?",
+        "choices": [
+          { "text": "Intramuscular (IM) on the vastus lateralis (anterolateral thigh)", "isCorrect": true, "rationale": "Safest, best-developed IM site in infants." },
+          { "text": "Intradermal (ID) on the right deltoid", "isCorrect": false, "rationale": "Right deltoid ID is for BCG." },
+          { "text": "Subcutaneous (SC) on the abdomen", "isCorrect": false, "rationale": "Increases local abscess/nodule risk." },
+          { "text": "IM on the dorsogluteal muscle", "isCorrect": false, "rationale": "Risks sciatic nerve injury in infants." }
+        ]
+      },
+      {
+        "stem": "After BCG vaccination, a small wheal appears at the injection site. How should the PHN advise the mother?",
+        "choices": [
+          { "text": "A small papule develops, ulcerates, and heals into a scar within 2–3 months; keep it clean and dry", "isCorrect": true, "rationale": "Expected normal BCG reaction; avoid squeezing or ointments." },
+          { "text": "Apply a warm compress and massage vigorously twice daily", "isCorrect": false, "rationale": "Can disperse vaccine and cause lymphadenitis." },
+          { "text": "Apply povidone-iodine and cover tightly with occlusive tape", "isCorrect": false, "rationale": "Interferes with normal healing." },
+          { "text": "Return immediately for incision and drainage if a small ulcer forms", "isCorrect": false, "rationale": "Small superficial ulceration is expected." }
+        ]
+      },
+      {
+        "stem": "Which Vaccine Vial Monitor (VVM) appearance indicates that a vaccine vial must be DISCARDED immediately?",
+        "choices": [
+          { "text": "The inner square is the same color or darker than the outer circle", "isCorrect": true, "rationale": "Stage 3/4 heat exposure exceeds discard threshold." },
+          { "text": "The inner square is lighter than the outer circle", "isCorrect": false, "rationale": "Stage 1/2 remains usable if unexpired." },
+          { "text": "The outer circle is dark purple and inner square is pure white", "isCorrect": false, "rationale": "Stage 1 indicates optimal potency." },
+          { "text": "The label is slightly damp from condensation", "isCorrect": false, "rationale": "VVM and expiration date govern potency." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Epidemiology & Outbreak Investigation",
+    "stemTemplate": "In {barangay}, 28 residents presented at the health center over 48 hours with watery diarrhea, abdominal cramps, and vomiting after attending a community fiesta.",
+    "items": [
+      {
+        "stem": "Which epidemiologic indicator should the nurse compute FIRST to describe the speed of spread during the fiesta outbreak?",
+        "choices": [
+          { "text": "Attack rate", "isCorrect": true, "rationale": "Incidence proportion used during acute outbreaks." },
+          { "text": "Crude birth rate", "isCorrect": false, "rationale": "Measures fertility." },
+          { "text": "Infant mortality rate", "isCorrect": false, "rationale": "Tracks infant deaths per 1,000 live births." },
+          { "text": "Maternal mortality ratio", "isCorrect": false, "rationale": "Tracks pregnancy-related deaths." }
+        ]
+      },
+      {
+        "stem": "What is the PRIORITY nursing action for a 5-year-old child from this outbreak presenting with sunken eyes, restlessness, and drinks eagerly?",
+        "choices": [
+          { "text": "Administer Oral Rehydration Salts (ORS) per WHO Plan B", "isCorrect": true, "rationale": "Signs of SOME dehydration require ORS Plan B." },
+          { "text": "Keep the child strictly NPO for 24 hours", "isCorrect": false, "rationale": "Worsens dehydration and shock risk." },
+          { "text": "Give an anti-motility drug like loperamide immediately", "isCorrect": false, "rationale": "Contraindicated in young children." },
+          { "text": "Send the child home with instructions to drink soda", "isCorrect": false, "rationale": "Worsens osmotic diarrhea." }
+        ]
+      },
+      {
+        "stem": "When constructing an epidemic curve (epi curve) for this foodborne event, what is plotted on the X-axis and Y-axis?",
+        "choices": [
+          { "text": "Time of onset of illness on the X-axis; number of cases on the Y-axis", "isCorrect": true, "rationale": "Plots cases over time of onset." },
+          { "text": "Age of patients on the X-axis; temperature on the Y-axis", "isCorrect": false, "rationale": "Does not show temporal clustering." },
+          { "text": "Barangay name on the X-axis; ORS packets used on the Y-axis", "isCorrect": false, "rationale": "Measures supply use, not spread." },
+          { "text": "Number of cases on the X-axis; food cost on the Y-axis", "isCorrect": false, "rationale": "Incorrect axes." }
+        ]
+      },
+      {
+        "stem": "Which level of prevention is demonstrated by inspecting food handlers and chlorinating the community water pump after the outbreak?",
+        "choices": [
+          { "text": "Primary prevention", "isCorrect": true, "rationale": "Prevents new infections from occurring." },
+          { "text": "Secondary prevention", "isCorrect": false, "rationale": "Early detection and prompt treatment." },
+          { "text": "Tertiary prevention", "isCorrect": false, "rationale": "Rehabilitation and limiting disability." },
+          { "text": "Quaternary prevention", "isCorrect": false, "rationale": "Not part of the classic 3-level model." }
+        ]
+      },
+      {
+        "stem": "A sharp, single peak in the epi curve followed by a gradual decline suggests which type of outbreak?",
+        "choices": [
+          { "text": "Point-source outbreak", "isCorrect": true, "rationale": "Brief common exposure produces a sharp peak." },
+          { "text": "Propagated (person-to-person) outbreak", "isCorrect": false, "rationale": "Produces successive waves." },
+          { "text": "Endemic baseline", "isCorrect": false, "rationale": "Constant expected presence." },
+          { "text": "Pandemic spread", "isCorrect": false, "rationale": "Global multi-country spread." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "National Tuberculosis Control Program (NTP / DOTS)",
+    "stemTemplate": "During home visits in {barangay}, a {age}-year-old adult reports a productive cough lasting 3 weeks, afternoon low-grade fever, and unintentional weight loss.",
+    "items": [
+      {
+        "stem": "Which diagnostic test is the primary priority to confirm active pulmonary tuberculosis in the community?",
+        "choices": [
+          { "text": "Sputum bacteriology / GeneXpert MTB/RIF testing", "isCorrect": true, "rationale": "Detects M. tuberculosis and rifampicin resistance." },
+          { "text": "Routine urinalysis", "isCorrect": false, "rationale": "Does not diagnose pulmonary TB." },
+          { "text": "Serum amylase", "isCorrect": false, "rationale": "Used for pancreatitis." },
+          { "text": "Fasting blood glucose only", "isCorrect": false, "rationale": "Does not confirm TB." }
+        ]
+      },
+      {
+        "stem": "Which client instruction is MOST important when collecting a sputum specimen?",
+        "choices": [
+          { "text": "Rinse mouth with water first, inhale deeply, and cough deeply from the lungs into the sterile cup", "isCorrect": true, "rationale": "Prevents saliva contamination." },
+          { "text": "Collect saliva right after brushing with antiseptic mouthwash", "isCorrect": false, "rationale": "Saliva yields false negatives." },
+          { "text": "Store the open cup on the kitchen counter overnight", "isCorrect": false, "rationale": "Contamination and exposure hazard." },
+          { "text": "Collect only after eating a heavy meal to trigger gagging", "isCorrect": false, "rationale": "Increases vomiting and rejection." }
+        ]
+      },
+      {
+        "stem": "A client on RIPE therapy asks why their urine and tears turned reddish-orange. Which drug causes this expected effect?",
+        "choices": [
+          { "text": "Rifampicin", "isCorrect": true, "rationale": "Expected discoloration from rifampicin." },
+          { "text": "Isoniazid", "isCorrect": false, "rationale": "Associated with neuropathy/hepatotoxicity." },
+          { "text": "Pyrazinamide", "isCorrect": false, "rationale": "Associated with hepatotoxicity/hyperuricemia." },
+          { "text": "Ethambutol", "isCorrect": false, "rationale": "Associated with optic neuritis." }
+        ]
+      },
+      {
+        "stem": "Which supplement is routinely co-administered with isoniazid to prevent peripheral neuropathy?",
+        "choices": [
+          { "text": "Pyridoxine (Vitamin B6)", "isCorrect": true, "rationale": "Prevents INH-induced peripheral neuritis." },
+          { "text": "Vitamin K", "isCorrect": false, "rationale": "Related to coagulation." },
+          { "text": "Iron dextran", "isCorrect": false, "rationale": "Does not prevent neuropathy." },
+          { "text": "Vitamin D3", "isCorrect": false, "rationale": "Does not prevent neuropathy." }
+        ]
+      },
+      {
+        "stem": "Which adverse symptom during TB therapy requires prompt medical evaluation for possible hepatotoxicity?",
+        "choices": [
+          { "text": "Persistent nausea, vomiting, right upper quadrant pain, or jaundice", "isCorrect": true, "rationale": "Classic signs of drug-induced liver injury." },
+          { "text": "Mildly orange urine", "isCorrect": false, "rationale": "Expected harmless rifampicin effect." },
+          { "text": "Slight increase in appetite", "isCorrect": false, "rationale": "Often indicates recovery." },
+          { "text": "Occasional dry lips", "isCorrect": false, "rationale": "Not a hepatotoxicity sign." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Dengue Fever Surveillance & Vector Control",
+    "stemTemplate": "In {barangay}, a {age}-year-old client is brought to the health center on Day 4 of illness with high fever, retro-orbital pain, petechiae, and a positive tourniquet test.",
+    "items": [
+      {
+        "stem": "Which breeding site is MOST characteristic of Aedes aegypti mosquitoes?",
+        "choices": [
+          { "text": "Clear, stagnant water containers in and around homes (flower vases, tires, drums)", "isCorrect": true, "rationale": "Preferred breeding site of Aedes aegypti." },
+          { "text": "Fast-flowing mountain rivers", "isCorrect": false, "rationale": "Not typical habitat." },
+          { "text": "Deep ocean trenches", "isCorrect": false, "rationale": "Not mosquito habitat." },
+          { "text": "Dry desert sand", "isCorrect": false, "rationale": "Requires water." }
+        ]
+      },
+      {
+        "stem": "Which antipyretic is SAFE to recommend for fever in suspected dengue?",
+        "choices": [
+          { "text": "Paracetamol (acetaminophen)", "isCorrect": true, "rationale": "Does not impair platelet function." },
+          { "text": "Aspirin (acetylsalicylic acid)", "isCorrect": false, "rationale": "Increases bleeding and Reye risk." },
+          { "text": "Ibuprofen", "isCorrect": false, "rationale": "NSAIDs increase hemorrhage risk." },
+          { "text": "Mefenamic acid", "isCorrect": false, "rationale": "Avoid NSAIDs in suspected dengue." }
+        ]
+      },
+      {
+        "stem": "Which finding is a classic warning sign of severe dengue requiring urgent referral?",
+        "choices": [
+          { "text": "Persistent vomiting, severe abdominal pain, mucosal bleeding, or lethargy", "isCorrect": true, "rationale": "Indicates plasma leakage or shock." },
+          { "text": "Mild thirst with normal capillary refill", "isCorrect": false, "rationale": "Less urgent than warning signs." },
+          { "text": "Small appetite dip on Day 1", "isCorrect": false, "rationale": "Common early viral symptom." },
+          { "text": "Normal hematocrit with warm extremities", "isCorrect": false, "rationale": "Reassuring compared to hemoconcentration." }
+        ]
+      },
+      {
+        "stem": "Why does hematocrit rise as plasma leaks into the interstitial space during the critical phase?",
+        "choices": [
+          { "text": "Hemoconcentration occurs as intravascular fluid volume drops", "isCorrect": true, "rationale": "Plasma loss concentrates red blood cells." },
+          { "text": "Bone marrow stops releasing platelets only", "isCorrect": false, "rationale": "Does not explain rising hematocrit." },
+          { "text": "Kidneys retain extra red blood cells", "isCorrect": false, "rationale": "Incorrect physiology." },
+          { "text": "Fever directly manufactures hemoglobin", "isCorrect": false, "rationale": "Incorrect physiology." }
+        ]
+      },
+      {
+        "stem": "Which community practice aligns with DOH's 4S strategy against dengue?",
+        "choices": [
+          { "text": "Search and destroy mosquito-breeding sites, self-protection, seek early consultation, support fogging only in hotspots", "isCorrect": true, "rationale": "Core 4S dengue control approach." },
+          { "text": "Fogging every week regardless of cases while ignoring containers", "isCorrect": false, "rationale": "Source reduction is foundational." },
+          { "text": "Delaying clinic visits until Day 7", "isCorrect": false, "rationale": "Delays critical monitoring." },
+          { "text": "Using aspirin for all school-age fevers", "isCorrect": false, "rationale": "Contraindicated in dengue." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "COPAR & Vital Statistics",
+    "stemTemplate": "As part of Community Organizing Participatory Action Research (COPAR) in {barangay}, you are preparing the annual health profile for a population of {age}00 residents.",
+    "items": [
+      {
+        "stem": "What is the primary goal of COPAR in community health nursing?",
+        "choices": [
+          { "text": "Empower the community to identify and resolve its own health problems toward self-reliance", "isCorrect": true, "rationale": "Builds sustainable participation and ownership." },
+          { "text": "Make all clinic decisions for residents without consultation", "isCorrect": false, "rationale": "Creates dependency." },
+          { "text": "Replace local health workers permanently", "isCorrect": false, "rationale": "Strengthens local capacity." },
+          { "text": "Focus solely on hospital referrals", "isCorrect": false, "rationale": "Too narrow." }
+        ]
+      },
+      {
+        "stem": "Which formula calculates the Crude Death Rate (CDR)?",
+        "choices": [
+          { "text": "(Total deaths in a given year ÷ Midyear population) × 1,000", "isCorrect": true, "rationale": "Standard CDR formula." },
+          { "text": "(Infant deaths ÷ Live births) × 100", "isCorrect": false, "rationale": "IMR uses per 1,000 live births." },
+          { "text": "(New cases ÷ Total population) × 10", "isCorrect": false, "rationale": "Incorrect multiplier." },
+          { "text": "(Maternal deaths ÷ Total households) × 1,000", "isCorrect": false, "rationale": "Incorrect denominator." }
+        ]
+      },
+      {
+        "stem": "During the pre-entry phase of COPAR, which action is appropriate?",
+        "choices": [
+          { "text": "Coordinate with local officials, review community profiles, and select site criteria", "isCorrect": true, "rationale": "Groundwork prior to community entry." },
+          { "text": "Conducting final program evaluation", "isCorrect": false, "rationale": "Sustenance/turnover phase." },
+          { "text": "Hosting the farewell assembly", "isCorrect": false, "rationale": "Turnover phase." },
+          { "text": "Distributing final certificates", "isCorrect": false, "rationale": "Not pre-entry." }
+        ]
+      },
+      {
+        "stem": "Which indicator best reflects overall socioeconomic and maternal-child health status of a nation?",
+        "choices": [
+          { "text": "Infant Mortality Rate (IMR)", "isCorrect": true, "rationale": "Sensitive indicator of public health status." },
+          { "text": "Number of barangay halls", "isCorrect": false, "rationale": "Infrastructure count." },
+          { "text": "Total pharmacy receipts", "isCorrect": false, "rationale": "Not a vital statistic." },
+          { "text": "Average commute time", "isCorrect": false, "rationale": "Not a vital statistic." }
+        ]
+      },
+      {
+        "stem": "When forming a community health committee, what is the BEST way to ensure sustainability?",
+        "choices": [
+          { "text": "Train local leaders, establish clear roles, and link them with RHU/LGU resources", "isCorrect": true, "rationale": "Capacity building and institutional linkage." },
+          { "text": "Keep all records locked in the nurse's personal bag", "isCorrect": false, "rationale": "Blocks transparency." },
+          { "text": "Avoid documenting meeting minutes", "isCorrect": false, "rationale": "Weakens accountability." },
+          { "text": "Rely on one-time outside donations only", "isCorrect": false, "rationale": "Unsustainable." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Integrated Management of Childhood Illness (IMCI)",
+    "stemTemplate": "At the {barangay} health center, a {age}-month-old child presents with cough and fast breathing. The nurse counts 52 breaths per minute.",
+    "items": [
+      {
+        "stem": "Under IMCI, how should this child's breathing status be classified?",
+        "choices": [
+          { "text": "Fast breathing (pneumonia classification assessment)", "isCorrect": true, "rationale": "Threshold for infants 2–12 months is ≥50 breaths/min." },
+          { "text": "Normal breathing for age", "isCorrect": false, "rationale": "Exceeds the 2–12 month cutoff." },
+          { "text": "Apnea", "isCorrect": false, "rationale": "Absence of breathing." },
+          { "text": "Bradypnea", "isCorrect": false, "rationale": "Abnormally slow rate." }
+        ]
+      },
+      {
+        "stem": "Which sign indicates SEVERE pneumonia or very severe disease under IMCI?",
+        "choices": [
+          { "text": "Chest indrawing or stridor in a calm child", "isCorrect": true, "rationale": "Requires urgent referral." },
+          { "text": "Clear nasal discharge", "isCorrect": false, "rationale": "Mild URI sign." },
+          { "text": "Good suck and alert behavior", "isCorrect": false, "rationale": "Reassuring signs." },
+          { "text": "Mildly dry skin", "isCorrect": false, "rationale": "Not a severe respiratory sign." }
+        ]
+      },
+      {
+        "stem": "Which home-care instruction is essential for a mother whose child is on oral amoxicillin for pneumonia?",
+        "choices": [
+          { "text": "Complete the full course of antibiotics even if symptoms improve", "isCorrect": true, "rationale": "Prevents relapse and resistance." },
+          { "text": "Stop antibiotics once fever resolves on Day 2", "isCorrect": false, "rationale": "Risks incomplete eradication." },
+          { "text": "Double the next dose if one is missed", "isCorrect": false, "rationale": "Increases toxicity risk." },
+          { "text": "Mix syrup with hot boiling tea", "isCorrect": false, "rationale": "Can degrade medication." }
+        ]
+      },
+      {
+        "stem": "When assessing for dehydration in a child with diarrhea, which check evaluates skin turgor?",
+        "choices": [
+          { "text": "Pinching abdomen skin and observing how quickly it returns", "isCorrect": true, "rationale": "Standard IMCI skin pinch check." },
+          { "text": "Palpating the radial pulse for 5 seconds", "isCorrect": false, "rationale": "Does not measure turgor." },
+          { "text": "Checking pupillary light reflex", "isCorrect": false, "rationale": "Neurologic check." },
+          { "text": "Measuring head circumference", "isCorrect": false, "rationale": "Growth check." }
+        ]
+      },
+      {
+        "stem": "Which zinc supplementation schedule supports diarrhea recovery under IMCI?",
+        "choices": [
+          { "text": "Daily zinc for 10–14 days alongside ORS", "isCorrect": true, "rationale": "Reduces duration and severity of episodes." },
+          { "text": "Single dose only once a year", "isCorrect": false, "rationale": "Insufficient for acute episodes." },
+          { "text": "Zinc instead of ORS", "isCorrect": false, "rationale": "ORS remains primary rehydration." },
+          { "text": "Only if the child has a rash", "isCorrect": false, "rationale": "Indicated for acute diarrhea." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Maternal & Newborn Community Care",
+    "stemTemplate": "A postpartum mother in {barangay} is visited on Day 3 after home delivery. She is {age} years old and exclusively breastfeeding.",
+    "items": [
+      {
+        "stem": "Which sign of effective breastfeeding attachment should the PHN observe?",
+        "choices": [
+          { "text": "Chin touching the breast, mouth wide open, lower lip turned outward", "isCorrect": true, "rationale": "Indicates deep latch and effective milk transfer." },
+          { "text": "Clicking sounds with pursed lips", "isCorrect": false, "rationale": "Suggests poor latch." },
+          { "text": "Cheeks dimpling inward", "isCorrect": false, "rationale": "Indicates ineffective suck." },
+          { "text": "Nipple pinched flat after feeding", "isCorrect": false, "rationale": "Sign of shallow latch." }
+        ]
+      },
+      {
+        "stem": "Which postpartum finding warrants urgent referral to a hospital?",
+        "choices": [
+          { "text": "Foul-smelling lochia, fever ≥38°C, or severe lower abdominal pain", "isCorrect": true, "rationale": "Suggests puerperal sepsis or endometritis." },
+          { "text": "Mild afterpains during nursing", "isCorrect": false, "rationale": "Expected involution." },
+          { "text": "Serous lochia on Day 4", "isCorrect": false, "rationale": "Normal lochia progression." },
+          { "text": "Breast fullness on Day 3", "isCorrect": false, "rationale": "Expected lactogenesis II." }
+        ]
+      },
+      {
+        "stem": "What is the recommended duration for exclusive breastfeeding under DOH/WHO guidance?",
+        "choices": [
+          { "text": "First 6 months of life", "isCorrect": true, "rationale": "No other liquids or solids except prescribed meds." },
+          { "text": "First 2 months", "isCorrect": false, "rationale": "Too short." },
+          { "text": "First 12 months", "isCorrect": false, "rationale": "Complementary foods start at 6 months." },
+          { "text": "Only until umbilical cord falls off", "isCorrect": false, "rationale": "Incorrect." }
+        ]
+      },
+      {
+        "stem": "Which umbilical cord care practice is recommended in the community?",
+        "choices": [
+          { "text": "Keep cord clean and dry; avoid unprescribed substances", "isCorrect": true, "rationale": "Dry cord care lowers omphalitis risk." },
+          { "text": "Apply herbal poultice to speed drying", "isCorrect": false, "rationale": "Infection hazard." },
+          { "text": "Cover tightly with a coin and binder", "isCorrect": false, "rationale": "Traps moisture and risks injury." },
+          { "text": "Submerge infant in a basin daily", "isCorrect": false, "rationale": "Avoid immersion until healed." }
+        ]
+      },
+      {
+        "stem": "Which family planning counseling point fits a breastfeeding mother at 6 weeks postpartum?",
+        "choices": [
+          { "text": "Discuss Lactational Amenorrhea Method (LAM) criteria and transition options", "isCorrect": true, "rationale": "LAM requires all 3 criteria: <6 mo, amenorrhea, exclusive BF." },
+          { "text": "Tell her pregnancy is impossible for 2 years without contraception", "isCorrect": false, "rationale": "Ovulation can return early." },
+          { "text": "Start high-dose estrogen pills immediately on Day 1", "isCorrect": false, "rationale": "Can reduce milk supply." },
+          { "text": "Avoid counseling until weaning", "isCorrect": false, "rationale": "Misses postpartum window." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Environmental Health & Sanitation",
+    "stemTemplate": "Following heavy rains in {barangay}, the rural health unit checks household water sources and sanitation for {age} families.",
+    "items": [
+      {
+        "stem": "Which boiling instruction properly disinfects clear drinking water?",
+        "choices": [
+          { "text": "Bring to a rolling boil for at least 1–3 minutes, then cool in a covered container", "isCorrect": true, "rationale": "Inactivates enteric pathogens." },
+          { "text": "Warm water to 45°C for 30 seconds", "isCorrect": false, "rationale": "Insufficient to kill pathogens." },
+          { "text": "Pour through a single layer of cloth only", "isCorrect": false, "rationale": "Does not kill microbes." },
+          { "text": "Leave uncovered outside overnight", "isCorrect": false, "rationale": "Risks recontamination." }
+        ]
+      },
+      {
+        "stem": "Which disease is strongly linked to wading in floodwater contaminated with animal urine?",
+        "choices": [
+          { "text": "Leptospirosis", "isCorrect": true, "rationale": "Transmitted via skin breaks/mucous membranes in floodwater." },
+          { "text": "Measles", "isCorrect": false, "rationale": "Airborne viral illness." },
+          { "text": "Rabies", "isCorrect": false, "rationale": "Typically bite/saliva transmission." },
+          { "text": "Pertussis", "isCorrect": false, "rationale": "Respiratory droplet infection." }
+        ]
+      },
+      {
+        "stem": "What is the minimum safe distance generally advised between a pit latrine and a drinking water well?",
+        "choices": [
+          { "text": "At least 15–30 meters (downhill/away from source)", "isCorrect": true, "rationale": "Reduces groundwater contamination risk." },
+          { "text": "1 meter", "isCorrect": false, "rationale": "Too close; high seepage risk." },
+          { "text": "Directly beside the pump base", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Distance does not matter if lined with leaves", "isCorrect": false, "rationale": "Incorrect." }
+        ]
+      },
+      {
+        "stem": "Which healthcare waste segregation color is standard for infectious/pathologic waste?",
+        "choices": [
+          { "text": "Yellow bag/container", "isCorrect": true, "rationale": "Standard infectious waste coding." },
+          { "text": "Black bag", "isCorrect": false, "rationale": "General non-infectious waste." },
+          { "text": "Green bag", "isCorrect": false, "rationale": "Often biodegradable/food waste depending on facility." },
+          { "text": "Clear plastic bag", "isCorrect": false, "rationale": "Not standard for biohazards." }
+        ]
+      },
+      {
+        "stem": "Where should used needles and lancets be disposed of during a barangay outreach?",
+        "choices": [
+          { "text": "Puncture-resistant sharps container without recapping", "isCorrect": true, "rationale": "Prevents needlestick injuries." },
+          { "text": "Regular household trash bag", "isCorrect": false, "rationale": "Severe injury hazard." },
+          { "text": "Recapped with both hands and kept in pocket", "isCorrect": false, "rationale": "High needlestick risk." },
+          { "text": "Buried shallowly in the yard", "isCorrect": false, "rationale": "Unsafe disposal." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Family Nursing Care & Home Visits",
+    "stemTemplate": "You conduct a home visit in {barangay} for a family with a {age}-year-old hypertensive father who stopped taking maintenance medication.",
+    "items": [
+      {
+        "stem": "According to Maglaya's family nursing assessment, which factor is MOST critical when prioritizing health problems?",
+        "choices": [
+          { "text": "Modifiability of the problem and wellness potential", "isCorrect": true, "rationale": "Alongside nature of condition and preventive potential." },
+          { "text": "Alphabetical order of diagnoses", "isCorrect": false, "rationale": "Not a clinical criterion." },
+          { "text": "Neighbor opinions", "isCorrect": false, "rationale": "Irrelevant to prioritization." },
+          { "text": "Number of family members present", "isCorrect": false, "rationale": "Secondary to clinical urgency." }
+        ]
+      },
+      {
+        "stem": "Which nursing bag technique rule prevents cross-contamination during a home visit?",
+        "choices": [
+          { "text": "Place the bag on a clean surface/barrier and wash hands before and after care", "isCorrect": true, "rationale": "Maintains clean/dirty separation." },
+          { "text": "Set the bag directly on a wet floor", "isCorrect": false, "rationale": "Contaminates the exterior." },
+          { "text": "Return used soiled gauze inside the bag", "isCorrect": false, "rationale": "Violates asepsis." },
+          { "text": "Skip handwashing if wearing gloves once", "isCorrect": false, "rationale": "Hand hygiene remains mandatory." }
+        ]
+      },
+      {
+        "stem": "What is the BEST initial teaching point for a client who stopped antihypertensives due to cost?",
+        "choices": [
+          { "text": "Explain stroke/MI risks of abrupt stopping and link with RHU/Malasakit refill options", "isCorrect": true, "rationale": "Addresses safety and socioeconomic barriers." },
+          { "text": "Tell him to ignore blood pressure checks", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Advise taking double doses every third day", "isCorrect": false, "rationale": "Causes BP swings and toxicity." },
+          { "text": "Scold him for non-adherence", "isCorrect": false, "rationale": "Damages therapeutic alliance." }
+        ]
+      },
+      {
+        "stem": "Which dietary modification helps lower blood pressure in a community hypertension program?",
+        "choices": [
+          { "text": "Reduce sodium/processed foods and increase vegetables, fruits, and physical activity", "isCorrect": true, "rationale": "Evidence-based lifestyle control." },
+          { "text": "Add patis and bagoong to every meal", "isCorrect": false, "rationale": "Increases sodium load." },
+          { "text": "Eliminate all fluids", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Rely only on herbal teas instead of checks", "isCorrect": false, "rationale": "Insufficient monitoring." }
+        ]
+      },
+      {
+        "stem": "Which tool maps household members, relationships, and hereditary risks during family assessment?",
+        "choices": [
+          { "text": "Genogram", "isCorrect": true, "rationale": "Visualizes multigenerational structure and risk." },
+          { "text": "Gantt chart", "isCorrect": false, "rationale": "Project timeline tool." },
+          { "text": "Partograph", "isCorrect": false, "rationale": "Labor monitoring tool." },
+          { "text": "Snellen chart", "isCorrect": false, "rationale": "Visual acuity test." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Primary Health Care & Referral System",
+    "stemTemplate": "At the {barangay} health station, a {age}-year-old pregnant client presents with vaginal bleeding and severe lower abdominal pain.",
+    "items": [
+      {
+        "stem": "Which level of healthcare facility is the FIRST point of contact in the Philippine PHC model?",
+        "choices": [
+          { "text": "Barangay Health Station (BHS) / Rural Health Unit (RHU)", "isCorrect": true, "rationale": "Primary care frontliners." },
+          { "text": "National specialty hospital", "isCorrect": false, "rationale": "Tertiary/apex level." },
+          { "text": "Regional medical center ICU", "isCorrect": false, "rationale": "Tertiary referral level." },
+          { "text": "Private diagnostic lab only", "isCorrect": false, "rationale": "Not primary care." }
+        ]
+      },
+      {
+        "stem": "What is essential in an effective two-way referral for this client?",
+        "choices": [
+          { "text": "Pre-referral stabilization, complete clinical summary, transport coordination, and return feedback", "isCorrect": true, "rationale": "Ensures continuity and safety." },
+          { "text": "Sending the client without notes so the hospital starts fresh", "isCorrect": false, "rationale": "Delays care." },
+          { "text": "Waiting 24 hours to see if bleeding stops", "isCorrect": false, "rationale": "Life-threatening delay." },
+          { "text": "Refusing transport until billing is settled", "isCorrect": false, "rationale": "Emergency care must not be delayed." }
+        ]
+      },
+      {
+        "stem": "Which pillar of Primary Health Care emphasizes intersectoral collaboration (e.g., DepEd, LGU, agriculture)?",
+        "choices": [
+          { "text": "Intersectoral linkages", "isCorrect": true, "rationale": "Addresses social determinants across sectors." },
+          { "text": "Hospital-only financing", "isCorrect": false, "rationale": "Not a PHC pillar." },
+          { "text": "Exclusive specialist care", "isCorrect": false, "rationale": "Contradicts PHC." },
+          { "text": "Unregulated drug sales", "isCorrect": false, "rationale": "Unsafe." }
+        ]
+      },
+      {
+        "stem": "Under Universal Health Care (RA 11223), what is the primary benefit of registering with a Primary Care Provider?",
+        "choices": [
+          { "text": "Guaranteed access to preventive, promotive, and basic curative services with clear navigation", "isCorrect": true, "rationale": "Strengthens population-based primary care." },
+          { "text": "Waives all triage priorities", "isCorrect": false, "rationale": "Clinical acuity still governs." },
+          { "text": "Replaces emergency rooms", "isCorrect": false, "rationale": "Complementary systems." },
+          { "text": "Eliminates immunization records", "isCorrect": false, "rationale": "Records remain essential." }
+        ]
+      },
+      {
+        "stem": "Which role does the PHN play in supervising Barangay Health Workers (BHWs)?",
+        "choices": [
+          { "text": "Provide supportive supervision, skills coaching, and clear scope boundaries", "isCorrect": true, "rationale": "Protects quality and safety." },
+          { "text": "Assign BHWs to perform invasive IV insertions", "isCorrect": false, "rationale": "Outside BHW scope." },
+          { "text": "Ignore reporting errors", "isCorrect": false, "rationale": "Undermines surveillance." },
+          { "text": "Collect personal fees for supervision", "isCorrect": false, "rationale": "Unethical." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Rabies Prevention & Animal Bites",
+    "stemTemplate": "An animal bite center in {barangay} evaluates a {age}-year-old bitten on the calf by an unvaccinated stray dog 2 hours ago.",
+    "items": [
+      {
+        "stem": "What is the immediate FIRST wound-care action at the clinic?",
+        "choices": [
+          { "text": "Wash thoroughly with soap and running water for at least 15 minutes", "isCorrect": true, "rationale": "Mechanically reduces viral load." },
+          { "text": "Suture the wound tightly immediately", "isCorrect": false, "rationale": "Avoid primary closure of high-risk bite wounds." },
+          { "text": "Apply chili paste to draw out venom", "isCorrect": false, "rationale": "Causes tissue damage and infection." },
+          { "text": "Skip washing if rabies vaccine is available", "isCorrect": false, "rationale": "Washing is foundational." }
+        ]
+      },
+      {
+        "stem": "A deep bleeding bite on the leg is classified as which WHO/DOH exposure category?",
+        "choices": [
+          { "text": "Category III", "isCorrect": true, "rationale": "Transdermal bites, scratches with bleeding, or mucous membrane exposure." },
+          { "text": "Category I", "isCorrect": false, "rationale": "Touching/feeding intact skin." },
+          { "text": "Category II", "isCorrect": false, "rationale": "Nibbling uncovered skin or minor scratches without bleeding." },
+          { "text": "Category IV", "isCorrect": false, "rationale": "Not a standard DOH category." }
+        ]
+      },
+      {
+        "stem": "Which biological agent provides immediate passive immunity for Category III exposures?",
+        "choices": [
+          { "text": "Rabies Immune Globulin (RIG)", "isCorrect": true, "rationale": "Neutralizes virus at wound site before active antibodies form." },
+          { "text": "Oral polio vaccine", "isCorrect": false, "rationale": "Unrelated." },
+          { "text": "BCG", "isCorrect": false, "rationale": "Unrelated." },
+          { "text": "Vitamin A", "isCorrect": false, "rationale": "Unrelated." }
+        ]
+      },
+      {
+        "stem": "Where should Rabies Immune Globulin be infiltrated when feasible?",
+        "choices": [
+          { "text": "In and around the wound(s), with any remainder given IM at a distant site", "isCorrect": true, "rationale": "Maximizes local neutralization." },
+          { "text": "Mixed in the same syringe as the rabies vaccine", "isCorrect": false, "rationale": "Never mix in the same syringe." },
+          { "text": "Intravenous bolus", "isCorrect": false, "rationale": "Unsafe route." },
+          { "text": "Applied only as topical cream", "isCorrect": false, "rationale": "Ineffective." }
+        ]
+      },
+      {
+        "stem": "Which advice should be given regarding the biting dog if safe to observe?",
+        "choices": [
+          { "text": "Observe for 14 days for behavioral changes while still starting PEP for Category III", "isCorrect": true, "rationale": "Never delay PEP waiting for observation." },
+          { "text": "Delay PEP until the dog dies", "isCorrect": false, "rationale": "Fatal if rabid." },
+          { "text": "Release the dog with no follow-up", "isCorrect": false, "rationale": "Misses surveillance." },
+          { "text": "Give antibiotics to the dog instead of vaccinating the patient", "isCorrect": false, "rationale": "Does not prevent rabies." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Nutrition & Micronutrient Programs",
+    "stemTemplate": "During a growth-monitoring session in {barangay}, the nurse assesses {age}-month-old children for malnutrition and anemia.",
+    "items": [
+      {
+        "stem": "Which measure is commonly used in the community for rapid screening of acute malnutrition?",
+        "choices": [
+          { "text": "Mid-Upper Arm Circumference (MUAC)", "isCorrect": true, "rationale": "Fast, portable screening tool for children 6–59 months." },
+          { "text": "Peak expiratory flow", "isCorrect": false, "rationale": "Airway measure." },
+          { "text": "Capillary refill time", "isCorrect": false, "rationale": "Perfusion check." },
+          { "text": "Serum creatinine", "isCorrect": false, "rationale": "Renal marker." }
+        ]
+      },
+      {
+        "stem": "How does Vitamin C affect iron absorption from plant-based meals?",
+        "choices": [
+          { "text": "Enhances non-heme iron absorption", "isCorrect": true, "rationale": "Reduces ferric to more absorbable ferrous iron." },
+          { "text": "Completely blocks iron uptake", "isCorrect": false, "rationale": "Opposite effect." },
+          { "text": "Converts iron into calcium", "isCorrect": false, "rationale": "Incorrect." },
+          { "text": "Causes immediate iron overload in healthy diets", "isCorrect": false, "rationale": "Incorrect." }
+        ]
+      },
+      {
+        "stem": "Which food pairing is discouraged immediately around iron supplement doses?",
+        "choices": [
+          { "text": "Tea or coffee (tannins/polyphenols)", "isCorrect": true, "rationale": "Inhibits iron absorption." },
+          { "text": "Calamansi juice", "isCorrect": false, "rationale": "Improves absorption." },
+          { "text": "Guava slices", "isCorrect": false, "rationale": "Rich in vitamin C." },
+          { "text": "Papaya", "isCorrect": false, "rationale": "Rich in vitamin C." }
+        ]
+      },
+      {
+        "stem": "Which counseling point is appropriate for a parent whose child takes oral iron drops?",
+        "choices": [
+          { "text": "Expect dark/greenish stools; use dropper toward back of tongue and brush teeth", "isCorrect": true, "rationale": "Prevents staining and reassures parents." },
+          { "text": "Stop immediately if stools darken", "isCorrect": false, "rationale": "Expected effect." },
+          { "text": "Store unlocked within child's reach", "isCorrect": false, "rationale": "Iron overdose is lethal in children." },
+          { "text": "Give with milk to maximize absorption", "isCorrect": false, "rationale": "Calcium can reduce absorption." }
+        ]
+      },
+      {
+        "stem": "Which condition is associated with severe Vitamin A deficiency?",
+        "choices": [
+          { "text": "Xerophthalmia / night blindness", "isCorrect": true, "rationale": "Classic ocular manifestation." },
+          { "text": "Rickets", "isCorrect": false, "rationale": "Vitamin D deficiency." },
+          { "text": "Scurvy", "isCorrect": false, "rationale": "Vitamin C deficiency." },
+          { "text": "Beriberi", "isCorrect": false, "rationale": "Thiamine (B1) deficiency." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Sexually Transmitted Infections & HIV Outreach",
+    "stemTemplate": "An adolescent health clinic in {barangay} conducts confidential counseling and testing for {age}-year-old clients.",
+    "items": [
+      {
+        "stem": "Which core principle governs HIV testing and counseling?",
+        "choices": [
+          { "text": "Informed consent, confidentiality, counseling, correct test results, and linkage to care", "isCorrect": true, "rationale": "Standard 5 Cs of HIV testing." },
+          { "text": "Public posting of reactive results", "isCorrect": false, "rationale": "Violates privacy and law." },
+          { "text": "Mandatory testing without disclosure", "isCorrect": false, "rationale": "Unethical." },
+          { "text": "Withholding treatment until stigma ends", "isCorrect": false, "rationale": "Harmful delay." }
+        ]
+      },
+      {
+        "stem": "Which barrier method reduces both pregnancy and STI transmission?",
+        "choices": [
+          { "text": "External or internal condoms", "isCorrect": true, "rationale": "Dual protection." },
+          { "text": "Calendar rhythm method alone", "isCorrect": false, "rationale": "No STI protection." },
+          { "text": "Withdrawal alone", "isCorrect": false, "rationale": "High failure and STI risk." },
+          { "text": "Douching after intercourse", "isCorrect": false, "rationale": "Increases STI risk." }
+        ]
+      },
+      {
+        "stem": "Why is partner notification/treatment important in bacterial STIs?",
+        "choices": [
+          { "text": "Prevents ping-pong reinfection and complications", "isCorrect": true, "rationale": "Interrupts transmission chain." },
+          { "text": "Eliminates need for client medication", "isCorrect": false, "rationale": "Index client must still be treated." },
+          { "text": "Guarantees lifelong immunity", "isCorrect": false, "rationale": "Bacterial STIs can recur." },
+          { "text": "Replaces follow-up testing", "isCorrect": false, "rationale": "Not a substitute." }
+        ]
+      },
+      {
+        "stem": "What is the primary goal of antiretroviral therapy (ART) in people living with HIV?",
+        "choices": [
+          { "text": "Suppress viral load to undetectable levels to preserve immunity and prevent transmission", "isCorrect": true, "rationale": "Supports U=U and long-term health." },
+          { "text": "Eliminate need for adherence", "isCorrect": false, "rationale": "Adherence is critical." },
+          { "text": "Act as a one-time vaccine", "isCorrect": false, "rationale": "Ongoing therapy is required." },
+          { "text": "Replace opportunistic infection prophylaxis when CD4 is very low", "isCorrect": false, "rationale": "Prophylaxis may still be needed initially." }
+        ]
+      },
+      {
+        "stem": "Which communication stance best supports youth seeking STI care?",
+        "choices": [
+          { "text": "Non-judgmental, private, empathetic, and clear", "isCorrect": true, "rationale": "Encourages care-seeking and adherence." },
+          { "text": "Lecturing about morality", "isCorrect": false, "rationale": "Drives youth away." },
+          { "text": "Discussing the case in the waiting area", "isCorrect": false, "rationale": "Breach of confidentiality." },
+          { "text": "Refusing education if unmarried", "isCorrect": false, "rationale": "Discriminatory." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Occupational Health Nursing",
+    "stemTemplate": "As an occupational health nurse partnering with a factory near {barangay}, you review safety logs for {age} workers.",
+    "items": [
+      {
+        "stem": "According to the hierarchy of controls, which hazard control is MOST effective?",
+        "choices": [
+          { "text": "Elimination or substitution of the hazard", "isCorrect": true, "rationale": "Removes the hazard at the source." },
+          { "text": "PPE (earplugs or respirators)", "isCorrect": false, "rationale": "Least effective/last line of defense." },
+          { "text": "Warning signs", "isCorrect": false, "rationale": "Administrative control." },
+          { "text": "Rotating shifts", "isCorrect": false, "rationale": "Administrative control." }
+        ]
+      },
+      {
+        "stem": "Which action is required before issuing a tight-fitting respirator?",
+        "choices": [
+          { "text": "Medical clearance and fit testing", "isCorrect": true, "rationale": "Ensures seal and cardiopulmonary tolerance." },
+          { "text": "Visual glance at the box only", "isCorrect": false, "rationale": "Insufficient." },
+          { "text": "Allowing facial hair across the seal", "isCorrect": false, "rationale": "Compromises fit." },
+          { "text": "Sharing used masks between shifts", "isCorrect": false, "rationale": "Hygiene and fit hazard." }
+        ]
+      },
+      {
+        "stem": "A worker has acute chemical eye splash. What is the immediate priority?",
+        "choices": [
+          { "text": "Irrigate immediately with clean water/saline for at least 15–20 minutes", "isCorrect": true, "rationale": "Dilutes and removes chemical rapidly." },
+          { "text": "Apply an eye patch before rinsing", "isCorrect": false, "rationale": "Traps chemical against cornea." },
+          { "text": "Wait for a physician before flushing", "isCorrect": false, "rationale": "Worsens injury." },
+          { "text": "Neutralize acid with strong base drops", "isCorrect": false, "rationale": "Causes exothermic burns." }
+        ]
+      },
+      {
+        "stem": "Which ergonomic measure prevents musculoskeletal strain during lifting?",
+        "choices": [
+          { "text": "Keep load close, bend knees/hips, avoid twisting spine, use mechanical aids", "isCorrect": true, "rationale": "Protects lumbar discs." },
+          { "text": "Twist waist while lifting heavy boxes", "isCorrect": false, "rationale": "High injury risk." },
+          { "text": "Lift with straight knees and rounded back", "isCorrect": false, "rationale": "Increases shear stress." },
+          { "text": "Carry loads above shoulder height", "isCorrect": false, "rationale": "Unstable and fatiguing." }
+        ]
+      },
+      {
+        "stem": "What is the purpose of a Safety Data Sheet (SDS) in the workplace?",
+        "choices": [
+          { "text": "Provide chemical hazards, PPE, first aid, and spill procedures", "isCorrect": true, "rationale": "Guides safe handling and emergencies." },
+          { "text": "Track employee attendance", "isCorrect": false, "rationale": "HR record." },
+          { "text": "Replace equipment maintenance", "isCorrect": false, "rationale": "Not a substitute." },
+          { "text": "Calculate payroll taxes", "isCorrect": false, "rationale": "Unrelated." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Disaster Risk Reduction & Evacuation Shelters",
+    "stemTemplate": "After a typhoon in {barangay}, an evacuation center houses {age} displaced families.",
+    "items": [
+      {
+        "stem": "Which surveillance priority prevents post-disaster outbreaks in shelters?",
+        "choices": [
+          { "text": "Syndromic monitoring for acute watery diarrhea, fever, ARI, and skin infections", "isCorrect": true, "rationale": "Early detection in crowded settings." },
+          { "text": "Waiting for annual census reports", "isCorrect": false, "rationale": "Too slow for outbreaks." },
+          { "text": "Ignoring minor rashes", "isCorrect": false, "rationale": "Can signal scabies or measles." },
+          { "text": "Discontinuing handwashing stations", "isCorrect": false, "rationale": "Increases transmission." }
+        ]
+      },
+      {
+        "stem": "How should infant formula be handled if a mother cannot breastfeed during an emergency?",
+        "choices": [
+          { "text": "Use safe boiled water, clean utensils, and cup feeding rather than bottles when possible", "isCorrect": true, "rationale": "Reduces contamination risk." },
+          { "text": "Dilute formula with extra water to stretch supply", "isCorrect": false, "rationale": "Causes malnutrition and hyponatremia." },
+          { "text": "Reuse unwashed bottles", "isCorrect": false, "rationale": "High GI infection risk." },
+          { "text": "Feed condensed milk straight", "isCorrect": false, "rationale": "Inappropriate infant nutrition." }
+        ]
+      },
+      {
+        "stem": "During disaster triage, which tag applies to a client with airway compromise/tension pneumothorax who can survive with immediate care?",
+        "choices": [
+          { "text": "Red (Immediate)", "isCorrect": true, "rationale": "Life-threatening but salvageable." },
+          { "text": "Green (Minor)", "isCorrect": false, "rationale": "Walking wounded." },
+          { "text": "Black (Expectant)", "isCorrect": false, "rationale": "Deceased or unlikely to survive." },
+          { "text": "Blue", "isCorrect": false, "rationale": "Not standard START tag." }
+        ]
+      },
+      {
+        "stem": "Which psychological first aid (PFA) action is appropriate in a shelter?",
+        "choices": [
+          { "text": "Offer calm presence, practical help, accurate updates, and respect boundaries", "isCorrect": true, "rationale": "Supports coping without forcing debriefing." },
+          { "text": "Force survivors to recount traumatic details", "isCorrect": false, "rationale": "Can retraumatize." },
+          { "text": "Promise exact housing dates you cannot verify", "isCorrect": false, "rationale": "Erodes trust." },
+          { "text": "Dismiss grief as weakness", "isCorrect": false, "rationale": "Invalidating." }
+        ]
+      },
+      {
+        "stem": "Which sanitation setup best reduces fecal-oral spread in evacuation centers?",
+        "choices": [
+          { "text": "Adequate separated latrines with soap/water handwashing stations", "isCorrect": true, "rationale": "Core WASH intervention." },
+          { "text": "Single unmaintained trench for all tents", "isCorrect": false, "rationale": "Contamination hazard." },
+          { "text": "Placing trash piles next to water storage", "isCorrect": false, "rationale": "Pollutes water." },
+          { "text": "Limiting handwashing to once a week", "isCorrect": false, "rationale": "Ineffective." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "School Health Nursing",
+    "stemTemplate": "A school nurse in {barangay} conducts health appraisals for {age}-year-old students.",
+    "items": [
+      {
+        "stem": "Which finding during vision screening requires referral to an eye specialist?",
+        "choices": [
+          { "text": "Persistent squint, squinting to read board, or ≥2-line difference between eyes", "isCorrect": true, "rationale": "Indicates potential refractive error or amblyopia." },
+          { "text": "Reading 20/20 on both eyes", "isCorrect": false, "rationale": "Normal acuity." },
+          { "text": "Mild blinking after 2 hours of reading", "isCorrect": false, "rationale": "Often eye fatigue." },
+          { "text": "Normal red reflex", "isCorrect": false, "rationale": "Expected normal finding." }
+        ]
+      },
+      {
+        "stem": "What is the appropriate infection-control action for a child with pediculosis capitis (head lice)?",
+        "choices": [
+          { "text": "Treat per protocol, comb with fine-tooth nit comb, avoid sharing combs/hats, and educate family discreetly", "isCorrect": true, "rationale": "Effective management without stigma." },
+          { "text": "Announce the child's name over the school PA system", "isCorrect": false, "rationale": "Humiliating and unnecessary." },
+          { "text": "Spray kerosene on the scalp", "isCorrect": false, "rationale": "Flammable and toxic." },
+          { "text": "Close the school for a month", "isCorrect": false, "rationale": "Disproportionate." }
+        ]
+      },
+      {
+        "stem": "Which school-based prevention program targets cervical cancer risk in pre-adolescent girls?",
+        "choices": [
+          { "text": "HPV vaccination", "isCorrect": true, "rationale": "Protects against oncogenic HPV strains." },
+          { "text": "MMR booster only", "isCorrect": false, "rationale": "Does not prevent HPV." },
+          { "text": "Pneumococcal conjugate only", "isCorrect": false, "rationale": "Targets respiratory/invasive pneumococcus." },
+          { "text": "Rotavirus vaccine", "isCorrect": false, "rationale": "Targets infant gastroenteritis." }
+        ]
+      },
+      {
+        "stem": "A student with known asthma has wheezing and peak flow in the yellow zone. What is the initial step?",
+        "choices": [
+          { "text": "Follow asthma action plan (e.g., prescribed bronchodilator inhaler) and monitor response", "isCorrect": true, "rationale": "Early rescue prevents progression." },
+          { "text": "Send student to run laps to open airways", "isCorrect": false, "rationale": "Triggers bronchospasm." },
+          { "text": "Hide the inhaler until dismissal", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Give oral antibiotics immediately", "isCorrect": false, "rationale": "Not for acute bronchospasm." }
+        ]
+      },
+      {
+        "stem": "Which injury-prevention measure is vital for school bus/commute safety?",
+        "choices": [
+          { "text": "Seatbelt/helmet use as applicable and waiting away from traffic", "isCorrect": true, "rationale": "Reduces trauma severity." },
+          { "text": "Hanging out open doors", "isCorrect": false, "rationale": "High fatality risk." },
+          { "text": "Running across moving lanes", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Distracting the driver", "isCorrect": false, "rationale": "Crash risk." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Gerontologic Community Health",
+    "stemTemplate": "The {barangay} senior citizens' clinic monitors {age}-year-old older adults for chronic disease and safety.",
+    "items": [
+      {
+        "stem": "Which home modification MOST reduces fall risk for an older adult?",
+        "choices": [
+          { "text": "Remove loose rugs, improve lighting, and install grab bars in bathrooms", "isCorrect": true, "rationale": "Targets extrinsic fall hazards." },
+          { "text": "Add thick scatter mats in hallways", "isCorrect": false, "rationale": "Tripping hazard." },
+          { "text": "Keep bedroom lights off at night", "isCorrect": false, "rationale": "Impairs depth perception." },
+          { "text": "Store daily medications on high shelves", "isCorrect": false, "rationale": "Promotes climbing/falls." }
+        ]
+      },
+      {
+        "stem": "Which vaccination is routinely emphasized for older adults in community programs?",
+        "choices": [
+          { "text": "Annual influenza and pneumococcal vaccines as indicated", "isCorrect": true, "rationale": "Reduces severe pneumonia and hospitalization." },
+          { "text": "Rotavirus vaccine", "isCorrect": false, "rationale": "For infants." },
+          { "text": "BCG primary series", "isCorrect": false, "rationale": "Infant immunization." },
+          { "text": "Measles-only infant dose", "isCorrect": false, "rationale": "Not the primary adult focus." }
+        ]
+      },
+      {
+        "stem": "How should the nurse interpret polypharmacy in an older adult?",
+        "choices": [
+          { "text": "Review all prescriptions, OTCs, and herbals for interactions and duplication", "isCorrect": true, "rationale": "Medication reconciliation prevents adverse events." },
+          { "text": "Assume more pills always mean better control", "isCorrect": false, "rationale": "Increases toxicity and falls." },
+          { "text": "Tell the client to stop all meds on their own", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Ignore herbal supplements", "isCorrect": false, "rationale": "Can interact with anticoagulants/antihypertensives." }
+        ]
+      },
+      {
+        "stem": "Which sign suggests caregiver burnout or elder mistreatment during a home visit?",
+        "choices": [
+          { "text": "Unexplained bruises, severe hygiene neglect, isolation, or fearful behavior", "isCorrect": true, "rationale": "Requires safeguarding assessment and mandatory reporting." },
+          { "text": "Organized pillbox and supportive family", "isCorrect": false, "rationale": "Protective signs." },
+          { "text": "Scheduled clinic follow-ups", "isCorrect": false, "rationale": "Positive engagement." },
+          { "text": "Age-related presbyopia with glasses", "isCorrect": false, "rationale": "Normal aging." }
+        ]
+      },
+      {
+        "stem": "Which hydration advice fits an older adult with normal fluid allowance?",
+        "choices": [
+          { "text": "Sip fluids regularly throughout the day and monitor urine color", "isCorrect": true, "rationale": "Blunted thirst reflex increases dehydration risk." },
+          { "text": "Rely strictly on thirst cues", "isCorrect": false, "rationale": "Often delayed in older adults." },
+          { "text": "Drink large boluses only before bedtime", "isCorrect": false, "rationale": "Increases nocturia and falls." },
+          { "text": "Substitute alcohol for water", "isCorrect": false, "rationale": "Dehydrating and unsafe." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Non-Communicable Disease (NCD) Screening",
+    "stemTemplate": "During a PhilPEN screening drive in {barangay}, the nurse evaluates {age}-year-old adults for cardiometabolic risk.",
+    "items": [
+      {
+        "stem": "Which baseline tool estimates cardiovascular risk in primary care?",
+        "choices": [
+          { "text": "BP, fasting blood glucose/lipid checks, smoking history, and risk chart", "isCorrect": true, "rationale": "Guides early lifestyle and pharmacologic prevention." },
+          { "text": "Peak flow meter alone", "isCorrect": false, "rationale": "Respiratory tool." },
+          { "text": "Sputum AFB smear", "isCorrect": false, "rationale": "TB diagnostic." },
+          { "text": "Fundal height tape", "isCorrect": false, "rationale": "Obstetric assessment." }
+        ]
+      },
+      {
+        "stem": "Which instruction ensures accurate clinic blood pressure measurement?",
+        "choices": [
+          { "text": "Rest 5 minutes, feet flat, arm supported at heart level, proper cuff size", "isCorrect": true, "rationale": "Prevents falsely elevated readings." },
+          { "text": "Cross legs and talk during measurement", "isCorrect": false, "rationale": "Raises BP." },
+          { "text": "Use a tiny pediatric cuff on a large arm", "isCorrect": false, "rationale": "Causes falsely high BP." },
+          { "text": "Measure immediately after brisk walking", "isCorrect": false, "rationale": "Transient elevation." }
+        ]
+      },
+      {
+        "stem": "Which foot-care instruction is essential for a client with Type 2 diabetes?",
+        "choices": [
+          { "text": "Inspect feet daily, wash with lukewarm water, dry between toes, wear well-fitting shoes", "isCorrect": true, "rationale": "Prevents ulcers and amputations." },
+          { "text": "Walk barefoot to toughen soles", "isCorrect": false, "rationale": "High trauma/infection risk." },
+          { "text": "Soak feet in hot water for 1 hour", "isCorrect": false, "rationale": "Burn hazard with neuropathy." },
+          { "text": "Cut corns with a razor blade", "isCorrect": false, "rationale": "Severe infection risk." }
+        ]
+      },
+      {
+        "stem": "Which symptom warrants urgent evaluation for possible stroke (FAST)?",
+        "choices": [
+          { "text": "Sudden face drooping, arm weakness, or speech difficulty", "isCorrect": true, "rationale": "Time-critical neurological emergency." },
+          { "text": "Gradual graying hair over 10 years", "isCorrect": false, "rationale": "Normal aging." },
+          { "text": "Mild seasonal sneezing", "isCorrect": false, "rationale": "Allergic symptom." },
+          { "text": "Occasional dry skin on elbows", "isCorrect": false, "rationale": "Dermatologic." }
+        ]
+      },
+      {
+        "stem": "Which target supports sustainable weight and glycemic control?",
+        "choices": [
+          { "text": "Balanced portion sizes, high-fiber foods, and regular moderate aerobic activity", "isCorrect": true, "rationale": "Improves insulin sensitivity." },
+          { "text": "Total starvation diets", "isCorrect": false, "rationale": "Unsustainable and risky." },
+          { "text": "Replacing water with sweetened beverages", "isCorrect": false, "rationale": "Worsens glycemia." },
+          { "text": "Skipping prescribed meds on exercise days", "isCorrect": false, "rationale": "Discuss adjustments with clinician." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Health Education & Behavior Change",
+    "stemTemplate": "The PHN leads a mothers' class in {barangay} for families with {age}-month-old children.",
+    "items": [
+      {
+        "stem": "Which teaching method best confirms a mother can prepare ORS correctly?",
+        "choices": [
+          { "text": "Return demonstration using clean water and exact packet volume", "isCorrect": true, "rationale": "Verifies psychomotor skill and accuracy." },
+          { "text": "Asking 'Do you understand?'", "isCorrect": false, "rationale": "Often yields polite yes without mastery." },
+          { "text": "Handing a brochure without discussion", "isCorrect": false, "rationale": "Insufficient for low-literacy contexts." },
+          { "text": "Reading a textbook paragraph aloud", "isCorrect": false, "rationale": "Passive learning." }
+        ]
+      },
+      {
+        "stem": "Which language approach is MOST effective in community health teaching?",
+        "choices": [
+          { "text": "Use local language/dialect and plain terms instead of medical jargon", "isCorrect": true, "rationale": "Improves comprehension and retention." },
+          { "text": "Use Latin diagnoses exclusively", "isCorrect": false, "rationale": "Creates barriers." },
+          { "text": "Speak rapidly to finish early", "isCorrect": false, "rationale": "Reduces recall." },
+          { "text": "Ignore cultural food norms", "isCorrect": false, "rationale": "Lowers adoption." }
+        ]
+      },
+      {
+        "stem": "In the Transtheoretical (Stages of Change) model, how should you support someone in contemplation?",
+        "choices": [
+          { "text": "Explore pros/cons and address ambivalence without pressure", "isCorrect": true, "rationale": "Builds intrinsic readiness." },
+          { "text": "Demand immediate total lifestyle overhaul", "isCorrect": false, "rationale": "Triggers resistance." },
+          { "text": "Dismiss their concerns", "isCorrect": false, "rationale": "Breaks rapport." },
+          { "text": "Terminate counseling", "isCorrect": false, "rationale": "Missed opportunity." }
+        ]
+      },
+      {
+        "stem": "Which visual aid suits a group with mixed literacy levels?",
+        "choices": [
+          { "text": "Simple culturally relevant illustrations with minimal text", "isCorrect": true, "rationale": "Accessible and memorable." },
+          { "text": "Dense 8-point statistical tables", "isCorrect": false, "rationale": "Overwhelming." },
+          { "text": "Unlabeled chemical formulas", "isCorrect": false, "rationale": "Not actionable." },
+          { "text": "Tiny QR codes with no explanation", "isCorrect": false, "rationale": "Excludes offline learners." }
+        ]
+      },
+      {
+        "stem": "What indicates successful community empowerment after a health class?",
+        "choices": [
+          { "text": "Participants set realistic goals, ask questions, and organize peer support", "isCorrect": true, "rationale": "Reflects self-efficacy and action." },
+          { "text": "Perfect attendance sign-in sheet only", "isCorrect": false, "rationale": "Attendance does not equal behavior change." },
+          { "text": "Silent compliance out of fear", "isCorrect": false, "rationale": "Not sustainable." },
+          { "text": "Immediate reliance on nurse for every task", "isCorrect": false, "rationale": "Opposite of empowerment." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Ethics, Records & Public Health Law",
+    "stemTemplate": "While reviewing clinic registries in {barangay}, the nurse handles records for {age} community residents.",
+    "items": [
+      {
+        "stem": "Which action protects client data privacy in a rural health unit?",
+        "choices": [
+          { "text": "Store charts in locked cabinets/authorized EHR and share only on a need-to-know basis", "isCorrect": true, "rationale": "Upholds confidentiality and privacy laws." },
+          { "text": "Leave open TB registers on the public counter", "isCorrect": false, "rationale": "Breach of confidentiality." },
+          { "text": "Post client photos on personal social media", "isCorrect": false, "rationale": "Unethical and unlawful." },
+          { "text": "Discuss cases in tricycle queues", "isCorrect": false, "rationale": "Public disclosure." }
+        ]
+      },
+      {
+        "stem": "Why are notifiable diseases reported to public health authorities?",
+        "choices": [
+          { "text": "Enable early outbreak detection, contact tracing, and population protection", "isCorrect": true, "rationale": "Public health duty outweighs individual secrecy in surveillance." },
+          { "text": "To publicly shame households", "isCorrect": false, "rationale": "Incorrect." },
+          { "text": "To replace clinical care", "isCorrect": false, "rationale": "Surveillance supports, not replaces, care." },
+          { "text": "For commercial advertising", "isCorrect": false, "rationale": "Improper." }
+        ]
+      },
+      {
+        "stem": "Which documentation practice is legally sound in community records?",
+        "choices": [
+          { "text": "Objective, timely, accurate entries signed with date/time and corrections via single strikethrough", "isCorrect": true, "rationale": "Ensures medico-legal integrity." },
+          { "text": "Backdating missed visits", "isCorrect": false, "rationale": "Falsification." },
+          { "text": "Using white-out or erasing entries", "isCorrect": false, "rationale": "Improper alteration." },
+          { "text": "Charting assessments before performing them", "isCorrect": false, "rationale": "Unsafe." }
+        ]
+      },
+      {
+        "stem": "What does informed consent require before a procedure?",
+        "choices": [
+          { "text": "Voluntary agreement after explaining purpose, alternatives, risks, and benefits in understandable terms", "isCorrect": true, "rationale": "Protects autonomy." },
+          { "text": "Coercion by clinic staff", "isCorrect": false, "rationale": "Invalidates consent." },
+          { "text": "Signing a blank form", "isCorrect": false, "rationale": "Legally defective." },
+          { "text": "Hiding known complications", "isCorrect": false, "rationale": "Unethical." }
+        ]
+      },
+      {
+        "stem": "When a client declines a recommended home intervention despite education, what is appropriate?",
+        "choices": [
+          { "text": "Respect autonomy, document refusal and teaching provided, and keep follow-up door open", "isCorrect": true, "rationale": "Balances ethics and safety." },
+          { "text": "Force entry into the home", "isCorrect": false, "rationale": "Unlawful." },
+          { "text": "Remove them from all future care", "isCorrect": false, "rationale": "Abandonment risk." },
+          { "text": "Forge consent", "isCorrect": false, "rationale": "Illegal." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Field Health Information System (FHSIS) & Quality",
+    "stemTemplate": "At month-end in {barangay}, the nurse audits immunization, maternal, and morbidity tallies for {age} reporting units.",
+    "items": [
+      {
+        "stem": "What is the primary value of FHSIS data quality audits?",
+        "choices": [
+          { "text": "Verify completeness, consistency, and timeliness before planning resource allocation", "isCorrect": true, "rationale": "Drives accurate public health decisions." },
+          { "text": "Inflate coverage targets for awards", "isCorrect": false, "rationale": "Data manipulation undermines care." },
+          { "text": "Eliminate stock counts", "isCorrect": false, "rationale": "Logistics still require verification." },
+          { "text": "Delay reporting indefinitely", "isCorrect": false, "rationale": "Reduces utility." }
+        ]
+      },
+      {
+        "stem": "Which discrepancy requires reconciliation during a monthly EPI audit?",
+        "choices": [
+          { "text": "Target Client List counts differing sharply from vaccines administered and stock used", "isCorrect": true, "rationale": "Flags recording errors, wastage, or unrecorded doses." },
+          { "text": "Matching TCL and tally sheets", "isCorrect": false, "rationale": "Expected consistency." },
+          { "text": "Updated refrigerator temperature log", "isCorrect": false, "rationale": "Good practice." },
+          { "text": "Signed supervisor review", "isCorrect": false, "rationale": "Expected." }
+        ]
+      },
+      {
+        "stem": "Why use FEFO (First-Expired, First-Out) in pharmacy/supply rooms?",
+        "choices": [
+          { "text": "Prevents dispensing expired medications and reduces waste", "isCorrect": true, "rationale": "Patient safety and inventory control." },
+          { "text": "Places newest boxes in front regardless of expiry", "isCorrect": false, "rationale": "Increases expiration losses." },
+          { "text": "Eliminates expiration checks", "isCorrect": false, "rationale": "Still mandatory." },
+          { "text": "Only applies to office paper", "isCorrect": false, "rationale": "Essential for drugs and supplies." }
+        ]
+      },
+      {
+        "stem": "Which action strengthens community trust in health center services?",
+        "choices": [
+          { "text": "Transparent scheduling, respectful triage, accurate counseling, and timely follow-up", "isCorrect": true, "rationale": "Person-centered quality care." },
+          { "text": "Favoring relatives to skip queues", "isCorrect": false, "rationale": "Unfair and unethical." },
+          { "text": "Giving unclear dosing instructions", "isCorrect": false, "rationale": "Error risk." },
+          { "text": "Dismissing feedback boxes", "isCorrect": false, "rationale": "Misses improvement cues." }
+        ]
+      },
+      {
+        "stem": "After updating `data/np1.json`, what is the final step to stop the 10-question loop in the web app?",
+        "choices": [
+          { "text": "Update `generate100ItemExam()` in `index.html` to load `./data/np1.json` and pick unique situations without `%` cycling", "isCorrect": true, "rationale": "Connects the 20-situation file to the exam engine." },
+          { "text": "Leave `templates[s % templates.length]` unchanged", "isCorrect": false, "rationale": "Keeps repeating the old small set." },
+          { "text": "Delete `index.html`", "isCorrect": false, "rationale": "Breaks the app." },
+          { "text": "Disable all rationales", "isCorrect": false, "rationale": "Removes study feedback." }
+        ]
+      }
+    ]
+  }
+]
