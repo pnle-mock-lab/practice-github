@@ -1060,12 +1060,12 @@
         ]
       },
       {
-        "stem": "After updating `data/np1.json`, what is the final step to stop the 10-question loop in the web app?",
+        "stem": "When submitting monthly FHSIS reports from the barangay health station to the Rural Health Unit, which practice BEST ensures timely surveillance?",
         "choices": [
-          { "text": "Update `generate100ItemExam()` in `index.html` to load `./data/np1.json` and pick unique situations without `%` cycling", "isCorrect": true, "rationale": "Connects the 20-situation file to the exam engine." },
-          { "text": "Leave `templates[s % templates.length]` unchanged", "isCorrect": false, "rationale": "Keeps repeating the old small set." },
-          { "text": "Delete `index.html`", "isCorrect": false, "rationale": "Breaks the app." },
-          { "text": "Disable all rationales", "isCorrect": false, "rationale": "Removes study feedback." }
+          { "text": "Consolidate verified tallies before the deadline and submit both routine and immediate notifiable case alerts", "isCorrect": true, "rationale": "Accurate, on-time FHSIS reporting supports resource allocation and rapid outbreak response." },
+          { "text": "Hold back suspect measles or dengue cases until the year-end summary", "isCorrect": false, "rationale": "Delays contact tracing and containment." }, 
+          { "text": "Estimate missing household counts without checking the Target Client List", "isCorrect": false, "rationale": "Introduces reporting bias and errors." },
+          { "text": "Discard duplicate tally sheets before supervisor review", "isCorrect": false, "rationale": "Audit trails should be reconciled before disposal." }
         ]
       }
     ]
