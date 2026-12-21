@@ -4,127 +4,127 @@
     "stemTemplate": "A {age}-year-old G1P0 at 10 weeks AOG in {barangay} presents with intractable vomiting, 6% weight loss, ketonuria, and sunken eyes.",
     "items": [
       {
-        "stem": "[Hyperemesis Gravidarum & Electrolyte Management] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Hyperemesis Gravidarum & Electrolyte Management, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Hyperemesis Gravidarum & Electrolyte Management",
+            "text": "Mildly elevated hemoglobin alone without hemoconcentration",
+            "isCorrect": false,
+            "rationale": "Less specific than ketonuria and electrolyte shifts."
+          },
+          {
+            "text": "Normal blood glucose with bradycardia",
+            "isCorrect": false,
+            "rationale": "Hypoglycemia or tachycardia is more typical in severe depletion."
+          },
+          {
+            "text": "Isolated trace proteinuria without weight loss",
+            "isCorrect": false,
+            "rationale": "Does not establish severity of hyperemesis."
+          },
+          {
+            "text": "Ketonuria with elevated urine specific gravity and serum electrolyte imbalances",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hyperemesis Gravidarum & Electrolyte Management."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Reflects fat breakdown from starvation and volume depletion."
           }
         ]
       },
       {
-        "stem": "[Hyperemesis Gravidarum & Electrolyte Management] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Hyperemesis Gravidarum & Electrolyte Management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Hyperemesis Gravidarum & Electrolyte Management",
+            "text": "Normal blood glucose with bradycardia",
+            "isCorrect": false,
+            "rationale": "Hypoglycemia or tachycardia is more typical in severe depletion."
+          },
+          {
+            "text": "Isolated trace proteinuria without weight loss",
+            "isCorrect": false,
+            "rationale": "Does not establish severity of hyperemesis."
+          },
+          {
+            "text": "Mildly elevated hemoglobin alone without hemoconcentration",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hyperemesis Gravidarum & Electrolyte Management."
+            "rationale": "Less specific than ketonuria and electrolyte shifts."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Ketonuria with elevated urine specific gravity and serum electrolyte imbalances",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Reflects fat breakdown from starvation and volume depletion."
           }
         ]
       },
       {
-        "stem": "[Hyperemesis Gravidarum & Electrolyte Management] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Hyperemesis Gravidarum & Electrolyte Management, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Hyperemesis Gravidarum & Electrolyte Management",
+            "text": "Isolated trace proteinuria without weight loss",
+            "isCorrect": false,
+            "rationale": "Does not establish severity of hyperemesis."
+          },
+          {
+            "text": "Normal blood glucose with bradycardia",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hyperemesis Gravidarum & Electrolyte Management."
+            "rationale": "Hypoglycemia or tachycardia is more typical in severe depletion."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Ketonuria with elevated urine specific gravity and serum electrolyte imbalances",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Reflects fat breakdown from starvation and volume depletion."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Mildly elevated hemoglobin alone without hemoconcentration",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Less specific than ketonuria and electrolyte shifts."
           }
         ]
       },
       {
-        "stem": "[Hyperemesis Gravidarum & Electrolyte Management] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Hyperemesis Gravidarum & Electrolyte Management management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Hyperemesis Gravidarum & Electrolyte Management",
+            "text": "Isolated trace proteinuria without weight loss",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hyperemesis Gravidarum & Electrolyte Management."
+            "rationale": "Does not establish severity of hyperemesis."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Ketonuria with elevated urine specific gravity and serum electrolyte imbalances",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Reflects fat breakdown from starvation and volume depletion."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Mildly elevated hemoglobin alone without hemoconcentration",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Less specific than ketonuria and electrolyte shifts."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Normal blood glucose with bradycardia",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Hypoglycemia or tachycardia is more typical in severe depletion."
           }
         ]
       },
       {
-        "stem": "[Hyperemesis Gravidarum & Electrolyte Management] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Hyperemesis Gravidarum & Electrolyte Management necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Hyperemesis Gravidarum & Electrolyte Management",
+            "text": "Normal blood glucose with bradycardia",
+            "isCorrect": false,
+            "rationale": "Hypoglycemia or tachycardia is more typical in severe depletion."
+          },
+          {
+            "text": "Isolated trace proteinuria without weight loss",
+            "isCorrect": false,
+            "rationale": "Does not establish severity of hyperemesis."
+          },
+          {
+            "text": "Mildly elevated hemoglobin alone without hemoconcentration",
+            "isCorrect": false,
+            "rationale": "Less specific than ketonuria and electrolyte shifts."
+          },
+          {
+            "text": "Ketonuria with elevated urine specific gravity and serum electrolyte imbalances",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hyperemesis Gravidarum & Electrolyte Management."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Reflects fat breakdown from starvation and volume depletion."
           }
         ]
       }
@@ -135,127 +135,127 @@
     "stemTemplate": "A {age}-year-old G2P1 at 7 weeks AOG in {barangay} arrives with sudden unilateral lower abdominal pain, spotting, shoulder-tip pain, and BP 86/54 mmHg.",
     "items": [
       {
-        "stem": "[Ectopic Pregnancy & Tubal Rupture Triage] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Ectopic Pregnancy & Tubal Rupture Triage, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Ectopic Pregnancy & Tubal Rupture Triage",
+            "text": "Perform a repeated bimanual pelvic exam to confirm tenderness",
+            "isCorrect": false,
+            "rationale": "Can worsen intraperitoneal bleeding and rupture."
+          },
+          {
+            "text": "Place in high Fowler position and offer oral fluids",
+            "isCorrect": false,
+            "rationale": "Impairs cerebral perfusion and risks aspiration prior to surgery."
+          },
+          {
+            "text": "Schedule an outpatient ultrasound next week",
+            "isCorrect": false,
+            "rationale": "Life-threatening delay."
+          },
+          {
+            "text": "Establish two large-bore IV lines, administer oxygen, type and crossmatch, and prepare for emergency surgery",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Ectopic Pregnancy & Tubal Rupture Triage."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Addresses hypovolemic shock from suspected ruptured ectopic pregnancy."
           }
         ]
       },
       {
-        "stem": "[Ectopic Pregnancy & Tubal Rupture Triage] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Ectopic Pregnancy & Tubal Rupture Triage?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Ectopic Pregnancy & Tubal Rupture Triage",
+            "text": "Place in high Fowler position and offer oral fluids",
+            "isCorrect": false,
+            "rationale": "Impairs cerebral perfusion and risks aspiration prior to surgery."
+          },
+          {
+            "text": "Schedule an outpatient ultrasound next week",
+            "isCorrect": false,
+            "rationale": "Life-threatening delay."
+          },
+          {
+            "text": "Perform a repeated bimanual pelvic exam to confirm tenderness",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Ectopic Pregnancy & Tubal Rupture Triage."
+            "rationale": "Can worsen intraperitoneal bleeding and rupture."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Establish two large-bore IV lines, administer oxygen, type and crossmatch, and prepare for emergency surgery",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Addresses hypovolemic shock from suspected ruptured ectopic pregnancy."
           }
         ]
       },
       {
-        "stem": "[Ectopic Pregnancy & Tubal Rupture Triage] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Ectopic Pregnancy & Tubal Rupture Triage, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Ectopic Pregnancy & Tubal Rupture Triage",
+            "text": "Schedule an outpatient ultrasound next week",
+            "isCorrect": false,
+            "rationale": "Life-threatening delay."
+          },
+          {
+            "text": "Place in high Fowler position and offer oral fluids",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Ectopic Pregnancy & Tubal Rupture Triage."
+            "rationale": "Impairs cerebral perfusion and risks aspiration prior to surgery."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Establish two large-bore IV lines, administer oxygen, type and crossmatch, and prepare for emergency surgery",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Addresses hypovolemic shock from suspected ruptured ectopic pregnancy."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Perform a repeated bimanual pelvic exam to confirm tenderness",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Can worsen intraperitoneal bleeding and rupture."
           }
         ]
       },
       {
-        "stem": "[Ectopic Pregnancy & Tubal Rupture Triage] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Ectopic Pregnancy & Tubal Rupture Triage management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Ectopic Pregnancy & Tubal Rupture Triage",
+            "text": "Schedule an outpatient ultrasound next week",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Ectopic Pregnancy & Tubal Rupture Triage."
+            "rationale": "Life-threatening delay."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Establish two large-bore IV lines, administer oxygen, type and crossmatch, and prepare for emergency surgery",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Addresses hypovolemic shock from suspected ruptured ectopic pregnancy."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Perform a repeated bimanual pelvic exam to confirm tenderness",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Can worsen intraperitoneal bleeding and rupture."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Place in high Fowler position and offer oral fluids",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Impairs cerebral perfusion and risks aspiration prior to surgery."
           }
         ]
       },
       {
-        "stem": "[Ectopic Pregnancy & Tubal Rupture Triage] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Ectopic Pregnancy & Tubal Rupture Triage necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Ectopic Pregnancy & Tubal Rupture Triage",
+            "text": "Place in high Fowler position and offer oral fluids",
+            "isCorrect": false,
+            "rationale": "Impairs cerebral perfusion and risks aspiration prior to surgery."
+          },
+          {
+            "text": "Schedule an outpatient ultrasound next week",
+            "isCorrect": false,
+            "rationale": "Life-threatening delay."
+          },
+          {
+            "text": "Perform a repeated bimanual pelvic exam to confirm tenderness",
+            "isCorrect": false,
+            "rationale": "Can worsen intraperitoneal bleeding and rupture."
+          },
+          {
+            "text": "Establish two large-bore IV lines, administer oxygen, type and crossmatch, and prepare for emergency surgery",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Ectopic Pregnancy & Tubal Rupture Triage."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Addresses hypovolemic shock from suspected ruptured ectopic pregnancy."
           }
         ]
       }
@@ -266,127 +266,127 @@
     "stemTemplate": "A {age}-year-old G2P1 at 30 weeks AOG in {barangay} presents with regular contractions every 4 minutes and cervical change to 3 cm.",
     "items": [
       {
-        "stem": "[Preterm Labor & Tocolytic Safety] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Preterm Labor & Tocolytic Safety, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Preterm Labor & Tocolytic Safety",
+            "text": "Pupillary reactivity and Babinski sign",
+            "isCorrect": false,
+            "rationale": "Not primary toxicity monitors for magnesium."
+          },
+          {
+            "text": "Daily fasting lipid panel",
+            "isCorrect": false,
+            "rationale": "Unrelated to tocolytic safety."
+          },
+          {
+            "text": "Fetal foot length measurement",
+            "isCorrect": false,
+            "rationale": "Not an immediate safety check."
+          },
+          {
+            "text": "Deep tendon reflexes, respiratory rate, and hourly urine output",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Preterm Labor & Tocolytic Safety."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Detects magnesium toxicity early (loss of patellar reflex, RR <12, UOP <30 mL/hr)."
           }
         ]
       },
       {
-        "stem": "[Preterm Labor & Tocolytic Safety] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Preterm Labor & Tocolytic Safety?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Preterm Labor & Tocolytic Safety",
+            "text": "Daily fasting lipid panel",
+            "isCorrect": false,
+            "rationale": "Unrelated to tocolytic safety."
+          },
+          {
+            "text": "Fetal foot length measurement",
+            "isCorrect": false,
+            "rationale": "Not an immediate safety check."
+          },
+          {
+            "text": "Pupillary reactivity and Babinski sign",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Preterm Labor & Tocolytic Safety."
+            "rationale": "Not primary toxicity monitors for magnesium."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Deep tendon reflexes, respiratory rate, and hourly urine output",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Detects magnesium toxicity early (loss of patellar reflex, RR <12, UOP <30 mL/hr)."
           }
         ]
       },
       {
-        "stem": "[Preterm Labor & Tocolytic Safety] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Preterm Labor & Tocolytic Safety, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Preterm Labor & Tocolytic Safety",
+            "text": "Fetal foot length measurement",
+            "isCorrect": false,
+            "rationale": "Not an immediate safety check."
+          },
+          {
+            "text": "Daily fasting lipid panel",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Preterm Labor & Tocolytic Safety."
+            "rationale": "Unrelated to tocolytic safety."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Deep tendon reflexes, respiratory rate, and hourly urine output",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Detects magnesium toxicity early (loss of patellar reflex, RR <12, UOP <30 mL/hr)."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Pupillary reactivity and Babinski sign",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Not primary toxicity monitors for magnesium."
           }
         ]
       },
       {
-        "stem": "[Preterm Labor & Tocolytic Safety] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Preterm Labor & Tocolytic Safety management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Preterm Labor & Tocolytic Safety",
+            "text": "Fetal foot length measurement",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Preterm Labor & Tocolytic Safety."
+            "rationale": "Not an immediate safety check."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Deep tendon reflexes, respiratory rate, and hourly urine output",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Detects magnesium toxicity early (loss of patellar reflex, RR <12, UOP <30 mL/hr)."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Pupillary reactivity and Babinski sign",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Not primary toxicity monitors for magnesium."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Daily fasting lipid panel",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Unrelated to tocolytic safety."
           }
         ]
       },
       {
-        "stem": "[Preterm Labor & Tocolytic Safety] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Preterm Labor & Tocolytic Safety necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Preterm Labor & Tocolytic Safety",
+            "text": "Daily fasting lipid panel",
+            "isCorrect": false,
+            "rationale": "Unrelated to tocolytic safety."
+          },
+          {
+            "text": "Fetal foot length measurement",
+            "isCorrect": false,
+            "rationale": "Not an immediate safety check."
+          },
+          {
+            "text": "Pupillary reactivity and Babinski sign",
+            "isCorrect": false,
+            "rationale": "Not primary toxicity monitors for magnesium."
+          },
+          {
+            "text": "Deep tendon reflexes, respiratory rate, and hourly urine output",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Preterm Labor & Tocolytic Safety."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Detects magnesium toxicity early (loss of patellar reflex, RR <12, UOP <30 mL/hr)."
           }
         ]
       }
@@ -397,127 +397,127 @@
     "stemTemplate": "A {age}-year-old G1P0 at 35 weeks AOG in {barangay} reports a gush of clear fluid 6 hours ago without regular contractions.",
     "items": [
       {
-        "stem": "[Prelabor Rupture of Membranes (PROM / PPROM)] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Prelabor Rupture of Membranes (PROM / PPROM), which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Prelabor Rupture of Membranes (PROM / PPROM)",
+            "text": "Perform frequent digital cervical exams every 15 minutes",
+            "isCorrect": false,
+            "rationale": "Increases ascending chorioamnionitis risk."
+          },
+          {
+            "text": "Insert an indwelling Foley catheter for routine bedrest",
+            "isCorrect": false,
+            "rationale": "Unnecessary without specific indication; adds UTI risk."
+          },
+          {
+            "text": "Administer oral oxytocin without provider orders",
+            "isCorrect": false,
+            "rationale": "Outside independent nursing scope."
+          },
+          {
+            "text": "Assess fetal heart rate baseline and variability to rule out umbilical cord prolapse",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Prelabor Rupture of Membranes (PROM / PPROM)."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Cord prolapse is an acute hypoxia risk after membrane rupture."
           }
         ]
       },
       {
-        "stem": "[Prelabor Rupture of Membranes (PROM / PPROM)] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Prelabor Rupture of Membranes (PROM / PPROM)?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Prelabor Rupture of Membranes (PROM / PPROM)",
+            "text": "Insert an indwelling Foley catheter for routine bedrest",
+            "isCorrect": false,
+            "rationale": "Unnecessary without specific indication; adds UTI risk."
+          },
+          {
+            "text": "Administer oral oxytocin without provider orders",
+            "isCorrect": false,
+            "rationale": "Outside independent nursing scope."
+          },
+          {
+            "text": "Perform frequent digital cervical exams every 15 minutes",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Prelabor Rupture of Membranes (PROM / PPROM)."
+            "rationale": "Increases ascending chorioamnionitis risk."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Assess fetal heart rate baseline and variability to rule out umbilical cord prolapse",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Cord prolapse is an acute hypoxia risk after membrane rupture."
           }
         ]
       },
       {
-        "stem": "[Prelabor Rupture of Membranes (PROM / PPROM)] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Prelabor Rupture of Membranes (PROM / PPROM), which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Prelabor Rupture of Membranes (PROM / PPROM)",
+            "text": "Administer oral oxytocin without provider orders",
+            "isCorrect": false,
+            "rationale": "Outside independent nursing scope."
+          },
+          {
+            "text": "Insert an indwelling Foley catheter for routine bedrest",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Prelabor Rupture of Membranes (PROM / PPROM)."
+            "rationale": "Unnecessary without specific indication; adds UTI risk."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Assess fetal heart rate baseline and variability to rule out umbilical cord prolapse",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Cord prolapse is an acute hypoxia risk after membrane rupture."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Perform frequent digital cervical exams every 15 minutes",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Increases ascending chorioamnionitis risk."
           }
         ]
       },
       {
-        "stem": "[Prelabor Rupture of Membranes (PROM / PPROM)] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Prelabor Rupture of Membranes (PROM / PPROM) management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Prelabor Rupture of Membranes (PROM / PPROM)",
+            "text": "Administer oral oxytocin without provider orders",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Prelabor Rupture of Membranes (PROM / PPROM)."
+            "rationale": "Outside independent nursing scope."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Assess fetal heart rate baseline and variability to rule out umbilical cord prolapse",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Cord prolapse is an acute hypoxia risk after membrane rupture."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Perform frequent digital cervical exams every 15 minutes",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Increases ascending chorioamnionitis risk."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Insert an indwelling Foley catheter for routine bedrest",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Unnecessary without specific indication; adds UTI risk."
           }
         ]
       },
       {
-        "stem": "[Prelabor Rupture of Membranes (PROM / PPROM)] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Prelabor Rupture of Membranes (PROM / PPROM) necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Prelabor Rupture of Membranes (PROM / PPROM)",
+            "text": "Insert an indwelling Foley catheter for routine bedrest",
+            "isCorrect": false,
+            "rationale": "Unnecessary without specific indication; adds UTI risk."
+          },
+          {
+            "text": "Administer oral oxytocin without provider orders",
+            "isCorrect": false,
+            "rationale": "Outside independent nursing scope."
+          },
+          {
+            "text": "Perform frequent digital cervical exams every 15 minutes",
+            "isCorrect": false,
+            "rationale": "Increases ascending chorioamnionitis risk."
+          },
+          {
+            "text": "Assess fetal heart rate baseline and variability to rule out umbilical cord prolapse",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Prelabor Rupture of Membranes (PROM / PPROM)."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Cord prolapse is an acute hypoxia risk after membrane rupture."
           }
         ]
       }
@@ -528,127 +528,127 @@
     "stemTemplate": "A {age}-year-old G2P1 in {barangay} is receiving IV oxytocin augmentation; contractions now occur every 90 seconds lasting 95 seconds.",
     "items": [
       {
-        "stem": "[Oxytocin Augmentation & Uterine Tachysystole] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Oxytocin Augmentation & Uterine Tachysystole, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Oxytocin Augmentation & Uterine Tachysystole",
+            "text": "Increase the oxytocin rate to hasten delivery",
+            "isCorrect": false,
+            "rationale": "Worsens tachysystole and fetal acidemia."
+          },
+          {
+            "text": "Ambulate the patient around the hallway",
+            "isCorrect": false,
+            "rationale": "Unsafe during tachysystole."
+          },
+          {
+            "text": "Administer an opioid analgesic bolus",
+            "isCorrect": false,
+            "rationale": "Does not resolve uterine hyperstimulation."
+          },
+          {
+            "text": "Discontinue/stop the IV oxytocin infusion immediately",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Oxytocin Augmentation & Uterine Tachysystole."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Stops excessive uterine stimulation and restores placental perfusion."
           }
         ]
       },
       {
-        "stem": "[Oxytocin Augmentation & Uterine Tachysystole] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Oxytocin Augmentation & Uterine Tachysystole?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Oxytocin Augmentation & Uterine Tachysystole",
+            "text": "Ambulate the patient around the hallway",
+            "isCorrect": false,
+            "rationale": "Unsafe during tachysystole."
+          },
+          {
+            "text": "Administer an opioid analgesic bolus",
+            "isCorrect": false,
+            "rationale": "Does not resolve uterine hyperstimulation."
+          },
+          {
+            "text": "Increase the oxytocin rate to hasten delivery",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Oxytocin Augmentation & Uterine Tachysystole."
+            "rationale": "Worsens tachysystole and fetal acidemia."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Discontinue/stop the IV oxytocin infusion immediately",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Stops excessive uterine stimulation and restores placental perfusion."
           }
         ]
       },
       {
-        "stem": "[Oxytocin Augmentation & Uterine Tachysystole] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Oxytocin Augmentation & Uterine Tachysystole, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Oxytocin Augmentation & Uterine Tachysystole",
+            "text": "Administer an opioid analgesic bolus",
+            "isCorrect": false,
+            "rationale": "Does not resolve uterine hyperstimulation."
+          },
+          {
+            "text": "Ambulate the patient around the hallway",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Oxytocin Augmentation & Uterine Tachysystole."
+            "rationale": "Unsafe during tachysystole."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Discontinue/stop the IV oxytocin infusion immediately",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Stops excessive uterine stimulation and restores placental perfusion."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Increase the oxytocin rate to hasten delivery",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Worsens tachysystole and fetal acidemia."
           }
         ]
       },
       {
-        "stem": "[Oxytocin Augmentation & Uterine Tachysystole] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Oxytocin Augmentation & Uterine Tachysystole management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Oxytocin Augmentation & Uterine Tachysystole",
+            "text": "Administer an opioid analgesic bolus",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Oxytocin Augmentation & Uterine Tachysystole."
+            "rationale": "Does not resolve uterine hyperstimulation."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Discontinue/stop the IV oxytocin infusion immediately",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Stops excessive uterine stimulation and restores placental perfusion."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Increase the oxytocin rate to hasten delivery",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Worsens tachysystole and fetal acidemia."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Ambulate the patient around the hallway",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Unsafe during tachysystole."
           }
         ]
       },
       {
-        "stem": "[Oxytocin Augmentation & Uterine Tachysystole] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Oxytocin Augmentation & Uterine Tachysystole necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Oxytocin Augmentation & Uterine Tachysystole",
+            "text": "Ambulate the patient around the hallway",
+            "isCorrect": false,
+            "rationale": "Unsafe during tachysystole."
+          },
+          {
+            "text": "Administer an opioid analgesic bolus",
+            "isCorrect": false,
+            "rationale": "Does not resolve uterine hyperstimulation."
+          },
+          {
+            "text": "Increase the oxytocin rate to hasten delivery",
+            "isCorrect": false,
+            "rationale": "Worsens tachysystole and fetal acidemia."
+          },
+          {
+            "text": "Discontinue/stop the IV oxytocin infusion immediately",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Oxytocin Augmentation & Uterine Tachysystole."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Stops excessive uterine stimulation and restores placental perfusion."
           }
         ]
       }
@@ -659,127 +659,127 @@
     "stemTemplate": "A {age}-year-old primigravida in {barangay} receives lumbar epidural analgesia for active labor pain.",
     "items": [
       {
-        "stem": "[Epidural Analgesia & Intrapartum Care] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Epidural Analgesia & Intrapartum Care, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Epidural Analgesia & Intrapartum Care",
+            "text": "Severe postpartum hemorrhage",
+            "isCorrect": false,
+            "rationale": "Not an immediate block effect."
+          },
+          {
+            "text": "Hyperthermia above 40°C from local anesthetic",
+            "isCorrect": false,
+            "rationale": "Infection/epidural fever is evaluated separately."
+          },
+          {
+            "text": "Acute laryngeal stridor",
+            "isCorrect": false,
+            "rationale": "Unrelated to lumbar epidural."
+          },
+          {
+            "text": "Maternal hypotension from sympathetic blockade",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Epidural Analgesia & Intrapartum Care."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Requires lateral positioning, IV fluid bolus, and BP monitoring."
           }
         ]
       },
       {
-        "stem": "[Epidural Analgesia & Intrapartum Care] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Epidural Analgesia & Intrapartum Care?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Epidural Analgesia & Intrapartum Care",
+            "text": "Hyperthermia above 40°C from local anesthetic",
+            "isCorrect": false,
+            "rationale": "Infection/epidural fever is evaluated separately."
+          },
+          {
+            "text": "Acute laryngeal stridor",
+            "isCorrect": false,
+            "rationale": "Unrelated to lumbar epidural."
+          },
+          {
+            "text": "Severe postpartum hemorrhage",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Epidural Analgesia & Intrapartum Care."
+            "rationale": "Not an immediate block effect."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Maternal hypotension from sympathetic blockade",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Requires lateral positioning, IV fluid bolus, and BP monitoring."
           }
         ]
       },
       {
-        "stem": "[Epidural Analgesia & Intrapartum Care] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Epidural Analgesia & Intrapartum Care, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Epidural Analgesia & Intrapartum Care",
+            "text": "Acute laryngeal stridor",
+            "isCorrect": false,
+            "rationale": "Unrelated to lumbar epidural."
+          },
+          {
+            "text": "Hyperthermia above 40°C from local anesthetic",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Epidural Analgesia & Intrapartum Care."
+            "rationale": "Infection/epidural fever is evaluated separately."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Maternal hypotension from sympathetic blockade",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Requires lateral positioning, IV fluid bolus, and BP monitoring."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Severe postpartum hemorrhage",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Not an immediate block effect."
           }
         ]
       },
       {
-        "stem": "[Epidural Analgesia & Intrapartum Care] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Epidural Analgesia & Intrapartum Care management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Epidural Analgesia & Intrapartum Care",
+            "text": "Acute laryngeal stridor",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Epidural Analgesia & Intrapartum Care."
+            "rationale": "Unrelated to lumbar epidural."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Maternal hypotension from sympathetic blockade",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Requires lateral positioning, IV fluid bolus, and BP monitoring."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Severe postpartum hemorrhage",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Not an immediate block effect."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Hyperthermia above 40°C from local anesthetic",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Infection/epidural fever is evaluated separately."
           }
         ]
       },
       {
-        "stem": "[Epidural Analgesia & Intrapartum Care] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Epidural Analgesia & Intrapartum Care necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Epidural Analgesia & Intrapartum Care",
+            "text": "Hyperthermia above 40°C from local anesthetic",
+            "isCorrect": false,
+            "rationale": "Infection/epidural fever is evaluated separately."
+          },
+          {
+            "text": "Acute laryngeal stridor",
+            "isCorrect": false,
+            "rationale": "Unrelated to lumbar epidural."
+          },
+          {
+            "text": "Severe postpartum hemorrhage",
+            "isCorrect": false,
+            "rationale": "Not an immediate block effect."
+          },
+          {
+            "text": "Maternal hypotension from sympathetic blockade",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Epidural Analgesia & Intrapartum Care."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Requires lateral positioning, IV fluid bolus, and BP monitoring."
           }
         ]
       }
@@ -790,127 +790,127 @@
     "stemTemplate": "During a delivery in {barangay} for a {age}-year-old G3P2, the fetal head delivers but retracts against the perineum (turtle sign).",
     "items": [
       {
-        "stem": "[Shoulder Dystocia & Obstetric Maneuvers] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Shoulder Dystocia & Obstetric Maneuvers, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Shoulder Dystocia & Obstetric Maneuvers",
+            "text": "Fundal pressure applied firmly from above",
+            "isCorrect": false,
+            "rationale": "Impacts the shoulder further and risks uterine rupture."
+          },
+          {
+            "text": "Gentle traction on the fetal head and neck",
+            "isCorrect": false,
+            "rationale": "Risks brachial plexus (Erb-Duchenne) injury."
+          },
+          {
+            "text": "Immediate maternal ambulation",
+            "isCorrect": false,
+            "rationale": "Impossible and unsafe."
+          },
+          {
+            "text": "McRoberts maneuver (hyperflexing maternal legs) with suprapubic pressure",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Shoulder Dystocia & Obstetric Maneuvers."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Widens pelvic outlet and frees the anterior shoulder."
           }
         ]
       },
       {
-        "stem": "[Shoulder Dystocia & Obstetric Maneuvers] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Shoulder Dystocia & Obstetric Maneuvers?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Shoulder Dystocia & Obstetric Maneuvers",
+            "text": "Gentle traction on the fetal head and neck",
+            "isCorrect": false,
+            "rationale": "Risks brachial plexus (Erb-Duchenne) injury."
+          },
+          {
+            "text": "Immediate maternal ambulation",
+            "isCorrect": false,
+            "rationale": "Impossible and unsafe."
+          },
+          {
+            "text": "Fundal pressure applied firmly from above",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Shoulder Dystocia & Obstetric Maneuvers."
+            "rationale": "Impacts the shoulder further and risks uterine rupture."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "McRoberts maneuver (hyperflexing maternal legs) with suprapubic pressure",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Widens pelvic outlet and frees the anterior shoulder."
           }
         ]
       },
       {
-        "stem": "[Shoulder Dystocia & Obstetric Maneuvers] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Shoulder Dystocia & Obstetric Maneuvers, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Shoulder Dystocia & Obstetric Maneuvers",
+            "text": "Immediate maternal ambulation",
+            "isCorrect": false,
+            "rationale": "Impossible and unsafe."
+          },
+          {
+            "text": "Gentle traction on the fetal head and neck",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Shoulder Dystocia & Obstetric Maneuvers."
+            "rationale": "Risks brachial plexus (Erb-Duchenne) injury."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "McRoberts maneuver (hyperflexing maternal legs) with suprapubic pressure",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Widens pelvic outlet and frees the anterior shoulder."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Fundal pressure applied firmly from above",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Impacts the shoulder further and risks uterine rupture."
           }
         ]
       },
       {
-        "stem": "[Shoulder Dystocia & Obstetric Maneuvers] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Shoulder Dystocia & Obstetric Maneuvers management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Shoulder Dystocia & Obstetric Maneuvers",
+            "text": "Immediate maternal ambulation",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Shoulder Dystocia & Obstetric Maneuvers."
+            "rationale": "Impossible and unsafe."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "McRoberts maneuver (hyperflexing maternal legs) with suprapubic pressure",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Widens pelvic outlet and frees the anterior shoulder."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Fundal pressure applied firmly from above",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Impacts the shoulder further and risks uterine rupture."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Gentle traction on the fetal head and neck",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Risks brachial plexus (Erb-Duchenne) injury."
           }
         ]
       },
       {
-        "stem": "[Shoulder Dystocia & Obstetric Maneuvers] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Shoulder Dystocia & Obstetric Maneuvers necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Shoulder Dystocia & Obstetric Maneuvers",
+            "text": "Gentle traction on the fetal head and neck",
+            "isCorrect": false,
+            "rationale": "Risks brachial plexus (Erb-Duchenne) injury."
+          },
+          {
+            "text": "Immediate maternal ambulation",
+            "isCorrect": false,
+            "rationale": "Impossible and unsafe."
+          },
+          {
+            "text": "Fundal pressure applied firmly from above",
+            "isCorrect": false,
+            "rationale": "Impacts the shoulder further and risks uterine rupture."
+          },
+          {
+            "text": "McRoberts maneuver (hyperflexing maternal legs) with suprapubic pressure",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Shoulder Dystocia & Obstetric Maneuvers."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Widens pelvic outlet and frees the anterior shoulder."
           }
         ]
       }
@@ -921,127 +921,127 @@
     "stemTemplate": "A {age}-year-old G1P0 in {barangay} is scheduled for a cesarean birth due to arrest of dilation.",
     "items": [
       {
-        "stem": "[Cesarean Birth Pre-Op & Post-Op Care] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Cesarean Birth Pre-Op & Post-Op Care, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Cesarean Birth Pre-Op & Post-Op Care",
+            "text": "Encourage a heavy meal 1 hour pre-op",
+            "isCorrect": false,
+            "rationale": "Increases aspiration risk."
+          },
+          {
+            "text": "Skip Foley catheterization",
+            "isCorrect": false,
+            "rationale": "Bladder distension impairs surgical exposure and uterine tone."
+          },
+          {
+            "text": "Withhold preoperative antibiotics",
+            "isCorrect": false,
+            "rationale": "Increases surgical site infection risk."
+          },
+          {
+            "text": "Adhere to NPO guidelines and administer ordered non-particulate antacid/prophylaxis",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Cesarean Birth Pre-Op & Post-Op Care."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Protects airway during regional or general anesthesia."
           }
         ]
       },
       {
-        "stem": "[Cesarean Birth Pre-Op & Post-Op Care] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Cesarean Birth Pre-Op & Post-Op Care?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Cesarean Birth Pre-Op & Post-Op Care",
+            "text": "Skip Foley catheterization",
+            "isCorrect": false,
+            "rationale": "Bladder distension impairs surgical exposure and uterine tone."
+          },
+          {
+            "text": "Withhold preoperative antibiotics",
+            "isCorrect": false,
+            "rationale": "Increases surgical site infection risk."
+          },
+          {
+            "text": "Encourage a heavy meal 1 hour pre-op",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Cesarean Birth Pre-Op & Post-Op Care."
+            "rationale": "Increases aspiration risk."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Adhere to NPO guidelines and administer ordered non-particulate antacid/prophylaxis",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Protects airway during regional or general anesthesia."
           }
         ]
       },
       {
-        "stem": "[Cesarean Birth Pre-Op & Post-Op Care] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Cesarean Birth Pre-Op & Post-Op Care, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Cesarean Birth Pre-Op & Post-Op Care",
+            "text": "Withhold preoperative antibiotics",
+            "isCorrect": false,
+            "rationale": "Increases surgical site infection risk."
+          },
+          {
+            "text": "Skip Foley catheterization",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Cesarean Birth Pre-Op & Post-Op Care."
+            "rationale": "Bladder distension impairs surgical exposure and uterine tone."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Adhere to NPO guidelines and administer ordered non-particulate antacid/prophylaxis",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Protects airway during regional or general anesthesia."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Encourage a heavy meal 1 hour pre-op",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Increases aspiration risk."
           }
         ]
       },
       {
-        "stem": "[Cesarean Birth Pre-Op & Post-Op Care] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Cesarean Birth Pre-Op & Post-Op Care management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Cesarean Birth Pre-Op & Post-Op Care",
+            "text": "Withhold preoperative antibiotics",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Cesarean Birth Pre-Op & Post-Op Care."
+            "rationale": "Increases surgical site infection risk."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Adhere to NPO guidelines and administer ordered non-particulate antacid/prophylaxis",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Protects airway during regional or general anesthesia."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Encourage a heavy meal 1 hour pre-op",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Increases aspiration risk."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Skip Foley catheterization",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Bladder distension impairs surgical exposure and uterine tone."
           }
         ]
       },
       {
-        "stem": "[Cesarean Birth Pre-Op & Post-Op Care] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Cesarean Birth Pre-Op & Post-Op Care necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Cesarean Birth Pre-Op & Post-Op Care",
+            "text": "Skip Foley catheterization",
+            "isCorrect": false,
+            "rationale": "Bladder distension impairs surgical exposure and uterine tone."
+          },
+          {
+            "text": "Withhold preoperative antibiotics",
+            "isCorrect": false,
+            "rationale": "Increases surgical site infection risk."
+          },
+          {
+            "text": "Encourage a heavy meal 1 hour pre-op",
+            "isCorrect": false,
+            "rationale": "Increases aspiration risk."
+          },
+          {
+            "text": "Adhere to NPO guidelines and administer ordered non-particulate antacid/prophylaxis",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Cesarean Birth Pre-Op & Post-Op Care."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Protects airway during regional or general anesthesia."
           }
         ]
       }
@@ -1052,127 +1052,127 @@
     "stemTemplate": "At a {barangay} postnatal visit, a {age}-year-old mother 5 weeks postpartum reports insomnia, tearfulness, guilt, and difficulty bonding.",
     "items": [
       {
-        "stem": "[Postpartum Depression & Maternity Blues] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Postpartum Depression & Maternity Blues, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Postpartum Depression & Maternity Blues",
+            "text": "Brief tearfulness on day 3 that resolves by day 7",
+            "isCorrect": false,
+            "rationale": "Classic maternity blues."
+          },
+          {
+            "text": "Visual hallucinations with command voices",
+            "isCorrect": false,
+            "rationale": "Indicates postpartum psychosis—a psychiatric emergency."
+          },
+          {
+            "text": "Normal lochia rubra tapering to serosa",
+            "isCorrect": false,
+            "rationale": "Expected physiologic involution."
+          },
+          {
+            "text": "Symptoms lasting >2 weeks with persistent insomnia, guilt, and impaired functioning",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Postpartum Depression & Maternity Blues."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Maternity blues peak around days 3–5 and resolve within 2 weeks."
           }
         ]
       },
       {
-        "stem": "[Postpartum Depression & Maternity Blues] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Postpartum Depression & Maternity Blues?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Postpartum Depression & Maternity Blues",
+            "text": "Visual hallucinations with command voices",
+            "isCorrect": false,
+            "rationale": "Indicates postpartum psychosis—a psychiatric emergency."
+          },
+          {
+            "text": "Normal lochia rubra tapering to serosa",
+            "isCorrect": false,
+            "rationale": "Expected physiologic involution."
+          },
+          {
+            "text": "Brief tearfulness on day 3 that resolves by day 7",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Postpartum Depression & Maternity Blues."
+            "rationale": "Classic maternity blues."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Symptoms lasting >2 weeks with persistent insomnia, guilt, and impaired functioning",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Maternity blues peak around days 3–5 and resolve within 2 weeks."
           }
         ]
       },
       {
-        "stem": "[Postpartum Depression & Maternity Blues] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Postpartum Depression & Maternity Blues, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Postpartum Depression & Maternity Blues",
+            "text": "Normal lochia rubra tapering to serosa",
+            "isCorrect": false,
+            "rationale": "Expected physiologic involution."
+          },
+          {
+            "text": "Visual hallucinations with command voices",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Postpartum Depression & Maternity Blues."
+            "rationale": "Indicates postpartum psychosis—a psychiatric emergency."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Symptoms lasting >2 weeks with persistent insomnia, guilt, and impaired functioning",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Maternity blues peak around days 3–5 and resolve within 2 weeks."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Brief tearfulness on day 3 that resolves by day 7",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Classic maternity blues."
           }
         ]
       },
       {
-        "stem": "[Postpartum Depression & Maternity Blues] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Postpartum Depression & Maternity Blues management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Postpartum Depression & Maternity Blues",
+            "text": "Normal lochia rubra tapering to serosa",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Postpartum Depression & Maternity Blues."
+            "rationale": "Expected physiologic involution."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Symptoms lasting >2 weeks with persistent insomnia, guilt, and impaired functioning",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Maternity blues peak around days 3–5 and resolve within 2 weeks."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Brief tearfulness on day 3 that resolves by day 7",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Classic maternity blues."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Visual hallucinations with command voices",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Indicates postpartum psychosis—a psychiatric emergency."
           }
         ]
       },
       {
-        "stem": "[Postpartum Depression & Maternity Blues] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Postpartum Depression & Maternity Blues necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Postpartum Depression & Maternity Blues",
+            "text": "Visual hallucinations with command voices",
+            "isCorrect": false,
+            "rationale": "Indicates postpartum psychosis—a psychiatric emergency."
+          },
+          {
+            "text": "Normal lochia rubra tapering to serosa",
+            "isCorrect": false,
+            "rationale": "Expected physiologic involution."
+          },
+          {
+            "text": "Brief tearfulness on day 3 that resolves by day 7",
+            "isCorrect": false,
+            "rationale": "Classic maternity blues."
+          },
+          {
+            "text": "Symptoms lasting >2 weeks with persistent insomnia, guilt, and impaired functioning",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Postpartum Depression & Maternity Blues."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Maternity blues peak around days 3–5 and resolve within 2 weeks."
           }
         ]
       }
@@ -1183,127 +1183,127 @@
     "stemTemplate": "In {barangay}, a {age}-hour-old low-birth-weight newborn has cool extremities, lethargy, and tachypnea.",
     "items": [
       {
-        "stem": "[Neonatal Thermoregulation & Cold Stress] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Neonatal Thermoregulation & Cold Stress, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Neonatal Thermoregulation & Cold Stress",
+            "text": "Decreased respiratory rate below 20/min",
+            "isCorrect": false,
+            "rationale": "Tachypnea occurs initially to meet oxygen demand."
+          },
+          {
+            "text": "Hyperglycemia above 200 mg/dL",
+            "isCorrect": false,
+            "rationale": "Hypoglycemia is characteristic."
+          },
+          {
+            "text": "Immediate cessation of brown fat metabolism",
+            "isCorrect": false,
+            "rationale": "Brown fat is activated first."
+          },
+          {
+            "text": "Increased oxygen consumption and metabolic acidosis/hypoglycemia",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Thermoregulation & Cold Stress."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Non-shivering thermogenesis rapidly drains glucose and oxygen."
           }
         ]
       },
       {
-        "stem": "[Neonatal Thermoregulation & Cold Stress] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Neonatal Thermoregulation & Cold Stress?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Neonatal Thermoregulation & Cold Stress",
+            "text": "Hyperglycemia above 200 mg/dL",
+            "isCorrect": false,
+            "rationale": "Hypoglycemia is characteristic."
+          },
+          {
+            "text": "Immediate cessation of brown fat metabolism",
+            "isCorrect": false,
+            "rationale": "Brown fat is activated first."
+          },
+          {
+            "text": "Decreased respiratory rate below 20/min",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Thermoregulation & Cold Stress."
+            "rationale": "Tachypnea occurs initially to meet oxygen demand."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Increased oxygen consumption and metabolic acidosis/hypoglycemia",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Non-shivering thermogenesis rapidly drains glucose and oxygen."
           }
         ]
       },
       {
-        "stem": "[Neonatal Thermoregulation & Cold Stress] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Neonatal Thermoregulation & Cold Stress, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Neonatal Thermoregulation & Cold Stress",
+            "text": "Immediate cessation of brown fat metabolism",
+            "isCorrect": false,
+            "rationale": "Brown fat is activated first."
+          },
+          {
+            "text": "Hyperglycemia above 200 mg/dL",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Thermoregulation & Cold Stress."
+            "rationale": "Hypoglycemia is characteristic."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Increased oxygen consumption and metabolic acidosis/hypoglycemia",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Non-shivering thermogenesis rapidly drains glucose and oxygen."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Decreased respiratory rate below 20/min",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Tachypnea occurs initially to meet oxygen demand."
           }
         ]
       },
       {
-        "stem": "[Neonatal Thermoregulation & Cold Stress] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Neonatal Thermoregulation & Cold Stress management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Neonatal Thermoregulation & Cold Stress",
+            "text": "Immediate cessation of brown fat metabolism",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Thermoregulation & Cold Stress."
+            "rationale": "Brown fat is activated first."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Increased oxygen consumption and metabolic acidosis/hypoglycemia",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Non-shivering thermogenesis rapidly drains glucose and oxygen."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Decreased respiratory rate below 20/min",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Tachypnea occurs initially to meet oxygen demand."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Hyperglycemia above 200 mg/dL",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Hypoglycemia is characteristic."
           }
         ]
       },
       {
-        "stem": "[Neonatal Thermoregulation & Cold Stress] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Neonatal Thermoregulation & Cold Stress necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Neonatal Thermoregulation & Cold Stress",
+            "text": "Hyperglycemia above 200 mg/dL",
+            "isCorrect": false,
+            "rationale": "Hypoglycemia is characteristic."
+          },
+          {
+            "text": "Immediate cessation of brown fat metabolism",
+            "isCorrect": false,
+            "rationale": "Brown fat is activated first."
+          },
+          {
+            "text": "Decreased respiratory rate below 20/min",
+            "isCorrect": false,
+            "rationale": "Tachypnea occurs initially to meet oxygen demand."
+          },
+          {
+            "text": "Increased oxygen consumption and metabolic acidosis/hypoglycemia",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Thermoregulation & Cold Stress."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Non-shivering thermogenesis rapidly drains glucose and oxygen."
           }
         ]
       }
@@ -1314,127 +1314,127 @@
     "stemTemplate": "A {age}-day-old infant in {barangay} presents with temperature instability (35.8°C), poor feeding, irritability, and mottled skin.",
     "items": [
       {
-        "stem": "[Neonatal Sepsis & Infection Surveillance] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Neonatal Sepsis & Infection Surveillance, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Neonatal Sepsis & Infection Surveillance",
+            "text": "Delay antibiotics for 24 hours to observe fever trend",
+            "isCorrect": false,
+            "rationale": "Dangerous delay in neonates."
+          },
+          {
+            "text": "Place infant under a cooling fan",
+            "isCorrect": false,
+            "rationale": "Worsens thermal instability."
+          },
+          {
+            "text": "Feed full-volume formula immediately despite lethargy",
+            "isCorrect": false,
+            "rationale": "Aspiration and necrotizing enterocolitis risk."
+          },
+          {
+            "text": "Obtain blood/appropriate cultures as ordered and initiate prompt IV empiric antibiotics after notifying provider",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Sepsis & Infection Surveillance."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Early antimicrobials reduce mortality in neonatal sepsis."
           }
         ]
       },
       {
-        "stem": "[Neonatal Sepsis & Infection Surveillance] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Neonatal Sepsis & Infection Surveillance?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Neonatal Sepsis & Infection Surveillance",
+            "text": "Place infant under a cooling fan",
+            "isCorrect": false,
+            "rationale": "Worsens thermal instability."
+          },
+          {
+            "text": "Feed full-volume formula immediately despite lethargy",
+            "isCorrect": false,
+            "rationale": "Aspiration and necrotizing enterocolitis risk."
+          },
+          {
+            "text": "Delay antibiotics for 24 hours to observe fever trend",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Sepsis & Infection Surveillance."
+            "rationale": "Dangerous delay in neonates."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Obtain blood/appropriate cultures as ordered and initiate prompt IV empiric antibiotics after notifying provider",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Early antimicrobials reduce mortality in neonatal sepsis."
           }
         ]
       },
       {
-        "stem": "[Neonatal Sepsis & Infection Surveillance] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Neonatal Sepsis & Infection Surveillance, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Neonatal Sepsis & Infection Surveillance",
+            "text": "Feed full-volume formula immediately despite lethargy",
+            "isCorrect": false,
+            "rationale": "Aspiration and necrotizing enterocolitis risk."
+          },
+          {
+            "text": "Place infant under a cooling fan",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Sepsis & Infection Surveillance."
+            "rationale": "Worsens thermal instability."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Obtain blood/appropriate cultures as ordered and initiate prompt IV empiric antibiotics after notifying provider",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Early antimicrobials reduce mortality in neonatal sepsis."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Delay antibiotics for 24 hours to observe fever trend",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Dangerous delay in neonates."
           }
         ]
       },
       {
-        "stem": "[Neonatal Sepsis & Infection Surveillance] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Neonatal Sepsis & Infection Surveillance management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Neonatal Sepsis & Infection Surveillance",
+            "text": "Feed full-volume formula immediately despite lethargy",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Sepsis & Infection Surveillance."
+            "rationale": "Aspiration and necrotizing enterocolitis risk."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Obtain blood/appropriate cultures as ordered and initiate prompt IV empiric antibiotics after notifying provider",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Early antimicrobials reduce mortality in neonatal sepsis."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Delay antibiotics for 24 hours to observe fever trend",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Dangerous delay in neonates."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Place infant under a cooling fan",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Worsens thermal instability."
           }
         ]
       },
       {
-        "stem": "[Neonatal Sepsis & Infection Surveillance] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Neonatal Sepsis & Infection Surveillance necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Neonatal Sepsis & Infection Surveillance",
+            "text": "Place infant under a cooling fan",
+            "isCorrect": false,
+            "rationale": "Worsens thermal instability."
+          },
+          {
+            "text": "Feed full-volume formula immediately despite lethargy",
+            "isCorrect": false,
+            "rationale": "Aspiration and necrotizing enterocolitis risk."
+          },
+          {
+            "text": "Delay antibiotics for 24 hours to observe fever trend",
+            "isCorrect": false,
+            "rationale": "Dangerous delay in neonates."
+          },
+          {
+            "text": "Obtain blood/appropriate cultures as ordered and initiate prompt IV empiric antibiotics after notifying provider",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Neonatal Sepsis & Infection Surveillance."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Early antimicrobials reduce mortality in neonatal sepsis."
           }
         ]
       }
@@ -1445,127 +1445,127 @@
     "stemTemplate": "A {age}-month-old infant in {barangay} presents with nasal congestion, wheezing, tachypnea, and poor oral intake during winter/rainy season.",
     "items": [
       {
-        "stem": "[Bronchiolitis & RSV Care in Infants] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Bronchiolitis & RSV Care in Infants, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Bronchiolitis & RSV Care in Infants",
+            "text": "Routine chest percussion physiotherapy",
+            "isCorrect": false,
+            "rationale": "Not recommended and can distress the infant."
+          },
+          {
+            "text": "Antibiotics on admission for all cases",
+            "isCorrect": false,
+            "rationale": "RSV is viral; antibiotics are only for secondary bacterial infection."
+          },
+          {
+            "text": "Supine flat positioning after feeds",
+            "isCorrect": false,
+            "rationale": "Increases reflux/aspiration risk."
+          },
+          {
+            "text": "Gentle nasal saline drops with bulb/suction clearance before feeds and rest",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Bronchiolitis & RSV Care in Infants."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Infants are obligate nose breathers; clearing secretions aids breathing and feeding."
           }
         ]
       },
       {
-        "stem": "[Bronchiolitis & RSV Care in Infants] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Bronchiolitis & RSV Care in Infants?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Bronchiolitis & RSV Care in Infants",
+            "text": "Antibiotics on admission for all cases",
+            "isCorrect": false,
+            "rationale": "RSV is viral; antibiotics are only for secondary bacterial infection."
+          },
+          {
+            "text": "Supine flat positioning after feeds",
+            "isCorrect": false,
+            "rationale": "Increases reflux/aspiration risk."
+          },
+          {
+            "text": "Routine chest percussion physiotherapy",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Bronchiolitis & RSV Care in Infants."
+            "rationale": "Not recommended and can distress the infant."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Gentle nasal saline drops with bulb/suction clearance before feeds and rest",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Infants are obligate nose breathers; clearing secretions aids breathing and feeding."
           }
         ]
       },
       {
-        "stem": "[Bronchiolitis & RSV Care in Infants] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Bronchiolitis & RSV Care in Infants, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Bronchiolitis & RSV Care in Infants",
+            "text": "Supine flat positioning after feeds",
+            "isCorrect": false,
+            "rationale": "Increases reflux/aspiration risk."
+          },
+          {
+            "text": "Antibiotics on admission for all cases",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Bronchiolitis & RSV Care in Infants."
+            "rationale": "RSV is viral; antibiotics are only for secondary bacterial infection."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Gentle nasal saline drops with bulb/suction clearance before feeds and rest",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Infants are obligate nose breathers; clearing secretions aids breathing and feeding."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Routine chest percussion physiotherapy",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Not recommended and can distress the infant."
           }
         ]
       },
       {
-        "stem": "[Bronchiolitis & RSV Care in Infants] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Bronchiolitis & RSV Care in Infants management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Bronchiolitis & RSV Care in Infants",
+            "text": "Supine flat positioning after feeds",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Bronchiolitis & RSV Care in Infants."
+            "rationale": "Increases reflux/aspiration risk."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Gentle nasal saline drops with bulb/suction clearance before feeds and rest",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Infants are obligate nose breathers; clearing secretions aids breathing and feeding."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Routine chest percussion physiotherapy",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Not recommended and can distress the infant."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Antibiotics on admission for all cases",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "RSV is viral; antibiotics are only for secondary bacterial infection."
           }
         ]
       },
       {
-        "stem": "[Bronchiolitis & RSV Care in Infants] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Bronchiolitis & RSV Care in Infants necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Bronchiolitis & RSV Care in Infants",
+            "text": "Antibiotics on admission for all cases",
+            "isCorrect": false,
+            "rationale": "RSV is viral; antibiotics are only for secondary bacterial infection."
+          },
+          {
+            "text": "Supine flat positioning after feeds",
+            "isCorrect": false,
+            "rationale": "Increases reflux/aspiration risk."
+          },
+          {
+            "text": "Routine chest percussion physiotherapy",
+            "isCorrect": false,
+            "rationale": "Not recommended and can distress the infant."
+          },
+          {
+            "text": "Gentle nasal saline drops with bulb/suction clearance before feeds and rest",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Bronchiolitis & RSV Care in Infants."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Infants are obligate nose breathers; clearing secretions aids breathing and feeding."
           }
         ]
       }
@@ -1576,127 +1576,127 @@
     "stemTemplate": "A {age}-year-old child in {barangay} with persistent asthma is seen for follow-up with a spacer and metered-dose inhaler.",
     "items": [
       {
-        "stem": "[Pediatric Asthma Action Plan & Inhaler Technique] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Pediatric Asthma Action Plan & Inhaler Technique, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Pediatric Asthma Action Plan & Inhaler Technique",
+            "text": "Use the inhaled corticosteroid as a rescue inhaler during acute wheezing",
+            "isCorrect": false,
+            "rationale": "Short-acting beta-agonists are for acute relief."
+          },
+          {
+            "text": "Exhale into the spacer before actuating",
+            "isCorrect": false,
+            "rationale": "Incorrect technique."
+          },
+          {
+            "text": "Share the spacer with siblings to save cost",
+            "isCorrect": false,
+            "rationale": "Infection control hazard."
+          },
+          {
+            "text": "Rinse mouth and spit after each dose to prevent oral candidiasis",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Asthma Action Plan & Inhaler Technique."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Prevents local fungal overgrowth (thrush)."
           }
         ]
       },
       {
-        "stem": "[Pediatric Asthma Action Plan & Inhaler Technique] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Pediatric Asthma Action Plan & Inhaler Technique?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Pediatric Asthma Action Plan & Inhaler Technique",
+            "text": "Exhale into the spacer before actuating",
+            "isCorrect": false,
+            "rationale": "Incorrect technique."
+          },
+          {
+            "text": "Share the spacer with siblings to save cost",
+            "isCorrect": false,
+            "rationale": "Infection control hazard."
+          },
+          {
+            "text": "Use the inhaled corticosteroid as a rescue inhaler during acute wheezing",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Asthma Action Plan & Inhaler Technique."
+            "rationale": "Short-acting beta-agonists are for acute relief."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Rinse mouth and spit after each dose to prevent oral candidiasis",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Prevents local fungal overgrowth (thrush)."
           }
         ]
       },
       {
-        "stem": "[Pediatric Asthma Action Plan & Inhaler Technique] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Pediatric Asthma Action Plan & Inhaler Technique, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Pediatric Asthma Action Plan & Inhaler Technique",
+            "text": "Share the spacer with siblings to save cost",
+            "isCorrect": false,
+            "rationale": "Infection control hazard."
+          },
+          {
+            "text": "Exhale into the spacer before actuating",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Asthma Action Plan & Inhaler Technique."
+            "rationale": "Incorrect technique."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Rinse mouth and spit after each dose to prevent oral candidiasis",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Prevents local fungal overgrowth (thrush)."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Use the inhaled corticosteroid as a rescue inhaler during acute wheezing",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Short-acting beta-agonists are for acute relief."
           }
         ]
       },
       {
-        "stem": "[Pediatric Asthma Action Plan & Inhaler Technique] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Pediatric Asthma Action Plan & Inhaler Technique management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Pediatric Asthma Action Plan & Inhaler Technique",
+            "text": "Share the spacer with siblings to save cost",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Asthma Action Plan & Inhaler Technique."
+            "rationale": "Infection control hazard."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Rinse mouth and spit after each dose to prevent oral candidiasis",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Prevents local fungal overgrowth (thrush)."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Use the inhaled corticosteroid as a rescue inhaler during acute wheezing",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Short-acting beta-agonists are for acute relief."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Exhale into the spacer before actuating",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Incorrect technique."
           }
         ]
       },
       {
-        "stem": "[Pediatric Asthma Action Plan & Inhaler Technique] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Pediatric Asthma Action Plan & Inhaler Technique necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Pediatric Asthma Action Plan & Inhaler Technique",
+            "text": "Exhale into the spacer before actuating",
+            "isCorrect": false,
+            "rationale": "Incorrect technique."
+          },
+          {
+            "text": "Share the spacer with siblings to save cost",
+            "isCorrect": false,
+            "rationale": "Infection control hazard."
+          },
+          {
+            "text": "Use the inhaled corticosteroid as a rescue inhaler during acute wheezing",
+            "isCorrect": false,
+            "rationale": "Short-acting beta-agonists are for acute relief."
+          },
+          {
+            "text": "Rinse mouth and spit after each dose to prevent oral candidiasis",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Asthma Action Plan & Inhaler Technique."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Prevents local fungal overgrowth (thrush)."
           }
         ]
       }
@@ -1707,127 +1707,127 @@
     "stemTemplate": "A {age}-month-old child in {barangay} has a brief generalized tonic-clonic seizure lasting 2 minutes during a rapid fever spike.",
     "items": [
       {
-        "stem": "[Pediatric Febrile Seizures & Parent Education] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Pediatric Febrile Seizures & Parent Education, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Pediatric Febrile Seizures & Parent Education",
+            "text": "Restrain the child's limbs firmly",
+            "isCorrect": false,
+            "rationale": "Can cause fractures or joint injury."
+          },
+          {
+            "text": "Insert a spoon or finger into the mouth",
+            "isCorrect": false,
+            "rationale": "Risk of dental trauma or bite injury."
+          },
+          {
+            "text": "Immerse immediately in an ice-water bath",
+            "isCorrect": false,
+            "rationale": "Triggers shivering and vasoconstriction."
+          },
+          {
+            "text": "Place child on side (recovery position), loosen tight clothing, clear hazards, and time the seizure",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Febrile Seizures & Parent Education."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Maintains airway patency and prevents aspiration/injury."
           }
         ]
       },
       {
-        "stem": "[Pediatric Febrile Seizures & Parent Education] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Pediatric Febrile Seizures & Parent Education?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Pediatric Febrile Seizures & Parent Education",
+            "text": "Insert a spoon or finger into the mouth",
+            "isCorrect": false,
+            "rationale": "Risk of dental trauma or bite injury."
+          },
+          {
+            "text": "Immerse immediately in an ice-water bath",
+            "isCorrect": false,
+            "rationale": "Triggers shivering and vasoconstriction."
+          },
+          {
+            "text": "Restrain the child's limbs firmly",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Febrile Seizures & Parent Education."
+            "rationale": "Can cause fractures or joint injury."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Place child on side (recovery position), loosen tight clothing, clear hazards, and time the seizure",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Maintains airway patency and prevents aspiration/injury."
           }
         ]
       },
       {
-        "stem": "[Pediatric Febrile Seizures & Parent Education] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Pediatric Febrile Seizures & Parent Education, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Pediatric Febrile Seizures & Parent Education",
+            "text": "Immerse immediately in an ice-water bath",
+            "isCorrect": false,
+            "rationale": "Triggers shivering and vasoconstriction."
+          },
+          {
+            "text": "Insert a spoon or finger into the mouth",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Febrile Seizures & Parent Education."
+            "rationale": "Risk of dental trauma or bite injury."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Place child on side (recovery position), loosen tight clothing, clear hazards, and time the seizure",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Maintains airway patency and prevents aspiration/injury."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Restrain the child's limbs firmly",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Can cause fractures or joint injury."
           }
         ]
       },
       {
-        "stem": "[Pediatric Febrile Seizures & Parent Education] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Pediatric Febrile Seizures & Parent Education management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Pediatric Febrile Seizures & Parent Education",
+            "text": "Immerse immediately in an ice-water bath",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Febrile Seizures & Parent Education."
+            "rationale": "Triggers shivering and vasoconstriction."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Place child on side (recovery position), loosen tight clothing, clear hazards, and time the seizure",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Maintains airway patency and prevents aspiration/injury."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Restrain the child's limbs firmly",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Can cause fractures or joint injury."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Insert a spoon or finger into the mouth",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Risk of dental trauma or bite injury."
           }
         ]
       },
       {
-        "stem": "[Pediatric Febrile Seizures & Parent Education] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Pediatric Febrile Seizures & Parent Education necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Pediatric Febrile Seizures & Parent Education",
+            "text": "Insert a spoon or finger into the mouth",
+            "isCorrect": false,
+            "rationale": "Risk of dental trauma or bite injury."
+          },
+          {
+            "text": "Immerse immediately in an ice-water bath",
+            "isCorrect": false,
+            "rationale": "Triggers shivering and vasoconstriction."
+          },
+          {
+            "text": "Restrain the child's limbs firmly",
+            "isCorrect": false,
+            "rationale": "Can cause fractures or joint injury."
+          },
+          {
+            "text": "Place child on side (recovery position), loosen tight clothing, clear hazards, and time the seizure",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric Febrile Seizures & Parent Education."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Maintains airway patency and prevents aspiration/injury."
           }
         ]
       }
@@ -1838,127 +1838,127 @@
     "stemTemplate": "A {age}-year-old child in {barangay} presents with dysuria, frequency, fever 38.9°C, and flank tenderness.",
     "items": [
       {
-        "stem": "[Pediatric UTI & Pyelonephritis] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Pediatric UTI & Pyelonephritis, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Pediatric UTI & Pyelonephritis",
+            "text": "Discontinue antibiotics once fever resolves after 24 hours",
+            "isCorrect": false,
+            "rationale": "Risks relapse and resistance."
+          },
+          {
+            "text": "Restrict all fluids to reduce voiding",
+            "isCorrect": false,
+            "rationale": "Worsens stasis and dehydration."
+          },
+          {
+            "text": "Use unsterile diaper bag collection for culture",
+            "isCorrect": false,
+            "rationale": "High contamination rate."
+          },
+          {
+            "text": "Collect sterile urine specimen before antibiotics, ensure hydration, and complete full antibiotic course",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric UTI & Pyelonephritis."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Prevents renal scarring and urosepsis."
           }
         ]
       },
       {
-        "stem": "[Pediatric UTI & Pyelonephritis] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Pediatric UTI & Pyelonephritis?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Pediatric UTI & Pyelonephritis",
+            "text": "Restrict all fluids to reduce voiding",
+            "isCorrect": false,
+            "rationale": "Worsens stasis and dehydration."
+          },
+          {
+            "text": "Use unsterile diaper bag collection for culture",
+            "isCorrect": false,
+            "rationale": "High contamination rate."
+          },
+          {
+            "text": "Discontinue antibiotics once fever resolves after 24 hours",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric UTI & Pyelonephritis."
+            "rationale": "Risks relapse and resistance."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Collect sterile urine specimen before antibiotics, ensure hydration, and complete full antibiotic course",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Prevents renal scarring and urosepsis."
           }
         ]
       },
       {
-        "stem": "[Pediatric UTI & Pyelonephritis] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Pediatric UTI & Pyelonephritis, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Pediatric UTI & Pyelonephritis",
+            "text": "Use unsterile diaper bag collection for culture",
+            "isCorrect": false,
+            "rationale": "High contamination rate."
+          },
+          {
+            "text": "Restrict all fluids to reduce voiding",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric UTI & Pyelonephritis."
+            "rationale": "Worsens stasis and dehydration."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Collect sterile urine specimen before antibiotics, ensure hydration, and complete full antibiotic course",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Prevents renal scarring and urosepsis."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Discontinue antibiotics once fever resolves after 24 hours",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Risks relapse and resistance."
           }
         ]
       },
       {
-        "stem": "[Pediatric UTI & Pyelonephritis] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Pediatric UTI & Pyelonephritis management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Pediatric UTI & Pyelonephritis",
+            "text": "Use unsterile diaper bag collection for culture",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric UTI & Pyelonephritis."
+            "rationale": "High contamination rate."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Collect sterile urine specimen before antibiotics, ensure hydration, and complete full antibiotic course",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Prevents renal scarring and urosepsis."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Discontinue antibiotics once fever resolves after 24 hours",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Risks relapse and resistance."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Restrict all fluids to reduce voiding",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Worsens stasis and dehydration."
           }
         ]
       },
       {
-        "stem": "[Pediatric UTI & Pyelonephritis] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Pediatric UTI & Pyelonephritis necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Pediatric UTI & Pyelonephritis",
+            "text": "Restrict all fluids to reduce voiding",
+            "isCorrect": false,
+            "rationale": "Worsens stasis and dehydration."
+          },
+          {
+            "text": "Use unsterile diaper bag collection for culture",
+            "isCorrect": false,
+            "rationale": "High contamination rate."
+          },
+          {
+            "text": "Discontinue antibiotics once fever resolves after 24 hours",
+            "isCorrect": false,
+            "rationale": "Risks relapse and resistance."
+          },
+          {
+            "text": "Collect sterile urine specimen before antibiotics, ensure hydration, and complete full antibiotic course",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Pediatric UTI & Pyelonephritis."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Prevents renal scarring and urosepsis."
           }
         ]
       }
@@ -1969,127 +1969,127 @@
     "stemTemplate": "At {barangay} clinic, a {age}-month-old child has pallor, fatigue, hemoglobin 8.4 g/dL, and low ferritin.",
     "items": [
       {
-        "stem": "[Iron-Deficiency Anemia in Children] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Iron-Deficiency Anemia in Children, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Iron-Deficiency Anemia in Children",
+            "text": "Administer with whole cow's milk",
+            "isCorrect": false,
+            "rationale": "Calcium inhibits iron absorption."
+          },
+          {
+            "text": "Stop immediately if stools turn dark green/black",
+            "isCorrect": false,
+            "rationale": "Normal finding, not GI bleed by itself."
+          },
+          {
+            "text": "Leave liquid iron uncapped within reach",
+            "isCorrect": false,
+            "rationale": "Iron toxicity is a leading pediatric poisoning risk."
+          },
+          {
+            "text": "Give with vitamin C/juice (if age-appropriate), use a straw/dropper at back of mouth, and expect dark stools",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Iron-Deficiency Anemia in Children."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Enhances absorption and protects teeth; dark stools are expected."
           }
         ]
       },
       {
-        "stem": "[Iron-Deficiency Anemia in Children] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Iron-Deficiency Anemia in Children?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Iron-Deficiency Anemia in Children",
+            "text": "Stop immediately if stools turn dark green/black",
+            "isCorrect": false,
+            "rationale": "Normal finding, not GI bleed by itself."
+          },
+          {
+            "text": "Leave liquid iron uncapped within reach",
+            "isCorrect": false,
+            "rationale": "Iron toxicity is a leading pediatric poisoning risk."
+          },
+          {
+            "text": "Administer with whole cow's milk",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Iron-Deficiency Anemia in Children."
+            "rationale": "Calcium inhibits iron absorption."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Give with vitamin C/juice (if age-appropriate), use a straw/dropper at back of mouth, and expect dark stools",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Enhances absorption and protects teeth; dark stools are expected."
           }
         ]
       },
       {
-        "stem": "[Iron-Deficiency Anemia in Children] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Iron-Deficiency Anemia in Children, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Iron-Deficiency Anemia in Children",
+            "text": "Leave liquid iron uncapped within reach",
+            "isCorrect": false,
+            "rationale": "Iron toxicity is a leading pediatric poisoning risk."
+          },
+          {
+            "text": "Stop immediately if stools turn dark green/black",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Iron-Deficiency Anemia in Children."
+            "rationale": "Normal finding, not GI bleed by itself."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Give with vitamin C/juice (if age-appropriate), use a straw/dropper at back of mouth, and expect dark stools",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Enhances absorption and protects teeth; dark stools are expected."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Administer with whole cow's milk",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Calcium inhibits iron absorption."
           }
         ]
       },
       {
-        "stem": "[Iron-Deficiency Anemia in Children] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Iron-Deficiency Anemia in Children management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Iron-Deficiency Anemia in Children",
+            "text": "Leave liquid iron uncapped within reach",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Iron-Deficiency Anemia in Children."
+            "rationale": "Iron toxicity is a leading pediatric poisoning risk."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Give with vitamin C/juice (if age-appropriate), use a straw/dropper at back of mouth, and expect dark stools",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Enhances absorption and protects teeth; dark stools are expected."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Administer with whole cow's milk",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Calcium inhibits iron absorption."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Stop immediately if stools turn dark green/black",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Normal finding, not GI bleed by itself."
           }
         ]
       },
       {
-        "stem": "[Iron-Deficiency Anemia in Children] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Iron-Deficiency Anemia in Children necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Iron-Deficiency Anemia in Children",
+            "text": "Stop immediately if stools turn dark green/black",
+            "isCorrect": false,
+            "rationale": "Normal finding, not GI bleed by itself."
+          },
+          {
+            "text": "Leave liquid iron uncapped within reach",
+            "isCorrect": false,
+            "rationale": "Iron toxicity is a leading pediatric poisoning risk."
+          },
+          {
+            "text": "Administer with whole cow's milk",
+            "isCorrect": false,
+            "rationale": "Calcium inhibits iron absorption."
+          },
+          {
+            "text": "Give with vitamin C/juice (if age-appropriate), use a straw/dropper at back of mouth, and expect dark stools",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Iron-Deficiency Anemia in Children."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Enhances absorption and protects teeth; dark stools are expected."
           }
         ]
       }
@@ -2100,127 +2100,127 @@
     "stemTemplate": "A {age}-month-old toddler in {barangay} is admitted for observation and cries inconsolably whenever parents leave.",
     "items": [
       {
-        "stem": "[Hospitalized Child & Separation Anxiety] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Hospitalized Child & Separation Anxiety, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Hospitalized Child & Separation Anxiety",
+            "text": "Tell parents to sneak out while the child sleeps",
+            "isCorrect": false,
+            "rationale": "Worsens distrust and anxiety."
+          },
+          {
+            "text": "Discourage comfort objects from home",
+            "isCorrect": false,
+            "rationale": "Transitional objects soothe toddlers."
+          },
+          {
+            "text": "Use medical jargon to distract the toddler",
+            "isCorrect": false,
+            "rationale": "Increases fear."
+          },
+          {
+            "text": "Encourage rooming-in/parental presence, maintain routines, and explain departures honestly without sneaking out",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hospitalized Child & Separation Anxiety."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Builds trust and reduces protest/despair behaviors."
           }
         ]
       },
       {
-        "stem": "[Hospitalized Child & Separation Anxiety] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Hospitalized Child & Separation Anxiety?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Hospitalized Child & Separation Anxiety",
+            "text": "Discourage comfort objects from home",
+            "isCorrect": false,
+            "rationale": "Transitional objects soothe toddlers."
+          },
+          {
+            "text": "Use medical jargon to distract the toddler",
+            "isCorrect": false,
+            "rationale": "Increases fear."
+          },
+          {
+            "text": "Tell parents to sneak out while the child sleeps",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hospitalized Child & Separation Anxiety."
+            "rationale": "Worsens distrust and anxiety."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Encourage rooming-in/parental presence, maintain routines, and explain departures honestly without sneaking out",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Builds trust and reduces protest/despair behaviors."
           }
         ]
       },
       {
-        "stem": "[Hospitalized Child & Separation Anxiety] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Hospitalized Child & Separation Anxiety, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Hospitalized Child & Separation Anxiety",
+            "text": "Use medical jargon to distract the toddler",
+            "isCorrect": false,
+            "rationale": "Increases fear."
+          },
+          {
+            "text": "Discourage comfort objects from home",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hospitalized Child & Separation Anxiety."
+            "rationale": "Transitional objects soothe toddlers."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Encourage rooming-in/parental presence, maintain routines, and explain departures honestly without sneaking out",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Builds trust and reduces protest/despair behaviors."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Tell parents to sneak out while the child sleeps",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Worsens distrust and anxiety."
           }
         ]
       },
       {
-        "stem": "[Hospitalized Child & Separation Anxiety] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Hospitalized Child & Separation Anxiety management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Hospitalized Child & Separation Anxiety",
+            "text": "Use medical jargon to distract the toddler",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hospitalized Child & Separation Anxiety."
+            "rationale": "Increases fear."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Encourage rooming-in/parental presence, maintain routines, and explain departures honestly without sneaking out",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Builds trust and reduces protest/despair behaviors."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Tell parents to sneak out while the child sleeps",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Worsens distrust and anxiety."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Discourage comfort objects from home",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Transitional objects soothe toddlers."
           }
         ]
       },
       {
-        "stem": "[Hospitalized Child & Separation Anxiety] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Hospitalized Child & Separation Anxiety necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Hospitalized Child & Separation Anxiety",
+            "text": "Discourage comfort objects from home",
+            "isCorrect": false,
+            "rationale": "Transitional objects soothe toddlers."
+          },
+          {
+            "text": "Use medical jargon to distract the toddler",
+            "isCorrect": false,
+            "rationale": "Increases fear."
+          },
+          {
+            "text": "Tell parents to sneak out while the child sleeps",
+            "isCorrect": false,
+            "rationale": "Worsens distrust and anxiety."
+          },
+          {
+            "text": "Encourage rooming-in/parental presence, maintain routines, and explain departures honestly without sneaking out",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Hospitalized Child & Separation Anxiety."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Builds trust and reduces protest/despair behaviors."
           }
         ]
       }
@@ -2231,127 +2231,127 @@
     "stemTemplate": "A {age}-year-old adolescent in {barangay} visits the clinic alone asking about nutrition, sleep, and mood.",
     "items": [
       {
-        "stem": "[Adolescent Health & Confidentiality] Clinical priority question #1 for this maternal-child scenario?",
+        "stem": "In Adolescent Health & Confidentiality, which assessment finding requires the nurse's immediate priority attention?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #1 for Adolescent Health & Confidentiality",
+            "text": "Share all disclosed concerns with parents automatically",
+            "isCorrect": false,
+            "rationale": "Erodes trust unless safety requires disclosure."
+          },
+          {
+            "text": "Promise absolute secrecy even if suicidal",
+            "isCorrect": false,
+            "rationale": "Unsafe and legally/ethically incorrect."
+          },
+          {
+            "text": "Conduct the entire history strictly through the parent",
+            "isCorrect": false,
+            "rationale": "Limits adolescent autonomy."
+          },
+          {
+            "text": "Explain confidentiality limits clearly (safety/abuse/self-harm) and interview part of the visit privately",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Adolescent Health & Confidentiality."
-          },
-          {
-            "text": "Delayed or non-prioritized action #1",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #1",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #1",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Promotes honest disclosure while upholding ethical/legal duties."
           }
         ]
       },
       {
-        "stem": "[Adolescent Health & Confidentiality] Clinical priority question #2 for this maternal-child scenario?",
+        "stem": "Which nursing intervention is MOST appropriate first for a client with Adolescent Health & Confidentiality?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #2 for Adolescent Health & Confidentiality",
+            "text": "Promise absolute secrecy even if suicidal",
+            "isCorrect": false,
+            "rationale": "Unsafe and legally/ethically incorrect."
+          },
+          {
+            "text": "Conduct the entire history strictly through the parent",
+            "isCorrect": false,
+            "rationale": "Limits adolescent autonomy."
+          },
+          {
+            "text": "Share all disclosed concerns with parents automatically",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Adolescent Health & Confidentiality."
+            "rationale": "Erodes trust unless safety requires disclosure."
           },
           {
-            "text": "Delayed or non-prioritized action #2",
+            "text": "Explain confidentiality limits clearly (safety/abuse/self-harm) and interview part of the visit privately",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #2",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #2",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Promotes honest disclosure while upholding ethical/legal duties."
           }
         ]
       },
       {
-        "stem": "[Adolescent Health & Confidentiality] Clinical priority question #3 for this maternal-child scenario?",
+        "stem": "During ongoing care for Adolescent Health & Confidentiality, which safety precaution should the nurse verify?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #3 for Adolescent Health & Confidentiality",
+            "text": "Conduct the entire history strictly through the parent",
+            "isCorrect": false,
+            "rationale": "Limits adolescent autonomy."
+          },
+          {
+            "text": "Promise absolute secrecy even if suicidal",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Adolescent Health & Confidentiality."
+            "rationale": "Unsafe and legally/ethically incorrect."
           },
           {
-            "text": "Delayed or non-prioritized action #3",
+            "text": "Explain confidentiality limits clearly (safety/abuse/self-harm) and interview part of the visit privately",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Promotes honest disclosure while upholding ethical/legal duties."
           },
           {
-            "text": "Contraindicated intervention #3",
+            "text": "Share all disclosed concerns with parents automatically",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #3",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Erodes trust unless safety requires disclosure."
           }
         ]
       },
       {
-        "stem": "[Adolescent Health & Confidentiality] Clinical priority question #4 for this maternal-child scenario?",
+        "stem": "Which client/caregiver statement indicates effective understanding of Adolescent Health & Confidentiality management?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #4 for Adolescent Health & Confidentiality",
+            "text": "Conduct the entire history strictly through the parent",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Adolescent Health & Confidentiality."
+            "rationale": "Limits adolescent autonomy."
           },
           {
-            "text": "Delayed or non-prioritized action #4",
+            "text": "Explain confidentiality limits clearly (safety/abuse/self-harm) and interview part of the visit privately",
             "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
+            "rationale": "Promotes honest disclosure while upholding ethical/legal duties."
           },
           {
-            "text": "Contraindicated intervention #4",
+            "text": "Share all disclosed concerns with parents automatically",
             "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
+            "rationale": "Erodes trust unless safety requires disclosure."
           },
           {
-            "text": "Premature discharge or omission #4",
+            "text": "Promise absolute secrecy even if suicidal",
             "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Unsafe and legally/ethically incorrect."
           }
         ]
       },
       {
-        "stem": "[Adolescent Health & Confidentiality] Clinical priority question #5 for this maternal-child scenario?",
+        "stem": "Which complication cue in Adolescent Health & Confidentiality necessitates urgent escalation to the provider?",
         "choices": [
           {
-            "text": "Priority evidence-based nursing action #5 for Adolescent Health & Confidentiality",
+            "text": "Promise absolute secrecy even if suicidal",
+            "isCorrect": false,
+            "rationale": "Unsafe and legally/ethically incorrect."
+          },
+          {
+            "text": "Conduct the entire history strictly through the parent",
+            "isCorrect": false,
+            "rationale": "Limits adolescent autonomy."
+          },
+          {
+            "text": "Share all disclosed concerns with parents automatically",
+            "isCorrect": false,
+            "rationale": "Erodes trust unless safety requires disclosure."
+          },
+          {
+            "text": "Explain confidentiality limits clearly (safety/abuse/self-harm) and interview part of the visit privately",
             "isCorrect": true,
-            "rationale": "Directly addresses safety, oxygenation, or family-centered care in Adolescent Health & Confidentiality."
-          },
-          {
-            "text": "Delayed or non-prioritized action #5",
-            "isCorrect": false,
-            "rationale": "Fails to address the immediate clinical cue."
-          },
-          {
-            "text": "Contraindicated intervention #5",
-            "isCorrect": false,
-            "rationale": "Increases maternal or pediatric morbidity risk."
-          },
-          {
-            "text": "Premature discharge or omission #5",
-            "isCorrect": false,
-            "rationale": "Misses essential surveillance or teaching."
+            "rationale": "Promotes honest disclosure while upholding ethical/legal duties."
           }
         ]
       }
