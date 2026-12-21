@@ -1569,8 +1569,9 @@ if (user.patternHash !== patternHash) {
     /* =====================================================================
        EXAM RENDERING & INTERACTIVE RATIONALES
        ===================================================================== */
-    function startNewExam(npId) {
-      currentExam = generate100ItemExam(npId);
+    async function startNewExam(npId) {
+      const bankOverride = npId === 'NP1' ? (window.selectedNp1Bank || 'combined') : 'default';
+      currentExam = await buildExamFromBank(npId, bankOverride);
       document.getElementById('dashboard-header').classList.add('hidden');
       document.getElementById('dashboard-view').classList.add('hidden');
       document.getElementById('results-view').classList.add('hidden');
