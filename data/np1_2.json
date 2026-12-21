@@ -1,0 +1,607 @@
+
+{
+  "title": "PNLE NP 1 (CHN) 100-Item Situational Quiz",
+  "totalItems": 100,
+  "questions": [
+    {
+      "id": 1,
+      "situation": 1,
+      "question": "Mang Tomas refuses home oxygen therapy after receiving full education on its risks and benefits. Which bioethical principle is Nurse Carla primarily upholding by respecting his decision?",
+      "correctAnswer": "Autonomy"
+    },
+    {
+      "id": 2,
+      "situation": 1,
+      "question": "Which situation represents a legally recognized exception to client confidentiality in Philippine public health practice?",
+      "correctAnswer": "Mandatory reporting of a notifiable disease to the Municipal Health Office"
+    },
+    {
+      "id": 3,
+      "situation": 1,
+      "question": "The physician writes a Do Not Resuscitate (DNR) order for Mang Tomas. What does this order specifically direct the health team to withhold?",
+      "correctAnswer": "Cardiopulmonary resuscitation upon cardiac or respiratory arrest"
+    },
+    {
+      "id": 4,
+      "situation": 1,
+      "question": "Administering morphine to relieve severe dyspnea in Mang Tomas despite the risk of hastening respiratory depression exemplifies which ethical principle?",
+      "correctAnswer": "Principle of Double Effect"
+    },
+    {
+      "id": 5,
+      "situation": 1,
+      "question": "A university researcher invites Mang Tomas's household to a TB adherence study. Which practice ensures anonymity rather than merely confidentiality?",
+      "correctAnswer": "Using numeric study codes so even the researcher cannot link data to names"
+    },
+    {
+      "id": 6,
+      "situation": 2,
+      "question": "A written document in which a competent adult specifies desired or undesired life-sustaining treatments prior to incapacitation is called a:",
+      "correctAnswer": "Living will"
+    },
+    {
+      "id": 7,
+      "situation": 2,
+      "question": "Nurse Leo knows the clinically required action is to isolate a suspected measles patient, but LGU supply shortages prevent proper rooming. What is Nurse Leo experiencing?",
+      "correctAnswer": "Moral distress"
+    },
+    {
+      "id": 8,
+      "situation": 2,
+      "question": "A parent insists on bringing a child with active measles to a crowded fiesta, invoking parental autonomy. How should Nurse Leo respond?",
+      "correctAnswer": "Explain that autonomy has limits when actions pose direct harm to others under RA 11332"
+    },
+    {
+      "id": 9,
+      "situation": 2,
+      "question": "Which action best illustrates paternalism in community health nursing?",
+      "correctAnswer": "Withholding a cancer diagnosis and choosing hospice without consulting the client"
+    },
+    {
+      "id": 10,
+      "situation": 2,
+      "question": "Which three elements are indispensable for valid informed consent?",
+      "correctAnswer": "Voluntary, informed, and competent"
+    },
+    {
+      "id": 11,
+      "situation": 3,
+      "question": "For the newborn at birth, what are the correct routes and sites for BCG and Hepatitis B vaccines?",
+      "correctAnswer": "BCG: ID right deltoid; HepB: IM vastus lateralis"
+    },
+    {
+      "id": 12,
+      "situation": 3,
+      "question": "At 6 weeks of age, what is the minimum interval before administering the second dose of Pentavalent and OPV?",
+      "correctAnswer": "4 weeks"
+    },
+    {
+      "id": 13,
+      "situation": 3,
+      "question": "Which vaccine is administered orally at 2 drops per dose?",
+      "correctAnswer": "OPV"
+    },
+    {
+      "id": 14,
+      "situation": 3,
+      "question": "For the 9-month-old infant receiving the first dose of MMR, what is the standard dose, route, and site?",
+      "correctAnswer": "0.5 mL, SC, outer aspect of upper arm"
+    },
+    {
+      "id": 15,
+      "situation": 3,
+      "question": "Which infant vaccine protects against invasive pneumococcal disease and is given at 6, 10, and 14 weeks?",
+      "correctAnswer": "PCV"
+    },
+    {
+      "id": 16,
+      "situation": 4,
+      "question": "Which Vaccine Vial Monitor (VVM) appearance indicates the vaccine MUST be discarded?",
+      "correctAnswer": "Inner square matching or darker than outer circle (Stages 3–4)"
+    },
+    {
+      "id": 17,
+      "situation": 4,
+      "question": "A 10-month-old missed the third Pentavalent dose due at 14 weeks. What is the correct EPI management?",
+      "correctAnswer": "Continue with the remaining dose without restarting"
+    },
+    {
+      "id": 18,
+      "situation": 4,
+      "question": "Which condition is a FALSE contraindication to immunization?",
+      "correctAnswer": "Mild upper respiratory infection with low-grade fever"
+    },
+    {
+      "id": 19,
+      "situation": 4,
+      "question": "What is the maximum discard time for reconstituted BCG after opening during an immunization session?",
+      "correctAnswer": "6 hours"
+    },
+    {
+      "id": 20,
+      "situation": 4,
+      "question": "Which inventory rule ensures vials with the earliest expiration date are used first, and what is the correct storage zone for OPV?",
+      "correctAnswer": "FEFO; freezer (-15°C to -25°C)"
+    },
+    {
+      "id": 21,
+      "situation": 5,
+      "question": "Which primary rapid molecular test is used to diagnose TB and detect rifampicin resistance?",
+      "correctAnswer": "Xpert MTB/RIF"
+    },
+    {
+      "id": 22,
+      "situation": 5,
+      "question": "Aling Rosa previously completed TB treatment and was declared cured 2 years ago, but now has smear-positive TB. Her case classification is:",
+      "correctAnswer": "Relapse"
+    },
+    {
+      "id": 23,
+      "situation": 5,
+      "question": "Which regimen applies to drug-susceptible TB involving bone, joint, or central nervous system (e.g., TB meningitis)?",
+      "correctAnswer": "2HRZE/10HR"
+    },
+    {
+      "id": 24,
+      "situation": 5,
+      "question": "Which anti-TB medication is associated with optic neuritis (red-green color blindness) and requires baseline visual acuity screening?",
+      "correctAnswer": "Ethambutol"
+    },
+    {
+      "id": 25,
+      "situation": 5,
+      "question": "Once active TB is ruled out in Aling Rosa's asymptomatic 3-year-old son, what is the priority nursing action?",
+      "correctAnswer": "Initiate TB preventive treatment (TPT) and monitor adherence"
+    },
+    {
+      "id": 26,
+      "situation": 6,
+      "question": "Measles is caused by a paramyxovirus and spreads primarily via:",
+      "correctAnswer": "Airborne droplets"
+    },
+    {
+      "id": 27,
+      "situation": 6,
+      "question": "The bluish-white spots on the buccal mucosa pathognomonic for measles are known as:",
+      "correctAnswer": "Koplik spots"
+    },
+    {
+      "id": 28,
+      "situation": 6,
+      "question": "What is the period of communicability for measles?",
+      "correctAnswer": "4 days before to 4 days after rash onset"
+    },
+    {
+      "id": 29,
+      "situation": 6,
+      "question": "What is the recommended Vitamin A dose for a 14-month-old child diagnosed with measles?",
+      "correctAnswer": "200,000 IU"
+    },
+    {
+      "id": 30,
+      "situation": 6,
+      "question": "During a confirmed measles outbreak, how early may supplementary measles vaccination be administered?",
+      "correctAnswer": "As early as 6 months of age"
+    },
+    {
+      "id": 31,
+      "situation": 7,
+      "question": "What is the immediate first-aid priority for any potentially rabid animal bite?",
+      "correctAnswer": "Wash the wound thoroughly with soap and running water for at least 15 minutes"
+    },
+    {
+      "id": 32,
+      "situation": 7,
+      "question": "The boy with a transdermal bleeding bite on the calf falls under which exposure category and management?",
+      "correctAnswer": "Category III; wound wash, ARV, and rabies immunoglobulin (RIG)"
+    },
+    {
+      "id": 33,
+      "situation": 7,
+      "question": "How do ARV and RIG differ immunologically?",
+      "correctAnswer": "ARV stimulates active immunity; RIG provides immediate passive antibodies"
+    },
+    {
+      "id": 34,
+      "situation": 7,
+      "question": "Which clinical manifestations indicate advanced rabies encephalitis requiring quiet, low-stimulus nursing care?",
+      "correctAnswer": "Hydrophobia, aerophobia, and agitation"
+    },
+    {
+      "id": 35,
+      "situation": 7,
+      "question": "Under RA 9482 (Anti-Rabies Act of 2007), what is a legal duty of pet owners?",
+      "correctAnswer": "Register and vaccinate pets annually, keep them leashed in public, and assist with bite expenses"
+    },
+    {
+      "id": 36,
+      "situation": 8,
+      "question": "Which Philippine law established PITAHC and promotes traditional and alternative health care?",
+      "correctAnswer": "RA 8423"
+    },
+    {
+      "id": 37,
+      "situation": 8,
+      "question": "Which DOH-approved herb is recommended as a diuretic adjunct for urolithiasis (kidney stones) and edema?",
+      "correctAnswer": "Sambong"
+    },
+    {
+      "id": 38,
+      "situation": 8,
+      "question": "What is the proper preparation method for boiling tough plant parts such as roots, bark, or mature leaves?",
+      "correctAnswer": "Decoction"
+    },
+    {
+      "id": 39,
+      "situation": 8,
+      "question": "Which precaution should Nurse Rina emphasize when teaching herbal preparation?",
+      "correctAnswer": "Use clay, enamel, or glass cookware; avoid aluminum and do not cover while boiling"
+    },
+    {
+      "id": 40,
+      "situation": 8,
+      "question": "Which herb is traditionally used for mild non-insulin-dependent diabetes mellitus?",
+      "correctAnswer": "Ampalaya"
+    },
+    {
+      "id": 41,
+      "situation": 9,
+      "question": "Primary Health Care in the Philippines was formally adopted through which issuance following the Alma-Ata Declaration?",
+      "correctAnswer": "LOI 949"
+    },
+    {
+      "id": 42,
+      "situation": 9,
+      "question": "Which law devolved the delivery of basic health services from the national DOH to local government units (LGUs)?",
+      "correctAnswer": "RA 7160"
+    },
+    {
+      "id": 43,
+      "situation": 9,
+      "question": "Which set correctly lists the 4 As of accessible PHC services?",
+      "correctAnswer": "Availability, Affordability, Accessibility, Acceptability"
+    },
+    {
+      "id": 44,
+      "situation": 9,
+      "question": "A client needing emergency cesarean delivery is transferred from a Barangay Health Station to a regional medical center. This illustrates:",
+      "correctAnswer": "Two-way referral across levels of care"
+    },
+    {
+      "id": 45,
+      "situation": 9,
+      "question": "Under RA 11223 (Universal Health Care Act), how is PhilHealth membership structured?",
+      "correctAnswer": "Automatic inclusion of all Filipino citizens with primary care provider networks"
+    },
+    {
+      "id": 46,
+      "situation": 10,
+      "question": "A household containing parents, children, and extended relatives such as a grandparent and niece is classified as an:",
+      "correctAnswer": "Extended family"
+    },
+    {
+      "id": 47,
+      "situation": 10,
+      "question": "In family nursing typology, an unimmunized infant living in an area with poor sanitation represents a:",
+      "correctAnswer": "Health threat"
+    },
+    {
+      "id": 48,
+      "situation": 10,
+      "question": "Using Maglaya's prioritization criteria, which factor carries a weight of 2?",
+      "correctAnswer": "Modifiability of the condition"
+    },
+    {
+      "id": 49,
+      "situation": 10,
+      "question": "An anticipated pregnancy and childbirth in the household is categorized as a:",
+      "correctAnswer": "Foreseeable crisis"
+    },
+    {
+      "id": 50,
+      "situation": 10,
+      "question": "What does the Family Coping Index primarily evaluate?",
+      "correctAnswer": "How the family handles actual or potential health care situations across coping areas"
+    },
+    {
+      "id": 51,
+      "situation": 11,
+      "question": "Upon entering the home, where should Nurse Paolo place the PHN bag?",
+      "correctAnswer": "On a clean surface lined with paper/plastic barrier, keeping the dirty side away from clean supplies"
+    },
+    {
+      "id": 52,
+      "situation": 11,
+      "question": "What is the primary purpose of the PHN bag technique?",
+      "correctAnswer": "To render nursing procedures safe and minimize the spread of infection"
+    },
+    {
+      "id": 53,
+      "situation": 11,
+      "question": "After using cotton balls and a thermometer during the visit, which action is incorrect?",
+      "correctAnswer": "Returning soiled cotton balls into the bag's outer pocket for disposal at the RHU"
+    },
+    {
+      "id": 54,
+      "situation": 11,
+      "question": "When should hand hygiene be performed during a home visit using the bag?",
+      "correctAnswer": "Before opening the bag, before/after client contact, and after closing the bag"
+    },
+    {
+      "id": 55,
+      "situation": 11,
+      "question": "Which step concludes a home visit properly?",
+      "correctAnswer": "Recording observations/interventions, confirming next visit/referral, and thanking the family"
+    },
+    {
+      "id": 56,
+      "situation": 12,
+      "question": "Conducting site selection, preliminary social investigation, and courtesy calls belong to which COPAR phase?",
+      "correctAnswer": "Pre-entry"
+    },
+    {
+      "id": 57,
+      "situation": 12,
+      "question": "Living with families, participating in daily chores, and spotting potential leaders occur during:",
+      "correctAnswer": "Entry/Integration"
+    },
+    {
+      "id": 58,
+      "situation": 12,
+      "question": "Which quality is essential when selecting core group members in COPAR?",
+      "correctAnswer": "Being respected by peers, willing to learn, and representative of the marginalized sector"
+    },
+    {
+      "id": 59,
+      "situation": 12,
+      "question": "What is the primary role of the community health nurse during COPAR?",
+      "correctAnswer": "Facilitator, enabler, and catalyst empowering community self-reliance"
+    },
+    {
+      "id": 60,
+      "situation": 12,
+      "question": "When the people's organization independently manages health committees, budgets, and linkages, the nurse prepares for:",
+      "correctAnswer": "Phase-out"
+    },
+    {
+      "id": 61,
+      "situation": 13,
+      "question": "What is the Crude Birth Rate (CBR) of Municipality A per 1,000 mid-year population?",
+      "correctAnswer": "24.0"
+    },
+    {
+      "id": 62,
+      "situation": 13,
+      "question": "What is the Crude Death Rate (CDR) of Municipality A per 1,000 mid-year population?",
+      "correctAnswer": "7.0"
+    },
+    {
+      "id": 63,
+      "situation": 13,
+      "question": "What is the Infant Mortality Rate (IMR) per 1,000 live births?",
+      "correctAnswer": "20.0"
+    },
+    {
+      "id": 64,
+      "situation": 13,
+      "question": "What is the Maternal Mortality Ratio (MMR) per 100,000 live births?",
+      "correctAnswer": "250"
+    },
+    {
+      "id": 65,
+      "situation": 13,
+      "question": "Why does IMR use total live births rather than mid-year population as its denominator?",
+      "correctAnswer": "Because infant deaths only occur among live-born infants"
+    },
+    {
+      "id": 66,
+      "situation": 14,
+      "question": "What is the food-specific attack rate among attendees who ate potato salad?",
+      "correctAnswer": "20%"
+    },
+    {
+      "id": 67,
+      "situation": 14,
+      "question": "How does incidence differ from prevalence?",
+      "correctAnswer": "Incidence measures new cases over time; prevalence measures total existing (new + old) cases"
+    },
+    {
+      "id": 68,
+      "situation": 14,
+      "question": "Which sequence reflects early steps in an epidemic investigation?",
+      "correctAnswer": "Establish existence of outbreak -> Verify diagnosis -> Define/identify cases -> Describe person, place, time"
+    },
+    {
+      "id": 69,
+      "situation": 14,
+      "question": "Which FHSIS component serves as the basic building block containing client-level care details?",
+      "correctAnswer": "Individual Treatment Record (ITR)"
+    },
+    {
+      "id": 70,
+      "situation": 14,
+      "question": "RA 11332 governs which public health obligation?",
+      "correctAnswer": "Mandatory reporting of notifiable diseases and health events of public health concern"
+    },
+    {
+      "id": 71,
+      "situation": 15,
+      "question": "In IMCI, which age bracket defines a 'sick young infant'?",
+      "correctAnswer": "Birth up to 2 months"
+    },
+    {
+      "id": 72,
+      "situation": 15,
+      "question": "A respiratory rate of 64 breaths/minute in this 6-week-old infant is classified as:",
+      "correctAnswer": "Fast breathing (cut-off >= 60/min in <2 months)"
+    },
+    {
+      "id": 73,
+      "situation": 15,
+      "question": "Which finding is an IMCI general danger sign requiring urgent referral?",
+      "correctAnswer": "Unable to drink or breastfeed, vomiting everything, convulsions, or lethargy/unconsciousness"
+    },
+    {
+      "id": 74,
+      "situation": 15,
+      "question": "When should a child classified with pneumonia on oral antibiotics return for follow-up if no danger signs appear?",
+      "correctAnswer": "2 days"
+    },
+    {
+      "id": 75,
+      "situation": 15,
+      "question": "Before referring a young infant with suspected severe bacterial infection, what is a critical nursing measure?",
+      "correctAnswer": "Give first dose of intramuscular antibiotics as directed and keep infant warm (skin-to-skin)"
+    },
+    {
+      "id": 76,
+      "situation": 16,
+      "question": "Based on these findings, which IMCI dehydration classification applies?",
+      "correctAnswer": "Some dehydration"
+    },
+    {
+      "id": 77,
+      "situation": 16,
+      "question": "Under IMCI Plan B, how much ORS should this 12 kg child receive over 4 hours at the clinic?",
+      "correctAnswer": "900 mL (75 mL/kg)"
+    },
+    {
+      "id": 78,
+      "situation": 16,
+      "question": "Which IMCI color code signals urgent pre-referral treatment and hospital transfer?",
+      "correctAnswer": "Pink"
+    },
+    {
+      "id": 79,
+      "situation": 16,
+      "question": "For a 2-year-old child, what respiratory rate meets the IMCI fast-breathing threshold for pneumonia?",
+      "correctAnswer": ">= 40/min"
+    },
+    {
+      "id": 80,
+      "situation": 16,
+      "question": "A child with acute ear infection (pus draining <14 days) should return for follow-up in:",
+      "correctAnswer": "5 days"
+    },
+    {
+      "id": 81,
+      "situation": 17,
+      "question": "Which mosquito is the primary vector of dengue, and when does it typically bite?",
+      "correctAnswer": "Aedes aegypti; daytime (early morning and late afternoon)"
+    },
+    {
+      "id": 82,
+      "situation": 17,
+      "question": "Which medication MUST be avoided in suspected dengue due to bleeding risk?",
+      "correctAnswer": "Aspirin and NSAIDs"
+    },
+    {
+      "id": 83,
+      "situation": 17,
+      "question": "Which set represents dengue warning signs requiring close monitoring or admission?",
+      "correctAnswer": "Severe abdominal pain, persistent vomiting, mucosal bleeding, lethargy, and dropping platelets"
+    },
+    {
+      "id": 84,
+      "situation": 17,
+      "question": "What does the DOH 4S strategy emphasize regarding fogging?",
+      "correctAnswer": "Say yes to fogging only during outbreaks/hotspots after search-and-destroy and self-protection"
+    },
+    {
+      "id": 85,
+      "situation": 17,
+      "question": "For the sanitation worker exposed to floodwater with calf myalgia and conjunctival suffusion, which prophylaxis is used for leptospirosis?",
+      "correctAnswer": "Doxycycline"
+    },
+    {
+      "id": 86,
+      "situation": 18,
+      "question": "Which pairing correctly matches schistosomiasis with its intermediate host and drug of choice?",
+      "correctAnswer": "Oncomelania quadrasi snail; Praziquantel"
+    },
+    {
+      "id": 87,
+      "situation": 18,
+      "question": "When is nocturnal blood smear collection performed to detect microfilariae in suspected filariasis?",
+      "correctAnswer": "8:00 PM–4:00 AM"
+    },
+    {
+      "id": 88,
+      "situation": 18,
+      "question": "Which early clinical feature strongly suggests leprosy (Hansen's disease)?",
+      "correctAnswer": "Hypopigmented or reddish skin patch with loss of sensation and thickened peripheral nerves"
+    },
+    {
+      "id": 89,
+      "situation": 18,
+      "question": "Which diagnostic method confirms malaria parasitemia in endemic rural areas?",
+      "correctAnswer": "Blood smear microscopy or rapid diagnostic test (RDT)"
+    },
+    {
+      "id": 90,
+      "situation": 18,
+      "question": "Under RA 11166 (Philippine HIV and AIDS Policy Act), which standard governs HIV testing?",
+      "correctAnswer": "Voluntary, confidential testing with counseling and anti-discrimination protection"
+    },
+    {
+      "id": 91,
+      "situation": 19,
+      "question": "What is the standard daily antenatal iron and folic acid supplementation guidance in DOH maternal care?",
+      "correctAnswer": "60 mg elemental iron + 400 mcg folic acid daily for 180 days starting at first prenatal visit"
+    },
+    {
+      "id": 92,
+      "situation": 19,
+      "question": "How does CEmONC differ from BEmONC?",
+      "correctAnswer": "CEmONC includes all 7 BEmONC functions plus Cesarean section and blood transfusion"
+    },
+    {
+      "id": 93,
+      "situation": 19,
+      "question": "Which three criteria must ALL be met for the Lactational Amenorrhea Method (LAM) to be effective?",
+      "correctAnswer": "Amenorrhea, fully/nearly fully breastfeeding, infant <6 months old"
+    },
+    {
+      "id": 94,
+      "situation": 19,
+      "question": "The Standard Days Method (SDM) using cycle beads is best suited for women whose menstrual cycles consistently last:",
+      "correctAnswer": "26–32 days"
+    },
+    {
+      "id": 95,
+      "situation": 19,
+      "question": "Which law mandates universal access to medically safe, legal, and modern family planning methods and maternal health services?",
+      "correctAnswer": "RA 10354"
+    },
+    {
+      "id": 96,
+      "situation": 20,
+      "question": "Which clinical contrast distinguishes kwashiorkor from marasmus?",
+      "correctAnswer": "Kwashiorkor presents with edema and moon face; marasmus presents with severe wasting and 'old man's face'"
+    },
+    {
+      "id": 97,
+      "situation": 20,
+      "question": "Match the nutrition law correctly: RA 8172 (ASIN Law) and EO 51 (Milk Code).",
+      "correctAnswer": "RA 8172: salt iodization; EO 51: breastfeeding promotion and infant formula ad bans"
+    },
+    {
+      "id": 98,
+      "situation": 20,
+      "question": "A communal faucet/standpost serving 4–6 households within 25 meters corresponds to which water supply level?",
+      "correctAnswer": "Level II (Communal faucet)"
+    },
+    {
+      "id": 99,
+      "situation": 20,
+      "question": "Under RA 9003 (Ecological Solid Waste Management Act), what is the primary requirement for household waste handling?",
+      "correctAnswer": "Segregation at source into biodegradable, recyclable, residual, and special waste"
+    },
+    {
+      "id": 100,
+      "situation": 20,
+      "question": "What temperature range represents the food safety danger zone in which bacteria multiply rapidly?",
+      "correctAnswer": "5°C to 60°C"
+    }
+  ]
+}
