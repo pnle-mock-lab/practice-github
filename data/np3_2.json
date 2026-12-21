@@ -1,0 +1,2622 @@
+[
+  {
+    "topic": "Fluid & Electrolytes — Hyponatremia & SIADH",
+    "stemTemplate": "A {age}-year-old client from {barangay} with small-cell lung cancer presents with headache, confusion, nausea, weight gain of 2.2 kg in 48 hours, urine osmolality 820 mOsm/kg, and serum Na+ 118 mEq/L.",
+    "items": [
+      {
+        "stem": "Which nursing intervention is PRIORITY for suspected SIADH?",
+        "choices": [
+          {
+            "text": "Institute fluid restriction, monitor daily weights and neurologic status, and anticipate hypertonic saline if severe",
+            "isCorrect": true,
+            "rationale": "Prevents worsening cerebral edema and hyponatremic seizures."
+          },
+          {
+            "text": "Administer rapid hypotonic IV fluids (0.45% NaCl)",
+            "isCorrect": false,
+            "rationale": "Hypotonic fluids worsen dilutional hyponatremia."
+          },
+          {
+            "text": "Encourage unlimited water intake to flush sodium",
+            "isCorrect": false,
+            "rationale": "Increases free water retention in SIADH."
+          },
+          {
+            "text": "Place client in Trendelenburg position",
+            "isCorrect": false,
+            "rationale": "Increases intracranial pressure."
+          }
+        ]
+      },
+      {
+        "stem": "Why must hypertonic saline (3% NaCl) be infused cautiously in chronic hyponatremia?",
+        "choices": [
+          {
+            "text": "Overly rapid correction can trigger osmotic demyelination syndrome",
+            "isCorrect": true,
+            "rationale": "Slow, controlled sodium rises protect pontine myelin."
+          },
+          {
+            "text": "It causes immediate hypokalemic tetany",
+            "isCorrect": false,
+            "rationale": "Not the primary risk of rapid 3% NaCl."
+          },
+          {
+            "text": "It permanently closes renal tubules",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "It lowers serum osmolality dangerously",
+            "isCorrect": false,
+            "rationale": "It raises osmolality."
+          }
+        ]
+      },
+      {
+        "stem": "Which bedside precaution is essential for a client with Na+ 118 mEq/L?",
+        "choices": [
+          {
+            "text": "Seizure and fall precautions with padded side rails and suction readily available",
+            "isCorrect": true,
+            "rationale": "Severe hyponatremia lowers the seizure threshold."
+          },
+          {
+            "text": "Restrict all oxygen therapy",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Encourage brisk hallway ambulation alone",
+            "isCorrect": false,
+            "rationale": "High fall/syncope risk."
+          },
+          {
+            "text": "Skip neurologic checks until discharge",
+            "isCorrect": false,
+            "rationale": "Frequent neuro checks are required."
+          }
+        ]
+      },
+      {
+        "stem": "Which urine finding supports SIADH rather than dehydration?",
+        "choices": [
+          {
+            "text": "Concentrated urine with high osmolality despite low serum sodium",
+            "isCorrect": true,
+            "rationale": "Inappropriate ADH keeps water and concentrates urine."
+          },
+          {
+            "text": "Dilute urine with specific gravity 1.001",
+            "isCorrect": false,
+            "rationale": "More consistent with diabetes insipidus."
+          },
+          {
+            "text": "Complete absence of glucose",
+            "isCorrect": false,
+            "rationale": "Non-specific."
+          },
+          {
+            "text": "Ketones 4+ with normal Na+",
+            "isCorrect": false,
+            "rationale": "Not diagnostic of SIADH."
+          }
+        ]
+      },
+      {
+        "stem": "Which indicator confirms effective response to SIADH management?",
+        "choices": [
+          {
+            "text": "Clearing confusion, gradual Na+ rise, and decreasing body weight",
+            "isCorrect": true,
+            "rationale": "Reflects resolved water excess and improved cerebral status."
+          },
+          {
+            "text": "Sudden drop in serum Na+ to 112 mEq/L",
+            "isCorrect": false,
+            "rationale": "Worsening hyponatremia."
+          },
+          {
+            "text": "New tonic-clonic seizure",
+            "isCorrect": false,
+            "rationale": "Decompensation."
+          },
+          {
+            "text": "Bounding crackles with JVD",
+            "isCorrect": false,
+            "rationale": "Fluid overload."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Diabetes Insipidus & Osmotic Balance",
+    "stemTemplate": "A {age}-year-old client 12 hours post-transsphenoidal pituitary surgery has urine output of 650 mL/hr, intense thirst, serum Na+ 152 mEq/L, and urine specific gravity 1.002.",
+    "items": [
+      {
+        "stem": "Which complication is MOST consistent with these findings?",
+        "choices": [
+          {
+            "text": "Central diabetes insipidus",
+            "isCorrect": true,
+            "rationale": "ADH deficiency causes massive dilute polyuria, hypernatremia, and dehydration."
+          },
+          {
+            "text": "SIADH",
+            "isCorrect": false,
+            "rationale": "Causes oliguria and hyponatremia."
+          },
+          {
+            "text": "Diabetic ketoacidosis",
+            "isCorrect": false,
+            "rationale": "Features hyperglycemia, ketonuria, and metabolic acidosis."
+          },
+          {
+            "text": "Acute glomerulonephritis",
+            "isCorrect": false,
+            "rationale": "Features oliguria and hematuria."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication replaces deficient antidiuretic hormone?",
+        "choices": [
+          {
+            "text": "Desmopressin (DDAVP)",
+            "isCorrect": true,
+            "rationale": "Synthetic ADH analog reduces free-water excretion."
+          },
+          {
+            "text": "Furosemide",
+            "isCorrect": false,
+            "rationale": "Promotes diuresis and worsens water loss."
+          },
+          {
+            "text": "Regular insulin",
+            "isCorrect": false,
+            "rationale": "Lowers blood glucose, not ADH deficit."
+          },
+          {
+            "text": "Spironolactone",
+            "isCorrect": false,
+            "rationale": "Potassium-sparing diuretic."
+          }
+        ]
+      },
+      {
+        "stem": "Which nursing assessment is critical during initial fluid and DDAVP therapy?",
+        "choices": [
+          {
+            "text": "Strict hourly I&O, daily weights, serum Na+, and signs of rebound fluid overload",
+            "isCorrect": true,
+            "rationale": "Prevents both persistent dehydration and overcorrection."
+          },
+          {
+            "text": "Monthly blood pressure checks",
+            "isCorrect": false,
+            "rationale": "Too infrequent for acute post-op shifts."
+          },
+          {
+            "text": "Routine cough/deep-breathing only",
+            "isCorrect": false,
+            "rationale": "Insufficient for endocrine fluid shifts."
+          },
+          {
+            "text": "Withholding oral fluids indefinitely without order",
+            "isCorrect": false,
+            "rationale": "Monitor thirst/electrolytes per protocol."
+          }
+        ]
+      },
+      {
+        "stem": "What post-op instruction is specific to transsphenoidal pituitary surgery?",
+        "choices": [
+          {
+            "text": "Avoid coughing, sneezing, nose-blowing, straining, and toothbrushing",
+            "isCorrect": true,
+            "rationale": "Prevents CSF leak and suture-line disruption."
+          },
+          {
+            "text": "Brush teeth vigorously every hour",
+            "isCorrect": false,
+            "rationale": "Traumatizes upper mucosal repair."
+          },
+          {
+            "text": "Blow nose gently every 2 hours",
+            "isCorrect": false,
+            "rationale": "Increases intracranial/sinus pressure."
+          },
+          {
+            "text": "Lie flat with no head elevation",
+            "isCorrect": false,
+            "rationale": "Head elevation is typically favored."
+          }
+        ]
+      },
+      {
+        "stem": "Clear nasal drainage testing positive for glucose suggests what?",
+        "choices": [
+          {
+            "text": "Cerebrospinal fluid (CSF) leak",
+            "isCorrect": true,
+            "rationale": "Requires immediate neurosurgical notification."
+          },
+          {
+            "text": "Normal allergic rhinitis",
+            "isCorrect": false,
+            "rationale": "Nasal mucus lacks CSF glucose profile."
+          },
+          {
+            "text": "Sinus infection only",
+            "isCorrect": false,
+            "rationale": "Not the priority interpretation."
+          },
+          {
+            "text": "Dehydration",
+            "isCorrect": false,
+            "rationale": "Does not explain glucose-positive rhinorrhea."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Valvular Heart Disease & Infective Endocarditis",
+    "stemTemplate": "A {age}-year-old client with a prosthetic mitral valve presents with fever 38.8°C, chills, a new regurgitant murmur, splinter hemorrhages, and Osler nodes.",
+    "items": [
+      {
+        "stem": "What diagnostic step should occur BEFORE starting empiric IV antibiotics if safe?",
+        "choices": [
+          {
+            "text": "Obtain multiple sets of blood cultures from separate venipuncture sites",
+            "isCorrect": true,
+            "rationale": "Identifies the causative organism without delaying care excessively."
+          },
+          {
+            "text": "Order a plain foot X-ray",
+            "isCorrect": false,
+            "rationale": "Does not isolate bacteremia."
+          },
+          {
+            "text": "Perform a throat swab only",
+            "isCorrect": false,
+            "rationale": "Insufficient for endocarditis workup."
+          },
+          {
+            "text": "Draw a fasting lipid panel",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which physical finding represents a peripheral embolic/immunologic sign of endocarditis?",
+        "choices": [
+          {
+            "text": "Janeway lesions, Osler nodes, or Roth spots",
+            "isCorrect": true,
+            "rationale": "Classic cutaneous/retinal manifestations of infective endocarditis."
+          },
+          {
+            "text": "Clubbing from lifelong COPD",
+            "isCorrect": false,
+            "rationale": "Chronic hypoxemia sign."
+          },
+          {
+            "text": "Xanthelasma",
+            "isCorrect": false,
+            "rationale": "Lipid deposition."
+          },
+          {
+            "text": "Trousseau sign",
+            "isCorrect": false,
+            "rationale": "Hypocalcemia sign."
+          }
+        ]
+      },
+      {
+        "stem": "Which complication requires urgent evaluation in left-sided infective endocarditis?",
+        "choices": [
+          {
+            "text": "Acute heart failure from valve destruction or embolic stroke",
+            "isCorrect": true,
+            "rationale": "Major causes of morbidity and mortality."
+          },
+          {
+            "text": "Simple constipation",
+            "isCorrect": false,
+            "rationale": "Non-emergent."
+          },
+          {
+            "text": "Mild dry skin",
+            "isCorrect": false,
+            "rationale": "Expected with fever/dehydration."
+          },
+          {
+            "text": "Isolated hiccups",
+            "isCorrect": false,
+            "rationale": "Non-specific."
+          }
+        ]
+      },
+      {
+        "stem": "Which prevention counseling is appropriate for clients with valvular disease?",
+        "choices": [
+          {
+            "text": "Maintain strict oral hygiene and report fever or dental/skin infections promptly",
+            "isCorrect": true,
+            "rationale": "Reduces transient bacteremia sources."
+          },
+          {
+            "text": "Avoid all dental checkups forever",
+            "isCorrect": false,
+            "rationale": "Poor oral health increases bacteremia."
+          },
+          {
+            "text": "Self-prescribe leftover antibiotics for colds",
+            "isCorrect": false,
+            "rationale": "Unsafe and promotes resistance."
+          },
+          {
+            "text": "Ignore new murmurs",
+            "isCorrect": false,
+            "rationale": "Requires evaluation."
+          }
+        ]
+      },
+      {
+        "stem": "Why is completing the full prolonged IV antibiotic course essential?",
+        "choices": [
+          {
+            "text": "Vegetations have poor blood supply and require sustained bactericidal levels to eradicate",
+            "isCorrect": true,
+            "rationale": "Prevents relapse and valve damage."
+          },
+          {
+            "text": "Short courses prevent all side effects",
+            "isCorrect": false,
+            "rationale": "Incomplete therapy risks recurrence."
+          },
+          {
+            "text": "Antibiotics dissolve calcium stones",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Allows skipping cultures",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Peripheral Arterial Disease & Limb Ischemia",
+    "stemTemplate": "A {age}-year-old client with diabetes and smoking history reports calf pain when walking 100 meters that resolves with rest. Right foot is cool, pale, with diminished dorsalis pedis pulse.",
+    "items": [
+      {
+        "stem": "How is the exercise-induced calf pain best described?",
+        "choices": [
+          {
+            "text": "Intermittent claudication",
+            "isCorrect": true,
+            "rationale": "Ischemic muscle pain during exertion relieved by rest."
+          },
+          {
+            "text": "Restless legs syndrome",
+            "isCorrect": false,
+            "rationale": "Urge to move limbs at rest/night."
+          },
+          {
+            "text": "Pitting dependent edema",
+            "isCorrect": false,
+            "rationale": "Venous/volume finding."
+          },
+          {
+            "text": "Sciatica",
+            "isCorrect": false,
+            "rationale": "Radicular nerve pain."
+          }
+        ]
+      },
+      {
+        "stem": "Which positioning promotes arterial perfusion to ischemic lower extremities?",
+        "choices": [
+          {
+            "text": "Keep legs level or slightly dependent (avoid high elevation above heart)",
+            "isCorrect": true,
+            "rationale": "Gravity assists arterial inflow."
+          },
+          {
+            "text": "Elevate legs on two pillows continuously",
+            "isCorrect": false,
+            "rationale": "Further reduces arterial perfusion."
+          },
+          {
+            "text": "Apply tight compression stockings",
+            "isCorrect": false,
+            "rationale": "Compresses already compromised arteries."
+          },
+          {
+            "text": "Cross legs at the ankles",
+            "isCorrect": false,
+            "rationale": "Impedes circulation."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding signals acute arterial occlusion (limb emergency)?",
+        "choices": [
+          {
+            "text": "Sudden severe pain, pallor, pulselessness, paresthesia, paralysis, or poikilothermia",
+            "isCorrect": true,
+            "rationale": "The 6 Ps require emergent revascularization."
+          },
+          {
+            "text": "Brownish hemosiderin staining at ankles",
+            "isCorrect": false,
+            "rationale": "Chronic venous insufficiency."
+          },
+          {
+            "text": "Warm, weeping venous ulcer",
+            "isCorrect": false,
+            "rationale": "Venous pattern."
+          },
+          {
+            "text": "Mild aching relieved by leg elevation",
+            "isCorrect": false,
+            "rationale": "Venous pattern."
+          }
+        ]
+      },
+      {
+        "stem": "Which foot-care instruction is safe for this client?",
+        "choices": [
+          {
+            "text": "Inspect feet daily, wear well-fitting shoes, never walk barefoot, and avoid heating pads",
+            "isCorrect": true,
+            "rationale": "Thermal burns easily injure ischemic diabetic tissue."
+          },
+          {
+            "text": "Soak feet in hot water for 45 minutes daily",
+            "isCorrect": false,
+            "rationale": "Burn and maceration risk."
+          },
+          {
+            "text": "Cut corns with a razor blade",
+            "isCorrect": false,
+            "rationale": "Infection/ulceration risk."
+          },
+          {
+            "text": "Apply direct hot-water bottles to toes",
+            "isCorrect": false,
+            "rationale": "Causes thermal necrosis."
+          }
+        ]
+      },
+      {
+        "stem": "Which risk-reduction measure is MOST impactful for PAD progression?",
+        "choices": [
+          {
+            "text": "Smoking cessation plus supervised walking, lipid/BP/glucose control, and antiplatelet therapy",
+            "isCorrect": true,
+            "rationale": "Slows atherosclerosis and improves walking distance."
+          },
+          {
+            "text": "High-sodium snacks",
+            "isCorrect": false,
+            "rationale": "Worsens vascular risk."
+          },
+          {
+            "text": "Complete bedrest",
+            "isCorrect": false,
+            "rationale": "Reduces collateral circulation."
+          },
+          {
+            "text": "Discontinuing statins once pain eases",
+            "isCorrect": false,
+            "rationale": "Increases cardiovascular events."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Chronic Venous Insufficiency & DVT Prevention",
+    "stemTemplate": "A {age}-year-old client from {barangay} has chronic bilateral ankle edema, brownish skin pigmentation, and a shallow medial malleolar ulcer with moderate exudate.",
+    "items": [
+      {
+        "stem": "Which nursing measure addresses the underlying cause of venous stasis ulcers?",
+        "choices": [
+          {
+            "text": "Leg elevation above heart level and prescribed compression therapy (after arterial check)",
+            "isCorrect": true,
+            "rationale": "Reduces venous hypertension and edema."
+          },
+          {
+            "text": "Dangling legs in a chair all day",
+            "isCorrect": false,
+            "rationale": "Worsens venous pooling."
+          },
+          {
+            "text": "Applying ice directly to the ulcer",
+            "isCorrect": false,
+            "rationale": "Causes vasoconstriction and tissue damage."
+          },
+          {
+            "text": "Strict sodium overload",
+            "isCorrect": false,
+            "rationale": "Increases fluid retention."
+          }
+        ]
+      },
+      {
+        "stem": "Before applying compression wraps, what screening is essential?",
+        "choices": [
+          {
+            "text": "Assess peripheral pulses / ABI to rule out significant arterial disease",
+            "isCorrect": true,
+            "rationale": "Compression over severe PAD can cause ischemia."
+          },
+          {
+            "text": "Check serum amylase",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Measure head circumference",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Administer oral laxative",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which classic appearance distinguishes a venous ulcer from an arterial ulcer?",
+        "choices": [
+          {
+            "text": "Medial malleolus location, irregular borders, granulation tissue, and surrounding edema",
+            "isCorrect": true,
+            "rationale": "Typical of venous insufficiency."
+          },
+          {
+            "text": "Punched-out pale base over toes",
+            "isCorrect": false,
+            "rationale": "More characteristic of arterial ulcers."
+          },
+          {
+            "text": "Black eschar on heel with absent pulses",
+            "isCorrect": false,
+            "rationale": "Arterial/ischemic pattern."
+          },
+          {
+            "text": "Pain strictly worse when dangling",
+            "isCorrect": false,
+            "rationale": "Arterial pattern."
+          }
+        ]
+      },
+      {
+        "stem": "Which inpatient measure helps prevent hospital-acquired DVT?",
+        "choices": [
+          {
+            "text": "Early ambulation, IPC sleeves, and ordered pharmacologic prophylaxis",
+            "isCorrect": true,
+            "rationale": "Addresses Virchow’s triad."
+          },
+          {
+            "text": "Knee gatch raised tightly behind knees",
+            "isCorrect": false,
+            "rationale": "Compresses popliteal veins."
+          },
+          {
+            "text": "Dehydration to shrink veins",
+            "isCorrect": false,
+            "rationale": "Increases blood viscosity."
+          },
+          {
+            "text": "Prolonged sitting without calf pumps",
+            "isCorrect": false,
+            "rationale": "Promotes stasis."
+          }
+        ]
+      },
+      {
+        "stem": "Which symptom warrants urgent evaluation for pulmonary embolism?",
+        "choices": [
+          {
+            "text": "Sudden pleuritic chest pain, dyspnea, tachypnea, or hypoxia",
+            "isCorrect": true,
+            "rationale": "Life-threatening VTE complication."
+          },
+          {
+            "text": "Mild itchiness under healed scar",
+            "isCorrect": false,
+            "rationale": "Non-emergent."
+          },
+          {
+            "text": "Gradual nail thickening",
+            "isCorrect": false,
+            "rationale": "Chronic finding."
+          },
+          {
+            "text": "Slight hunger",
+            "isCorrect": false,
+            "rationale": "Normal."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pulmonary Embolism & Anticoagulation",
+    "stemTemplate": "A {age}-year-old client 4 days after hip arthroplasty develops sudden dyspnea, pleuritic chest pain, HR 124 bpm, RR 30/min, and SpO2 85%.",
+    "items": [
+      {
+        "stem": "What is the nurse’s IMMEDIATE first action?",
+        "choices": [
+          {
+            "text": "Elevate head of bed, administer high-flow oxygen, obtain vitals/ECG, and notify provider",
+            "isCorrect": true,
+            "rationale": "Supports oxygenation and rapid diagnostic/antithrombotic response."
+          },
+          {
+            "text": "Encourage vigorous coughing while lying flat",
+            "isCorrect": false,
+            "rationale": "Suboptimal airway/oxygenation mechanics."
+          },
+          {
+            "text": "Discharge home with oral acetaminophen",
+            "isCorrect": false,
+            "rationale": "Life-threatening emergency."
+          },
+          {
+            "text": "Remove IV access",
+            "isCorrect": false,
+            "rationale": "IV access is needed for anticoagulation/resuscitation."
+          }
+        ]
+      },
+      {
+        "stem": "Which diagnostic study is commonly used to confirm suspected acute PE?",
+        "choices": [
+          {
+            "text": "CT pulmonary angiography (CTPA)",
+            "isCorrect": true,
+            "rationale": "Primary imaging modality in hemodynamically stable suspected PE."
+          },
+          {
+            "text": "KUB abdominal radiograph",
+            "isCorrect": false,
+            "rationale": "Does not evaluate pulmonary arteries."
+          },
+          {
+            "text": "Routine urinalysis",
+            "isCorrect": false,
+            "rationale": "Non-diagnostic for PE."
+          },
+          {
+            "text": "EEG",
+            "isCorrect": false,
+            "rationale": "Evaluates brain electrical activity."
+          }
+        ]
+      },
+      {
+        "stem": "Which antidote reverses unfractionated heparin in severe hemorrhage?",
+        "choices": [
+          {
+            "text": "Protamine sulfate",
+            "isCorrect": true,
+            "rationale": "Binds heparin to neutralize anticoagulant effect."
+          },
+          {
+            "text": "Vitamin K",
+            "isCorrect": false,
+            "rationale": "Reverses warfarin over hours."
+          },
+          {
+            "text": "Flumazenil",
+            "isCorrect": false,
+            "rationale": "Reverses benzodiazepines."
+          },
+          {
+            "text": "Naloxone",
+            "isCorrect": false,
+            "rationale": "Reverses opioids."
+          }
+        ]
+      },
+      {
+        "stem": "When monitoring a client on continuous IV heparin, which lab guides titration?",
+        "choices": [
+          {
+            "text": "aPTT (or anti-Xa per protocol)",
+            "isCorrect": true,
+            "rationale": "Tracks therapeutic anticoagulation level."
+          },
+          {
+            "text": "INR alone",
+            "isCorrect": false,
+            "rationale": "Primarily monitors warfarin."
+          },
+          {
+            "text": "Serum creatinine alone",
+            "isCorrect": false,
+            "rationale": "Does not measure heparin effect."
+          },
+          {
+            "text": "Troponin alone",
+            "isCorrect": false,
+            "rationale": "Cardiac injury marker."
+          }
+        ]
+      },
+      {
+        "stem": "Which teaching point applies to discharge anticoagulation?",
+        "choices": [
+          {
+            "text": "Carry medical ID, monitor for bleeding/bruising, avoid NSAIDs unless ordered, and keep follow-ups",
+            "isCorrect": true,
+            "rationale": "Promotes safe long-term adherence."
+          },
+          {
+            "text": "Stop taking anticoagulants once breathing feels normal",
+            "isCorrect": false,
+            "rationale": "High risk of recurrent PE."
+          },
+          {
+            "text": "Use aspirin whenever a headache occurs",
+            "isCorrect": false,
+            "rationale": "Increases bleeding risk."
+          },
+          {
+            "text": "Skip lab/clinic visits",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Asthma Exacerbation & Status Asthmaticus",
+    "stemTemplate": "A {age}-year-old client with persistent asthma presents with audible wheezing, accessory muscle use, peak flow 42% of personal best, and SpO2 90%.",
+    "items": [
+      {
+        "stem": "Which medication class is FIRST-LINE for rapid bronchodilation in acute asthma?",
+        "choices": [
+          {
+            "text": "Short-acting beta-2 agonist (e.g., albuterol nebulizer/MDI)",
+            "isCorrect": true,
+            "rationale": "Rapidly relaxes airway smooth muscle."
+          },
+          {
+            "text": "Long-acting anticholinergic monotherapy only",
+            "isCorrect": false,
+            "rationale": "Not for acute rescue alone."
+          },
+          {
+            "text": "Oral antihistamine",
+            "isCorrect": false,
+            "rationale": "Ineffective for acute bronchospasm."
+          },
+          {
+            "text": "Subcutaneous epinephrine in every mild case",
+            "isCorrect": false,
+            "rationale": "Nebulized SABA is standard first-line."
+          }
+        ]
+      },
+      {
+        "stem": "Why are systemic corticosteroids administered during an acute asthma exacerbation?",
+        "choices": [
+          {
+            "text": "To reduce airway inflammation and prevent late-phase relapse",
+            "isCorrect": true,
+            "rationale": "Complements bronchodilators over hours."
+          },
+          {
+            "text": "To act as an instant mucolytic",
+            "isCorrect": false,
+            "rationale": "Not their primary mechanism."
+          },
+          {
+            "text": "To lower blood pressure",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "To replace oxygen",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding in a severe asthma attack is an OMINOUS sign of impending respiratory arrest?",
+        "choices": [
+          {
+            "text": "Silent chest (absent air movement) with exhaustion and rising PaCO2",
+            "isCorrect": true,
+            "rationale": "Indicates severe obstruction and ventilatory failure."
+          },
+          {
+            "text": "Occasional end-expiratory wheeze with full sentences",
+            "isCorrect": false,
+            "rationale": "Less severe."
+          },
+          {
+            "text": "Peak flow improving to 85%",
+            "isCorrect": false,
+            "rationale": "Favorable response."
+          },
+          {
+            "text": "Calm breathing at rest",
+            "isCorrect": false,
+            "rationale": "Improvement."
+          }
+        ]
+      },
+      {
+        "stem": "How is peak expiratory flow (PEF) best measured?",
+        "choices": [
+          {
+            "text": "Stand/sit upright, zero marker, take deep breath, blow hard and fast; record best of 3 attempts",
+            "isCorrect": true,
+            "rationale": "Standardizes effort and accuracy."
+          },
+          {
+            "text": "Inhale through the meter slowly",
+            "isCorrect": false,
+            "rationale": "Incorrect technique."
+          },
+          {
+            "text": "Record the lowest of 3 tries",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Use only after meals",
+            "isCorrect": false,
+            "rationale": "Not required."
+          }
+        ]
+      },
+      {
+        "stem": "Which action plan instruction indicates green-zone control?",
+        "choices": [
+          {
+            "text": "PEF ≥80% predicted/personal best, no symptoms, continue controller therapy",
+            "isCorrect": true,
+            "rationale": "Indicates well-controlled asthma."
+          },
+          {
+            "text": "Use rescue inhaler every 15 minutes",
+            "isCorrect": false,
+            "rationale": "Red-zone emergency."
+          },
+          {
+            "text": "Stop inhaled controller",
+            "isCorrect": false,
+            "rationale": "Risk of flare."
+          },
+          {
+            "text": "Go to ED immediately",
+            "isCorrect": false,
+            "rationale": "Red-zone action."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Tuberculosis & Airborne Precautions",
+    "stemTemplate": "A {age}-year-old client from {barangay} with night sweats, weight loss, hemoptysis, and cavitary apical infiltrates is admitted for suspected active pulmonary TB.",
+    "items": [
+      {
+        "stem": "Which isolation precaution is MANDATORY on admission?",
+        "choices": [
+          {
+            "text": "Airborne precautions: AIIR (negative-pressure room) and fit-tested N95/respirator",
+            "isCorrect": true,
+            "rationale": "Mycobacterium tuberculosis spreads via airborne droplet nuclei."
+          },
+          {
+            "text": "Contact precautions with gloves only",
+            "isCorrect": false,
+            "rationale": "Insufficient for TB."
+          },
+          {
+            "text": "Droplet precautions with surgical mask only",
+            "isCorrect": false,
+            "rationale": "Insufficient for airborne transmission."
+          },
+          {
+            "text": "Reverse isolation only",
+            "isCorrect": false,
+            "rationale": "Does not protect staff/others from TB."
+          }
+        ]
+      },
+      {
+        "stem": "Which teaching is essential regarding RIPE anti-TB therapy?",
+        "choices": [
+          {
+            "text": "Take all prescribed drugs consistently for the full duration to prevent drug resistance",
+            "isCorrect": true,
+            "rationale": "Adherence prevents MDR-TB and relapse."
+          },
+          {
+            "text": "Stop medications as soon as cough improves at 2 weeks",
+            "isCorrect": false,
+            "rationale": "Causes relapse and resistance."
+          },
+          {
+            "text": "Skip doses on weekends",
+            "isCorrect": false,
+            "rationale": "Undermines eradication."
+          },
+          {
+            "text": "Share pills with family members",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which side effect should the nurse warn about with rifampin?",
+        "choices": [
+          {
+            "text": "Orange-red discoloration of urine, tears, sweat, and soft contact lenses",
+            "isCorrect": true,
+            "rationale": "Expected benign effect; warn not to stain lenses."
+          },
+          {
+            "text": "Permanent deafness",
+            "isCorrect": false,
+            "rationale": "More associated with aminoglycosides."
+          },
+          {
+            "text": "Severe gout flares",
+            "isCorrect": false,
+            "rationale": "More associated with pyrazinamide."
+          },
+          {
+            "text": "Optic neuritis",
+            "isCorrect": false,
+            "rationale": "More associated with ethambutol."
+          }
+        ]
+      },
+      {
+        "stem": "Which adverse effect requires prompt reporting during isoniazid therapy?",
+        "choices": [
+          {
+            "text": "Peripheral neuropathy (numbness/tingling) or hepatotoxicity (jaundice/RUQ pain)",
+            "isCorrect": true,
+            "rationale": "Pyridoxine (B6) is often co-prescribed for neuropathy."
+          },
+          {
+            "text": "Hair regrowth",
+            "isCorrect": false,
+            "rationale": "Not a known toxicity."
+          },
+          {
+            "text": "Constipation only",
+            "isCorrect": false,
+            "rationale": "Not the priority toxicity."
+          },
+          {
+            "text": "Bradycardia",
+            "isCorrect": false,
+            "rationale": "Not classic."
+          }
+        ]
+      },
+      {
+        "stem": "When is a client generally considered non-infectious after starting effective therapy?",
+        "choices": [
+          {
+            "text": "After clinical improvement, effective therapy, and typically 3 consecutive negative AFB sputum smears",
+            "isCorrect": true,
+            "rationale": "Confirms bacillary clearance per protocol."
+          },
+          {
+            "text": "Immediately after the first tablet",
+            "isCorrect": false,
+            "rationale": "Still contagious."
+          },
+          {
+            "text": "After 1 hour of oxygen",
+            "isCorrect": false,
+            "rationale": "Does not sterilize sputum."
+          },
+          {
+            "text": "Once appetite returns",
+            "isCorrect": false,
+            "rationale": "Insufficient alone."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Acute Kidney Injury & Nephrotoxin Safety",
+    "stemTemplate": "A {age}-year-old client receiving gentamicin and contrast imaging develops urine output of 14 mL/hr, BUN 56 mg/dL, and creatinine 3.1 mg/dL.",
+    "items": [
+      {
+        "stem": "Which phase of AKI is characterized by low urine output and rising nitrogenous wastes?",
+        "choices": [
+          {
+            "text": "Oliguric phase",
+            "isCorrect": true,
+            "rationale": "Urine output typically <400 mL/24 hr with fluid/electrolyte retention."
+          },
+          {
+            "text": "Recovery phase",
+            "isCorrect": false,
+            "rationale": "GFR gradually improves."
+          },
+          {
+            "text": "Diuretic phase",
+            "isCorrect": false,
+            "rationale": "High urine output before tubular recovery."
+          },
+          {
+            "text": "Baseline phase",
+            "isCorrect": false,
+            "rationale": "Normal renal function."
+          }
+        ]
+      },
+      {
+        "stem": "What is the MOST important nursing action regarding nephrotoxic medications?",
+        "choices": [
+          {
+            "text": "Hold/review nephrotoxins with prescriber, check drug levels/renal dosing, and hydrate per protocol",
+            "isCorrect": true,
+            "rationale": "Limits further tubular injury."
+          },
+          {
+            "text": "Double the gentamicin dose to clear infection faster",
+            "isCorrect": false,
+            "rationale": "Worsens nephrotoxicity."
+          },
+          {
+            "text": "Ignore creatinine trends",
+            "isCorrect": false,
+            "rationale": "Critical safety omission."
+          },
+          {
+            "text": "Administer IV potassium without checking labs",
+            "isCorrect": false,
+            "rationale": "Risk of fatal hyperkalemia."
+          }
+        ]
+      },
+      {
+        "stem": "During the diuretic/recovery phase of AKI, which complication is a major hazard?",
+        "choices": [
+          {
+            "text": "Dehydration and electrolyte depletion (K+, Na+, water)",
+            "isCorrect": true,
+            "rationale": "Damaged tubules cannot yet concentrate urine effectively."
+          },
+          {
+            "text": "Severe hypervolemia only",
+            "isCorrect": false,
+            "rationale": "Diuretic phase risks volume loss."
+          },
+          {
+            "text": "Hypoglycemia from dialysis",
+            "isCorrect": false,
+            "rationale": "Less specific."
+          },
+          {
+            "text": "Hypercalcemia from diuresis",
+            "isCorrect": false,
+            "rationale": "Not primary."
+          }
+        ]
+      },
+      {
+        "stem": "Which daily nursing check best tracks fluid status in AKI?",
+        "choices": [
+          {
+            "text": "Daily weight at the same time with consistent clothing plus strict I&O",
+            "isCorrect": true,
+            "rationale": "Most reliable indicator of fluid gain/loss."
+          },
+          {
+            "text": "Weekly arm circumference",
+            "isCorrect": false,
+            "rationale": "Insensitive."
+          },
+          {
+            "text": "Checking capillary refill once per week",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Estimating urine in bedpan",
+            "isCorrect": false,
+            "rationale": "Inaccurate."
+          }
+        ]
+      },
+      {
+        "stem": "Which symptom indicates uremic encephalopathy requiring urgent dialysis evaluation?",
+        "choices": [
+          {
+            "text": "Asterixis, confusion, pericardial friction rub, or refractory acidosis/hyperkalemia",
+            "isCorrect": true,
+            "rationale": "Uremic/electrolyte indications for renal replacement."
+          },
+          {
+            "text": "Mild dry lips",
+            "isCorrect": false,
+            "rationale": "Non-specific."
+          },
+          {
+            "text": "Normal appetite",
+            "isCorrect": false,
+            "rationale": "Reassuring."
+          },
+          {
+            "text": "Clear lungs",
+            "isCorrect": false,
+            "rationale": "Does not exclude uremia."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Hemodialysis & AV Fistula Care",
+    "stemTemplate": "A {age}-year-old client with ESKD has a mature left forearm arteriovenous (AV) fistula for hemodialysis.",
+    "items": [
+      {
+        "stem": "How does the nurse confirm patency of an AV fistula before cannulation?",
+        "choices": [
+          {
+            "text": "Palpate a thrill and auscultate a bruit over the fistula",
+            "isCorrect": true,
+            "rationale": "Indicates turbulent blood flow through the access."
+          },
+          {
+            "text": "Apply a tight blood pressure cuff above it",
+            "isCorrect": false,
+            "rationale": "Can occlude flow."
+          },
+          {
+            "text": "Insert a 25G insulin needle into the thrill",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Soak arm in ice water",
+            "isCorrect": false,
+            "rationale": "Causes vasoconstriction."
+          }
+        ]
+      },
+      {
+        "stem": "Which limb restriction is MANDATORY for an AV fistula arm?",
+        "choices": [
+          {
+            "text": "No BP measurements, no venipunctures, no IVs, and no constrictive jewelry/dressings",
+            "isCorrect": true,
+            "rationale": "Protects access from thrombosis and infection."
+          },
+          {
+            "text": "Use arm for routine blood draws only",
+            "isCorrect": false,
+            "rationale": "Risks thrombosis."
+          },
+          {
+            "text": "Carry heavy groceries on that arm",
+            "isCorrect": false,
+            "rationale": "Can injure access."
+          },
+          {
+            "text": "Keep arm elevated above head constantly",
+            "isCorrect": false,
+            "rationale": "Unnecessary."
+          }
+        ]
+      },
+      {
+        "stem": "What is the MOST important post-hemodialysis nursing assessment?",
+        "choices": [
+          {
+            "text": "Vital signs (orthostatic hypotension), bleeding at puncture sites, and fistula thrill/bruit",
+            "isCorrect": true,
+            "rationale": "Detects hypovolemia, hemorrhage, or thrombosis."
+          },
+          {
+            "text": "Visual acuity testing",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Sputum culture",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Fundal massage",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Why is client weight checked pre- and post-dialysis?",
+        "choices": [
+          {
+            "text": "Calculates interdialytic fluid gain and confirms ultrafiltration tolerance",
+            "isCorrect": true,
+            "rationale": "1 kg weight change ≈ 1 L fluid."
+          },
+          {
+            "text": "Determines antibiotic allergy",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Replaces hemoglobin labs",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Measures bone density",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding on an AV fistula requires immediate vascular evaluation?",
+        "choices": [
+          {
+            "text": "Absence of thrill/bruit, purulent drainage, erythema, or severe pain/swelling",
+            "isCorrect": true,
+            "rationale": "Suggests thrombosis or access infection."
+          },
+          {
+            "text": "Mild cool sensation at fingertips without ischemia",
+            "isCorrect": false,
+            "rationale": "Monitor gently."
+          },
+          {
+            "text": "Soft compressible vein",
+            "isCorrect": false,
+            "rationale": "Expected."
+          },
+          {
+            "text": "Slight scabbing after 48 hours",
+            "isCorrect": false,
+            "rationale": "Normal healing."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Urolithiasis & Renal Colic",
+    "stemTemplate": "A {age}-year-old client presents with sudden severe right flank pain radiating to the groin, restlessness, nausea, and microscopic hematuria.",
+    "items": [
+      {
+        "stem": "What is the PRIORITY immediate nursing goal during acute renal colic?",
+        "choices": [
+          {
+            "text": "Provide effective analgesia, antiemetics, strain urine, and monitor for obstruction/infection",
+            "isCorrect": true,
+            "rationale": "Relieves severe pain and captures stones for analysis."
+          },
+          {
+            "text": "Restrict all fluids indefinitely",
+            "isCorrect": false,
+            "rationale": "Only temporarily if vomiting/pre-op; hydration helps stone passage once tolerated."
+          },
+          {
+            "text": "Encourage vigorous jogging",
+            "isCorrect": false,
+            "rationale": "Impractical and unsafe during severe pain."
+          },
+          {
+            "text": "Delay pain meds until stone passes",
+            "isCorrect": false,
+            "rationale": "Unethical and increases sympathetic distress."
+          }
+        ]
+      },
+      {
+        "stem": "Why is straining all urine essential?",
+        "choices": [
+          {
+            "text": "Recovers passed calculi for laboratory composition analysis",
+            "isCorrect": true,
+            "rationale": "Guides targeted dietary/pharmacologic prevention."
+          },
+          {
+            "text": "Measures serum creatinine",
+            "isCorrect": false,
+            "rationale": "Requires blood draw."
+          },
+          {
+            "text": "Prevents UTIs",
+            "isCorrect": false,
+            "rationale": "Does not prevent infection."
+          },
+          {
+            "text": "Lowers blood pressure",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which teaching prevents calcium oxalate stones?",
+        "choices": [
+          {
+            "text": "Maintain adequate hydration to keep urine dilute, moderate sodium/animal protein, get normal dietary calcium",
+            "isCorrect": true,
+            "rationale": "Dietary calcium binds oxalate in the gut."
+          },
+          {
+            "text": "Eliminate all dietary calcium",
+            "isCorrect": false,
+            "rationale": "Can increase enteric oxalate absorption."
+          },
+          {
+            "text": "Drink sugary sodas instead of water",
+            "isCorrect": false,
+            "rationale": "Increases stone risk."
+          },
+          {
+            "text": "Avoid all fluids after 10 AM",
+            "isCorrect": false,
+            "rationale": "Concentrates urine."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding signals urosepsis/obstructed pyelonephritis (urologic emergency)?",
+        "choices": [
+          {
+            "text": "Fever, rigors, hypotension, or intractable vomiting with obstructing stone",
+            "isCorrect": true,
+            "rationale": "Requires urgent decompression/drainage."
+          },
+          {
+            "text": "Mild flank ache after 2 L water",
+            "isCorrect": false,
+            "rationale": "Improving."
+          },
+          {
+            "text": "Clear yellow urine",
+            "isCorrect": false,
+            "rationale": "Reassuring."
+          },
+          {
+            "text": "Normal WBC",
+            "isCorrect": false,
+            "rationale": "Less concerning."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication helps relax ureteral smooth muscle to aid passage?",
+        "choices": [
+          {
+            "text": "Alpha-blocker (e.g., tamsulosin) as prescribed",
+            "isCorrect": true,
+            "rationale": "Facilitates distal ureteral stone passage."
+          },
+          {
+            "text": "Warfarin",
+            "isCorrect": false,
+            "rationale": "Anticoagulant."
+          },
+          {
+            "text": "Digoxin",
+            "isCorrect": false,
+            "rationale": "Cardiac glycoside."
+          },
+          {
+            "text": "Insulin",
+            "isCorrect": false,
+            "rationale": "Antidiabetic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "BPH & Urinary Retention Care",
+    "stemTemplate": "A {age}-year-old client from {barangay} with BPH reports hesitancy, weak stream, nocturia, and suprapubic fullness with bladder scan 620 mL.",
+    "items": [
+      {
+        "stem": "What is the FIRST nursing intervention for acute urinary retention?",
+        "choices": [
+          {
+            "text": "Insert an indwelling/straight urinary catheter per order to decompress the bladder",
+            "isCorrect": true,
+            "rationale": "Relieves obstruction, pain, and risk of post-renal AKI."
+          },
+          {
+            "text": "Give a large oral water bolus immediately",
+            "isCorrect": false,
+            "rationale": "Worsens distention."
+          },
+          {
+            "text": "Apply a heavy sandbag to the lower abdomen",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Schedule discharge next month",
+            "isCorrect": false,
+            "rationale": "Needs immediate relief."
+          }
+        ]
+      },
+      {
+        "stem": "After rapid decompression of a markedly distended bladder, what must the nurse monitor?",
+        "choices": [
+          {
+            "text": "Post-obstructive diuresis, hypotension, hematuria, and electrolytes",
+            "isCorrect": true,
+            "rationale": "Sudden pressure drop can cause mucosal bleeding and volume shifts."
+          },
+          {
+            "text": "Pupillary dilation",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Bowel sounds only",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Knee reflexes",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication class relaxes prostatic smooth muscle in BPH?",
+        "choices": [
+          {
+            "text": "Alpha-1 adrenergic blockers (e.g., tamsulosin)",
+            "isCorrect": true,
+            "rationale": "Improves urinary flow; monitor for orthostasis."
+          },
+          {
+            "text": "Loop diuretics",
+            "isCorrect": false,
+            "rationale": "Increases urine volume against obstruction."
+          },
+          {
+            "text": "Anticholinergics alone in untreated retention",
+            "isCorrect": false,
+            "rationale": "Can worsen retention."
+          },
+          {
+            "text": "Beta-blockers",
+            "isCorrect": false,
+            "rationale": "Not primary BPH therapy."
+          }
+        ]
+      },
+      {
+        "stem": "Which teaching applies to finasteride (5-alpha reductase inhibitor)?",
+        "choices": [
+          {
+            "text": "Shrinks prostate over months; pregnant women must avoid handling crushed tablets",
+            "isCorrect": true,
+            "rationale": "Teratogenic risk to male fetus."
+          },
+          {
+            "text": "Works within 5 minutes like nitroglycerin",
+            "isCorrect": false,
+            "rationale": "Slow onset."
+          },
+          {
+            "text": "Safe for pregnant partners to crush",
+            "isCorrect": false,
+            "rationale": "Contraindicated."
+          },
+          {
+            "text": "Causes immediate hypoglycemia",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "After TURP with continuous bladder irrigation (CBI), what indicates adequate patency?",
+        "choices": [
+          {
+            "text": "Light pink/rosy drainage matching inflow minus outflow with no severe pain/clots",
+            "isCorrect": true,
+            "rationale": "Bright red thick clots or rising pain suggest obstruction/bleeding."
+          },
+          {
+            "text": "Bright red ketchup-like drainage with no flow",
+            "isCorrect": false,
+            "rationale": "Possible clot retention/hemorrhage."
+          },
+          {
+            "text": "Empty drainage bag for 4 hours",
+            "isCorrect": false,
+            "rationale": "Indicates blockage."
+          },
+          {
+            "text": "Severe bladder spasms ignored",
+            "isCorrect": false,
+            "rationale": "Check catheter patency."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Thyroid Storm & Hyperthyroidism",
+    "stemTemplate": "A {age}-year-old client with Graves disease presents with fever 39.8°C, HR 156 bpm, agitation, tremors, vomiting, and BP 178/94 mmHg.",
+    "items": [
+      {
+        "stem": "Which emergency is this presentation most consistent with?",
+        "choices": [
+          {
+            "text": "Thyroid storm (thyrotoxic crisis)",
+            "isCorrect": true,
+            "rationale": "Life-threatening hypermetabolic state requiring immediate multimodal care."
+          },
+          {
+            "text": "Myxedema coma",
+            "isCorrect": false,
+            "rationale": "Severe hypothyroidism with hypothermia and bradycardia."
+          },
+          {
+            "text": "Addisonian crisis",
+            "isCorrect": false,
+            "rationale": "Adrenal insufficiency."
+          },
+          {
+            "text": "Hypoglycemic coma",
+            "isCorrect": false,
+            "rationale": "Low blood glucose."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication sequence reflects safe pharmacology in thyroid storm?",
+        "choices": [
+          {
+            "text": "Beta-blocker (e.g., propranolol), antithyroid drug (PTU/methimazole), then iodine (at least 1 hr after PTU)",
+            "isCorrect": true,
+            "rationale": "Blocks adrenergic effects first, inhibits synthesis, then blocks release."
+          },
+          {
+            "text": "Iodine first before antithyroid drug",
+            "isCorrect": false,
+            "rationale": "Can fuel hormone synthesis."
+          },
+          {
+            "text": "Aspirin for fever",
+            "isCorrect": false,
+            "rationale": "Salicylates can displace thyroid hormone and worsen storm."
+          },
+          {
+            "text": "Levothyroxine bolus",
+            "isCorrect": false,
+            "rationale": "Contraindicated."
+          }
+        ]
+      },
+      {
+        "stem": "Which cooling measure is preferred for hyperthermia in thyroid storm?",
+        "choices": [
+          {
+            "text": "Acetaminophen (per order) and cool cloths/cooling blanket without inducing shivering",
+            "isCorrect": true,
+            "rationale": "Shivering increases metabolic heat production."
+          },
+          {
+            "text": "Aspirin",
+            "isCorrect": false,
+            "rationale": "Avoid in thyroid storm."
+          },
+          {
+            "text": "Heavy wool blankets",
+            "isCorrect": false,
+            "rationale": "Traps heat."
+          },
+          {
+            "text": "Hot shower",
+            "isCorrect": false,
+            "rationale": "Worsens hyperthermia."
+          }
+        ]
+      },
+      {
+        "stem": "Which eye-care instruction fits Graves ophthalmopathy?",
+        "choices": [
+          {
+            "text": "Lubricating drops/gels, taping eyelids at night if incomplete closure, sunglasses",
+            "isCorrect": true,
+            "rationale": "Prevents corneal drying and ulceration."
+          },
+          {
+            "text": "Rubbing eyes frequently",
+            "isCorrect": false,
+            "rationale": "Irritates tissue."
+          },
+          {
+            "text": "Skipping follow-up with ophthalmology",
+            "isCorrect": false,
+            "rationale": "Needed for vision protection."
+          },
+          {
+            "text": "Using expired contacts",
+            "isCorrect": false,
+            "rationale": "Infection hazard."
+          }
+        ]
+      },
+      {
+        "stem": "Which nursing priority applies to a client with chronic hyperthyroidism?",
+        "choices": [
+          {
+            "text": "Cool quiet environment, high-calorie nutrient-dense meals, rest periods, and cardiac monitoring",
+            "isCorrect": true,
+            "rationale": "Supports hypermetabolic demands and prevents exhaustion."
+          },
+          {
+            "text": "Low-calorie fasting diet",
+            "isCorrect": false,
+            "rationale": "Worsens weight loss/catabolism."
+          },
+          {
+            "text": "Caffeine-rich beverages",
+            "isCorrect": false,
+            "rationale": "Worsens tachycardia/anxiety."
+          },
+          {
+            "text": "Ignoring weight loss",
+            "isCorrect": false,
+            "rationale": "Monitor trends."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Hypothyroidism & Myxedema Coma",
+    "stemTemplate": "A {age}-year-old client with untreated hypothyroidism is admitted with hypothermia 34.6°C, bradycardia 46 bpm, somnolence, periorbital edema, and hypoventilation.",
+    "items": [
+      {
+        "stem": "What is the nurse’s PRIORITY immediate concern?",
+        "choices": [
+          {
+            "text": "Airway protection, oxygenation/ventilation support, gentle rewarming, and endocrine therapy",
+            "isCorrect": true,
+            "rationale": "Myxedema coma carries high mortality from respiratory failure and shock."
+          },
+          {
+            "text": "Rapid external heating with hot-water bottles",
+            "isCorrect": false,
+            "rationale": "Causes vasodilation and cardiovascular collapse."
+          },
+          {
+            "text": "Immediate discharge teaching",
+            "isCorrect": false,
+            "rationale": "Life-threatening emergency."
+          },
+          {
+            "text": "High-dose sedatives for restlessness",
+            "isCorrect": false,
+            "rationale": "Worsens respiratory depression."
+          }
+        ]
+      },
+      {
+        "stem": "How should oral levothyroxine be taken for routine outpatient management?",
+        "choices": [
+          {
+            "text": "Single morning dose on an empty stomach with water 30–60 minutes before breakfast",
+            "isCorrect": true,
+            "rationale": "Maximizes consistent absorption."
+          },
+          {
+            "text": "At bedtime with calcium and iron tablets",
+            "isCorrect": false,
+            "rationale": "Impairs absorption."
+          },
+          {
+            "text": "Mixed into hot coffee with milk",
+            "isCorrect": false,
+            "rationale": "Reduces bioavailability."
+          },
+          {
+            "text": "Doubled whenever lab TSH is pending",
+            "isCorrect": false,
+            "rationale": "Toxicity risk."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding suggests over-replacement of levothyroxine?",
+        "choices": [
+          {
+            "text": "Palpitations, insomnia, heat intolerance, anxiety, or unintended weight loss",
+            "isCorrect": true,
+            "rationale": "Symptoms of iatrogenic hyperthyroidism."
+          },
+          {
+            "text": "Severe constipation and cold intolerance",
+            "isCorrect": false,
+            "rationale": "Under-replacement."
+          },
+          {
+            "text": "Bradycardia",
+            "isCorrect": false,
+            "rationale": "Under-replacement."
+          },
+          {
+            "text": "Puffy face",
+            "isCorrect": false,
+            "rationale": "Under-replacement."
+          }
+        ]
+      },
+      {
+        "stem": "Which bowel/GI intervention supports a client with hypothyroidism?",
+        "choices": [
+          {
+            "text": "Adequate fluids, high-fiber foods, and activity as tolerated",
+            "isCorrect": true,
+            "rationale": "Counteracts slowed GI motility."
+          },
+          {
+            "text": "Withholding all fluids",
+            "isCorrect": false,
+            "rationale": "Worsens constipation."
+          },
+          {
+            "text": "Chronic opioid use",
+            "isCorrect": false,
+            "rationale": "Causes severe ileus."
+          },
+          {
+            "text": "Ignoring abdominal distention",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which lab pattern is classic for primary hypothyroidism?",
+        "choices": [
+          {
+            "text": "Elevated TSH with low free T4",
+            "isCorrect": true,
+            "rationale": "Pituitary increases TSH in response to low thyroid hormone."
+          },
+          {
+            "text": "Undetectable TSH with high free T4",
+            "isCorrect": false,
+            "rationale": "Hyperthyroidism."
+          },
+          {
+            "text": "Low TSH with low T4",
+            "isCorrect": false,
+            "rationale": "Secondary/central pattern."
+          },
+          {
+            "text": "Normal TSH and T4",
+            "isCorrect": false,
+            "rationale": "Euthyroid."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "DKA & Insulin Infusion Safety",
+    "stemTemplate": "A {age}-year-old client with type 1 diabetes presents with Kussmaul respirations, fruity breath, glucose 490 mg/dL, pH 7.21, HCO3- 11 mEq/L, and positive serum ketones.",
+    "items": [
+      {
+        "stem": "What is the FIRST priority in DKA resuscitation?",
+        "choices": [
+          {
+            "text": "Isotonic IV fluid resuscitation to restore intravascular volume and perfusion",
+            "isCorrect": true,
+            "rationale": "Addresses severe dehydration before/alongside insulin therapy."
+          },
+          {
+            "text": "Subcutaneous long-acting insulin only",
+            "isCorrect": false,
+            "rationale": "Too slow for acute ketoacidosis."
+          },
+          {
+            "text": "Oral orange juice",
+            "isCorrect": false,
+            "rationale": "Contraindicated in severe hyperglycemia/acidosis."
+          },
+          {
+            "text": "Sodium bicarbonate bolus routinely without indication",
+            "isCorrect": false,
+            "rationale": "Generally avoided unless severe refractory acidemia per protocol."
+          }
+        ]
+      },
+      {
+        "stem": "Before starting continuous regular insulin IV, which electrolyte MUST be checked?",
+        "choices": [
+          {
+            "text": "Serum potassium (K+)",
+            "isCorrect": true,
+            "rationale": "Insulin drives K+ into cells; starting insulin with severe hypokalemia risks fatal dysrhythmias."
+          },
+          {
+            "text": "Serum amylase",
+            "isCorrect": false,
+            "rationale": "Not required before insulin."
+          },
+          {
+            "text": "Uric acid",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "INR",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "When blood glucose falls to ~250 mg/dL while anion gap/ketones remain elevated, what changes?",
+        "choices": [
+          {
+            "text": "Add dextrose-containing IV fluids (e.g., D5 0.45% NaCl) while continuing insulin until acidosis resolves",
+            "isCorrect": true,
+            "rationale": "Prevents hypoglycemia while clearing ketones."
+          },
+          {
+            "text": "Stop insulin immediately",
+            "isCorrect": false,
+            "rationale": "Allows DKA to rebound."
+          },
+          {
+            "text": "Switch to plain sterile water",
+            "isCorrect": false,
+            "rationale": "Causes hemolysis."
+          },
+          {
+            "text": "Discharge home",
+            "isCorrect": false,
+            "rationale": "Unresolved DKA."
+          }
+        ]
+      },
+      {
+        "stem": "Which assessment finding indicates resolution of DKA?",
+        "choices": [
+          {
+            "text": "Closed anion gap, normal pH/HCO3-, cleared ketones, and tolerating PO",
+            "isCorrect": true,
+            "rationale": "Confirms metabolic recovery."
+          },
+          {
+            "text": "Persistent Kussmaul respirations",
+            "isCorrect": false,
+            "rationale": "Ongoing compensation for acidosis."
+          },
+          {
+            "text": "Serum K+ 2.4 mEq/L",
+            "isCorrect": false,
+            "rationale": "Dangerous hypokalemia."
+          },
+          {
+            "text": "Lethargy and vomiting",
+            "isCorrect": false,
+            "rationale": "Unresolved/worsening."
+          }
+        ]
+      },
+      {
+        "stem": "Which sick-day rule is essential for clients with type 1 diabetes?",
+        "choices": [
+          {
+            "text": "Never omit basal insulin during illness; check glucose and ketones frequently and hydrate",
+            "isCorrect": true,
+            "rationale": "Illness stress hormones can trigger DKA even with reduced intake."
+          },
+          {
+            "text": "Skip insulin whenever appetite is low",
+            "isCorrect": false,
+            "rationale": "Precipitates DKA."
+          },
+          {
+            "text": "Avoid checking ketones",
+            "isCorrect": false,
+            "rationale": "Essential for early DKA detection."
+          },
+          {
+            "text": "Exercise vigorously during ketosis",
+            "isCorrect": false,
+            "rationale": "Can worsen hyperglycemia/ketosis."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "HHS & Hypoglycemia Recognition",
+    "stemTemplate": "A {age}-year-old client with type 2 diabetes from {barangay} is found confused with severe dehydration, glucose 780 mg/dL, no significant ketosis, and serum osmolality 345 mOsm/kg.",
+    "items": [
+      {
+        "stem": "How does Hyperosmolar Hyperglycemic State (HHS) differ from DKA?",
+        "choices": [
+          {
+            "text": "Higher glucose, profound dehydration, minimal/absent ketoacidosis, and prominent neurologic changes",
+            "isCorrect": true,
+            "rationale": "Residual insulin generally prevents significant ketosis."
+          },
+          {
+            "text": "Always presents with Kussmaul breathing and severe acidosis",
+            "isCorrect": false,
+            "rationale": "More characteristic of DKA."
+          },
+          {
+            "text": "Occurs only in infants",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Requires no IV fluids",
+            "isCorrect": false,
+            "rationale": "Massive fluid deficit requires resuscitation."
+          }
+        ]
+      },
+      {
+        "stem": "For an awake client with glucose 54 mg/dL who can swallow safely, what is the Rule of 15 step?",
+        "choices": [
+          {
+            "text": "Give 15 g fast-acting carbohydrate, recheck glucose in 15 minutes, repeat if <70 mg/dL",
+            "isCorrect": true,
+            "rationale": "Rapidly corrects hypoglycemia without severe rebound."
+          },
+          {
+            "text": "Give 1 unit regular insulin IV",
+            "isCorrect": false,
+            "rationale": "Worsens hypoglycemia."
+          },
+          {
+            "text": "Force-feed dry crackers while drowsy",
+            "isCorrect": false,
+            "rationale": "Aspiration hazard."
+          },
+          {
+            "text": "Wait 2 hours before rechecking",
+            "isCorrect": false,
+            "rationale": "Too delayed."
+          }
+        ]
+      },
+      {
+        "stem": "For an unconscious client with hypoglycemia and no IV access, what is given?",
+        "choices": [
+          {
+            "text": "Glucagon (IM/intranasal) per protocol, then follow with complex carbs once awake",
+            "isCorrect": true,
+            "rationale": "Mobilizes hepatic glycogen when oral/IV routes are unavailable."
+          },
+          {
+            "text": "Oral apple juice",
+            "isCorrect": false,
+            "rationale": "Aspiration risk."
+          },
+          {
+            "text": "Metformin",
+            "isCorrect": false,
+            "rationale": "Does not treat acute hypoglycemia."
+          },
+          {
+            "text": "Furosemide",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which symptom represents adrenergic (autonomic) hypoglycemia?",
+        "choices": [
+          {
+            "text": "Diaphoresis, tremors, tachycardia, and anxiety",
+            "isCorrect": true,
+            "rationale": "Early warning signs from epinephrine release."
+          },
+          {
+            "text": "Kussmaul respirations",
+            "isCorrect": false,
+            "rationale": "Acidosis compensation."
+          },
+          {
+            "text": "Fruity breath",
+            "isCorrect": false,
+            "rationale": "Ketosis."
+          },
+          {
+            "text": "Polyuria with glucosuria",
+            "isCorrect": false,
+            "rationale": "Hyperglycemia."
+          }
+        ]
+      },
+      {
+        "stem": "Which discharge review helps prevent recurrent HHS?",
+        "choices": [
+          {
+            "text": "Medication reconciliation, infection prevention, caregiver education, and fluid/glucose monitoring",
+            "isCorrect": true,
+            "rationale": "Infection and missed meds are common triggers."
+          },
+          {
+            "text": "Ignoring fever during UTIs",
+            "isCorrect": false,
+            "rationale": "Can precipitate HHS."
+          },
+          {
+            "text": "Discontinuing glucose checks",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Taking extra sulfonylureas without meals",
+            "isCorrect": false,
+            "rationale": "Hypoglycemia risk."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Osteoarthritis, RA & Gout Management",
+    "stemTemplate": "A {age}-year-old client presents with sudden, exquisitely painful, erythematous, swollen first metatarsophalangeal joint after a celebratory banquet.",
+    "items": [
+      {
+        "stem": "Which condition is MOST likely?",
+        "choices": [
+          {
+            "text": "Acute gouty arthritis",
+            "isCorrect": true,
+            "rationale": "Monosodium urate crystal deposition classically affects the great toe."
+          },
+          {
+            "text": "Osteoarthritis of the spine",
+            "isCorrect": false,
+            "rationale": "Degenerative, typically less acute erythema/heat."
+          },
+          {
+            "text": "Fibromyalgia",
+            "isCorrect": false,
+            "rationale": "Widespread musculoskeletal pain without joint synovitis."
+          },
+          {
+            "text": "Osteoporosis",
+            "isCorrect": false,
+            "rationale": "Asymptomatic bone density loss until fracture."
+          }
+        ]
+      },
+      {
+        "stem": "Which dietary adjustment helps reduce gout flares?",
+        "choices": [
+          {
+            "text": "Limit purine-rich foods (organ meats, shellfish, beer/alcohol) and stay hydrated",
+            "isCorrect": true,
+            "rationale": "Lowers uric acid production and promotes excretion."
+          },
+          {
+            "text": "Increase beer and anchovies",
+            "isCorrect": false,
+            "rationale": "High purine triggers."
+          },
+          {
+            "text": "Fast completely for 3 days",
+            "isCorrect": false,
+            "rationale": "Can raise uric acid."
+          },
+          {
+            "text": "Take high-dose niacin",
+            "isCorrect": false,
+            "rationale": "Can elevate uric acid."
+          }
+        ]
+      },
+      {
+        "stem": "Which teaching distinguishes allopurinol from acute NSAID/colchicine therapy?",
+        "choices": [
+          {
+            "text": "Allopurinol lowers uric acid long-term for maintenance; do not initiate abruptly expecting instant flare relief",
+            "isCorrect": true,
+            "rationale": "Preventive urate-lowering therapy."
+          },
+          {
+            "text": "Allopurinol is an opioid analgesic",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Stop allopurinol permanently on day 2",
+            "isCorrect": false,
+            "rationale": "Causes rebound flares."
+          },
+          {
+            "text": "No rash monitoring needed",
+            "isCorrect": false,
+            "rationale": "Monitor for hypersensitivity reactions."
+          }
+        ]
+      },
+      {
+        "stem": "Which joint-protection principle applies to rheumatoid arthritis?",
+        "choices": [
+          {
+            "text": "Balance rest and low-impact ROM, use larger joints/assistive devices, avoid prolonged static positions",
+            "isCorrect": true,
+            "rationale": "Preserves function and reduces synovitis strain."
+          },
+          {
+            "text": "Perform forceful weight-bearing exercises on inflamed joints",
+            "isCorrect": false,
+            "rationale": "Worsens joint injury."
+          },
+          {
+            "text": "Keep joints immobilized permanently",
+            "isCorrect": false,
+            "rationale": "Causes contractures."
+          },
+          {
+            "text": "Ignore morning stiffness",
+            "isCorrect": false,
+            "rationale": "Track disease activity."
+          }
+        ]
+      },
+      {
+        "stem": "Which safety measure is essential for a client on methotrexate?",
+        "choices": [
+          {
+            "text": "Monitor LFTs/CBC, avoid alcohol, use contraception as advised, and report mouth sores/infection",
+            "isCorrect": true,
+            "rationale": "Hepatotoxic, myelosuppressive, and teratogenic risks."
+          },
+          {
+            "text": "Drink alcohol daily to protect the liver",
+            "isCorrect": false,
+            "rationale": "Contraindicated."
+          },
+          {
+            "text": "Skip lab monitoring",
+            "isCorrect": false,
+            "rationale": "Required."
+          },
+          {
+            "text": "Double dose after missed week",
+            "isCorrect": false,
+            "rationale": "Toxicity risk."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Osteoporosis, Fractures & Compartment Syndrome",
+    "stemTemplate": "A {age}-year-old client with a tibial shaft fracture in a fiberglass cast reports severe pain unrelieved by opioids, paresthesia, and pain with passive toe stretch.",
+    "items": [
+      {
+        "stem": "What is the MOST urgent complication to suspect?",
+        "choices": [
+          {
+            "text": "Acute compartment syndrome",
+            "isCorrect": true,
+            "rationale": "Elevated intracompartmental pressure compromises perfusion and requires urgent fasciotomy."
+          },
+          {
+            "text": "Normal cast settling",
+            "isCorrect": false,
+            "rationale": "Does not cause severe unremitting pain or paresthesia."
+          },
+          {
+            "text": "Mild constipation",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Seasonal allergies",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "What is the nurse’s IMMEDIATE action?",
+        "choices": [
+          {
+            "text": "Notify the orthopedic provider STAT, unvalve/loosen constrictive dressings per order, keep limb at heart level (not elevated high), prepare for fasciotomy",
+            "isCorrect": true,
+            "rationale": "High elevation can further reduce arterial perfusion pressure."
+          },
+          {
+            "text": "Elevate the leg high on 4 pillows and wait 2 hours",
+            "isCorrect": false,
+            "rationale": "Lowers perfusion gradient."
+          },
+          {
+            "text": "Apply ice pack directly to bare skin for 1 hour",
+            "isCorrect": false,
+            "rationale": "Thermal risk."
+          },
+          {
+            "text": "Administer another opioid and recheck tomorrow",
+            "isCorrect": false,
+            "rationale": "Masks limb-threatening ischemia."
+          }
+        ]
+      },
+      {
+        "stem": "Which lifestyle measure helps prevent osteoporosis?",
+        "choices": [
+          {
+            "text": "Weight-bearing exercise, adequate calcium and Vitamin D, fall prevention, and smoking cessation",
+            "isCorrect": true,
+            "rationale": "Supports bone mineral density."
+          },
+          {
+            "text": "Strict bedrest",
+            "isCorrect": false,
+            "rationale": "Accelerates bone demineralization."
+          },
+          {
+            "text": "Heavy smoking",
+            "isCorrect": false,
+            "rationale": "Reduces bone density."
+          },
+          {
+            "text": "Eliminating sunlight and Vitamin D",
+            "isCorrect": false,
+            "rationale": "Impairs calcium balance."
+          }
+        ]
+      },
+      {
+        "stem": "Which instruction is critical when taking oral bisphosphonates (e.g., alendronate)?",
+        "choices": [
+          {
+            "text": "Take first thing in the morning with a full glass of plain water and remain upright for at least 30 minutes",
+            "isCorrect": true,
+            "rationale": "Prevents esophageal ulceration and optimizes absorption."
+          },
+          {
+            "text": "Lie flat immediately after swallowing",
+            "isCorrect": false,
+            "rationale": "Esophagitis/ulcer risk."
+          },
+          {
+            "text": "Take with milk or antacids",
+            "isCorrect": false,
+            "rationale": "Blocks absorption."
+          },
+          {
+            "text": "Chew or crush tablets",
+            "isCorrect": false,
+            "rationale": "Contraindicated."
+          }
+        ]
+      },
+      {
+        "stem": "In fat embolism syndrome after long-bone fracture, which triad may appear?",
+        "choices": [
+          {
+            "text": "Hypoxemia/respiratory distress, neurologic changes, and petechial rash (chest/axillae/neck)",
+            "isCorrect": true,
+            "rationale": "Classic presentation requiring early oxygen/supportive care."
+          },
+          {
+            "text": "Bradycardia, jaundice, and ascites",
+            "isCorrect": false,
+            "rationale": "Hepatic pattern."
+          },
+          {
+            "text": "Polyuria, polydipsia, and glucosuria",
+            "isCorrect": false,
+            "rationale": "Metabolic pattern."
+          },
+          {
+            "text": "Splinter hemorrhages and Osler nodes",
+            "isCorrect": false,
+            "rationale": "Endocarditis."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Cellulitis, Burns & Wound Care (NP3 Part 2)",
+    "stemTemplate": "A {age}-year-old client from {barangay} has partial- and full-thickness burns covering approximately 18% TBSA on the anterior trunk and right arm.",
+    "items": [
+      {
+        "stem": "During the first 24 hours of major burn resuscitation, what is the priority?",
+        "choices": [
+          {
+            "text": "Airway/oxygenation, fluid resuscitation (e.g., Parkland/crystalloid guidance), pain control, and urine output monitoring",
+            "isCorrect": true,
+            "rationale": "Prevents hypovolemic burn shock and AKI."
+          },
+          {
+            "text": "Apply butter or oil to burn wounds",
+            "isCorrect": false,
+            "rationale": "Traps heat and promotes infection."
+          },
+          {
+            "text": "Pop all intact blisters immediately",
+            "isCorrect": false,
+            "rationale": "Disrupts natural barrier."
+          },
+          {
+            "text": "Restrict IV fluids to keep dressings dry",
+            "isCorrect": false,
+            "rationale": "Causes shock."
+          }
+        ]
+      },
+      {
+        "stem": "Which urine output target indicates adequate fluid resuscitation in an adult burn client?",
+        "choices": [
+          {
+            "text": "At least 0.5 mL/kg/hr (often ~30–50 mL/hr)",
+            "isCorrect": true,
+            "rationale": "Key bedside perfusion indicator."
+          },
+          {
+            "text": "5 mL/hr",
+            "isCorrect": false,
+            "rationale": "Inadequate perfusion."
+          },
+          {
+            "text": "250 mL/hr continuously",
+            "isCorrect": false,
+            "rationale": "Excessive/risk of overload."
+          },
+          {
+            "text": "Urine output is not tracked in burns",
+            "isCorrect": false,
+            "rationale": "Essential."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding suggests inhalation injury in a flame-burn client?",
+        "choices": [
+          {
+            "text": "Soot in sputum, singed nasal hairs, hoarseness, stridor, or enclosed-space exposure",
+            "isCorrect": true,
+            "rationale": "Requires early airway evaluation/intubation."
+          },
+          {
+            "text": "Mild heel dryness",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Clear lung sounds with normal voice",
+            "isCorrect": false,
+            "rationale": "Less suggestive."
+          },
+          {
+            "text": "Absence of smoke exposure",
+            "isCorrect": false,
+            "rationale": "Lowers risk."
+          }
+        ]
+      },
+      {
+        "stem": "When managing lower-extremity cellulitis, which measure aids recovery?",
+        "choices": [
+          {
+            "text": "Elevate affected limb, mark erythema borders to track spread, administer prescribed antibiotics, assess pulses",
+            "isCorrect": true,
+            "rationale": "Reduces edema and monitors response."
+          },
+          {
+            "text": "Apply tight ACE wrap over infected tissue",
+            "isCorrect": false,
+            "rationale": "Can impair circulation."
+          },
+          {
+            "text": "Delay antibiotics until discharge",
+            "isCorrect": false,
+            "rationale": "Risk of sepsis."
+          },
+          {
+            "text": "Ignore spreading warmth",
+            "isCorrect": false,
+            "rationale": "Sign of treatment failure."
+          }
+        ]
+      },
+      {
+        "stem": "Which tetanus/wound principle applies to contaminated traumatic wounds?",
+        "choices": [
+          {
+            "text": "Clean/irrigate thoroughly, assess immunization history, and administer tetanus toxoid/TIG per protocol",
+            "isCorrect": true,
+            "rationale": "Prevents tetanus."
+          },
+          {
+            "text": "Close heavily contaminated wounds tightly without irrigation",
+            "isCorrect": false,
+            "rationale": "Increases infection risk."
+          },
+          {
+            "text": "Skip allergy check",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Use non-sterile tap water on open surgical cavities",
+            "isCorrect": false,
+            "rationale": "Follow protocol."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "HIV/AIDS & Opportunistic Infection Care",
+    "stemTemplate": "A {age}-year-old client with advanced HIV from {barangay} presents with CD4 count 110 cells/mm³, dry cough, dyspnea on exertion, and oral white plaques.",
+    "items": [
+      {
+        "stem": "Which opportunistic infection is most strongly suggested by these findings?",
+        "choices": [
+          {
+            "text": "Pneumocystis jirovecii pneumonia (PJP) with oral candidiasis",
+            "isCorrect": true,
+            "rationale": "CD4 <200 cells/mm³ predisposes to PJP and fungal mucosal infections."
+          },
+          {
+            "text": "Acute gouty arthritis",
+            "isCorrect": false,
+            "rationale": "Metabolic crystal arthropathy."
+          },
+          {
+            "text": "Benign prostatic hyperplasia",
+            "isCorrect": false,
+            "rationale": "Age-related prostatic enlargement."
+          },
+          {
+            "text": "Simple seasonal rhinitis",
+            "isCorrect": false,
+            "rationale": "Does not explain severe hypoxemia/opportunistic profile."
+          }
+        ]
+      },
+      {
+        "stem": "Which principle is essential for antiretroviral therapy (ART) adherence?",
+        "choices": [
+          {
+            "text": "Take ART strictly on schedule every day to suppress viral load and prevent resistance",
+            "isCorrect": true,
+            "rationale": "Consistent adherence preserves immune function and reduces transmission."
+          },
+          {
+            "text": "Pause ART whenever feeling well",
+            "isCorrect": false,
+            "rationale": "Causes viral rebound and resistance."
+          },
+          {
+            "text": "Double doses after missing a week",
+            "isCorrect": false,
+            "rationale": "Increases toxicity."
+          },
+          {
+            "text": "Share regimens with household members",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which infection-control rule applies during routine nursing care for HIV?",
+        "choices": [
+          {
+            "text": "Standard precautions (plus transmission-based precautions if a specific co-infection warrants)",
+            "isCorrect": true,
+            "rationale": "HIV is bloodborne, not spread by casual contact."
+          },
+          {
+            "text": "Full airborne isolation for uncomplicated HIV",
+            "isCorrect": false,
+            "rationale": "Not required for HIV itself."
+          },
+          {
+            "text": "Sterile gown and mask for taking vital signs",
+            "isCorrect": false,
+            "rationale": "Unnecessary."
+          },
+          {
+            "text": "Separate dishes boiled in bleach",
+            "isCorrect": false,
+            "rationale": "Excessive and unnecessary."
+          }
+        ]
+      },
+      {
+        "stem": "Which nutritional measure supports clients with HIV-related wasting?",
+        "choices": [
+          {
+            "text": "High-calorie, high-protein small meals, food safety, and weight tracking",
+            "isCorrect": true,
+            "rationale": "Counters catabolism and supports lean mass."
+          },
+          {
+            "text": "Strict fasting between dinner and lunch",
+            "isCorrect": false,
+            "rationale": "Worsens wasting."
+          },
+          {
+            "text": "Raw unpasteurized dairy",
+            "isCorrect": false,
+            "rationale": "Opportunistic foodborne risk."
+          },
+          {
+            "text": "Eliminating all fats",
+            "isCorrect": false,
+            "rationale": "Reduces caloric density."
+          }
+        ]
+      },
+      {
+        "stem": "Which needle-stick / sharps exposure action is FIRST after a percutaneous injury?",
+        "choices": [
+          {
+            "text": "Wash the site immediately with soap and water (do not squeeze/bleed aggressively), then report per occupational health protocol",
+            "isCorrect": true,
+            "rationale": "Prompt reporting enables timely post-exposure prophylaxis evaluation."
+          },
+          {
+            "text": "Recap the contaminated needle first",
+            "isCorrect": false,
+            "rationale": "Increases secondary injury risk."
+          },
+          {
+            "text": "Wait until the end of the month to report",
+            "isCorrect": false,
+            "rationale": "PEP is time-sensitive."
+          },
+          {
+            "text": "Apply alcohol and ignore documentation",
+            "isCorrect": false,
+            "rationale": "Fails safety/PEP protocol."
+          }
+        ]
+      }
+    ]
+  }
+];
