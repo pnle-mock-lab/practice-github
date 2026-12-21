@@ -1,4 +1,4 @@
-[
+const NP4_SITUATIONS = [
   {
     "topic": "Increased ICP & Herniation Prevention",
     "stemTemplate": "A {age}-year-old client from {barangay} with severe traumatic brain injury has BP 162/68 mmHg, HR 52 bpm, irregular respirations, and a sluggish right pupil (5 mm).",
