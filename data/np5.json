@@ -1,0 +1,2622 @@
+[
+  {
+    "topic": "Therapeutic Communication & Acute Psychosis",
+    "stemTemplate": "A {age}-year-old client from {barangay} admitted with acute schizophrenia appears tense, glances at the ceiling, and whispers that the IV pump is transmitting thoughts.",
+    "items": [
+      {
+        "stem": "What is the nurse’s PRIORITY therapeutic response?",
+        "choices": [
+          {
+            "text": "Acknowledge feelings without validating the delusion, orient gently to reality, and offer calm presence (e.g., 'I know that feels frightening, though I don't hear any voices; let's sit together here')",
+            "isCorrect": true,
+            "rationale": "Builds trust and lowers anxiety without arguing or reinforcing psychosis."
+          },
+          {
+            "text": "Argue logically to prove the IV pump cannot broadcast thoughts",
+            "isCorrect": false,
+            "rationale": "Increases defensiveness and agitation."
+          },
+          {
+            "text": "Agree that the pump is spying on them to build rapport",
+            "isCorrect": false,
+            "rationale": "Reinforces fixed false beliefs."
+          },
+          {
+            "text": "Leave the client alone in a dark room",
+            "isCorrect": false,
+            "rationale": "Heightens paranoia and safety risk."
+          }
+        ]
+      },
+      {
+        "stem": "Which environmental modification best reduces escalating agitation?",
+        "choices": [
+          {
+            "text": "Low-stimulus, quiet area with clear personal space, uncluttered exits, and calm tone",
+            "isCorrect": true,
+            "rationale": "Prevents sensory overload."
+          },
+          {
+            "text": "Bright flashing lights and group debate",
+            "isCorrect": false,
+            "rationale": "Escalates arousal."
+          },
+          {
+            "text": "Standing directly in front of the doorway blocking exit",
+            "isCorrect": false,
+            "rationale": "Triggers fear/aggression."
+          },
+          {
+            "text": "Whispering behind the client's back",
+            "isCorrect": false,
+            "rationale": "Feeds persecutory ideas."
+          }
+        ]
+      },
+      {
+        "stem": "Before administering IM haloperidol/lorazepam for acute agitation, what should be done first?",
+        "choices": [
+          {
+            "text": "Attempt verbal de-escalation and offer PO options if safe; verify orders, allergies, and baseline vitals",
+            "isCorrect": true,
+            "rationale": "Least-restrictive intervention precedes chemical/physical restraint."
+          },
+          {
+            "text": "Apply 4-point restraints immediately",
+            "isCorrect": false,
+            "rationale": "Last resort only after less restrictive measures fail."
+          },
+          {
+            "text": "Skip vital signs during crisis",
+            "isCorrect": false,
+            "rationale": "Required for airway/BP monitoring."
+          },
+          {
+            "text": "Hide the medication in food without consent",
+            "isCorrect": false,
+            "rationale": "Unethical/unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which extrapyramidal symptom (EPS) requires urgent anticholinergic intervention (e.g., benztropine/diphenhydramine)?",
+        "choices": [
+          {
+            "text": "Acute dystonia (torticollis, oculogyric crisis, laryngospasm)",
+            "isCorrect": true,
+            "rationale": "Sudden painful muscle spasms; laryngospasm threatens airway."
+          },
+          {
+            "text": "Mild dry mouth",
+            "isCorrect": false,
+            "rationale": "Anticholinergic side effect, not EPS."
+          },
+          {
+            "text": "Constipation",
+            "isCorrect": false,
+            "rationale": "Manage with hydration/fiber."
+          },
+          {
+            "text": "Weight gain over months",
+            "isCorrect": false,
+            "rationale": "Metabolic effect."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding suggests Neuroleptic Malignant Syndrome (NMS)?",
+        "choices": [
+          {
+            "text": "Lead-pipe rigidity, hyperthermia, autonomic instability, altered mental status, elevated CK",
+            "isCorrect": true,
+            "rationale": "Stop antipsychotic STAT, cool, hydrate, notify provider/ICU."
+          },
+          {
+            "text": "Pinpoint pupils with diarrhea",
+            "isCorrect": false,
+            "rationale": "Cholinergic toxicity."
+          },
+          {
+            "text": "Tremor relieved by rest",
+            "isCorrect": false,
+            "rationale": "Parkinsonian baseline."
+          },
+          {
+            "text": "Isolated insomnia",
+            "isCorrect": false,
+            "rationale": "Non-specific."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Suicide Risk Assessment & Safety Contracting",
+    "stemTemplate": "A {age}-year-old client expresses hopelessness after job loss, states 'Everyone would be better off without me,' and asks to keep a metal nail file.",
+    "items": [
+      {
+        "stem": "What is the nurse’s PRIORITY immediate action?",
+        "choices": [
+          {
+            "text": "Conduct direct suicide risk assessment (ideation, plan, means, intent, timeline), remove sharps/hazards, maintain constant/close observation per policy",
+            "isCorrect": true,
+            "rationale": "Safety precedes all other interventions."
+          },
+          {
+            "text": "Reassure them that 'things always work out' and leave them to rest",
+            "isCorrect": false,
+            "rationale": "Minimizes risk and abandons client."
+          },
+          {
+            "text": "Allow keeping the nail file if they promise verbally",
+            "isCorrect": false,
+            "rationale": "No-suicide contracts do not replace observation/means restriction."
+          },
+          {
+            "text": "Delay documentation until discharge",
+            "isCorrect": false,
+            "rationale": "Document risk and precautions immediately."
+          }
+        ]
+      },
+      {
+        "stem": "Which question best assesses lethality?",
+        "choices": [
+          {
+            "text": "'Do you have a specific plan for how you would end your life, and do you have access to it?'",
+            "isCorrect": true,
+            "rationale": "Direct, non-judgmental assessment clarifies imminence."
+          },
+          {
+            "text": "'You aren't thinking of hurting yourself, are you?'",
+            "isCorrect": false,
+            "rationale": "Leading question inviting denial."
+          },
+          {
+            "text": "'Why would you be so selfish?'",
+            "isCorrect": false,
+            "rationale": "Punitive and destructive."
+          },
+          {
+            "text": "'Have you tried watching TV?'",
+            "isCorrect": false,
+            "rationale": "Avoids assessment."
+          }
+        ]
+      },
+      {
+        "stem": "Which discharge/safety-plan element is evidence-based?",
+        "choices": [
+          {
+            "text": "Means restriction, warning signs, coping strategies, trusted contacts, crisis hotlines, follow-up appointment",
+            "isCorrect": true,
+            "rationale": "Actionable collaborative safety plan."
+          },
+          {
+            "text": "Leaving lethal medications unsecured at home",
+            "isCorrect": false,
+            "rationale": "Increases mortality."
+          },
+          {
+            "text": "Avoiding family involvement completely when safe to involve",
+            "isCorrect": false,
+            "rationale": "Support network aids recovery."
+          },
+          {
+            "text": "Relying solely on memory",
+            "isCorrect": false,
+            "rationale": "Write it down."
+          }
+        ]
+      },
+      {
+        "stem": "When starting an SSRI or antidepressant in a client with depression, what must be monitored?",
+        "choices": [
+          {
+            "text": "Emerging agitation, insomnia, or worsening suicidal thoughts—especially early in treatment or dose changes",
+            "isCorrect": true,
+            "rationale": "Energy can return before mood lifts."
+          },
+          {
+            "text": "Immediate full remission in 24 hours",
+            "isCorrect": false,
+            "rationale": "Antidepressants take weeks."
+          },
+          {
+            "text": "Complete immunity to side effects",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Skipping follow-up visits",
+            "isCorrect": false,
+            "rationale": "Required."
+          }
+        ]
+      },
+      {
+        "stem": "Which legal/ethical principle governs involuntary psychiatric hold for imminent danger?",
+        "choices": [
+          {
+            "text": "Beneficence/duty to protect and statutory mental health criteria",
+            "isCorrect": true,
+            "rationale": "Balances autonomy with imminent safety."
+          },
+          {
+            "text": "Abandonment",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Defamation",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Assault by default",
+            "isCorrect": false,
+            "rationale": "Follow lawful procedures."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Alcohol Withdrawal & Delirium Tremens",
+    "stemTemplate": "A {age}-year-old client hospitalized for pneumonia 36 hours ago develops tremors, diaphoresis, BP 178/104 mmHg, HR 124 bpm, visual hallucinations of insects, and agitation.",
+    "items": [
+      {
+        "stem": "Which condition is occurring?",
+        "choices": [
+          {
+            "text": "Severe alcohol withdrawal / impending delirium tremens (DTs)",
+            "isCorrect": true,
+            "rationale": "Medical emergency with high mortality if untreated."
+          },
+          {
+            "text": "Simple hypoglycemia",
+            "isCorrect": false,
+            "rationale": "Check glucose, but autonomic storm + hallucinations fit withdrawal."
+          },
+          {
+            "text": "Hepatic asterixis only",
+            "isCorrect": false,
+            "rationale": "Incomplete."
+          },
+          {
+            "text": "Normal sleep cycle",
+            "isCorrect": false,
+            "rationale": "False."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication class is FIRST-LINE to prevent seizures and DTs in alcohol withdrawal?",
+        "choices": [
+          {
+            "text": "Benzodiazepines (e.g., lorazepam or chlordiazepoxide per CIWA-Ar protocol)",
+            "isCorrect": true,
+            "rationale": "Cross-tolerant with alcohol at GABA-A receptors."
+          },
+          {
+            "text": "Disulfiram",
+            "isCorrect": false,
+            "rationale": "Causes severe reaction if alcohol is present; not for acute withdrawal."
+          },
+          {
+            "text": "Naloxone",
+            "isCorrect": false,
+            "rationale": "Opioid antagonist."
+          },
+          {
+            "text": "Haloperidol monotherapy as sole withdrawal tx",
+            "isCorrect": false,
+            "rationale": "Does not prevent withdrawal seizures and may lower seizure threshold."
+          }
+        ]
+      },
+      {
+        "stem": "Which vitamin MUST be given (ideally BEFORE glucose infusions) to prevent Wernicke encephalopathy?",
+        "choices": [
+          {
+            "text": "Thiamine (Vitamin B1)",
+            "isCorrect": true,
+            "rationale": "Glucose metabolism consumes thiamine; deficiency triggers acute encephalopathy."
+          },
+          {
+            "text": "Vitamin K",
+            "isCorrect": false,
+            "rationale": "Coagulation."
+          },
+          {
+            "text": "Vitamin D",
+            "isCorrect": false,
+            "rationale": "Bone health."
+          },
+          {
+            "text": "Vitamin B12 alone",
+            "isCorrect": false,
+            "rationale": "Insufficient for Wernicke."
+          }
+        ]
+      },
+      {
+        "stem": "Which nursing precaution is essential during active withdrawal hallucinations?",
+        "choices": [
+          {
+            "text": "Seizure/fall precautions, quiet well-lit room to reduce shadows, reorientation, frequent CIWA-Ar and vital signs",
+            "isCorrect": true,
+            "rationale": "Prevents trauma and detects decompensation."
+          },
+          {
+            "text": "Restraining flat on back without monitoring",
+            "isCorrect": false,
+            "rationale": "Risks rhabdomyolysis and aspiration."
+          },
+          {
+            "text": "Dimming room to pitch black",
+            "isCorrect": false,
+            "rationale": "Worsens visual misperceptions."
+          },
+          {
+            "text": "Withholding fluids entirely",
+            "isCorrect": false,
+            "rationale": "Dehydration worsens instability."
+          }
+        ]
+      },
+      {
+        "stem": "Which long-term relapse-prevention medication reduces alcohol cravings?",
+        "choices": [
+          {
+            "text": "Naltrexone or acamprosate (after detox/hepatic review)",
+            "isCorrect": true,
+            "rationale": "Supports abstinence alongside psychosocial care."
+          },
+          {
+            "text": "Acetaminophen",
+            "isCorrect": false,
+            "rationale": "No anti-craving effect."
+          },
+          {
+            "text": "Insulin",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Epinephrine",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Opioid Overdose, Serotonin Syndrome & Lithium Toxicity",
+    "stemTemplate": "A {age}-year-old client with bipolar disorder on lithium presents with coarse hand tremors, slurred speech, ataxia, vomiting, and confusion after starting a loop diuretic and NSAID.",
+    "items": [
+      {
+        "stem": "Why did lithium toxicity likely occur?",
+        "choices": [
+          {
+            "text": "Dehydration, NSAIDs, and diuretics reduce renal lithium clearance",
+            "isCorrect": true,
+            "rationale": "Narrow therapeutic index; sodium depletion increases reabsorption."
+          },
+          {
+            "text": "Drinking extra electrolyte water",
+            "isCorrect": false,
+            "rationale": "Protects clearance."
+          },
+          {
+            "text": "Eating bananas",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Sleeping 8 hours",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "What is the FIRST nursing action?",
+        "choices": [
+          {
+            "text": "Hold lithium, check serum lithium/electrolytes/renal function, notify provider, maintain hydration/safety",
+            "isCorrect": true,
+            "rationale": "Prevents progression to seizures/coma."
+          },
+          {
+            "text": "Double the next lithium dose",
+            "isCorrect": false,
+            "rationale": "Fatal."
+          },
+          {
+            "text": "Give oral potassium",
+            "isCorrect": false,
+            "rationale": "Does not clear lithium."
+          },
+          {
+            "text": "Discharge home",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which findings distinguish Serotonin Syndrome from NMS?",
+        "choices": [
+          {
+            "text": "Hyperreflexia, clonus, mydriasis, agitation, diaphoresis (vs. lead-pipe rigidity/hyporeflexia in NMS)",
+            "isCorrect": true,
+            "rationale": "Stop serotonergic agents and support."
+          },
+          {
+            "text": "Bradycardia and hypothermia",
+            "isCorrect": false,
+            "rationale": "Not classic."
+          },
+          {
+            "text": "Pinpoint pupils and apnea",
+            "isCorrect": false,
+            "rationale": "Opioid overdose."
+          },
+          {
+            "text": "Dry skin and constipation",
+            "isCorrect": false,
+            "rationale": "Anticholinergic."
+          }
+        ]
+      },
+      {
+        "stem": "What is the immediate reversal for suspected opioid-induced respiratory depression?",
+        "choices": [
+          {
+            "text": "Naloxone (titrated to reverse hypoventilation while monitoring for re-sedation)",
+            "isCorrect": true,
+            "rationale": "Short half-life may require repeat dosing."
+          },
+          {
+            "text": "Flumazenil",
+            "isCorrect": false,
+            "rationale": "Benzodiazepine antagonist."
+          },
+          {
+            "text": "Atropine",
+            "isCorrect": false,
+            "rationale": "Cholinergic toxicity."
+          },
+          {
+            "text": "Calcium gluconate",
+            "isCorrect": false,
+            "rationale": "Hyperkalemia/CCB."
+          }
+        ]
+      },
+      {
+        "stem": "Which lab/teaching item is mandatory for clients taking lithium?",
+        "choices": [
+          {
+            "text": "Consistent sodium and fluid intake, regular lithium levels, thyroid/renal monitoring, and avoiding NSAIDs",
+            "isCorrect": true,
+            "rationale": "Prevents fluctuations and toxicity."
+          },
+          {
+            "text": "Low-sodium crash diet",
+            "isCorrect": false,
+            "rationale": "Increases lithium retention."
+          },
+          {
+            "text": "Skipping lab draws when asymptomatic",
+            "isCorrect": false,
+            "rationale": "Toxicity can be insidious."
+          },
+          {
+            "text": "Taking with ibuprofen daily",
+            "isCorrect": false,
+            "rationale": "Reduces excretion."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Eating Disorders, Refeeding Syndrome & Body Image",
+    "stemTemplate": "A {age}-year-old client with anorexia nervosa (BMI 14.8) has orthostatic hypotension, bradycardia (HR 46 bpm), lanugo, and is starting nutritional rehabilitation.",
+    "items": [
+      {
+        "stem": "Which electrolyte triad defines Refeeding Syndrome during early nutrition restoration?",
+        "choices": [
+          {
+            "text": "Severe hypophosphatemia, hypokalemia, and hypomagnesemia",
+            "isCorrect": true,
+            "rationale": "Insulin surge shifts electrolytes intracellularly; risks arrhythmias/respiratory failure."
+          },
+          {
+            "text": "Hyperphosphatemia, hyperkalemia, hypercalcemia",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          },
+          {
+            "text": "Hypernatremia only",
+            "isCorrect": false,
+            "rationale": "Incomplete."
+          },
+          {
+            "text": "Elevated hemoglobin only",
+            "isCorrect": false,
+            "rationale": "Incomplete."
+          }
+        ]
+      },
+      {
+        "stem": "Which nursing action is required during supervised meals?",
+        "choices": [
+          {
+            "text": "Observe calmly for a set period post-meal (e.g., 30–60 min), avoid power struggles, monitor vitals/I&O",
+            "isCorrect": true,
+            "rationale": "Prevents purging/hiding food while maintaining therapeutic alliance."
+          },
+          {
+            "text": "Argue loudly about calories",
+            "isCorrect": false,
+            "rationale": "Damages rapport."
+          },
+          {
+            "text": "Allow unrestricted bathroom access immediately after eating",
+            "isCorrect": false,
+            "rationale": "Purging risk."
+          },
+          {
+            "text": "Weigh client after heavy meals with clothes on",
+            "isCorrect": false,
+            "rationale": "Standardize morning post-void weighing."
+          }
+        ]
+      },
+      {
+        "stem": "Which cardiac finding signals severe malnutrition instability?",
+        "choices": [
+          {
+            "text": "Bradycardia, orthostasis, prolonged QT, arrhythmias",
+            "isCorrect": true,
+            "rationale": "Requires cardiac monitoring and medical stabilization."
+          },
+          {
+            "text": "Bounding hypertension",
+            "isCorrect": false,
+            "rationale": "Less common in severe starvation."
+          },
+          {
+            "text": "Warm flushed edema",
+            "isCorrect": false,
+            "rationale": "Check albumin/refeeding."
+          },
+          {
+            "text": "Tachypnea with fever",
+            "isCorrect": false,
+            "rationale": "Evaluate for infection."
+          }
+        ]
+      },
+      {
+        "stem": "How should the nurse respond to body-image distortion comments?",
+        "choices": [
+          {
+            "text": "Focus on health, feelings, and strengths rather than debating weight/appearance",
+            "isCorrect": true,
+            "rationale": "Avoids reinforcing appearance-based preoccupation."
+          },
+          {
+            "text": "Compliment how thin they look",
+            "isCorrect": false,
+            "rationale": "Reinforces disorder."
+          },
+          {
+            "text": "Tell them they look 'huge'",
+            "isCorrect": false,
+            "rationale": "Harmful."
+          },
+          {
+            "text": "Ignore the client",
+            "isCorrect": false,
+            "rationale": "Non-therapeutic."
+          }
+        ]
+      },
+      {
+        "stem": "Which supplemental micronutrient supports early refeeding?",
+        "choices": [
+          {
+            "text": "Thiamine (Vitamin B1) and multivitamin/electrolyte replacement per protocol",
+            "isCorrect": true,
+            "rationale": "Prevents Wernicke encephalopathy during carbohydrate reintroduction."
+          },
+          {
+            "text": "High-dose stimulant laxatives",
+            "isCorrect": false,
+            "rationale": "Contraindicated."
+          },
+          {
+            "text": "Diuretics for perceived bloating",
+            "isCorrect": false,
+            "rationale": "Dangerous."
+          },
+          {
+            "text": "Fasting every other day",
+            "isCorrect": false,
+            "rationale": "Worsens malnutrition."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Delirium vs. Dementia & Sundowning Care",
+    "stemTemplate": "A {age}-year-old hospitalized client with UTI becomes acutely disoriented, fluctuates between somnolence and agitation, and pulls at IV lines over 12 hours.",
+    "items": [
+      {
+        "stem": "How is delirium distinguished from dementia?",
+        "choices": [
+          {
+            "text": "Delirium has acute/fluctuating onset, impaired attention, and is often reversible; dementia is chronic, progressive memory/cognitive decline",
+            "isCorrect": true,
+            "rationale": "Always search for underlying triggers (infection, hypoxia, meds)."
+          },
+          {
+            "text": "Dementia resolves in 24 hours with antibiotics",
+            "isCorrect": false,
+            "rationale": "Delirium pattern."
+          },
+          {
+            "text": "Delirium never affects attention",
+            "isCorrect": false,
+            "rationale": "Inattention is a hallmark."
+          },
+          {
+            "text": "They are identical",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "What is the FIRST priority for a delirious client pulling at lines?",
+        "choices": [
+          {
+            "text": "Assess for hypoxia/infection/hypoglycemia/pain, reorient calmly, use non-restraint safety measures (sleeve/camouflaged lines if allowed)",
+            "isCorrect": true,
+            "rationale": "Treats root cause and prevents injury."
+          },
+          {
+            "text": "Assume 'just old age' and ignore",
+            "isCorrect": false,
+            "rationale": "Misses life-threatening sepsis/hypoxia."
+          },
+          {
+            "text": "Apply tight wrist restraints immediately",
+            "isCorrect": false,
+            "rationale": "Can worsen agitation and injury."
+          },
+          {
+            "text": "Give high-dose sedatives routinely",
+            "isCorrect": false,
+            "rationale": "Can prolong delirium."
+          }
+        ]
+      },
+      {
+        "stem": "Which non-pharmacologic intervention prevents sundowning?",
+        "choices": [
+          {
+            "text": "Day/night cues, natural light, regular sleep routine, clocks/calendars, hearing aids/glasses on",
+            "isCorrect": true,
+            "rationale": "Supports circadian rhythm."
+          },
+          {
+            "text": "Loud TV all night",
+            "isCorrect": false,
+            "rationale": "Disrupts sleep."
+          },
+          {
+            "text": "Frequent unnecessary waking",
+            "isCorrect": false,
+            "rationale": "Fragments rest."
+          },
+          {
+            "text": "Removing glasses",
+            "isCorrect": false,
+            "rationale": "Increases confusion."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication class is a common iatrogenic trigger of inpatient delirium?",
+        "choices": [
+          {
+            "text": "Anticholinergics, benzodiazepines, opioids, polypharmacy",
+            "isCorrect": true,
+            "rationale": "Review MAR for deprescribing opportunities."
+          },
+          {
+            "text": "Oral saline rinses",
+            "isCorrect": false,
+            "rationale": "Low risk."
+          },
+          {
+            "text": "Physical therapy",
+            "isCorrect": false,
+            "rationale": "Protective."
+          },
+          {
+            "text": "Water",
+            "isCorrect": false,
+            "rationale": "Protective."
+          }
+        ]
+      },
+      {
+        "stem": "How should family be educated during delirium?",
+        "choices": [
+          {
+            "text": "Explain that acute confusion is a medical symptom that often improves once treated, and invite familiar calming presence",
+            "isCorrect": true,
+            "rationale": "Reduces caregiver fear and aids reorientation."
+          },
+          {
+            "text": "Tell family it is permanent brain death",
+            "isCorrect": false,
+            "rationale": "Inaccurate."
+          },
+          {
+            "text": "Ask family not to speak to the client",
+            "isCorrect": false,
+            "rationale": "Unhelpful."
+          },
+          {
+            "text": "Discourage questions",
+            "isCorrect": false,
+            "rationale": "Poor communication."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Crisis Intervention, Grief & PTSD/Trauma Care",
+    "stemTemplate": "After a sudden house fire in {barangay}, a {age}-year-old survivor exhibits hypervigilance, nightmares, emotional numbness, and guilt.",
+    "items": [
+      {
+        "stem": "What is the nurse’s PRIMARY goal in acute crisis intervention?",
+        "choices": [
+          {
+            "text": "Restore immediate physical/emotional safety, stabilize coping, mobilize support systems, connect to resources",
+            "isCorrect": true,
+            "rationale": "Short-term, focused, present-oriented support."
+          },
+          {
+            "text": "Conduct deep psychoanalysis of childhood",
+            "isCorrect": false,
+            "rationale": "Inappropriate in acute crisis."
+          },
+          {
+            "text": "Minimize feelings ('at least you're alive')",
+            "isCorrect": false,
+            "rationale": "Invalidating."
+          },
+          {
+            "text": "Force immediate reliving of trauma details",
+            "isCorrect": false,
+            "rationale": "Can re-traumatize."
+          }
+        ]
+      },
+      {
+        "stem": "Which stage of Kübler-Ross grief involves bargaining?",
+        "choices": [
+          {
+            "text": "Attempting to negotiate or reverse loss ('If only I had stayed home...')",
+            "isCorrect": true,
+            "rationale": "Normal grief expression; listen empathetically."
+          },
+          {
+            "text": "Complete acceptance with calm planning",
+            "isCorrect": false,
+            "rationale": "Acceptance."
+          },
+          {
+            "text": "Initial shock and disbelief",
+            "isCorrect": false,
+            "rationale": "Denial."
+          },
+          {
+            "text": "Outward blame and irritability",
+            "isCorrect": false,
+            "rationale": "Anger."
+          }
+        ]
+      },
+      {
+        "stem": "When caring for a client with PTSD during physical exams, what helps?",
+        "choices": [
+          {
+            "text": "Ask permission before touching, explain steps clearly, avoid startling movements, allow control/choice",
+            "isCorrect": true,
+            "rationale": "Trauma-informed care reduces triggering."
+          },
+          {
+            "text": "Approach silently from behind",
+            "isCorrect": false,
+            "rationale": "Triggers hypervigilance."
+          },
+          {
+            "text": "Dismiss flashbacks as attention-seeking",
+            "isCorrect": false,
+            "rationale": "Harmful."
+          },
+          {
+            "text": "Use bright alarms unnecessarily",
+            "isCorrect": false,
+            "rationale": "Escalates fear."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding differentiates complicated/prolonged grief from healthy bereavement?",
+        "choices": [
+          {
+            "text": "Persistent debilitating preoccupation, inability to function, or severe suicidal ideation long after loss",
+            "isCorrect": true,
+            "rationale": "Requires specialized mental health referral."
+          },
+          {
+            "text": "Crying at anniversaries",
+            "isCorrect": false,
+            "rationale": "Normal grief."
+          },
+          {
+            "text": "Missing the deceased",
+            "isCorrect": false,
+            "rationale": "Normal grief."
+          },
+          {
+            "text": "Gradual adjustment over time",
+            "isCorrect": false,
+            "rationale": "Healthy."
+          }
+        ]
+      },
+      {
+        "stem": "Which community/nursing follow-up supports disaster survivors?",
+        "choices": [
+          {
+            "text": "Psychosocial screening, peer/family support, shelter/financial linkage, primary care continuity",
+            "isCorrect": true,
+            "rationale": "Addresses holistic recovery."
+          },
+          {
+            "text": "Discharging without contact numbers",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Ignoring sleep deprivation",
+            "isCorrect": false,
+            "rationale": "Compounds distress."
+          },
+          {
+            "text": "Isolating from neighbors",
+            "isCorrect": false,
+            "rationale": "Reduces resilience."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Personality Disorders: Boundaries & Splitting",
+    "stemTemplate": "A {age}-year-old client with borderline personality disorder praises one nurse as 'the only one who cares' while calling another nurse 'cruel' after a limit is set.",
+    "items": [
+      {
+        "stem": "Which defense mechanism is demonstrated?",
+        "choices": [
+          {
+            "text": "Splitting (viewing people/situations as all-good or all-bad)",
+            "isCorrect": true,
+            "rationale": "Common coping pattern in emotional dysregulation."
+          },
+          {
+            "text": "Sublimation",
+            "isCorrect": false,
+            "rationale": "Channeling impulses into constructive activity."
+          },
+          {
+            "text": "Rationalization",
+            "isCorrect": false,
+            "rationale": "Creating logical excuses."
+          },
+          {
+            "text": "Undoing",
+            "isCorrect": false,
+            "rationale": "Symbolic reversal."
+          }
+        ]
+      },
+      {
+        "stem": "What is the BEST nursing team strategy?",
+        "choices": [
+          {
+            "text": "Maintain consistent, clear, empathetic boundaries and unified care-plan communication across staff",
+            "isCorrect": true,
+            "rationale": "Prevents manipulation and staff division."
+          },
+          {
+            "text": "Give special rule exceptions to be liked",
+            "isCorrect": false,
+            "rationale": "Destabilizes care and reinforces splitting."
+          },
+          {
+            "text": "Argue with the client about fairness",
+            "isCorrect": false,
+            "rationale": "Escalates conflict."
+          },
+          {
+            "text": "Refuse all interaction",
+            "isCorrect": false,
+            "rationale": "Punitive."
+          }
+        ]
+      },
+      {
+        "stem": "How should limit-setting be phrased?",
+        "choices": [
+          {
+            "text": "Calm, matter-of-fact, non-punitive, naming the boundary and alternative options",
+            "isCorrect": true,
+            "rationale": "Respects dignity while keeping structure."
+          },
+          {
+            "text": "Threatening or sarcastic",
+            "isCorrect": false,
+            "rationale": "Erodes trust."
+          },
+          {
+            "text": "Apologizing excessively for safety rules",
+            "isCorrect": false,
+            "rationale": "Unclear boundary."
+          },
+          {
+            "text": "Blaming another nurse",
+            "isCorrect": false,
+            "rationale": "Feeds splitting."
+          }
+        ]
+      },
+      {
+        "stem": "In antisocial personality disorder, what behavior is most characteristic?",
+        "choices": [
+          {
+            "text": "Disregard for rules/rights of others, impulsivity, deceitfulness, low remorse",
+            "isCorrect": true,
+            "rationale": "Requires firm structure and safety vigilance."
+          },
+          {
+            "text": "Perfectionism and rigidity",
+            "isCorrect": false,
+            "rationale": "Obsessive-compulsive traits."
+          },
+          {
+            "text": "Social anxiety and avoidance",
+            "isCorrect": false,
+            "rationale": "Avoidant traits."
+          },
+          {
+            "text": "Fear of abandonment with clinging",
+            "isCorrect": false,
+            "rationale": "More typical of BPD."
+          }
+        ]
+      },
+      {
+        "stem": "Which self-care habit protects nurses working with high-acuity behavioral units?",
+        "choices": [
+          {
+            "text": "Team debriefing, peer support, clear role boundaries, reflective supervision",
+            "isCorrect": true,
+            "rationale": "Prevents burnout and countertransference."
+          },
+          {
+            "text": "Taking anger personally",
+            "isCorrect": false,
+            "rationale": "Leads to compassion fatigue."
+          },
+          {
+            "text": "Secret-keeping from the team",
+            "isCorrect": false,
+            "rationale": "Undermines safety."
+          },
+          {
+            "text": "Skipping breaks",
+            "isCorrect": false,
+            "rationale": "Impairs judgment."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Somatic Symptom, Anxiety & Panic Attacks",
+    "stemTemplate": "A {age}-year-old client suddenly develops chest tightness, palpitations, dizziness, paresthesias, trembling, and fear of dying; ECG and troponin are normal.",
+    "items": [
+      {
+        "stem": "What is the nurse’s PRIORITY during an acute panic attack?",
+        "choices": [
+          {
+            "text": "Stay with the client, speak calmly in short sentences, coach slow paced breathing, ensure safe environment",
+            "isCorrect": true,
+            "rationale": "Reduces hyperventilation and perceived threat."
+          },
+          {
+            "text": "Tell them 'just calm down, it's all in your head'",
+            "isCorrect": false,
+            "rationale": "Dismissive and ineffective."
+          },
+          {
+            "text": "Leave them alone to 'get it out of their system'",
+            "isCorrect": false,
+            "rationale": "Increases terror."
+          },
+          {
+            "text": "Give a paper bag without medical evaluation/reassessment",
+            "isCorrect": false,
+            "rationale": "Always rule out hypoxia/cardiac causes and monitor CO2/SpO2."
+          }
+        ]
+      },
+      {
+        "stem": "Why do clients with somatic symptom disorder often resist psychiatric referrals?",
+        "choices": [
+          {
+            "text": "Their physical symptoms feel genuinely real and distressing, not faked (malingering) or unconscious (conversion)",
+            "isCorrect": true,
+            "rationale": "Validate distress while focusing on coping and function."
+          },
+          {
+            "text": "They enjoy hospital stays",
+            "isCorrect": false,
+            "rationale": "Stereotype."
+          },
+          {
+            "text": "They are lying intentionally",
+            "isCorrect": false,
+            "rationale": "Describes malingering."
+          },
+          {
+            "text": "They have no pain receptors",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication class is first-line for long-term generalized anxiety disorder (GAD)?",
+        "choices": [
+          {
+            "text": "SSRIs or SNRIs (with short-term adjuncts only if carefully selected)",
+            "isCorrect": true,
+            "rationale": "Sustainable anxiolytic efficacy without dependence risk."
+          },
+          {
+            "text": "Daily high-dose alcohol",
+            "isCorrect": false,
+            "rationale": "Worsens anxiety and addiction."
+          },
+          {
+            "text": "Stimulants",
+            "isCorrect": false,
+            "rationale": "Can trigger panic."
+          },
+          {
+            "text": "Antibiotics",
+            "isCorrect": false,
+            "rationale": "Ineffective."
+          }
+        ]
+      },
+      {
+        "stem": "Which nursing goal fits somatic symptom care?",
+        "choices": [
+          {
+            "text": "Shift focus from symptom checking to daily functioning, stress management, and scheduled primary-care visits",
+            "isCorrect": true,
+            "rationale": "Avoids reinforcing illness behavior."
+          },
+          {
+            "text": "Order daily unnecessary scans",
+            "isCorrect": false,
+            "rationale": "Increases anxiety/harm."
+          },
+          {
+            "text": "Reinforce bedrest indefinitely",
+            "isCorrect": false,
+            "rationale": "Deconditions client."
+          },
+          {
+            "text": "Argue that labs are normal to dismiss them",
+            "isCorrect": false,
+            "rationale": "Non-therapeutic."
+          }
+        ]
+      },
+      {
+        "stem": "Which breathing cue helps mild hyperventilation-related lightheadedness?",
+        "choices": [
+          {
+            "text": "Slow diaphragmatic breathing (e.g., inhale 4 sec, exhale 6 sec) alongside medical evaluation",
+            "isCorrect": true,
+            "rationale": "Restores ventilatory balance calmly."
+          },
+          {
+            "text": "Rapid panting",
+            "isCorrect": false,
+            "rationale": "Worsens hypocapnia."
+          },
+          {
+            "text": "Breath-holding until syncope",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Ignoring SpO2",
+            "isCorrect": false,
+            "rationale": "Check oxygenation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Intimate Partner Violence & Abuse Reporting",
+    "stemTemplate": "A {age}-year-old client presenting with wrist fracture gives inconsistent explanations; their partner refuses to leave the exam room and answers all questions.",
+    "items": [
+      {
+        "stem": "What is the nurse’s PRIORITY safety action?",
+        "choices": [
+          {
+            "text": "Create a safe private opportunity to interview the client alone (using legitimate exam/imaging reasons), assess safety without judgment",
+            "isCorrect": true,
+            "rationale": "Coercion prevents disclosure; safety comes first."
+          },
+          {
+            "text": "Confront the partner aggressively in the hallway",
+            "isCorrect": false,
+            "rationale": "Can escalate retaliation against the client."
+          },
+          {
+            "text": "Force the client to press charges immediately",
+            "isCorrect": false,
+            "rationale": "Undermines autonomy/safety planning."
+          },
+          {
+            "text": "Document blame ('client refuses to leave abuser')",
+            "isCorrect": false,
+            "rationale": "Objective non-judgmental charting required."
+          }
+        ]
+      },
+      {
+        "stem": "How should abuse documentation be written?",
+        "choices": [
+          {
+            "text": "Objective quotes in quotation marks, exact injury locations/sizes/photos per policy, neutral tone",
+            "isCorrect": true,
+            "rationale": "Supports medical and legal integrity."
+          },
+          {
+            "text": "Speculative opinions about motives",
+            "isCorrect": false,
+            "rationale": "Improper."
+          },
+          {
+            "text": "Vague summary ('looks beaten up')",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Omitted to avoid paperwork",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "What is essential in elder/child abuse mandatory reporting?",
+        "choices": [
+          {
+            "text": "Follow statutory mandatory-reporting laws and institutional social-work protocols promptly",
+            "isCorrect": true,
+            "rationale": "Protects vulnerable populations."
+          },
+          {
+            "text": "Ask abuser for permission to report",
+            "isCorrect": false,
+            "rationale": "Endangers victim."
+          },
+          {
+            "text": "Wait for proof beyond a shadow of a doubt",
+            "isCorrect": false,
+            "rationale": "Reasonable suspicion triggers report."
+          },
+          {
+            "text": "Handle privately with family mediation only",
+            "isCorrect": false,
+            "rationale": "Non-compliant."
+          }
+        ]
+      },
+      {
+        "stem": "Which discharge resource supports IPV survivors?",
+        "choices": [
+          {
+            "text": "Confidential shelter/hotline numbers (disguised/safe if needed), safety plan, legal/social-work referral",
+            "isCorrect": true,
+            "rationale": "Empowers safe choices."
+          },
+          {
+            "text": "Handing a bright brochure to the partner",
+            "isCorrect": false,
+            "rationale": "Retaliation risk."
+          },
+          {
+            "text": "Scheduling couple's counseling as sole fix",
+            "isCorrect": false,
+            "rationale": "Contraindicated in active abuse."
+          },
+          {
+            "text": "Dismissing concerns",
+            "isCorrect": false,
+            "rationale": "Harmful."
+          }
+        ]
+      },
+      {
+        "stem": "Which assessment validates the client emotionally?",
+        "choices": [
+          {
+            "text": "'You are not alone, this is not your fault, and we can help keep you safe.'",
+            "isCorrect": true,
+            "rationale": "Non-judgmental support."
+          },
+          {
+            "text": "'Why didn't you leave earlier?'",
+            "isCorrect": false,
+            "rationale": "Victim-blaming."
+          },
+          {
+            "text": "'You should forgive them'",
+            "isCorrect": false,
+            "rationale": "Invalidating."
+          },
+          {
+            "text": "'Stop crying'",
+            "isCorrect": false,
+            "rationale": "Dismissive."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Oncologic Emergencies: SVC Syndrome & Cord Compression",
+    "stemTemplate": "A {age}-year-old client with lung cancer presents with facial/neck edema, distended chest veins, dyspnea, and new back pain with lower-extremity weakness.",
+    "items": [
+      {
+        "stem": "New back pain with lower-extremity weakness in cancer suggests what emergency?",
+        "choices": [
+          {
+            "text": "Malignant spinal cord compression",
+            "isCorrect": true,
+            "rationale": "Requires urgent MRI, corticosteroids, and neuro/radiation oncology STAT to preserve function."
+          },
+          {
+            "text": "Routine muscle strain",
+            "isCorrect": false,
+            "rationale": "Dangerous delay."
+          },
+          {
+            "text": "Constipation",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Dehydration",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which positioning eases Superior Vena Cava (SVC) syndrome?",
+        "choices": [
+          {
+            "text": "High Fowler’s position, oxygen, avoid IVs/BP cuffs in upper extremities if restricted",
+            "isCorrect": true,
+            "rationale": "Reduces venous pressure in head/neck."
+          },
+          {
+            "text": "Flat Trendelenburg",
+            "isCorrect": false,
+            "rationale": "Worsens cerebral/facial edema."
+          },
+          {
+            "text": "Tightly taped collar",
+            "isCorrect": false,
+            "rationale": "Obstructs flow."
+          },
+          {
+            "text": "Vigorous neck massage",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which emergency is indicated by lethargy, nausea, polyuria, constipation, and Ca2+ 13.8 mg/dL?",
+        "choices": [
+          {
+            "text": "Hypercalcemia of malignancy",
+            "isCorrect": true,
+            "rationale": "Treat with IV hydration, calcitonin/bisphosphonates per protocol, cardiac monitoring."
+          },
+          {
+            "text": "Hypocalcemia",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          },
+          {
+            "text": "Hypoglycemia",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          },
+          {
+            "text": "Hyponatremia",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          }
+        ]
+      },
+      {
+        "stem": "What is the priority nursing check in suspected cord compression?",
+        "choices": [
+          {
+            "text": "Motor strength, sensory level, reflexes, and bowel/bladder retention (bladder scan)",
+            "isCorrect": true,
+            "rationale": "Loss of sphincter control is a late/grave sign."
+          },
+          {
+            "text": "Pupil size only",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Nail color",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Peak flow",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          }
+        ]
+      },
+      {
+        "stem": "Which oncology symptom warrants immediate reporting for thrombocytopenia?",
+        "choices": [
+          {
+            "text": "Epistaxis, petechiae, melena, severe headache, platelets <20,000/mm³",
+            "isCorrect": true,
+            "rationale": "Bleeding precautions and transfusion review."
+          },
+          {
+            "text": "Mild fatigue",
+            "isCorrect": false,
+            "rationale": "Common across counts."
+          },
+          {
+            "text": "Normal skin",
+            "isCorrect": false,
+            "rationale": "Reassuring."
+          },
+          {
+            "text": "Appetite change",
+            "isCorrect": false,
+            "rationale": "Non-specific."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Radiation Safety & Brachytherapy Precautions",
+    "stemTemplate": "A {age}-year-old client with cervical cancer has an internal sealed-source radiation implant (brachytherapy) in place.",
+    "items": [
+      {
+        "stem": "Which principles govern radiation protection for staff?",
+        "choices": [
+          {
+            "text": "Time (minimize exposure), Distance (maximize distance), Shielding (lead barrier per policy)",
+            "isCorrect": true,
+            "rationale": "ALARA principle."
+          },
+          {
+            "text": "Maximum time at bedside, zero distance, no shielding",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Wearing lead apron inside out",
+            "isCorrect": false,
+            "rationale": "Ineffective."
+          },
+          {
+            "text": "Skipping dosimeter badge",
+            "isCorrect": false,
+            "rationale": "Required for monitoring."
+          }
+        ]
+      },
+      {
+        "stem": "Which clients/visitors should be restricted from entering the room?",
+        "choices": [
+          {
+            "text": "Pregnant individuals and children/visitors under age policy limits",
+            "isCorrect": true,
+            "rationale": "Fetal tissues are highly radiosensitive."
+          },
+          {
+            "text": "Adult assigned RN for brief care",
+            "isCorrect": false,
+            "rationale": "Follow timed care."
+          },
+          {
+            "text": "Radiation oncology physicist",
+            "isCorrect": false,
+            "rationale": "Authorized."
+          },
+          {
+            "text": "Physician checking implant",
+            "isCorrect": false,
+            "rationale": "Authorized."
+          }
+        ]
+      },
+      {
+        "stem": "If the sealed radiation source becomes dislodged in bed, what should the nurse do?",
+        "choices": [
+          {
+            "text": "Do NOT touch with bare hands; use long-handled forceps to place in lead container (per protocol), notify radiation safety/provider",
+            "isCorrect": true,
+            "rationale": "Prevents severe localized radiation burn."
+          },
+          {
+            "text": "Pick it up with gloved fingers and pocket it",
+            "isCorrect": false,
+            "rationale": "Severe exposure."
+          },
+          {
+            "text": "Flush it down the toilet",
+            "isCorrect": false,
+            "rationale": "Environmental hazard."
+          },
+          {
+            "text": "Sweep it under the bed",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Are body fluids/urine radioactive in sealed internal brachytherapy?",
+        "choices": [
+          {
+            "text": "No—sealed sources do not make urine/feces radioactive (unlike certain unsealed systemic isotopes)",
+            "isCorrect": true,
+            "rationale": "Follow specific isotope instructions."
+          },
+          {
+            "text": "Yes, all linens must be burned",
+            "isCorrect": false,
+            "rationale": "Incorrect for sealed implants."
+          },
+          {
+            "text": "Yes, wear hazmat suit for vitals",
+            "isCorrect": false,
+            "rationale": "Overly broad."
+          },
+          {
+            "text": "No precautions needed at all",
+            "isCorrect": false,
+            "rationale": "Maintain signage/rules."
+          }
+        ]
+      },
+      {
+        "stem": "Which room signage is standard?",
+        "choices": [
+          {
+            "text": "Radiation precautions sign on door, private room, dosimeter badge, lead container available",
+            "isCorrect": true,
+            "rationale": "Ensures awareness."
+          },
+          {
+            "text": "No sign to avoid anxiety",
+            "isCorrect": false,
+            "rationale": "Violates safety."
+          },
+          {
+            "text": "Open door to hallway",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Unlabeled sharps bin",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pain Management, PCA Safety & Opioid Stewardship",
+    "stemTemplate": "A {age}-year-old post-laparotomy client using IV hydromorphone PCA has RR 7/min, pinpoint pupils, and sedation score 3 (unarousable to voice).",
+    "items": [
+      {
+        "stem": "What is the FIRST nursing action?",
+        "choices": [
+          {
+            "text": "Stop PCA bolus/infusion, stimulate client, support airway/oxygen, prepare/administer naloxone per protocol, notify provider",
+            "isCorrect": true,
+            "rationale": "Respiratory depression precedes cardiac arrest."
+          },
+          {
+            "text": "Press PCA demand button for them",
+            "isCorrect": false,
+            "rationale": "Fatal."
+          },
+          {
+            "text": "Increase basal PCA rate",
+            "isCorrect": false,
+            "rationale": "Fatal."
+          },
+          {
+            "text": "Give oral laxative",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Who is authorized to press a PCA demand button?",
+        "choices": [
+          {
+            "text": "ONLY the client (no 'PCA by proxy' by family or staff)",
+            "isCorrect": true,
+            "rationale": "Prevents accidental overdose during sedation."
+          },
+          {
+            "text": "Spouse when client sleeps",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Visitor",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Nursing aide",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which side effect of opioids develops tolerance and requires prophylaxis?",
+        "choices": [
+          {
+            "text": "Constipation (initiate bowel regimen—stimulant/osmotic laxative as ordered)",
+            "isCorrect": true,
+            "rationale": "Does not resolve spontaneously."
+          },
+          {
+            "text": "Respiratory depression",
+            "isCorrect": false,
+            "rationale": "Tolerance is variable; never rely on it."
+          },
+          {
+            "text": "Miosis",
+            "isCorrect": false,
+            "rationale": "Persists."
+          },
+          {
+            "text": "Urinary retention tolerance",
+            "isCorrect": false,
+            "rationale": "Monitor bladder."
+          }
+        ]
+      },
+      {
+        "stem": "Which multimodal adjunct helps reduce opioid requirements post-op?",
+        "choices": [
+          {
+            "text": "Scheduled acetaminophen, NSAIDs (if not contraindicated), regional blocks, ice/positioning",
+            "isCorrect": true,
+            "rationale": "Improves analgesia and lowers opioid toxicity."
+          },
+          {
+            "text": "Double-dosing opioids",
+            "isCorrect": false,
+            "rationale": "Increases risk."
+          },
+          {
+            "text": "Skipping pain reassessment",
+            "isCorrect": false,
+            "rationale": "Required."
+          },
+          {
+            "text": "Ignoring sleep apnea",
+            "isCorrect": false,
+            "rationale": "High risk."
+          }
+        ]
+      },
+      {
+        "stem": "How is chronic cancer pain best managed?",
+        "choices": [
+          {
+            "text": "Around-the-clock scheduled analgesia plus breakthrough doses, avoiding 'clock-watching' stigma",
+            "isCorrect": true,
+            "rationale": "Maintains steady pain control."
+          },
+          {
+            "text": "Withholding meds until 10/10 pain",
+            "isCorrect": false,
+            "rationale": "Harder to control."
+          },
+          {
+            "text": "Labeling all requests as drug-seeking",
+            "isCorrect": false,
+            "rationale": "Biased care."
+          },
+          {
+            "text": "Stopping abruptly without plan",
+            "isCorrect": false,
+            "rationale": "Withdrawal risk."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Hospital-Acquired Infections & Stewardship (CAUTI/CLABSI)",
+    "stemTemplate": "A {age}-year-old client with a central venous catheter and Foley catheter develops fever 38.6°C and erythema at the CVC insertion site.",
+    "items": [
+      {
+        "stem": "Which CLABSI-prevention bundle step is essential during dressing changes?",
+        "choices": [
+          {
+            "text": "Chlorhexidine skin antisepsis (allow to dry), sterile barrier precautions, hub scrubbing before access, daily necessity review",
+            "isCorrect": true,
+            "rationale": "Reduces catheter-related bloodstream infections."
+          },
+          {
+            "text": "Alcohol wipe for 1 second with non-sterile gloves",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Leaving line in indefinitely without review",
+            "isCorrect": false,
+            "rationale": "Increases infection risk."
+          },
+          {
+            "text": "Submerging dressing in bathwater",
+            "isCorrect": false,
+            "rationale": "Contamination."
+          }
+        ]
+      },
+      {
+        "stem": "Which CAUTI-prevention measure is priority?",
+        "choices": [
+          {
+            "text": "Maintain closed drainage system, keep bag below bladder off floor, perform peri-care, remove catheter promptly when no longer needed",
+            "isCorrect": true,
+            "rationale": "Duration is the strongest CAUTI risk factor."
+          },
+          {
+            "text": "Irrigating catheter routinely with tap water",
+            "isCorrect": false,
+            "rationale": "Breaks closed system."
+          },
+          {
+            "text": "Lifting bag above bladder during transport",
+            "isCorrect": false,
+            "rationale": "Reflux risk."
+          },
+          {
+            "text": "Routine antibiotic prophylaxis solely for Foley",
+            "isCorrect": false,
+            "rationale": "Promotes resistance."
+          }
+        ]
+      },
+      {
+        "stem": "Which lab/culture step precedes empiric antibiotics if bacteremia is suspected?",
+        "choices": [
+          {
+            "text": "Draw blood cultures (peripheral and/or line per policy) without delaying life-saving therapy",
+            "isCorrect": true,
+            "rationale": "Identifies pathogen and susceptibilities."
+          },
+          {
+            "text": "Collect only stool sample",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Wait 3 days before culturing",
+            "isCorrect": false,
+            "rationale": "Delays targeted care."
+          },
+          {
+            "text": "Skip cultures",
+            "isCorrect": false,
+            "rationale": "Poor stewardship."
+          }
+        ]
+      },
+      {
+        "stem": "Which precaution applies to Clostridioides difficile (C. diff) diarrhea?",
+        "choices": [
+          {
+            "text": "Contact precautions + soap-and-water handwashing (alcohol rubs do NOT kill spores)",
+            "isCorrect": true,
+            "rationale": "Prevents spore transmission."
+          },
+          {
+            "text": "Airborne N95 only",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Alcohol hand sanitizer alone",
+            "isCorrect": false,
+            "rationale": "Ineffective against spores."
+          },
+          {
+            "text": "No isolation",
+            "isCorrect": false,
+            "rationale": "Transmission risk."
+          }
+        ]
+      },
+      {
+        "stem": "Which precaution applies to active pulmonary tuberculosis?",
+        "choices": [
+          {
+            "text": "Airborne precautions (AIIR negative-pressure room, fit-tested N95/PAPR, surgical mask if transported)",
+            "isCorrect": true,
+            "rationale": "Prevents droplet-nuclei inhalation."
+          },
+          {
+            "text": "Contact gown only",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Standard precautions only",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Reverse isolation only",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Medication Errors, Just Culture & Incident Reporting",
+    "stemTemplate": "A nurse realizes they administered 10 units of regular insulin instead of 4 units 15 minutes ago; client is currently awake with BG 142 mg/dL.",
+    "items": [
+      {
+        "stem": "What is the nurse’s FIRST action?",
+        "choices": [
+          {
+            "text": "Assess client immediately (vitals, neuro, POC glucose), notify provider STAT, prepare dextrose/monitoring per protocol",
+            "isCorrect": true,
+            "rationale": "Patient safety comes first."
+          },
+          {
+            "text": "Hide the error to protect reputation",
+            "isCorrect": false,
+            "rationale": "Unethical and dangerous."
+          },
+          {
+            "text": "Wait until next morning to check glucose",
+            "isCorrect": false,
+            "rationale": "Severe hypoglycemia risk."
+          },
+          {
+            "text": "Alter the MAR retroactively",
+            "isCorrect": false,
+            "rationale": "Falsification/fraud."
+          }
+        ]
+      },
+      {
+        "stem": "How should the event be documented in the medical record?",
+        "choices": [
+          {
+            "text": "Objective facts: medication/dose given, time, provider notified, client assessment, interventions—do NOT chart 'incident report filed' inside chart if policy separates",
+            "isCorrect": true,
+            "rationale": "Accurate clinical record."
+          },
+          {
+            "text": "Blame pharmacy in chart",
+            "isCorrect": false,
+            "rationale": "Unprofessional."
+          },
+          {
+            "text": "Leave blank",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Write 'oops, mistake'",
+            "isCorrect": false,
+            "rationale": "Inadequate."
+          }
+        ]
+      },
+      {
+        "stem": "What does a 'Just Culture' emphasize after a near-miss or error?",
+        "choices": [
+          {
+            "text": "System/process analysis and learning while distinguishing human error from reckless misconduct",
+            "isCorrect": true,
+            "rationale": "Improves safety reporting and workflows."
+          },
+          {
+            "text": "Automatic termination for every mistake",
+            "isCorrect": false,
+            "rationale": "Suppresses reporting."
+          },
+          {
+            "text": "Ignoring repeat unsafe workarounds",
+            "isCorrect": false,
+            "rationale": "Fails to fix root causes."
+          },
+          {
+            "text": "Public shaming",
+            "isCorrect": false,
+            "rationale": "Counterproductive."
+          }
+        ]
+      },
+      {
+        "stem": "Which 'High-Alert' medication safety practice prevents dosing errors?",
+        "choices": [
+          {
+            "text": "Independent double-check (insulin, heparin, chemo), smart pumps, tall-man lettering, barcode scanning",
+            "isCorrect": true,
+            "rationale": "Reduces high-harm errors."
+          },
+          {
+            "text": "Relying on memory for U-500/IV insulin",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Drawing from unlabeled syringes",
+            "isCorrect": false,
+            "rationale": "Never."
+          },
+          {
+            "text": "Skipping allergy check",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which two client identifiers are standard before medication administration?",
+        "choices": [
+          {
+            "text": "Client full name and date of birth (or MRN)—never room number alone",
+            "isCorrect": true,
+            "rationale": "Prevents wrong-patient errors."
+          },
+          {
+            "text": "Bed number",
+            "isCorrect": false,
+            "rationale": "Clients move/swap beds."
+          },
+          {
+            "text": "Diagnosis",
+            "isCorrect": false,
+            "rationale": "Not unique."
+          },
+          {
+            "text": "Visitor confirmation",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Informed Consent, Advance Directives & Legal Duties",
+    "stemTemplate": "A {age}-year-old client scheduled for colectomy says, 'I still don't really understand what they're removing or the risks—I just signed because the nurse handed me the form.'",
+    "items": [
+      {
+        "stem": "What is the nurse’s PRIORITY action?",
+        "choices": [
+          {
+            "text": "Notify the surgeon immediately so they can explain indications, alternatives, risks, and benefits; delay signature/procedure until informed",
+            "isCorrect": true,
+            "rationale": "Provider holds legal duty to obtain informed consent."
+          },
+          {
+            "text": "Explain the surgical risks yourself and proceed",
+            "isCorrect": false,
+            "rationale": "Outside nursing scope."
+          },
+          {
+            "text": "Tell them it's too late to ask questions",
+            "isCorrect": false,
+            "rationale": "Violates autonomy."
+          },
+          {
+            "text": "Have family sign instead without authority",
+            "isCorrect": false,
+            "rationale": "Invalid."
+          }
+        ]
+      },
+      {
+        "stem": "What is the nurse’s role as a witness on a consent form?",
+        "choices": [
+          {
+            "text": "Verify the client is competent/adult, signed voluntarily, and identity matches—not that they received full medical disclosure",
+            "isCorrect": true,
+            "rationale": "Accurate scope of witness."
+          },
+          {
+            "text": "Guarantee surgical success",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Provide legal advice",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Coerce agreement",
+            "isCorrect": false,
+            "rationale": "Invalidates consent."
+          }
+        ]
+      },
+      {
+        "stem": "Which client can legally give informed consent (generally)?",
+        "choices": [
+          {
+            "text": "Decisionally capable adult (or legally emancipated/authorized minor per law)",
+            "isCorrect": true,
+            "rationale": "Capacity is clinical/decision-specific."
+          },
+          {
+            "text": "Sedated/intoxicated client",
+            "isCorrect": false,
+            "rationale": "Lacks capacity."
+          },
+          {
+            "text": "Client under active coercion",
+            "isCorrect": false,
+            "rationale": "Invalid."
+          },
+          {
+            "text": "Unconscious client",
+            "isCorrect": false,
+            "rationale": "Follow emergency/surrogate rules."
+          }
+        ]
+      },
+      {
+        "stem": "What is a Durable Power of Attorney for Healthcare (Healthcare Proxy)?",
+        "choices": [
+          {
+            "text": "Designation of a surrogate decision-maker if the client loses capacity",
+            "isCorrect": true,
+            "rationale": "Speaks for client's wishes."
+          },
+          {
+            "text": "A will for property distribution",
+            "isCorrect": false,
+            "rationale": "Financial/estate."
+          },
+          {
+            "text": "Automatic DNR order",
+            "isCorrect": false,
+            "rationale": "Separate order."
+          },
+          {
+            "text": "Nursing license",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which scenario constitutes negligence?",
+        "choices": [
+          {
+            "text": "Failure to act as a reasonably prudent nurse (duty, breach, causation, damages)—e.g., ignoring critical lab/fall risk",
+            "isCorrect": true,
+            "rationale": "Elements of malpractice/negligence."
+          },
+          {
+            "text": "Politely refusing an unsafe order",
+            "isCorrect": false,
+            "rationale": "Protective duty."
+          },
+          {
+            "text": "Documenting accurate vitals",
+            "isCorrect": false,
+            "rationale": "Standard care."
+          },
+          {
+            "text": "Calling rapid response for hypoxia",
+            "isCorrect": false,
+            "rationale": "Appropriate."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Leadership, Charge Nurse Assignment & Conflict Resolution",
+    "stemTemplate": "As charge nurse on a med-surg unit, you must assign 4 clients among 2 RNs (one newly floated from pediatrics) and 1 LPN/LVN.",
+    "items": [
+      {
+        "stem": "Which client is BEST assigned to the experienced med-surg RN?",
+        "choices": [
+          {
+            "text": "Unstable post-op client with fresh epidural/titratable vasoactive or complex assessments",
+            "isCorrect": true,
+            "rationale": "Matches acuity to competence."
+          },
+          {
+            "text": "Routine discharge teaching for uncomplicated cellulitis",
+            "isCorrect": false,
+            "rationale": "Underutilizes complex skill."
+          },
+          {
+            "text": "Stable vitals check",
+            "isCorrect": false,
+            "rationale": "UAP/appropriate delegate."
+          },
+          {
+            "text": "Empty bed",
+            "isCorrect": false,
+            "rationale": "N/A."
+          }
+        ]
+      },
+      {
+        "stem": "How should the RN floated from pediatrics be supported?",
+        "choices": [
+          {
+            "text": "Pair with experienced med-surg RN/resource, assign stable adult clients with clear orientation to unit equipment/protocols",
+            "isCorrect": true,
+            "rationale": "Safe scope and competency matching."
+          },
+          {
+            "text": "Assign all 4 highest-acuity ICU transfers",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Refuse to communicate unit policies",
+            "isCorrect": false,
+            "rationale": "Sets up errors."
+          },
+          {
+            "text": "Ignore safety concerns",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which conflict-resolution style works best for urgent patient-safety disagreements?",
+        "choices": [
+          {
+            "text": "Collaborating/assertive problem-solving anchored in shared safety data and chain of command",
+            "isCorrect": true,
+            "rationale": "Resolves root issue while protecting client."
+          },
+          {
+            "text": "Avoiding/ignoring until harm occurs",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Personal attacks",
+            "isCorrect": false,
+            "rationale": "Unprofessional."
+          },
+          {
+            "text": "Compromising safe medication limits",
+            "isCorrect": false,
+            "rationale": "Never."
+          }
+        ]
+      },
+      {
+        "stem": "What does SBAR stand for in clinical handoff?",
+        "choices": [
+          {
+            "text": "Situation, Background, Assessment, Recommendation",
+            "isCorrect": true,
+            "rationale": "Structured, concise communication."
+          },
+          {
+            "text": "Summary, Billing, Admission, Release",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Safety, Beds, Alerts, Records",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Scope, Budget, Audit, Review",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which metric best evaluates quality improvement (QI) in a unit audit?",
+        "choices": [
+          {
+            "text": "Outcome/process indicators tracked over time (e.g., fall rate per 1,000 patient-days, bundle compliance)",
+            "isCorrect": true,
+            "rationale": "Data-driven evaluation."
+          },
+          {
+            "text": "Anecdotal rumors",
+            "isCorrect": false,
+            "rationale": "Not reliable."
+          },
+          {
+            "text": "Single-day guess",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Blaming staff",
+            "isCorrect": false,
+            "rationale": "Not QI."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Gerontologic Complexity, Polypharmacy & Falls",
+    "stemTemplate": "An {age}-year-old client from {barangay} takes 9 medications, has mild cognitive impairment, and had two falls this month.",
+    "items": [
+      {
+        "stem": "What is the nurse’s PRIORITY safety intervention?",
+        "choices": [
+          {
+            "text": "Medication reconciliation/Beers-criteria review with prescriber, orthostatic vitals, vision/assistive device check, environment/footwear optimization",
+            "isCorrect": true,
+            "rationale": "Multifactorial fall prevention."
+          },
+          {
+            "text": "Strict bedrest with no mobility",
+            "isCorrect": false,
+            "rationale": "Causes deconditioning, clots, pressure injuries."
+          },
+          {
+            "text": "Removing walker because 'it looks cluttered'",
+            "isCorrect": false,
+            "rationale": "Increases falls."
+          },
+          {
+            "text": "Ignoring dizziness",
+            "isCorrect": false,
+            "rationale": "High risk."
+          }
+        ]
+      },
+      {
+        "stem": "Why are older adults more prone to adverse drug reactions?",
+        "choices": [
+          {
+            "text": "Reduced renal/hepatic clearance, altered body composition (higher fat/lower water), polypharmacy, altered receptor sensitivity",
+            "isCorrect": true,
+            "rationale": "Requires 'start low, go slow.'"
+          },
+          {
+            "text": "Faster liver metabolism",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          },
+          {
+            "text": "Increased total body water",
+            "isCorrect": false,
+            "rationale": "Decreases with age."
+          },
+          {
+            "text": "Immunity to interactions",
+            "isCorrect": false,
+            "rationale": "Higher risk."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding is an atypical presentation of infection (e.g., UTI/pneumonia) in older adults?",
+        "choices": [
+          {
+            "text": "Acute confusion, lethargy, or new falls WITHOUT high fever",
+            "isCorrect": true,
+            "rationale": "Blunted thermoregulation can mask sepsis."
+          },
+          {
+            "text": "Classic rigors every time",
+            "isCorrect": false,
+            "rationale": "Often absent."
+          },
+          {
+            "text": "Immediate rash",
+            "isCorrect": false,
+            "rationale": "Not typical."
+          },
+          {
+            "text": "Improved appetite",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          }
+        ]
+      },
+      {
+        "stem": "Which pressure-injury prevention measure is essential for immobile clients?",
+        "choices": [
+          {
+            "text": "Repositioning at least q2h (or per risk protocol), pressure-redistribution mattress, moisture/nutrition support, heel offloading",
+            "isCorrect": true,
+            "rationale": "Prevents sacral/heel breakdown."
+          },
+          {
+            "text": "Doughnut-shaped cushions",
+            "isCorrect": false,
+            "rationale": "Impairs local perfusion."
+          },
+          {
+            "text": "Massaging reddened bony prominences",
+            "isCorrect": false,
+            "rationale": "Damages fragile capillaries."
+          },
+          {
+            "text": "Keeping skin damp",
+            "isCorrect": false,
+            "rationale": "Maceration risk."
+          }
+        ]
+      },
+      {
+        "stem": "Which screening evaluates delirium/fall/functional risk on admission?",
+        "choices": [
+          {
+            "text": "Validated tools (e.g., Morse/Hendrich fall scale, CAM for delirium, Braden scale for pressure injury)",
+            "isCorrect": true,
+            "rationale": "Standardizes care planning."
+          },
+          {
+            "text": "Astrology",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Guessing",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Skipping admission exam",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Health Informatics, Telehealth & Disaster Surge",
+    "stemTemplate": "During a regional typhoon surge, electronic health records experience temporary downtime while the ED receives 15 injured clients.",
+    "items": [
+      {
+        "stem": "What is the nurse’s PRIORITY during EHR downtime?",
+        "choices": [
+          {
+            "text": "Activate downtime protocol: use pre-printed paper charts/MAR, maintain client ID bands, reconcile backlogged entries accurately once restored",
+            "isCorrect": true,
+            "rationale": "Preserves continuity and medication safety."
+          },
+          {
+            "text": "Stop giving all medications until Wi-Fi returns",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Chart on sticky notes and discard",
+            "isCorrect": false,
+            "rationale": "Record-keeping failure."
+          },
+          {
+            "text": "Share passwords with visitors for speed",
+            "isCorrect": false,
+            "rationale": "Security breach."
+          }
+        ]
+      },
+      {
+        "stem": "Which cybersecurity practice protects patient data in telehealth/EHR?",
+        "choices": [
+          {
+            "text": "Locking screens when stepping away, unique credentials, encrypted connections, verifying client identity/location in telehealth",
+            "isCorrect": true,
+            "rationale": "Prevents unauthorized access."
+          },
+          {
+            "text": "Writing passwords on monitor",
+            "isCorrect": false,
+            "rationale": "High risk."
+          },
+          {
+            "text": "Using public unencrypted Wi-Fi for PHI",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Leaving charts open at nursing station",
+            "isCorrect": false,
+            "rationale": "Privacy breach."
+          }
+        ]
+      },
+      {
+        "stem": "In mass-casualty surge planning, what is 'reverse triage'?",
+        "choices": [
+          {
+            "text": "Identifying stable inpatients who can be safely discharged or transferred early to free beds/staff for incoming casualties",
+            "isCorrect": true,
+            "rationale": "Expands surge capacity."
+          },
+          {
+            "text": "Treating dead clients first",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Ignoring ED arrivals",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Canceling infection control",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which community-health priority follows typhoon flooding?",
+        "choices": [
+          {
+            "text": "Safe drinking water/sanitation, leptospirosis/waterborne illness surveillance, tetanus/wound care, chronic-med continuity",
+            "isCorrect": true,
+            "rationale": "Addresses post-disaster morbidity."
+          },
+          {
+            "text": "Drinking raw floodwater",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Ignoring foot wounds",
+            "isCorrect": false,
+            "rationale": "Infection risk."
+          },
+          {
+            "text": "Closing clinics permanently",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          }
+        ]
+      },
+      {
+        "stem": "How does nursing informatics improve clinical outcomes?",
+        "choices": [
+          {
+            "text": "Clinical decision support (allergies, interactions, sepsis alerts), closed-loop BCMA, outcome tracking",
+            "isCorrect": true,
+            "rationale": "Augments—never replaces—clinical judgment."
+          },
+          {
+            "text": "Eliminating nurse assessment",
+            "isCorrect": false,
+            "rationale": "False."
+          },
+          {
+            "text": "Replacing two-RN checks blindly",
+            "isCorrect": false,
+            "rationale": "Alert fatigue requires judgment."
+          },
+          {
+            "text": "Hiding errors",
+            "isCorrect": false,
+            "rationale": "Opposite."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Group Therapy, Milieu & Community Mental Health",
+    "stemTemplate": "During an inpatient CBT coping group, one member monopolizes airtime while another stares silently at the floor.",
+    "items": [
+      {
+        "stem": "How should the nurse facilitator manage monopolizing behavior?",
+        "choices": [
+          {
+            "text": "Validate briefly, set a gentle time boundary, and redirect to invite quieter members without shaming",
+            "isCorrect": true,
+            "rationale": "Promotes equitable participation and group cohesion."
+          },
+          {
+            "text": "Allow one member to talk the entire hour",
+            "isCorrect": false,
+            "rationale": "Alienates others."
+          },
+          {
+            "text": "Publicly scold the talker",
+            "isCorrect": false,
+            "rationale": "Damages psychological safety."
+          },
+          {
+            "text": "End the group immediately",
+            "isCorrect": false,
+            "rationale": "Unnecessary."
+          }
+        ]
+      },
+      {
+        "stem": "Which group phase focuses on trust-building, ground rules, and orientation?",
+        "choices": [
+          {
+            "text": "Orientation (initial) phase",
+            "isCorrect": true,
+            "rationale": "Working phase tackles core change; termination consolidates gains."
+          },
+          {
+            "text": "Termination phase",
+            "isCorrect": false,
+            "rationale": "Ending/closure."
+          },
+          {
+            "text": "Post-discharge",
+            "isCorrect": false,
+            "rationale": "Outside group."
+          },
+          {
+            "text": "Crisis triage",
+            "isCorrect": false,
+            "rationale": "Individual."
+          }
+        ]
+      },
+      {
+        "stem": "Which milieu therapy principle supports recovery?",
+        "choices": [
+          {
+            "text": "Predictable routines, shared safety expectations, peer support, dignity, and purposeful activity",
+            "isCorrect": true,
+            "rationale": "Environment itself acts as a therapeutic tool."
+          },
+          {
+            "text": "Punitive isolation for minor rule slips",
+            "isCorrect": false,
+            "rationale": "Counterproductive."
+          },
+          {
+            "text": "Unpredictable schedule changes",
+            "isCorrect": false,
+            "rationale": "Increases anxiety."
+          },
+          {
+            "text": "Ignoring peer conflicts",
+            "isCorrect": false,
+            "rationale": "Allows escalation."
+          }
+        ]
+      },
+      {
+        "stem": "Which community-health intervention reduces psychiatric readmissions?",
+        "choices": [
+          {
+            "text": "Assertive community treatment (ACT), medication adherence support, family psychoeducation, early crisis follow-up",
+            "isCorrect": true,
+            "rationale": "Bridges inpatient-to-community transition."
+          },
+          {
+            "text": "Discharge without outpatient appointment",
+            "isCorrect": false,
+            "rationale": "High relapse risk."
+          },
+          {
+            "text": "Stopping all therapy after 1 week",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "Discouraging support groups",
+            "isCorrect": false,
+            "rationale": "Harmful."
+          }
+        ]
+      },
+      {
+        "stem": "What is a hallmark of effective termination in therapy?",
+        "choices": [
+          {
+            "text": "Reviewing progress, mourning/processing ending, planning relapse triggers and ongoing supports",
+            "isCorrect": true,
+            "rationale": "Prevents abandonment feelings."
+          },
+          {
+            "text": "Abruptly vanishing without notice",
+            "isCorrect": false,
+            "rationale": "Triggers distress."
+          },
+          {
+            "text": "Starting a brand-new trauma deep dive in the last 2 minutes",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Discouraging future help-seeking",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      }
+    ]
+  }
+];
