@@ -1,0 +1,1022 @@
+[
+  {
+    "topic": "Prenatal Care & Preeclampsia Management",
+    "stemTemplate": "A {age}-year-old G1P0 at 32 weeks AOG visits the prenatal clinic in {barangay}. Her BP is 158/102 mmHg, urine dipstick shows +3 protein, and she reports a persistent frontal headache and blurred vision.",
+    "items": [
+      {
+        "stem": "What is the nurse's PRIORITY interpretation of these findings?",
+        "choices": [
+          { "text": "Preeclampsia with severe features requiring urgent medical management", "isCorrect": true, "rationale": "Elevated BP with proteinuria and CNS/visual symptoms (headache, blurred vision) signals severe features and impending eclampsia." },
+          { "text": "Normal physiologic discomforts of the third trimester", "isCorrect": false, "rationale": "Headache, visual changes, and +3 proteinuria are obstetric danger signs, never normal." },
+          { "text": "Mild gestational diabetes mellitus", "isCorrect": false, "rationale": "GDM affects glucose metabolism, not acute severe hypertension with proteinuria." },
+          { "text": "Supine hypotensive syndrome", "isCorrect": false, "rationale": "Vena caval compression causes hypotension when supine, not hypertension." }
+        ]
+      },
+      {
+        "stem": "The physician orders a Magnesium Sulfate IV loading dose. Which bedside antidote MUST be immediately available?",
+        "choices": [
+          { "text": "Calcium gluconate 10%", "isCorrect": true, "rationale": "Calcium gluconate antagonizes magnesium toxicity and reverses respiratory/CNS depression." },
+          { "text": "Protamine sulfate", "isCorrect": false, "rationale": "Reverses heparin, not magnesium sulfate." },
+          { "text": "Naloxone", "isCorrect": false, "rationale": "Reverses opioid toxicity." },
+          { "text": "Vitamin K", "isCorrect": false, "rationale": "Reverses warfarin anticoagulation." }
+        ]
+      },
+      {
+        "stem": "Before administering the next scheduled Magnesium Sulfate dose, which finding requires HOLDING the infusion?",
+        "choices": [
+          { "text": "Respiratory rate of 10 breaths/min and absent patellar reflexes", "isCorrect": true, "rationale": "Hypoventilation and loss of deep tendon reflexes indicate magnesium toxicity." },
+          { "text": "Urine output of 45 mL/hr", "isCorrect": false, "rationale": "Urine output ≥30 mL/hr is adequate for renal clearance." },
+          { "text": "Transient flushing during loading", "isCorrect": false, "rationale": "Expected vasodilatory side effect." },
+          { "text": "Baseline FHR of 142 bpm", "isCorrect": false, "rationale": "Normal fetal heart rate." }
+        ]
+      },
+      {
+        "stem": "Which maternal position best supports uteroplacental perfusion in this client?",
+        "choices": [
+          { "text": "Left lateral recumbent position", "isCorrect": true, "rationale": "Offloads the inferior vena cava and aorta to maximize venous return and placental blood flow." },
+          { "text": "Flat supine position", "isCorrect": false, "rationale": "Reduces cardiac output and uteroplacental perfusion." },
+          { "text": "Trendelenburg position", "isCorrect": false, "rationale": "Worsens dyspnea and intracranial venous pressure." },
+          { "text": "Prone position", "isCorrect": false, "rationale": "Contraindicated in late pregnancy." }
+        ]
+      },
+      {
+        "stem": "Which room adjustment helps prevent seizure triggers while the client is on seizure precautions?",
+        "choices": [
+          { "text": "Dim lighting, quiet environment, and padded side rails", "isCorrect": true, "rationale": "Minimizes sensory stimuli that can precipitate eclamptic seizures and prevents injury." },
+          { "text": "Bright overhead lights near the nurses' station", "isCorrect": false, "rationale": "Increases sensory stimulation." },
+          { "text": "Frequent large family gatherings", "isCorrect": false, "rationale": "Elevates noise and stress." },
+          { "text": "Caffeinated beverages to stay awake", "isCorrect": false, "rationale": "Stimulants are inappropriate." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Labor, Delivery & Postpartum Hemorrhage",
+    "stemTemplate": "A {age}-year-old G3P3 mother in {barangay} delivered a 3.9 kg newborn vaginally. Two hours postpartum, her pad is saturated in 15 minutes and the fundus is boggy.",
+    "items": [
+      {
+        "stem": "What is the nurse's FIRST immediate action?",
+        "choices": [
+          { "text": "Perform firm fundal massage until the uterus contracts", "isCorrect": true, "rationale": "Uterine atony is the leading cause of early PPH; massage compresses open spiral arteries." },
+          { "text": "Recheck in 1 hour", "isCorrect": false, "rationale": "Delays life-saving hemorrhage control." },
+          { "text": "Prepare discharge papers", "isCorrect": false, "rationale": "Unsafe during active bleeding." },
+          { "text": "Administer oral iron only", "isCorrect": false, "rationale": "Does not stop acute hemorrhage." }
+        ]
+      },
+      {
+        "stem": "During massage, the fundus is displaced upward and to the right of midline. What is the most likely cause?",
+        "choices": [
+          { "text": "Distended urinary bladder", "isCorrect": true, "rationale": "A full bladder displaces the uterus and impairs effective contraction." },
+          { "text": "Normal involution", "isCorrect": false, "rationale": "Involution keeps the uterus firm and midline." },
+          { "text": "Physiologic diuresis alone", "isCorrect": false, "rationale": "Does not explain lateral deviation with atony." },
+          { "text": "Resolved lochia flow", "isCorrect": false, "rationale": "Unrelated." }
+        ]
+      },
+      {
+        "stem": "Which uterotonic is first-line to maintain uterine contraction after initial massage?",
+        "choices": [
+          { "text": "Oxytocin (Pitocin)", "isCorrect": true, "rationale": "Stimulates rhythmic uterine contractions to control atony." },
+          { "text": "Terbutaline", "isCorrect": false, "rationale": "Tocolytic that relaxes the uterus and worsens bleeding." },
+          { "text": "Magnesium sulfate", "isCorrect": false, "rationale": "Inhibits uterine smooth muscle." },
+          { "text": "Atropine", "isCorrect": false, "rationale": "Anticholinergic, not a uterotonic." }
+        ]
+      },
+      {
+        "stem": "Which vital sign change is the EARLIEST sign of hypovolemic shock?",
+        "choices": [
+          { "text": "Tachycardia", "isCorrect": true, "rationale": "Heart rate rises first to maintain cardiac output before BP drops." },
+          { "text": "Severe hypotension", "isCorrect": false, "rationale": "Late decompensated sign." },
+          { "text": "Bradycardia", "isCorrect": false, "rationale": "Not the classic early hemorrhagic response." },
+          { "text": "Bounding hypertension", "isCorrect": false, "rationale": "Inconsistent with volume loss." }
+        ]
+      },
+      {
+        "stem": "Once bleeding is controlled, how does early breastfeeding help postpartum recovery?",
+        "choices": [
+          { "text": "Stimulates endogenous oxytocin release to sustain uterine tone", "isCorrect": true, "rationale": "Natural oxytocin supports involution and reduces ongoing bleeding." },
+          { "text": "Replaces lost RBC mass directly", "isCorrect": false, "rationale": "IV fluids and blood products restore volume." },
+          { "text": "Eliminates vital sign checks", "isCorrect": false, "rationale": "Monitoring remains mandatory." },
+          { "text": "Prevents perineal laceration repair", "isCorrect": false, "rationale": "Unrelated." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Placenta Previa vs. Abruptio Placentae",
+    "stemTemplate": "A {age}-year-old G2P1 at 35 weeks AOG arrives at the maternity unit in {barangay} with sudden, painless bright-red vaginal bleeding.",
+    "items": [
+      {
+        "stem": "Which condition is MOST strongly suggested by painless bright-red third-trimester bleeding?",
+        "choices": [
+          { "text": "Placenta previa", "isCorrect": true, "rationale": "Low-lying or covering placenta classically causes painless bright-red bleeding." },
+          { "text": "Abruptio placentae", "isCorrect": false, "rationale": "Typically presents with severe abdominal pain, rigid uterus, and dark bleeding." },
+          { "text": "Show / bloody show", "isCorrect": false, "rationale": "Mucus-tinged pink discharge associated with cervical dilation." },
+          { "text": "Ectopic pregnancy", "isCorrect": false, "rationale": "Occurs in early gestation." }
+        ]
+      },
+      {
+        "stem": "Which intervention is CONTRAINDICATED until placenta previa is ruled out by ultrasound?",
+        "choices": [
+          { "text": "Digital vaginal (pelvic) examination", "isCorrect": true, "rationale": "Can dislodge placental tissue and trigger catastrophic hemorrhage." },
+          { "text": "Continuous fetal heart rate monitoring", "isCorrect": false, "rationale": "Essential for fetal surveillance." },
+          { "text": "Large-bore IV access and crossmatch", "isCorrect": false, "rationale": "Required for resuscitation readiness." },
+          { "text": "Bed rest in lateral position", "isCorrect": false, "rationale": "Appropriate supportive measure." }
+        ]
+      },
+      {
+        "stem": "Which laboratory complication should the nurse monitor for in a client with concealed abruptio placentae?",
+        "choices": [
+          { "text": "Disseminated intravascular coagulation (DIC)", "isCorrect": true, "rationale": "Thromboplastin release from placental separation can trigger consumptive coagulopathy." },
+          { "text": "Polycythemia vera", "isCorrect": false, "rationale": "Not a complication of abruption." },
+          { "text": "Hyperthyroidism", "isCorrect": false, "rationale": "Unrelated." },
+          { "text": "Hypocalciuria", "isCorrect": false, "rationale": "Unrelated." }
+        ]
+      },
+      {
+        "stem": "What is the primary nursing goal during expectant management of stable partial placenta previa at 35 weeks?",
+        "choices": [
+          { "text": "Maintain maternal hemodynamic stability and prolong gestation safely if possible", "isCorrect": true, "rationale": "Balances bleeding control against fetal maturity." },
+          { "text": "Encourage ambulation and Valsalva straining", "isCorrect": false, "rationale": "Increases bleeding risk." },
+          { "text": "Perform frequent speculum sweeps", "isCorrect": false, "rationale": "Avoid invasive cervical manipulation." },
+          { "text": "Withhold blood typing", "isCorrect": false, "rationale": "Type and crossmatch are vital." }
+        ]
+      },
+      {
+        "stem": "Which finding signals fetal compromise during antepartum hemorrhage?",
+        "choices": [
+          { "text": "Late decelerations or persistent bradycardia on EFM", "isCorrect": true, "rationale": "Reflects uteroplacental insufficiency." },
+          { "text": "Moderate variability with accelerations", "isCorrect": false, "rationale": "Reassuring fetal status." },
+          { "text": "Baseline FHR of 136 bpm", "isCorrect": false, "rationale": "Within normal range." },
+          { "text": "Active fetal movement counts", "isCorrect": false, "rationale": "Generally reassuring." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "First-Stage Labor & Fetal Monitoring",
+    "stemTemplate": "A {age}-year-old primigravida in {barangay} is in active labor at 6 cm dilation with contractions every 3 minutes lasting 60 seconds.",
+    "items": [
+      {
+        "stem": "How should the nurse interpret recurrent late decelerations following contractions?",
+        "choices": [
+          { "text": "Uteroplacental insufficiency; reposition, give O2, stop oxytocin, notify provider", "isCorrect": true, "rationale": "Late decelerations begin after the contraction peak and indicate impaired placental perfusion." },
+          { "text": "Normal head compression", "isCorrect": false, "rationale": "Head compression causes early decelerations." },
+          { "text": "Cord entanglement only", "isCorrect": false, "rationale": "Variable decelerations reflect cord compression." },
+          { "text": "Imminent painless delivery", "isCorrect": false, "rationale": "Requires immediate intervention." }
+        ]
+      },
+      {
+        "stem": "Immediately after spontaneous rupture of membranes, FHR drops to 78 bpm. What is the priority check?",
+        "choices": [
+          { "text": "Perform sterile vaginal exam to rule out umbilical cord prolapse", "isCorrect": true, "rationale": "Prolapsed cord compresses vessels after ROM and requires relieving pressure." },
+          { "text": "Start an oxytocin bolus", "isCorrect": false, "rationale": "Increases contraction stress on a compromised fetus." },
+          { "text": "Offer a warm sitz bath", "isCorrect": false, "rationale": "Unsafe emergency response." },
+          { "text": "Delay documentation until shift end", "isCorrect": false, "rationale": "Charting is secondary to resuscitation." }
+        ]
+      },
+      {
+        "stem": "Which finding is expected when assessing amniotic fluid normal characteristics?",
+        "choices": [
+          { "text": "Clear or slightly pale straw-colored without foul odor", "isCorrect": true, "rationale": "Normal amniotic fluid lacks meconium or chorioamnionitis odor." },
+          { "text": "Thick pea-soup green", "isCorrect": false, "rationale": "Indicates meconium passage." },
+          { "text": "Dark port-wine red", "isCorrect": false, "rationale": "Suggests bleeding/abruption." },
+          { "text": "Foul-smelling purulent", "isCorrect": false, "rationale": "Suggests intra-amniotic infection." }
+        ]
+      },
+      {
+        "stem": "Which breathing technique is most helpful during active-phase contractions?",
+        "choices": [
+          { "text": "Slow-paced chest breathing with relaxation between contractions", "isCorrect": true, "rationale": "Reduces tension and prevents hyperventilation." },
+          { "text": "Sustained breath-holding before full dilation", "isCorrect": false, "rationale": "Causes maternal fatigue and can trigger pushing urges." },
+          { "text": "Rapid shallow panting for 5 minutes straight", "isCorrect": false, "rationale": "Causes respiratory alkalosis." },
+          { "text": "No breathing guidance needed", "isCorrect": false, "rationale": "Coaching improves coping." }
+        ]
+      },
+      {
+        "stem": "What indicates the transition from first stage to second stage of labor?",
+        "choices": [
+          { "text": "Cervical dilation reaches 10 cm (complete)", "isCorrect": true, "rationale": "Second stage spans full dilation to birth of the infant." },
+          { "text": "Expulsion of the placenta", "isCorrect": false, "rationale": "Third stage." },
+          { "text": "Irregular Braxton Hicks contractions", "isCorrect": false, "rationale": "Pre-labor." },
+          { "text": "First hour after delivery", "isCorrect": false, "rationale": "Fourth stage / recovery." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Gestational Diabetes & Maternal-Fetal Risks",
+    "stemTemplate": "A {age}-year-old G2P1 at 28 weeks AOG in {barangay} has a positive 1-hour glucose challenge test and is scheduled for diagnostic testing.",
+    "items": [
+      {
+        "stem": "Which fetal complication is MOST associated with poorly controlled maternal gestational diabetes?",
+        "choices": [
+          { "text": "Macrosomia and shoulder dystocia", "isCorrect": true, "rationale": "Maternal hyperglycemia drives fetal hyperinsulinemia and excess growth." },
+          { "text": "Gastroschisis", "isCorrect": false, "rationale": "Not the classic metabolic consequence of GDM." },
+          { "text": "Achondroplasia", "isCorrect": false, "rationale": "Genetic skeletal disorder." },
+          { "text": "Congenital hypothyroidism", "isCorrect": false, "rationale": "Unrelated." }
+        ]
+      },
+      {
+        "stem": "After birth, which immediate neonatal assessment is CRITICAL for the infant of a diabetic mother?",
+        "choices": [
+          { "text": "Point-of-care blood glucose monitoring for hypoglycemia", "isCorrect": true, "rationale": "Maternal glucose supply stops abruptly while fetal insulin remains elevated." },
+          { "text": "Withholding feeds for 12 hours", "isCorrect": false, "rationale": "Worsens neonatal hypoglycemia." },
+          { "text": "Routine potassium chloride IV bolus", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Avoiding thermoregulation", "isCorrect": false, "rationale": "Hypothermia increases glucose demand." }
+        ]
+      },
+      {
+        "stem": "Which dietary principle supports glycemic control in GDM?",
+        "choices": [
+          { "text": "Consistent carbohydrate distribution across 3 small meals and 2–3 snacks with fiber", "isCorrect": true, "rationale": "Prevents postprandial glucose spikes while meeting fetal needs." },
+          { "text": "Skipping breakfast to lower fasting sugar", "isCorrect": false, "rationale": "Promotes ketosis and rebound highs." },
+          { "text": "Eliminating all complex carbs", "isCorrect": false, "rationale": "Risks starvation ketosis." },
+          { "text": "Drinking fruit juice for thirst", "isCorrect": false, "rationale": "Causes rapid glycemic spikes." }
+        ]
+      },
+      {
+        "stem": "Which antenatal finding warrants evaluation for polyhydramnios in GDM?",
+        "choices": [
+          { "text": "Fundal height significantly greater than gestational age", "isCorrect": true, "rationale": "Excess amniotic fluid can accompany poorly controlled GDM." },
+          { "text": "Absent fetal heart tones", "isCorrect": false, "rationale": "Indicates fetal demise." },
+          { "text": "Negative urine ketones", "isCorrect": false, "rationale": "Expected normal finding." },
+          { "text": "Normal BP", "isCorrect": false, "rationale": "Does not diagnose polyhydramnios." }
+        ]
+      },
+      {
+        "stem": "What postpartum counseling should the nurse provide to a client with GDM?",
+        "choices": [
+          { "text": "Encourage breastfeeding and schedule postpartum glucose screening (6–12 weeks)", "isCorrect": true, "rationale": "Screens for persistent diabetes and lowers future T2DM risk." },
+          { "text": "Tell her diabetes risk disappears permanently at birth", "isCorrect": false, "rationale": "Lifetime T2DM risk remains elevated." },
+          { "text": "Discontinue all follow-up visits", "isCorrect": false, "rationale": "Prevents early detection." },
+          { "text": "Avoid physical activity for 1 year", "isCorrect": false, "rationale": "Moderate activity aids insulin sensitivity." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Rh Incompatibility & Rho(D) Immune Globulin",
+    "stemTemplate": "An Rh-negative mother ({age} years old) in {barangay} has an Rh-positive partner and is at 28 weeks AOG with a negative indirect Coombs test.",
+    "items": [
+      {
+        "stem": "What is the primary purpose of administering Rho(D) immune globulin at 28 weeks?",
+        "choices": [
+          { "text": "Prevent maternal antibody formation against Rh-positive fetal RBCs", "isCorrect": true, "rationale": "Masks fetal Rh antigens before sensitization occurs." },
+          { "text": "Convert the mother's blood type to Rh-positive", "isCorrect": false, "rationale": "Impossible and harmful." },
+          { "text": "Cure existing hemolytic anemia in the fetus", "isCorrect": false, "rationale": "Prophylaxis prevents sensitization, not established severe disease." },
+          { "text": "Induce labor", "isCorrect": false, "rationale": "Not a uterotonic." }
+        ]
+      },
+      {
+        "stem": "When is a second dose of Rho(D) immune globulin typically indicated after birth?",
+        "choices": [
+          { "text": "Within 72 hours if the newborn is Rh-positive with negative direct Coombs", "isCorrect": true, "rationale": "Covers fetomaternal hemorrhage during delivery." },
+          { "text": "If the newborn is Rh-negative", "isCorrect": false, "rationale": "No sensitization risk from an Rh-negative infant." },
+          { "text": "6 weeks postpartum only", "isCorrect": false, "rationale": "Too late for effective prophylaxis." },
+          { "text": "Never after a first pregnancy", "isCorrect": false, "rationale": "Needed after each qualifying exposure." }
+        ]
+      },
+      {
+        "stem": "Which event during pregnancy also requires evaluating for Rho(D) prophylaxis?",
+        "choices": [
+          { "text": "Amniocentesis, miscarriage, ectopic pregnancy, or abdominal trauma", "isCorrect": true, "rationale": "Any potential transplacental hemorrhage warrants assessment." },
+          { "text": "Routine prenatal vitamin refill", "isCorrect": false, "rationale": "No blood exposure." },
+          { "text": "Mild nausea in first trimester", "isCorrect": false, "rationale": "Not a sensitization event." },
+          { "text": "Normal dental cleaning", "isCorrect": false, "rationale": "Unrelated." }
+        ]
+      },
+      {
+        "stem": "What does a positive indirect Coombs test in the mother indicate?",
+        "choices": [
+          { "text": "Maternal anti-Rh antibodies are already present (sensitization)", "isCorrect": true, "rationale": "RhoGAM is no longer effective once sensitization is established." },
+          { "text": "Guaranteed normal hemoglobin", "isCorrect": false, "rationale": "Incorrect." },
+          { "text": "Need for double RhoGAM dose to erase antibodies", "isCorrect": false, "rationale": "Does not neutralize established maternal antibodies." },
+          { "text": "Complete absence of fetal RBCs", "isCorrect": false, "rationale": "Incorrect." }
+        ]
+      },
+      {
+        "stem": "Which route is used to administer Rho(D) immune globulin?",
+        "choices": [
+          { "text": "Intramuscular (per manufacturer instructions)", "isCorrect": true, "rationale": "Standard IM administration ensures proper absorption." },
+          { "text": "Rapid IV push", "isCorrect": false, "rationale": "Unsafe route." },
+          { "text": "Intradermal skin test", "isCorrect": false, "rationale": "Not indicated." },
+          { "text": "Oral suspension", "isCorrect": false, "rationale": "Inactivated by digestion." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Newborn Resuscitation & APGAR Scoring",
+    "stemTemplate": "At a birthing center in {barangay}, a term newborn ({age}-minute Apgar check) is delivered with HR 110 bpm, weak cry, some flexion, grimace to stimulation, and acrocyanosis.",
+    "items": [
+      {
+        "stem": "What is the newborn's 1-minute Apgar score?",
+        "choices": [
+          { "text": "6", "isCorrect": true, "rationale": "HR ≥100 (2) + weak cry (1) + some flexion (1) + grimace (1) + acrocyanosis (1) = 6." },
+          { "text": "9", "isCorrect": false, "rationale": "Overestimates HR/effort/color." },
+          { "text": "3", "isCorrect": false, "rationale": "Underestimates present reflexes and HR." },
+          { "text": "10", "isCorrect": false, "rationale": "Requires pink body/extremities and vigorous cry." }
+        ]
+      },
+      {
+        "stem": "Which initial newborn care steps come FIRST after birth?",
+        "choices": [
+          { "text": "Dry, warm, position airway, clear secretions if needed, and stimulate", "isCorrect": true, "rationale": "Prevents cold stress and supports transition." },
+          { "text": "Immediate bath with soap", "isCorrect": false, "rationale": "Causes hypothermia." },
+          { "text": "Delay cord care for weighing only", "isCorrect": false, "rationale": "Thermal/airway care comes first." },
+          { "text": "Routine deep pharyngeal suctioning", "isCorrect": false, "rationale": "Can cause vagal bradycardia." }
+        ]
+      },
+      {
+        "stem": "If a newborn's heart rate remains <60 bpm despite 30 seconds of effective positive-pressure ventilation, what is next?",
+        "choices": [
+          { "text": "Begin chest compressions coordinated with PPV", "isCorrect": true, "rationale": "NRP threshold for compressions is HR <60/min after effective ventilation." },
+          { "text": "Place in a warm crib and observe", "isCorrect": false, "rationale": "Severe bradycardia requires resuscitation." },
+          { "text": "Give oral dextrose", "isCorrect": false, "rationale": "Inappropriate." },
+          { "text": "Stop ventilation", "isCorrect": false, "rationale": "Ventilation remains critical." }
+        ]
+      },
+      {
+        "stem": "Which prophylactic eye medication is routinely given after birth?",
+        "choices": [
+          { "text": "Erythromycin 0.5% ophthalmic ointment", "isCorrect": true, "rationale": "Prevents ophthalmia neonatorum." },
+          { "text": "Corticosteroid drops", "isCorrect": false, "rationale": "Contraindicated for infection prophylaxis." },
+          { "text": "Atropine eye drops", "isCorrect": false, "rationale": "Dilates pupils; not for prophylaxis." },
+          { "text": "Alcohol swabbing", "isCorrect": false, "rationale": "Causes severe corneal injury." }
+        ]
+      },
+      {
+        "stem": "Why is Vitamin K (phytonadione) administered IM to newborns?",
+        "choices": [
+          { "text": "Prevent vitamin K deficiency bleeding (hemorrhagic disease of the newborn)", "isCorrect": true, "rationale": "Newborns have low stores and immature gut flora for synthesis." },
+          { "text": "Replace iron stores", "isCorrect": false, "rationale": "Vitamin K supports clotting factors II, VII, IX, X." },
+          { "text": "Treat physiologic jaundice", "isCorrect": false, "rationale": "Does not clear bilirubin." },
+          { "text": "Provide passive measles immunity", "isCorrect": false, "rationale": "Not a vaccine." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Neonatal Jaundice & Phototherapy",
+    "stemTemplate": "A {age}-hour-old newborn in {barangay} has yellowing of the face and sclera with total serum bilirubin requiring phototherapy.",
+    "items": [
+      {
+        "stem": "Which nursing intervention is ESSENTIAL during phototherapy?",
+        "choices": [
+          { "text": "Shield eyes with opaque patches and monitor hydration/temperature", "isCorrect": true, "rationale": "Protects retina from light damage and prevents dehydration/overheating." },
+          { "text": "Apply thick petrolatum ointment to exposed skin", "isCorrect": false, "rationale": "Can cause thermal burns." },
+          { "text": "Keep infant completely covered in heavy blankets", "isCorrect": false, "rationale": "Blocks light exposure to skin." },
+          { "text": "Stop all breastfeeding for 48 hours", "isCorrect": false, "rationale": "Frequent feeding promotes bilirubin excretion in stool." }
+        ]
+      },
+      {
+        "stem": "Which stool change indicates phototherapy is effectively breaking down bilirubin?",
+        "choices": [
+          { "text": "Frequent, loose greenish-yellow stools", "isCorrect": true, "rationale": "Photo-isomers are excreted via bile and stool." },
+          { "text": "Acholic (clay-colored) stools", "isCorrect": false, "rationale": "Suggests biliary obstruction." },
+          { "text": "Frank bright-red hematochezia", "isCorrect": false, "rationale": "Requires evaluation for GI bleed." },
+          { "text": "Hard pebble stools", "isCorrect": false, "rationale": "Slows enterohepatic clearance." }
+        ]
+      },
+      {
+        "stem": "Which finding suggests pathologic rather than physiologic jaundice?",
+        "choices": [
+          { "text": "Jaundice appearing within the first 24 hours of life", "isCorrect": true, "rationale": "Early onset points to hemolysis or incompatibility." },
+          { "text": "Onset at Day 3 resolving by Day 10", "isCorrect": false, "rationale": "Typical physiologic course." },
+          { "text": "Alert infant feeding well", "isCorrect": false, "rationale": "Reassuring." },
+          { "text": "Normal direct Coombs", "isCorrect": false, "rationale": "Less suggestive of Rh hemolysis." }
+        ]
+      },
+      {
+        "stem": "What acute neurologic risk arises from extreme unconjugated hyperbilirubinemia?",
+        "choices": [
+          { "text": "Kernicterus (bilirubin encephalopathy)", "isCorrect": true, "rationale": "Unconjugated bilirubin crosses the blood-brain barrier." },
+          { "text": "Fontanelle closure", "isCorrect": false, "rationale": "Normal developmental process." },
+          { "text": "Hypertrophic pyloric stenosis", "isCorrect": false, "rationale": "Unrelated." },
+          { "text": "Patent ductus arteriosus", "isCorrect": false, "rationale": "Congenital cardiac shunt." }
+        ]
+      },
+      {
+        "stem": "Before putting eye shields back on after a feeding break, what should the nurse verify?",
+        "choices": [
+          { "text": "Eyelids are gently closed so patches do not scratch the cornea", "isCorrect": true, "rationale": "Prevents corneal abrasion and conjunctivitis." },
+          { "text": "Tape is pulled tight across the bridge of the nose", "isCorrect": false, "rationale": "Can obstruct nares." },
+          { "text": "Patches are reused from another infant", "isCorrect": false, "rationale": "Infection hazard." },
+          { "text": "Light is turned off permanently", "isCorrect": false, "rationale": "Interrupts therapy." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Postpartum Mastitis & Breastfeeding Care",
+    "stemTemplate": "A {age}-year-old breastfeeding mother in {barangay} presents 3 weeks postpartum with a painful, red, warm wedge-shaped area on her left breast and fever of 38.6°C.",
+    "items": [
+      {
+        "stem": "What is the MOST important breastfeeding instruction for mastitis?",
+        "choices": [
+          { "text": "Continue frequent, effective milk removal (nursing/pumping) from both breasts", "isCorrect": true, "rationale": "Relieves milk stasis and supports resolution alongside prescribed antibiotics." },
+          { "text": "Abruptly wean and bind the breasts tightly", "isCorrect": false, "rationale": "Worsens stasis and abscess risk." },
+          { "text": "Discard all breast milk forever", "isCorrect": false, "rationale": "Generally unnecessary." },
+          { "text": "Avoid antibiotics completely", "isCorrect": false, "rationale": "Bacterial mastitis usually needs targeted therapy." }
+        ]
+      },
+      {
+        "stem": "Which comfort measure helps milk let-down before feeding?",
+        "choices": [
+          { "text": "Warm compress or warm shower prior to feeding; cool compress after if needed", "isCorrect": true, "rationale": "Warmth aids let-down; cold reduces edema and pain." },
+          { "text": "Ice-cold packs directly on nipple before latch", "isCorrect": false, "rationale": "Can inhibit let-down." },
+          { "text": "Tight underwire bra", "isCorrect": false, "rationale": "Compresses ducts." },
+          { "text": "Scratching the indurated area", "isCorrect": false, "rationale": "Traumatizes tissue." }
+        ]
+      },
+      {
+        "stem": "Which finding suggests progression to a breast abscess requiring surgical/ultrasound evaluation?",
+        "choices": [
+          { "text": "Fluctuant mass with persistent fever despite 48–72 hours of antibiotics", "isCorrect": true, "rationale": "Indicates loculated pus needing drainage." },
+          { "text": "Soft, painless breasts", "isCorrect": false, "rationale": "Sign of improvement." },
+          { "text": "Mild nipple tenderness at latch", "isCorrect": false, "rationale": "Common early latch issue." },
+          { "text": "Normal lochia", "isCorrect": false, "rationale": "Expected." }
+        ]
+      },
+      {
+        "stem": "How does the nurse distinguish engorgement from mastitis?",
+        "choices": [
+          { "text": "Engorgement is usually bilateral and diffuse; mastitis is typically unilateral and focal with systemic illness", "isCorrect": true, "rationale": "Helps guide targeted management." },
+          { "text": "Engorgement always causes purulent drainage", "isCorrect": false, "rationale": "Incorrect." },
+          { "text": "Mastitis never causes fever", "isCorrect": false, "rationale": "Fever is common." },
+          { "text": "They are identical in presentation", "isCorrect": false, "rationale": "False." }
+        ]
+      },
+      {
+        "stem": "Which antibiotic safety reminder is appropriate for a lactating mother?",
+        "choices": [
+          { "text": "Complete the full prescribed course and report any infant diarrhea or thrush", "isCorrect": true, "rationale": "Prevents relapse and monitors minor antibiotic effects." },
+          { "text": "Stop antibiotics as soon as fever drops", "isCorrect": false, "rationale": "Risks recurrence." },
+          { "text": "Share leftover pills with neighbors", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Double doses if missed", "isCorrect": false, "rationale": "Increases toxicity." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Postpartum Infection & Endometritis",
+    "stemTemplate": "A {age}-year-old mother in {barangay} is 4 days post-cesarean delivery with fever 38.8°C, uterine tenderness, tachycardia, and foul-smelling lochia.",
+    "items": [
+      {
+        "stem": "Which complication is MOST consistent with these findings?",
+        "choices": [
+          { "text": "Postpartum endometritis", "isCorrect": true, "rationale": "Uterine infection presents with fever, fundal tenderness, and malodorous lochia." },
+          { "text": "Normal afterpains", "isCorrect": false, "rationale": "Does not cause high fever or foul lochia." },
+          { "text": "Mastitis alone", "isCorrect": false, "rationale": "Fundal tenderness points to uterine source." },
+          { "text": "Physiologic diuresis", "isCorrect": false, "rationale": "Unrelated." }
+        ]
+      },
+      {
+        "stem": "Which positioning helps promote uterine drainage and comfort?",
+        "choices": [
+          { "text": "Semi-Fowler's position", "isCorrect": true, "rationale": "Uses gravity to facilitate lochial drainage." },
+          { "text": "Flat prone position", "isCorrect": false, "rationale": "Uncomfortable over cesarean incision." },
+          { "text": "Trendelenburg", "isCorrect": false, "rationale": "Not indicated." },
+          { "text": "Strict immobilization", "isCorrect": false, "rationale": "Increases VTE risk." }
+        ]
+      },
+      {
+        "stem": "Which hygiene practice prevents ascending postpartum infection?",
+        "choices": [
+          { "text": "Perineal care front-to-back, frequent pad changes, and handwashing", "isCorrect": true, "rationale": "Reduces enteric bacterial transfer." },
+          { "text": "Vaginal douching", "isCorrect": false, "rationale": "Disrupts flora and increases infection risk." },
+          { "text": "Tampon use in early postpartum", "isCorrect": false, "rationale": "Contraindicated." },
+          { "text": "Leaving dressing damp", "isCorrect": false, "rationale": "Promotes bacterial growth." }
+        ]
+      },
+      {
+        "stem": "Which assessment is essential before starting IV antibiotics?",
+        "choices": [
+          { "text": "Drug allergy history and baseline cultures if ordered", "isCorrect": true, "rationale": "Prevents anaphylaxis and guides targeted therapy." },
+          { "text": "Visual acuity chart", "isCorrect": false, "rationale": "Unrelated." },
+          { "text": "Fundal height tape only", "isCorrect": false, "rationale": "Insufficient." },
+          { "text": "Delaying until tomorrow", "isCorrect": false, "rationale": "Sepsis requires prompt treatment." }
+        ]
+      },
+      {
+        "stem": "Which nursing action supports bonding while the mother is on IV therapy?",
+        "choices": [
+          { "text": "Facilitate safe, supervised contact and consult provider on milk expression/feeding", "isCorrect": true, "rationale": "Preserves bonding and lactation safely." },
+          { "text": "Isolate infant permanently with no explanation", "isCorrect": false, "rationale": "Increases distress." },
+          { "text": "Ignore maternal anxiety", "isCorrect": false, "rationale": "Non-therapeutic." },
+          { "text": "Discourage questions", "isCorrect": false, "rationale": "Blocks informed care." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pediatric Respiratory — Croup & Epiglottitis",
+    "stemTemplate": "A {age}-month-old child in {barangay} is brought to urgent care with a barking cough, hoarseness, and inspiratory stridor when agitated.",
+    "items": [
+      {
+        "stem": "Which condition is MOST classic for a seal-like barking cough and stridor?",
+        "choices": [
+          { "text": "Acute laryngotracheobronchitis (croup)", "isCorrect": true, "rationale": "Subglottic airway edema causes barking cough and stridor." },
+          { "text": "Asthma exacerbation only", "isCorrect": false, "rationale": "Primarily expiratory wheezing." },
+          { "text": "Cystic fibrosis", "isCorrect": false, "rationale": "Chronic multisystem genetic disorder." },
+          { "text": "Otitis media", "isCorrect": false, "rationale": "Middle ear infection." }
+        ]
+      },
+      {
+        "stem": "If a child instead presents with drooling, tripod posture, high fever, and dysphagia (suspected epiglottitis), what MUST be avoided?",
+        "choices": [
+          { "text": "Inspecting the throat with a tongue depressor or forcing supine positioning", "isCorrect": true, "rationale": "Can trigger complete laryngospasm and airway obstruction." },
+          { "text": "Keeping the child calm", "isCorrect": false, "rationale": "Agitation worsens obstruction." },
+          { "text": "Having emergency airway equipment ready", "isCorrect": false, "rationale": "Essential safety prep." },
+          { "text": "Summoning anesthesia/ENT support", "isCorrect": false, "rationale": "Priority." }
+        ]
+      },
+      {
+        "stem": "Why is minimizing crying and agitation crucial in croup?",
+        "choices": [
+          { "text": "Crying increases oxygen demand and worsens turbulent airway edema", "isCorrect": true, "rationale": "Calmness preserves airway patency." },
+          { "text": "It lowers blood pressure dangerously", "isCorrect": false, "rationale": "Incorrect." },
+          { "text": "It cures viral replication", "isCorrect": false, "rationale": "Incorrect." },
+          { "text": "It replaces corticosteroids", "isCorrect": false, "rationale": "Incorrect." }
+        ]
+      },
+      {
+        "stem": "Which medication is commonly used to reduce airway inflammation in moderate-to-severe croup?",
+        "choices": [
+          { "text": "Corticosteroids (e.g., dexamethasone) and/or nebulized epinephrine", "isCorrect": true, "rationale": "Decreases subglottic mucosal edema." },
+          { "text": "Oral cough suppressants with codeine", "isCorrect": false, "rationale": "Contraindicated in children." },
+          { "text": "Antihistamines alone", "isCorrect": false, "rationale": "Ineffective for croup edema." },
+          { "text": "Routine antibiotics", "isCorrect": false, "rationale": "Most croup is viral." }
+        ]
+      },
+      {
+        "stem": "Which discharge sign requires immediate return to the ED?",
+        "choices": [
+          { "text": "Stridor at rest, retractions, cyanosis, or inability to drink", "isCorrect": true, "rationale": "Indicates impending respiratory failure." },
+          { "text": "Occasional mild cough while sleeping", "isCorrect": false, "rationale": "Expected recovery." },
+          { "text": "Good fluid intake", "isCorrect": false, "rationale": "Reassuring." },
+          { "text": "Normal playfulness", "isCorrect": false, "rationale": "Reassuring." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pediatric Dehydration & Gastroenteritis",
+    "stemTemplate": "A {age}-month-old infant in {barangay} has 2 days of vomiting and watery diarrhea with dry mucous membranes and delayed capillary refill.",
+    "items": [
+      {
+        "stem": "Which rehydration strategy is preferred for mild-to-moderate dehydration without shock?",
+        "choices": [
+          { "text": "Oral Rehydration Salts (ORS) in small, frequent sips", "isCorrect": true, "rationale": "Restores fluid and electrolytes effectively and reduces vomiting triggers." },
+          { "text": "Plain tap water only", "isCorrect": false, "rationale": "Risk of hyponatremia." },
+          { "text": "Antidiarrheal loperamide", "isCorrect": false, "rationale": "Contraindicated in young children." },
+          { "text": "Strict NPO for 24 hours", "isCorrect": false, "rationale": "Worsens dehydration." }
+        ]
+      },
+      {
+        "stem": "Which assessment best tracks ongoing hydration status in an infant?",
+        "choices": [
+          { "text": "Daily weights and wet diaper counts (urine output)", "isCorrect": true, "rationale": "Acute weight loss is the most accurate measure of fluid deficit." },
+          { "text": "Head circumference hourly", "isCorrect": false, "rationale": "Does not reflect acute hydration." },
+          { "text": "Scleral icterus check", "isCorrect": false, "rationale": "Jaundice marker." },
+          { "text": "Nailbed polish", "isCorrect": false, "rationale": "Unrelated." }
+        ]
+      },
+      {
+        "stem": "When should breastfeeding resume in a breastfed infant with acute gastroenteritis?",
+        "choices": [
+          { "text": "Continue breastfeeding on demand alongside ORS", "isCorrect": true, "rationale": "Supports nutrition and hydration." },
+          { "text": "Stop until diarrhea ceases for 1 week", "isCorrect": false, "rationale": "Increases malnutrition risk." },
+          { "text": "Substitute undiluted condensed milk", "isCorrect": false, "rationale": "Unsafe infant formula." },
+          { "text": "Only after hospitalization", "isCorrect": false, "rationale": "Unnecessary delay." }
+        ]
+      },
+      {
+        "stem": "Which finding indicates severe dehydration requiring urgent IV resuscitation?",
+        "choices": [
+          { "text": "Lethargy/obtundation, sunken fontanelle, tenting skin, or poor perfusion", "isCorrect": true, "rationale": "Signals impending hypovolemic shock." },
+          { "text": "Alert and playful", "isCorrect": false, "rationale": "Reassuring." },
+          { "text": "Moist lips and tears", "isCorrect": false, "rationale": "No dehydration." },
+          { "text": "Normal pulse", "isCorrect": false, "rationale": "Less severe." }
+        ]
+      },
+      {
+        "stem": "Which caregiver teaching prevents recurrence?",
+        "choices": [
+          { "text": "Handwashing with soap, safe water/food prep, and rotavirus immunization", "isCorrect": true, "rationale": "Addresses transmission and viral prevention." },
+          { "text": "Sharing utensils", "isCorrect": false, "rationale": "Spreads pathogens." },
+          { "text": "Leaving formula out at room temp", "isCorrect": false, "rationale": "Bacterial growth hazard." },
+          { "text": "Skipping zinc supplementation", "isCorrect": false, "rationale": "Zinc aids recovery per guidelines." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Congenital Heart Defects (Cyanotic vs. Acyanotic)",
+    "stemTemplate": "A pediatric clinic in {barangay} follows a {age}-month-old infant with Tetralogy of Fallot who suddenly turns cyanotic and tachypneic during crying.",
+    "items": [
+      {
+        "stem": "Which position immediately helps relieve a hypercyanotic ('Tet') spell?",
+        "choices": [
+          { "text": "Knee-chest (squatting) position", "isCorrect": true, "rationale": "Increases systemic vascular resistance, reducing right-to-left shunting." },
+          { "text": "Flat supine with legs extended", "isCorrect": false, "rationale": "Does not increase SVR." },
+          { "text": "Trendelenburg", "isCorrect": false, "rationale": "Not the standard maneuver." },
+          { "text": "Prone with face down", "isCorrect": false, "rationale": "Obstructs airway observation." }
+        ]
+      },
+      {
+        "stem": "Why do infants with congenital heart disease require high-calorie feeding strategies?",
+        "choices": [
+          { "text": "Increased work of breathing and metabolic demand hinder weight gain", "isCorrect": true, "rationale": "Small, frequent, fortified feeds support growth." },
+          { "text": "They absorb zero nutrients", "isCorrect": false, "rationale": "Incorrect." },
+          { "text": "To cause rapid obesity", "isCorrect": false, "rationale": "Incorrect." },
+          { "text": "To prevent urination", "isCorrect": false, "rationale": "Incorrect." }
+        ]
+      },
+      {
+        "stem": "Which defect is typically acyanotic with left-to-right shunting?",
+        "choices": [
+          { "text": "Ventricular septal defect (VSD)", "isCorrect": true, "rationale": "Oxygenated blood shunts left-to-right initially without cyanosis." },
+          { "text": "Transposition of the great arteries", "isCorrect": false, "rationale": "Classic cyanotic defect." },
+          { "text": "Truncus arteriosus", "isCorrect": false, "rationale": "Mixing/cyanotic physiology." },
+          { "text": "Pulmonary atresia", "isCorrect": false, "rationale": "Cyanotic." }
+        ]
+      },
+      {
+        "stem": "Which medication maintains ductal patency in duct-dependent cyanotic neonates awaiting surgery?",
+        "choices": [
+          { "text": "Prostaglandin E1 (alprostadil)", "isCorrect": true, "rationale": "Keeps the ductus arteriosus open for systemic or pulmonary flow." },
+          { "text": "Indomethacin", "isCorrect": false, "rationale": "Closes a patent ductus arteriosus." },
+          { "text": "Atropine", "isCorrect": false, "rationale": "Anticholinergic." },
+          { "text": "Furosemide alone", "isCorrect": false, "rationale": "Does not keep PDA open." }
+        ]
+      },
+      {
+        "stem": "Which sign suggests heart failure during feeding in an infant?",
+        "choices": [
+          { "text": "Sweating on the forehead, tachypnea, and tiring quickly with feeds", "isCorrect": true, "rationale": "Reflects exertion intolerance and congestion." },
+          { "text": "Strong suck with calm breathing", "isCorrect": false, "rationale": "Reassuring." },
+          { "text": "Steady weight gain", "isCorrect": false, "rationale": "Positive sign." },
+          { "text": "Pink nailbeds", "isCorrect": false, "rationale": "Reassuring." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Growth, Development & Pediatric Milestones",
+    "stemTemplate": "During a well-child visit in {barangay}, a parent asks about expected milestones for a {age}-month-old child.",
+    "items": [
+      {
+        "stem": "Which toy selection is safest and most developmentally appropriate for a 6-month-old infant?",
+        "choices": [
+          { "text": "Large, washable, soft toys with no small detachable parts", "isCorrect": true, "rationale": "Prevents choking while supporting grasping and sensory play." },
+          { "text": "Coins or marbles", "isCorrect": false, "rationale": "Severe aspiration hazard." },
+          { "text": "Latex balloons", "isCorrect": false, "rationale": "High choking/suffocation risk." },
+          { "text": "Toys with long strings", "isCorrect": false, "rationale": "Strangulation risk." }
+        ]
+      },
+      {
+        "stem": "According to Erikson, what is the primary psychosocial task of infancy?",
+        "choices": [
+          { "text": "Trust vs. Mistrust", "isCorrect": true, "rationale": "Consistent, responsive caregiving builds trust." },
+          { "text": "Initiative vs. Guilt", "isCorrect": false, "rationale": "Preschool stage." },
+          { "text": "Industry vs. Inferiority", "isCorrect": false, "rationale": "School-age stage." },
+          { "text": "Identity vs. Role Confusion", "isCorrect": false, "rationale": "Adolescence." }
+        ]
+      },
+      {
+        "stem": "When does the posterior fontanelle typically close?",
+        "choices": [
+          { "text": "Around 2–3 months of age", "isCorrect": true, "rationale": "Anterior fontanelle closes later (roughly 9–18 months)." },
+          { "text": "At birth", "isCorrect": false, "rationale": "Usually palpable at birth." },
+          { "text": "At 5 years", "isCorrect": false, "rationale": "Too late." },
+          { "text": "Never", "isCorrect": false, "rationale": "Incorrect." }
+        ]
+      },
+      {
+        "stem": "Which finding warrants developmental evaluation in a 12-month-old?",
+        "choices": [
+          { "text": "No babbling, no pointing/gestures, or loss of previously acquired skills", "isCorrect": true, "rationale": "Developmental regression is a red flag." },
+          { "text": "Cruising along furniture", "isCorrect": false, "rationale": "Expected." },
+          { "text": "Waving bye-bye", "isCorrect": false, "rationale": "Expected." },
+          { "text": "Using a pincer grasp", "isCorrect": false, "rationale": "Expected." }
+        ]
+      },
+      {
+        "stem": "Which sleep safety advice reduces SIDS risk?",
+        "choices": [
+          { "text": "Place infant supine on a firm mattress with no loose bedding or pillows", "isCorrect": true, "rationale": "Back to sleep on a firm surface is evidence-based." },
+          { "text": "Prone sleeping with plush bumpers", "isCorrect": false, "rationale": "Increases suffocation/SIDS risk." },
+          { "text": "Overheating with heavy wraps", "isCorrect": false, "rationale": "Risk factor." },
+          { "text": "Soft couch co-sleeping", "isCorrect": false, "rationale": "High hazard." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Communicable Childhood Illnesses (Measles, Varicella, Pertussis)",
+    "stemTemplate": "A school health check in {barangay} evaluates a {age}-year-old child with fever, conjunctivitis, cough, and Koplik spots.",
+    "items": [
+      {
+        "stem": "Which transmission-based precaution is required for suspected measles?",
+        "choices": [
+          { "text": "Airborne precautions", "isCorrect": true, "rationale": "Measles spreads via airborne droplet nuclei." },
+          { "text": "Contact precautions only", "isCorrect": false, "rationale": "Insufficient." },
+          { "text": "No precautions needed", "isCorrect": false, "rationale": "High outbreak risk." },
+          { "text": "Protective isolation only", "isCorrect": false, "rationale": "Incorrect." }
+        ]
+      },
+      {
+        "stem": "Which rash progression is classic for rubeola (measles)?",
+        "choices": [
+          { "text": "Starts on face/hairline and spreads downward to trunk and extremities", "isCorrect": true, "rationale": "Cephalocaudal maculopapular rash." },
+          { "text": "Starts on palms and soles only", "isCorrect": false, "rationale": "Atypical." },
+          { "text": "Vesicular crops in different stages", "isCorrect": false, "rationale": "Classic for varicella." },
+          { "text": "Sandpaper rash with strawberry tongue", "isCorrect": false, "rationale": "Scarlet fever." }
+        ]
+      },
+      {
+        "stem": "When is a child with varicella (chickenpox) no longer contagious?",
+        "choices": [
+          { "text": "When all lesions have crusted over", "isCorrect": true, "rationale": "Crusted vesicles no longer shed infectious virus." },
+          { "text": "On Day 1 of fever", "isCorrect": false, "rationale": "Still contagious." },
+          { "text": "After one bath", "isCorrect": false, "rationale": "Does not stop shedding." },
+          { "text": "Before rash appears", "isCorrect": false, "rationale": "Contagious 1–2 days before rash." }
+        ]
+      },
+      {
+        "stem": "Which medication is generally AVOIDED for fever in children with suspected viral illness like varicella?",
+        "choices": [
+          { "text": "Aspirin (salicylates)", "isCorrect": true, "rationale": "Associated with Reye syndrome." },
+          { "text": "Paracetamol (properly dosed)", "isCorrect": false, "rationale": "Preferred antipyretic." },
+          { "text": "Oral fluids", "isCorrect": false, "rationale": "Supportive." },
+          { "text": "Calamine lotion for itch", "isCorrect": false, "rationale": "Symptomatic relief." }
+        ]
+      },
+      {
+        "stem": "Which complication is especially dangerous in infants with pertussis?",
+        "choices": [
+          { "text": "Apnea, hypoxia, and secondary pneumonia", "isCorrect": true, "rationale": "Infants may have apnea without a classic whoop." },
+          { "text": "Alopecia", "isCorrect": false, "rationale": "Unrelated." },
+          { "text": "Cataracts", "isCorrect": false, "rationale": "Unrelated." },
+          { "text": "Osteoporosis", "isCorrect": false, "rationale": "Unrelated." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pediatric Medication Safety & Dosage Calculations",
+    "stemTemplate": "In the {barangay} pediatric ward, the nurse prepares weight-based medications for a {age}-kg child.",
+    "items": [
+      {
+        "stem": "What is the nurse's priority before administering a weight-based pediatric drug?",
+        "choices": [
+          { "text": "Verify current weight in kilograms, calculate safe dose range, and double-check high-alert meds", "isCorrect": true, "rationale": "Prevents dosing errors." },
+          { "text": "Estimate weight by appearance", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Use adult standard tablets by guessing halves", "isCorrect": false, "rationale": "Inaccurate." },
+          { "text": "Skip allergy checks", "isCorrect": false, "rationale": "Unsafe." }
+        ]
+      },
+      {
+        "stem": "Which measuring device is preferred for liquid pediatric medications?",
+        "choices": [
+          { "text": "Calibrated oral syringe or medicine cup", "isCorrect": true, "rationale": "Kitchen spoons vary widely in volume." },
+          { "text": "Household soup spoon", "isCorrect": false, "rationale": "Causes under/overdosing." },
+          { "text": "Uncalibrated glass", "isCorrect": false, "rationale": "Inaccurate." },
+          { "text": "Eyedropper for large doses", "isCorrect": false, "rationale": "Not calibrated for mL doses." }
+        ]
+      },
+      {
+        "stem": "Which site is preferred for IM injections in toddlers/children over 1 year if deltoid is insufficient?",
+        "choices": [
+          { "text": "Vastus lateralis", "isCorrect": true, "rationale": "Safe, well-vascularized muscle away from major nerves." },
+          { "text": "Dorsogluteal", "isCorrect": false, "rationale": "Sciatic nerve injury risk." },
+          { "text": "Intradermal forearm", "isCorrect": false, "rationale": "Not for IM meds." },
+          { "text": "Scalp vein", "isCorrect": false, "rationale": "IV access, not IM." }
+        ]
+      },
+      {
+        "stem": "Why must parents store iron supplements and medications in locked cabinets?",
+        "choices": [
+          { "text": "Accidental ingestion can cause fatal toxicity", "isCorrect": true, "rationale": "Child-resistant storage prevents poisoning." },
+          { "text": "To keep pills warm", "isCorrect": false, "rationale": "Incorrect." },
+          { "text": "To expire them faster", "isCorrect": false, "rationale": "Incorrect." },
+          { "text": "No safety reason", "isCorrect": false, "rationale": "False." }
+        ]
+      },
+      {
+        "stem": "If a calculated pediatric dose exceeds the maximum safe daily reference dose, what should the nurse do?",
+        "choices": [
+          { "text": "Hold the dose and clarify the order with the prescriber/pharmacist", "isCorrect": true, "rationale": "Advocacy prevents toxicity." },
+          { "text": "Administer half anyway without asking", "isCorrect": false, "rationale": "Unauthorized modification." },
+          { "text": "Give full dose to avoid conflict", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Document as given", "isCorrect": false, "rationale": "Falsification." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pediatric Pain Assessment & Comfort",
+    "stemTemplate": "A {age}-year-old child in {barangay} is post-appendectomy and grimacing when moving.",
+    "items": [
+      {
+        "stem": "Which pain scale fits a 4-year-old child best?",
+        "choices": [
+          { "text": "Faces pain scale (e.g., Wong-Baker FACES)", "isCorrect": true, "rationale": "Matches developmental cognition." },
+          { "text": "Complex numeric 0–100 essay", "isCorrect": false, "rationale": "Too abstract." },
+          { "text": "No assessment needed", "isCorrect": false, "rationale": "Pain must be assessed." },
+          { "text": "Adult dementia scale", "isCorrect": false, "rationale": "Inappropriate." }
+        ]
+      },
+      {
+        "stem": "Which non-pharmacologic strategy complements analgesics?",
+        "choices": [
+          { "text": "Distraction, deep breathing, comfort objects, and parent presence", "isCorrect": true, "rationale": "Reduces anxiety and pain perception." },
+          { "text": "Scolding the child for crying", "isCorrect": false, "rationale": "Increases distress." },
+          { "text": "Removing parents", "isCorrect": false, "rationale": "Raises anxiety." },
+          { "text": "Ignoring reports of pain", "isCorrect": false, "rationale": "Harmful." }
+        ]
+      },
+      {
+        "stem": "Which myth about pediatric pain should the nurse correct?",
+        "choices": [
+          { "text": "Infants feel pain and need appropriate pain management", "isCorrect": true, "rationale": "Neurologic pathways for pain are present early." },
+          { "text": "Babies cannot feel pain", "isCorrect": false, "rationale": "False myth." },
+          { "text": "Opioids are never safe under any monitoring", "isCorrect": false, "rationale": "Overgeneralized." },
+          { "text": "Quiet children have zero pain", "isCorrect": false, "rationale": "Withdrawal can mask pain." }
+        ]
+      },
+      {
+        "stem": "What is a key safety check for a child receiving PCA or IV opioids?",
+        "choices": [
+          { "text": "Respiratory rate, sedation level, and SpO2 (and PCA-by-proxy rules)", "isCorrect": true, "rationale": "Detects oversedation and respiratory depression early." },
+          { "text": "Hair length", "isCorrect": false, "rationale": "Unrelated." },
+          { "text": "Shoe size", "isCorrect": false, "rationale": "Unrelated." },
+          { "text": "Ignoring drowsiness", "isCorrect": false, "rationale": "Dangerous." }
+        ]
+      },
+      {
+        "stem": "How should the nurse splint a post-appendectomy incision before coughing/ambulating?",
+        "choices": [
+          { "text": "Gently hold a pillow over the incision", "isCorrect": true, "rationale": "Reduces movement pain and supports healing." },
+          { "text": "Press with maximum force", "isCorrect": false, "rationale": "Causes trauma." },
+          { "text": "Remove staples", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Skip mobilization", "isCorrect": false, "rationale": "Delays recovery." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Antenatal Testing & Fetal Well-Being",
+    "stemTemplate": "At {barangay} antenatal clinic, a {age}-year-old pregnant client at 36 weeks AOG undergoes fetal well-being surveillance.",
+    "items": [
+      {
+        "stem": "What defines a reactive Non-Stress Test (NST)?",
+        "choices": [
+          { "text": "At least 2 accelerations of ≥15 bpm for ≥15 seconds within 20–40 minutes (for term fetus)", "isCorrect": true, "rationale": "Indicates intact fetal autonomic reactivity and oxygenation." },
+          { "text": "Absent baseline with flat tracing", "isCorrect": false, "rationale": "Non-reactive/concerning." },
+          { "text": "Continuous bradycardia", "isCorrect": false, "rationale": "Emergency." },
+          { "text": "No fetal movements", "isCorrect": false, "rationale": "Requires further evaluation." }
+        ]
+      },
+      {
+        "stem": "Which instruction helps a client perform daily fetal kick counts?",
+        "choices": [
+          { "text": "Lie on left side after a meal and count distinct movements; report decreased activity", "isCorrect": true, "rationale": "Standardizes monitoring and prompts timely review." },
+          { "text": "Count once a month", "isCorrect": false, "rationale": "Too infrequent." },
+          { "text": "Ignore reduced movement for 3 days", "isCorrect": false, "rationale": "Delays care." },
+          { "text": "Exercise vigorously to suppress kicks", "isCorrect": false, "rationale": "Incorrect." }
+        ]
+      },
+      {
+        "stem": "What does a Biophysical Profile (BPP) combine?",
+        "choices": [
+          { "text": "Ultrasound parameters (breathing, movement, tone, amniotic fluid) plus NST", "isCorrect": true, "rationale": "Assesses acute and chronic fetal oxygenation." },
+          { "text": "Maternal CBC only", "isCorrect": false, "rationale": "Incomplete." },
+          { "text": "Pelvic X-ray", "isCorrect": false, "rationale": "Avoided in pregnancy." },
+          { "text": "Urine dipstick only", "isCorrect": false, "rationale": "Insufficient." }
+        ]
+      },
+      {
+        "stem": "Before an NST, why should the client empty her bladder?",
+        "choices": [
+          { "text": "Comfort during prolonged monitoring", "isCorrect": true, "rationale": "Prevents discomfort and restlessness." },
+          { "text": "To lower FHR to 60 bpm", "isCorrect": false, "rationale": "Incorrect." },
+          { "text": "To induce contractions", "isCorrect": false, "rationale": "Incorrect." },
+          { "text": "To stop fetal movement", "isCorrect": false, "rationale": "Opposite." }
+        ]
+      },
+      {
+        "stem": "Which action is appropriate for a non-reactive NST?",
+        "choices": [
+          { "text": "Extend monitoring/acoustic stimulation as ordered and escalate to BPP/CST if needed", "isCorrect": true, "rationale": "Rules out fetal sleep cycle vs. compromise." },
+          { "text": "Discharge immediately without follow-up", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Ignore the result", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Give oral potassium", "isCorrect": false, "rationale": "Unrelated." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Perinatal Loss & Grief Support",
+    "stemTemplate": "In {barangay} birthing unit, a {age}-year-old mother experiences an intrauterine fetal demise at 34 weeks AOG.",
+    "items": [
+      {
+        "stem": "What is the MOST therapeutic nursing approach during acute perinatal grief?",
+        "choices": [
+          { "text": "Provide empathetic presence, validate feelings, and offer informed memory-making choices", "isCorrect": true, "rationale": "Supports healthy mourning without forcing decisions." },
+          { "text": "Say 'At least you can try again soon'", "isCorrect": false, "rationale": "Minimizes loss." },
+          { "text": "Avoid entering the room", "isCorrect": false, "rationale": "Increases abandonment." },
+          { "text": "Force immediate sedation without consent", "isCorrect": false, "rationale": "Non-therapeutic." }
+        ]
+      },
+      {
+        "stem": "Which physical postpartum care consideration applies after stillbirth?",
+        "choices": [
+          { "text": "Discuss lactation suppression/comfort options and monitor lochia/vitals", "isCorrect": true, "rationale": "Addresses physical involution and emotional distress." },
+          { "text": "Skip fundal checks", "isCorrect": false, "rationale": "Hemorrhage risk persists." },
+          { "text": "Ignore breast engorgement", "isCorrect": false, "rationale": "Can worsen pain." },
+          { "text": "No follow-up needed", "isCorrect": false, "rationale": "Postpartum care remains vital." }
+        ]
+      },
+      {
+        "stem": "How should the nurse handle requests to hold or see the baby?",
+        "choices": [
+          { "text": "Support the family's choice respectfully and prepare the infant gently", "isCorrect": true, "rationale": "Respects autonomy and grief rituals." },
+          { "text": "Refuse all requests categorically", "isCorrect": false, "rationale": "Can complicate grief." },
+          { "text": "Decide for the parents", "isCorrect": false, "rationale": "Paternalistic." },
+          { "text": "Rush them out", "isCorrect": false, "rationale": "Insensitive." }
+        ]
+      },
+      {
+        "stem": "Which resource supports long-term coping after discharge?",
+        "choices": [
+          { "text": "Counseling, support groups, and scheduled OB follow-up", "isCorrect": true, "rationale": "Monitors for complicated grief or PPD." },
+          { "text": "Complete social isolation", "isCorrect": false, "rationale": "Risk factor." },
+          { "text": "Discouraging partner communication", "isCorrect": false, "rationale": "Harmful." },
+          { "text": "Ignoring mood changes", "isCorrect": false, "rationale": "Unsafe." }
+        ]
+      },
+      {
+        "stem": "When documenting care, how should notes reflect the loss?",
+        "choices": [
+          { "text": "Objective, respectful, accurate clinical and psychosocial observations", "isCorrect": true, "rationale": "Maintains professionalism and continuity." },
+          { "text": "Judgmental commentary", "isCorrect": false, "rationale": "Unprofessional." },
+          { "text": "Omitting hemorrhage checks", "isCorrect": false, "rationale": "Unsafe." },
+          { "text": "Using nicknames without consent", "isCorrect": false, "rationale": "Avoid." }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Family Planning & Contraceptive Counseling",
+    "stemTemplate": "At the {barangay} reproductive health clinic, a {age}-year-old client requests contraception counseling.",
+    "items": [
+      {
+        "stem": "Which method requires medical eligibility screening for migraine with aura, smoking ≥35, or uncontrolled HTN?",
+        "choices": [
+          { "text": "Combined estrogen-progestin contraceptives", "isCorrect": true, "rationale": "Estrogen raises thromboembolic and stroke risk in these profiles." },
+          { "text": "Male condoms", "isCorrect": false, "rationale": "Barrier method without systemic hormone risk." },
+          { "text": "Copper IUD (generally, per eligibility)", "isCorrect": false, "rationale": "Non-hormonal." },
+          { "text": "Fertility awareness education", "isCorrect": false, "rationale": "Behavioral." }
+        ]
+      },
+      {
+        "stem": "What is a key instruction for missed combined oral contraceptive pills?",
+        "choices": [
+          { "text": "Follow current missed-pill guidelines and use backup contraception if indicated", "isCorrect": true, "rationale": "Prevents unintended pregnancy." },
+          { "text": "Take 10 pills at once", "isCorrect": false, "rationale": "Causes severe GI upset and no added protection." },
+          { "text": "Stop and never use backup", "isCorrect": false, "rationale": "Pregnancy risk." },
+          { "text": "Ignore permanently", "isCorrect": false, "rationale": "Unsafe." }
+        ]
+      },
+      {
+        "stem": "Which benefit applies to long-acting reversible contraceptives (LARC) like implants/IUDs?",
+        "choices": [
+          { "text": "High effectiveness with minimal user-error risk and rapid return to fertility after removal", "isCorrect": true, "rationale": "Strong adherence profile." },
+          { "text": "Protects against HIV/STIs", "isCorrect": false, "rationale": "Does not replace barrier protection." },
+          { "text": "Permanent sterilization", "isCorrect": false, "rationale": "Reversible." },
+          { "text": "Requires daily pill alarms", "isCorrect": false, "rationale": "False." }
+        ]
+      },
+      {
+        "stem": "Which warning sign after IUD insertion warrants prompt evaluation?",
+        "choices": [
+          { "text": "Severe lower abdominal pain, fever/chills, foul discharge, or missing strings", "isCorrect": true, "rationale": "Screens for PID, perforation, or expulsion." },
+          { "text": "Mild cramping for 1 day", "isCorrect": false, "rationale": "Common post-insertion." },
+          { "text": "Scheduled checkup", "isCorrect": false, "rationale": "Expected." },
+          { "text": "Normal appetite", "isCorrect": false, "rationale": "Unrelated." }
+        ]
+      },
+      {
+        "stem": "Which counseling approach best supports informed choice?",
+        "choices": [
+          { "text": "Unbiased, accurate comparison of efficacy, side effects, and STI protection", "isCorrect": true, "rationale": "Upholds reproductive autonomy." },
+          { "text": "Coercing one method", "isCorrect": false, "rationale": "Unethical." },
+          { "text": "Hiding side effects", "isCorrect": false, "rationale": "Disrupts trust." },
+          { "text": "Refusing questions", "isCorrect": false, "rationale": "Poor care." }
+        ]
+      }
+    ]
+  }
+]
