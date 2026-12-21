@@ -1325,6 +1325,119 @@ if (user.patternHash !== patternHash) {
     const AGES_INFANT = [2, 4, 6, 9, 12];
 
     // Procedural variant engine to build a complete 100-item exam (20 situations × 5 items each)
+    async function loadExternalSituations(npId, bankMode = 'combined') {
+      const files = npId === 'NP1'
+        ? (bankMode === 'set1'
+            ? ['./data/np1.json']
+            : bankMode === 'set2'
+              ? ['./data/np1_2.json']
+              : ['./data/np1.json', './data/np1_2.json'])
+        : [];
+
+      const loaded = [];
+      for (const path of files) {
+        try {
+          const res = await fetch(path, { cache: 'no-store' });
+          if (!res.ok) continue;
+          const data = await res.json();
+          if (Array.isArray(data)) loaded.push(...data);
+        } catch (_) {}
+      }
+
+      if (loaded.length > 0) {
+        return loaded.map(sit => ({
+          topic: sit.topic || `${npId} Case`,
+          makeStem: (v) =>
+            (sit.stemTemplate || sit.stem || '')
+              .replaceAll('{barangay}', v.barangay)
+              .replaceAll('{age}', String(v.age)),
+          items: Array.isArray(sit.items) ? sit.items : []
+        })).filter(sit => sit.items.length > 0);
+      }
+
+      return SITUATION_BANK[npId] || SITUATION_BANK.NP1;
+    }
+
+    async function buildExamFromBank(npId, bankMode = 'combined') {
+      const cat = NP_CATEGORIES.find(c => c.id === npId);
+      const templates = await loadExternalSituations(npId, bankMode);
+
+      const seenTopicMap = new Map();
+      templates.forEach(t => {
+        const key = `${t.topic}::${(t.items[0] && t.items[0].stem) || ''}`;
+        if (!seenTopicMap.has(key)) seenTopicMap.set(key, t);
+      });
+      const uniquePool = shuffleArray(Array.from(seenTopicMap.values()));
+
+      const seenKey = `pnle_seen_${currentUser || 'guest'}_${npId}_${bankMode}`;
+      let seenSet = new Set();
+      try { seenSet = new Set(JSON.parse(localStorage.getItem(seenKey) || '[]')); } catch (_) {}
+
+      const ranked = uniquePool
+        .map(t => ({ t, seen: seenSet.has(t.topic) ? 1 : 0, r: Math.random() }))
+        .sort((a, b) => (a.seen - b.seen) || (a.r - b.r))
+        .map(x => x.t);
+
+      const chosenSituations = ranked.slice(0, 20);
+      const situations = [];
+      const items = [];
+      const nextSeen = new Set(seenSet);
+
+      chosenSituations.forEach((tpl, s) => {
+        nextSeen.add(tpl.topic);
+        const variant = {
+          barangay: pickRandom(BARANGAYS),
+          age: npId === 'NP1' && tpl.topic.includes('Immunization')
+            ? pickRandom(AGES_INFANT)
+            : npId === 'NP2'
+              ? pickRandom(AGES_MATERNAL)
+              : pickRandom(AGES_ADULT)
+        };
+        const startItem = s * 5 + 1;
+        const endItem = startItem + tpl.items.length - 1;
+
+        situations.push({
+          number: s + 1,
+          startItem,
+          endItem,
+          topic: tpl.topic,
+          stem: tpl.makeStem(variant)
+        });
+
+        tpl.items.forEach((rawItem, idx) => {
+          const shuffledChoices = shuffleArray(rawItem.choices).map((ch, cIdx) => ({
+            letter: ['A', 'B', 'C', 'D'][cIdx],
+            text: ch.text,
+            isCorrect: !!ch.isCorrect,
+            rationale: ch.rationale || ''
+          }));
+          items.push({
+            number: startItem + idx,
+            situationNumber: s + 1,
+            topic: tpl.topic,
+            stem: rawItem.stem,
+            choices: shuffledChoices
+          });
+        });
+      });
+
+      if (nextSeen.size >= uniquePool.length) nextSeen.clear();
+      try { localStorage.setItem(seenKey, JSON.stringify(Array.from(nextSeen))); } catch (_) {}
+
+      return {
+        npId,
+        npTitle: cat.title,
+        npSubtitle: cat.subtitle,
+        startedAt: new Date().toISOString(),
+        finishedAt: null,
+        situations,
+        items,
+        answers: {},
+        flags: {},
+        reviewMode: false,
+        showAllRationales: false
+      };
+    }
     function generate100ItemExam(npId) {
       const cat = NP_CATEGORIES.find(c => c.id === npId);
       const templates = SITUATION_BANK[npId] || SITUATION_BANK.NP1;
