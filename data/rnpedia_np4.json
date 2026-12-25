@@ -1,0 +1,1312 @@
+[
+  {
+    "topic": "Endocrine: Diabetes & DKA",
+    "stemTemplate": "A {age}-year-old client with Type 1 Diabetes is brought to the ER with fruity breath, Kussmaul respirations, and blood glucose of 540 mg/dL.",
+    "items": [
+      {
+        "stem": "What is the nurse's FIRST priority in managing Diabetic Ketoacidosis (DKA)?",
+        "choices": [
+          {
+            "text": "IV fluid resuscitation with 0.9% Normal Saline",
+            "isCorrect": true,
+            "rationale": "Restoring intravascular volume comes before insulin therapy."
+          },
+          {
+            "text": "Administer oral metformin",
+            "isCorrect": false,
+            "rationale": "Oral agents are ineffective in acute DKA."
+          },
+          {
+            "text": "Give subcutaneous NPH insulin",
+            "isCorrect": false,
+            "rationale": "Regular IV insulin is used in DKA."
+          },
+          {
+            "text": "Give 50% dextrose IV",
+            "isCorrect": false,
+            "rationale": "Contraindicated when glucose is 540 mg/dL."
+          }
+        ]
+      },
+      {
+        "stem": "Which insulin type can safely be administered IV during DKA?",
+        "choices": [
+          {
+            "text": "Regular insulin (short-acting)",
+            "isCorrect": true,
+            "rationale": "Only Regular insulin (clear) is routinely given via IV infusion."
+          },
+          {
+            "text": "NPH insulin",
+            "isCorrect": false,
+            "rationale": "Cloudy, never given IV."
+          },
+          {
+            "text": "Insulin glargine (Lantus)",
+            "isCorrect": false,
+            "rationale": "Long-acting, never given IV."
+          },
+          {
+            "text": "Insulin detemir",
+            "isCorrect": false,
+            "rationale": "Long-acting, never given IV."
+          }
+        ]
+      },
+      {
+        "stem": "Which lab value MUST be monitored closely during IV insulin therapy because insulin shifts it into cells?",
+        "choices": [
+          {
+            "text": "Serum potassium (K+)",
+            "isCorrect": true,
+            "rationale": "Risk of rapid hypokalemia and cardiac arrhythmias."
+          },
+          {
+            "text": "Serum calcium",
+            "isCorrect": false,
+            "rationale": "Less acutely shifted by insulin."
+          },
+          {
+            "text": "Hemoglobin",
+            "isCorrect": false,
+            "rationale": "Not shifted by insulin."
+          },
+          {
+            "text": "ALT/AST",
+            "isCorrect": false,
+            "rationale": "Liver enzymes."
+          }
+        ]
+      },
+      {
+        "stem": "A diabetic client is sweaty, shaky, and confused with capillary blood glucose of 52 mg/dL. If awake and able to swallow, what should you give?",
+        "choices": [
+          {
+            "text": "15 g of fast-acting carbohydrate (e.g., 4 oz juice)",
+            "isCorrect": true,
+            "rationale": "Follow the 15-15 rule: 15 g carbs, recheck in 15 minutes."
+          },
+          {
+            "text": "1 mg IM glucagon",
+            "isCorrect": false,
+            "rationale": "Used when the client is unconscious or unable to swallow."
+          },
+          {
+            "text": "Diet soda",
+            "isCorrect": false,
+            "rationale": "Contains no glucose."
+          },
+          {
+            "text": "Extra dose of Regular insulin",
+            "isCorrect": false,
+            "rationale": "Fatal mistake."
+          }
+        ]
+      },
+      {
+        "stem": "Which long-term test reflects average blood glucose control over the past 2–3 months?",
+        "choices": [
+          {
+            "text": "Hemoglobin A1c (HbA1c)",
+            "isCorrect": true,
+            "rationale": "Measures glycated hemoglobin over the ~90–120 day RBC lifespan."
+          },
+          {
+            "text": "Fasting blood sugar",
+            "isCorrect": false,
+            "rationale": "Snapshot of a single morning."
+          },
+          {
+            "text": "Urine ketones",
+            "isCorrect": false,
+            "rationale": "Detects acute fat breakdown."
+          },
+          {
+            "text": "Random blood sugar",
+            "isCorrect": false,
+            "rationale": "Single point-in-time reading."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Neurology: Stroke & Increased ICP",
+    "stemTemplate": "A {age}-year-old client arrives with sudden right-sided weakness, facial droop, and slurred speech starting 1 hour ago.",
+    "items": [
+      {
+        "stem": "What is the FIRST diagnostic test required before considering thrombolytic therapy (tPA)?",
+        "choices": [
+          {
+            "text": "Non-contrast head CT scan",
+            "isCorrect": true,
+            "rationale": "Must rule out hemorrhagic stroke before giving clot-busting drugs."
+          },
+          {
+            "text": "Lumbar puncture",
+            "isCorrect": false,
+            "rationale": "Delayed and risky if ICP is elevated."
+          },
+          {
+            "text": "EEG",
+            "isCorrect": false,
+            "rationale": "Evaluates seizures, not acute stroke."
+          },
+          {
+            "text": "Carotid ultrasound",
+            "isCorrect": false,
+            "rationale": "Not the immediate first test."
+          }
+        ]
+      },
+      {
+        "stem": "Which triad of vital signs (Cushing's triad) indicates dangerously increased intracranial pressure (ICP)?",
+        "choices": [
+          {
+            "text": "Hypertension with widened pulse pressure, bradycardia, irregular respirations",
+            "isCorrect": true,
+            "rationale": "Classic late sign of brainstem herniation."
+          },
+          {
+            "text": "Hypotension, tachycardia, tachypnea",
+            "isCorrect": false,
+            "rationale": "Classic shock triad."
+          },
+          {
+            "text": "Fever, stiff neck, rash",
+            "isCorrect": false,
+            "rationale": "Meningitis."
+          },
+          {
+            "text": "Low BP, low HR, pinpoint pupils",
+            "isCorrect": false,
+            "rationale": "Opioid overdose/neurogenic."
+          }
+        ]
+      },
+      {
+        "stem": "Which position best promotes venous drainage and reduces increased ICP?",
+        "choices": [
+          {
+            "text": "Head of bed elevated 30 degrees with neck in neutral midline position",
+            "isCorrect": true,
+            "rationale": "Optimizes jugular venous outflow without obstructing cerebral flow."
+          },
+          {
+            "text": "Flat supine with neck flexed",
+            "isCorrect": false,
+            "rationale": "Increases ICP."
+          },
+          {
+            "text": "Trendelenburg",
+            "isCorrect": false,
+            "rationale": "Severely increases ICP."
+          },
+          {
+            "text": "Prone",
+            "isCorrect": false,
+            "rationale": "Increases ICP."
+          }
+        ]
+      },
+      {
+        "stem": "Which osmotic diuretic is commonly administered IV to decrease cerebral edema?",
+        "choices": [
+          {
+            "text": "Mannitol",
+            "isCorrect": true,
+            "rationale": "Mannitol draws fluid out of brain tissue into the intravascular space."
+          },
+          {
+            "text": "Furosemide alone",
+            "isCorrect": false,
+            "rationale": "Loop diuretic, less effective than mannitol for acute ICP."
+          },
+          {
+            "text": "Spironolactone",
+            "isCorrect": false,
+            "rationale": "Potassium-sparing diuretic."
+          },
+          {
+            "text": "0.45% NaCl",
+            "isCorrect": false,
+            "rationale": "Hypotonic fluids worsen cerebral edema!"
+          }
+        ]
+      },
+      {
+        "stem": "A client with left-hemisphere stroke experiences difficulty speaking and understanding. This is termed:",
+        "choices": [
+          {
+            "text": "Aphasia",
+            "isCorrect": true,
+            "rationale": "Left hemisphere houses Broca's and Wernicke's language centers."
+          },
+          {
+            "text": "Dysphagia",
+            "isCorrect": false,
+            "rationale": "Difficulty swallowing."
+          },
+          {
+            "text": "Ataxia",
+            "isCorrect": false,
+            "rationale": "Loss of coordination."
+          },
+          {
+            "text": "Diplopia",
+            "isCorrect": false,
+            "rationale": "Double vision."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Renal & Urologic Disorders",
+    "stemTemplate": "A {age}-year-old client with End-Stage Renal Disease (ESRD) is scheduled for hemodialysis.",
+    "items": [
+      {
+        "stem": "For a client with a left-arm arteriovenous (AV) fistula, which nursing action is strictly PROHIBITED on that arm?",
+        "choices": [
+          {
+            "text": "Taking blood pressure or performing venipuncture",
+            "isCorrect": true,
+            "rationale": "Compressing or puncturing the AV fistula risks thrombosis and permanent loss of access."
+          },
+          {
+            "text": "Palpating for a thrill",
+            "isCorrect": false,
+            "rationale": "Expected daily assessment."
+          },
+          {
+            "text": "Auscultating for a bruit",
+            "isCorrect": false,
+            "rationale": "Expected daily assessment."
+          },
+          {
+            "text": "Checking radial pulse",
+            "isCorrect": false,
+            "rationale": "Safe assessment."
+          }
+        ]
+      },
+      {
+        "stem": "What is the normal expected finding when palpating and auscultating a patent AV fistula?",
+        "choices": [
+          {
+            "text": "Palpable thrill and audible bruit",
+            "isCorrect": true,
+            "rationale": "Confirms turbulent, unobstructed blood flow through the fistula."
+          },
+          {
+            "text": "Cool, pale fingers and absent pulse",
+            "isCorrect": false,
+            "rationale": "Indicates arterial steal syndrome (ischemia)."
+          },
+          {
+            "text": "Red, hot, purulent swelling",
+            "isCorrect": false,
+            "rationale": "Indicates infection."
+          },
+          {
+            "text": "Complete silence and firmness",
+            "isCorrect": false,
+            "rationale": "Indicates thrombosis/clotting."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication should the nurse HOLD just before a scheduled hemodialysis session (unless ordered otherwise)?",
+        "choices": [
+          {
+            "text": "Antihypertensives (and dialyzable medications)",
+            "isCorrect": true,
+            "rationale": "Antihypertensives can cause severe hypotension during fluid removal on dialysis."
+          },
+          {
+            "text": "Calcium supplements",
+            "isCorrect": false,
+            "rationale": "Not the immediate pre-dialysis hypotension risk."
+          },
+          {
+            "text": "Multivitamins",
+            "isCorrect": false,
+            "rationale": "Often given after dialysis."
+          },
+          {
+            "text": "Stool softeners",
+            "isCorrect": false,
+            "rationale": "Not the acute priority."
+          }
+        ]
+      },
+      {
+        "stem": "Which complication of peritoneal dialysis is indicated by cloudy effluent drainage and abdominal pain?",
+        "choices": [
+          {
+            "text": "Peritonitis",
+            "isCorrect": true,
+            "rationale": "Cloudy dialysate outflow is the earliest hallmark sign of peritonitis."
+          },
+          {
+            "text": "Normal ultrafiltration",
+            "isCorrect": false,
+            "rationale": "Normal effluent should be clear and pale yellow."
+          },
+          {
+            "text": "Hyperkalemia",
+            "isCorrect": false,
+            "rationale": "Not indicated by cloudy effluent."
+          },
+          {
+            "text": "Hypoglycemia",
+            "isCorrect": false,
+            "rationale": "Dialysate actually contains dextrose."
+          }
+        ]
+      },
+      {
+        "stem": "Which electrolyte imbalance is commonly seen in Acute Kidney Injury (AKI)?",
+        "choices": [
+          {
+            "text": "Hyperkalemia",
+            "isCorrect": true,
+            "rationale": "Impaired renal excretion causes potassium accumulation."
+          },
+          {
+            "text": "Hypokalemia",
+            "isCorrect": false,
+            "rationale": "Less common in oliguric AKI."
+          },
+          {
+            "text": "Hypercalcemia",
+            "isCorrect": false,
+            "rationale": "AKI usually causes hypocalcemia."
+          },
+          {
+            "text": "Hypophosphatemia",
+            "isCorrect": false,
+            "rationale": "AKI causes hyperphosphatemia."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Burns & Fluid Resuscitation",
+    "stemTemplate": "A {age}-year-old adult sustains partial- and full-thickness burns covering 40% Total Body Surface Area (TBSA).",
+    "items": [
+      {
+        "stem": "Using the Parkland formula (4 mL × kg × %TBSA), how much Lactated Ringer's should a 70 kg patient receive in the FIRST 24 HOURS?",
+        "choices": [
+          {
+            "text": "11,200 mL (half in first 8 hours)",
+            "isCorrect": true,
+            "rationale": "4 × 70 × 40 = 11,200 mL; 5,600 mL is given in the first 8 hours from the time of burn."
+          },
+          {
+            "text": "5,600 mL total",
+            "isCorrect": false,
+            "rationale": "That is only the first 8-hour portion."
+          },
+          {
+            "text": "2,800 mL total",
+            "isCorrect": false,
+            "rationale": "Far too low."
+          },
+          {
+            "text": "22,400 mL total",
+            "isCorrect": false,
+            "rationale": "Double the formula."
+          }
+        ]
+      },
+      {
+        "stem": "In the FIRST 24 hours after a major burn, which life-threatening fluid shift occurs?",
+        "choices": [
+          {
+            "text": "Hypovolemic shock (third-spacing) and hyperkalemia",
+            "isCorrect": true,
+            "rationale": "Capillary leak shifts fluid to tissues, and lysed cells release potassium."
+          },
+          {
+            "text": "Fluid overload and hypokalemia",
+            "isCorrect": false,
+            "rationale": "Occurs later in the diuretic/remobilization phase."
+          },
+          {
+            "text": "Hypernatremia immediately",
+            "isCorrect": false,
+            "rationale": "Sodium shifts into interstitial space causing hyponatremia."
+          },
+          {
+            "text": "Hypothermia only",
+            "isCorrect": false,
+            "rationale": "Fluid resuscitation takes priority alongside warming."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding indicates an immediate inhalation injury requiring early intubation?",
+        "choices": [
+          {
+            "text": "Singed nasal hairs, soot in sputum, and hoarseness",
+            "isCorrect": true,
+            "rationale": "Airway edema progresses rapidly; intubate early before obstruction."
+          },
+          {
+            "text": "First-degree sunburn on the calf",
+            "isCorrect": false,
+            "rationale": "No airway risk."
+          },
+          {
+            "text": "Mild thirst",
+            "isCorrect": false,
+            "rationale": "Expected, not airway obstruction."
+          },
+          {
+            "text": "Pulse of 80 bpm",
+            "isCorrect": false,
+            "rationale": "Normal."
+          }
+        ]
+      },
+      {
+        "stem": "What is the BEST indicator of adequate fluid resuscitation in a burn victim?",
+        "choices": [
+          {
+            "text": "Urine output of 0.5–1 mL/kg/hr (approx. 30–50 mL/hr)",
+            "isCorrect": true,
+            "rationale": "Direct marker of end-organ perfusion."
+          },
+          {
+            "text": "Heart rate of 130 bpm",
+            "isCorrect": false,
+            "rationale": "Indicates ongoing hypovolemia or pain."
+          },
+          {
+            "text": "Dry cracked lips",
+            "isCorrect": false,
+            "rationale": "Poor indicator."
+          },
+          {
+            "text": "Absent bowel sounds",
+            "isCorrect": false,
+            "rationale": "Paralytic ileus is common initially."
+          }
+        ]
+      },
+      {
+        "stem": "Which topical antimicrobial agent is commonly used for deep burns but can cause transient leukopenia?",
+        "choices": [
+          {
+            "text": "Silver sulfadiazine (Silvadene)",
+            "isCorrect": true,
+            "rationale": "Broad-spectrum burn cream; avoid in sulfa allergy."
+          },
+          {
+            "text": "Bacitracin only",
+            "isCorrect": false,
+            "rationale": "Used for minor superficial burns."
+          },
+          {
+            "text": "Hydrogen peroxide",
+            "isCorrect": false,
+            "rationale": "Cytotoxic to granulating tissue."
+          },
+          {
+            "text": "Rubbing alcohol",
+            "isCorrect": false,
+            "rationale": "Severely damages burn tissue."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Emergency & Disaster Triage",
+    "stemTemplate": "Multiple victims arrive at {barangay} ER following a highway bus collision. The nurse uses START triage.",
+    "items": [
+      {
+        "stem": "Which triage tag color is assigned to a victim with airway obstruction or severe uncontrolled bleeding who can survive with immediate care?",
+        "choices": [
+          {
+            "text": "RED (Immediate)",
+            "isCorrect": true,
+            "rationale": "Immediate life-saving intervention required."
+          },
+          {
+            "text": "YELLOW (Delayed)",
+            "isCorrect": false,
+            "rationale": "Serious injuries but stable for a short delay."
+          },
+          {
+            "text": "GREEN (Minor / Walking wounded)",
+            "isCorrect": false,
+            "rationale": "Minor injuries."
+          },
+          {
+            "text": "BLACK (Expectant / Deceased)",
+            "isCorrect": false,
+            "rationale": "Dead or non-survivable injuries with limited resources."
+          }
+        ]
+      },
+      {
+        "stem": "A victim is walking around asking about his luggage with minor scratches on his forearm. What tag does he receive?",
+        "choices": [
+          {
+            "text": "GREEN (Minor)",
+            "isCorrect": true,
+            "rationale": "Walking wounded receive green tags."
+          },
+          {
+            "text": "RED",
+            "isCorrect": false,
+            "rationale": "No immediate life threat."
+          },
+          {
+            "text": "YELLOW",
+            "isCorrect": false,
+            "rationale": "Not delayed priority."
+          },
+          {
+            "text": "BLACK",
+            "isCorrect": false,
+            "rationale": "Not expectant."
+          }
+        ]
+      },
+      {
+        "stem": "A victim is not breathing even after repositioning the airway twice. Under mass-casualty START triage, what tag is assigned?",
+        "choices": [
+          {
+            "text": "BLACK (Expectant)",
+            "isCorrect": true,
+            "rationale": "In mass-casualty disaster triage, apneic victims after airway maneuver are tagged Black."
+          },
+          {
+            "text": "RED",
+            "isCorrect": false,
+            "rationale": "Resources must go to salvageable victims."
+          },
+          {
+            "text": "YELLOW",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "GREEN",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "In a regular hospital ER (non-disaster), which patient is seen FIRST?",
+        "choices": [
+          {
+            "text": "A 55-year-old with stridor and SpO2 84%",
+            "isCorrect": true,
+            "rationale": "Airway/breathing compromise always takes top priority."
+          },
+          {
+            "text": "A 22-year-old with a sprained ankle",
+            "isCorrect": false,
+            "rationale": "Non-urgent."
+          },
+          {
+            "text": "A 40-year-old requesting a refill for BP meds",
+            "isCorrect": false,
+            "rationale": "Non-urgent."
+          },
+          {
+            "text": "A 10-year-old with a minor earache",
+            "isCorrect": false,
+            "rationale": "Semi-urgent."
+          }
+        ]
+      },
+      {
+        "stem": "What is the first step when managing a patient in anaphylactic shock?",
+        "choices": [
+          {
+            "text": "IM Epinephrine (1:1000) into the mid-outer thigh",
+            "isCorrect": true,
+            "rationale": "Epinephrine rapidly reverses bronchospasm and vasodilation."
+          },
+          {
+            "text": "Oral diphenhydramine alone",
+            "isCorrect": false,
+            "rationale": "Too slow for anaphylaxis."
+          },
+          {
+            "text": "Cold compress",
+            "isCorrect": false,
+            "rationale": "Inadequate."
+          },
+          {
+            "text": "Wait 30 minutes to observe",
+            "isCorrect": false,
+            "rationale": "Fatal delay."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Endocrine: Thyroid Disorders",
+    "stemTemplate": "A {age}-year-old female presents with heat intolerance, weight loss, exophthalmos, and tachycardia.",
+    "items": [
+      {
+        "stem": "Heat intolerance, palpitations, and exophthalmos are classic for:",
+        "choices": [
+          {
+            "text": "Hyperthyroidism (Graves' disease)",
+            "isCorrect": true,
+            "rationale": "Excess thyroid hormone speeds up metabolism."
+          },
+          {
+            "text": "Hypothyroidism (Myxedema)",
+            "isCorrect": false,
+            "rationale": "Presents with cold intolerance, weight gain, bradycardia."
+          },
+          {
+            "text": "Addison's disease",
+            "isCorrect": false,
+            "rationale": "Adrenal insufficiency."
+          },
+          {
+            "text": "Cushing's syndrome",
+            "isCorrect": false,
+            "rationale": "Excess cortisol."
+          }
+        ]
+      },
+      {
+        "stem": "Which life-threatening emergency occurs in untreated severe hyperthyroidism?",
+        "choices": [
+          {
+            "text": "Thyroid storm (fever, extreme tachycardia, delirium)",
+            "isCorrect": true,
+            "rationale": "Requires urgent cooling, beta-blockers, and antithyroid drugs."
+          },
+          {
+            "text": "Myxedema coma",
+            "isCorrect": false,
+            "rationale": "Occurs in severe hypothyroidism."
+          },
+          {
+            "text": "DKA",
+            "isCorrect": false,
+            "rationale": "Occurs in diabetes."
+          },
+          {
+            "text": "Tetany",
+            "isCorrect": false,
+            "rationale": "Occurs in hypocalcemia."
+          }
+        ]
+      },
+      {
+        "stem": "After a thyroidectomy, the nurse places a tracheostomy tray at the bedside primarily to manage:",
+        "choices": [
+          {
+            "text": "Airway obstruction from edema or hematoma",
+            "isCorrect": true,
+            "rationale": "Post-op bleeding/swelling can rapidly compress the trachea."
+          },
+          {
+            "text": "Hypertension",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Constipation",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Dry skin",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Tingling around the mouth (circumoral paresthesia) and muscle spasms after thyroidectomy indicate:",
+        "choices": [
+          {
+            "text": "Hypocalcemia (accidental parathyroid damage)",
+            "isCorrect": true,
+            "rationale": "Assess Chvostek's and Trousseau's signs; keep calcium gluconate ready."
+          },
+          {
+            "text": "Hyperkalemia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Hyperglycemia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Hyponatremia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "When should levothyroxine (Synthroid) be taken by a hypothyroid client?",
+        "choices": [
+          {
+            "text": "In the morning on an empty stomach, 30–60 minutes before breakfast",
+            "isCorrect": true,
+            "rationale": "Maximizes consistent absorption."
+          },
+          {
+            "text": "With dinner and calcium pills",
+            "isCorrect": false,
+            "rationale": "Food and calcium impair absorption."
+          },
+          {
+            "text": "Only when feeling tired",
+            "isCorrect": false,
+            "rationale": "Must be taken daily consistently."
+          },
+          {
+            "text": "At midnight",
+            "isCorrect": false,
+            "rationale": "Can cause insomnia."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Musculoskeletal & Fractures",
+    "stemTemplate": "A {age}-year-old client has a plaster cast applied to the right forearm after a radius fracture.",
+    "items": [
+      {
+        "stem": "Which finding is an EARLY sign of acute compartment syndrome?",
+        "choices": [
+          {
+            "text": "Severe pain out of proportion to injury, worsened by passive stretch",
+            "isCorrect": true,
+            "rationale": "Pain unrelieved by opioids is the hallmark early warning sign."
+          },
+          {
+            "text": "Mild itching under cast",
+            "isCorrect": false,
+            "rationale": "Common benign complaint."
+          },
+          {
+            "text": "Cast feeling slightly warm while drying",
+            "isCorrect": false,
+            "rationale": "Normal exothermic reaction."
+          },
+          {
+            "text": "Normal capillary refill <2 sec",
+            "isCorrect": false,
+            "rationale": "Normal perfusion."
+          }
+        ]
+      },
+      {
+        "stem": "What are the classic '6 Ps' of acute arterial compromise / compartment syndrome?",
+        "choices": [
+          {
+            "text": "Pain, Pallor, Pulselessness, Paresthesia, Paralysis, Poikilothermia",
+            "isCorrect": true,
+            "rationale": "Late signs like pulselessness indicate imminent necrosis."
+          },
+          {
+            "text": "Polyuria, Polydipsia, Polyphagia",
+            "isCorrect": false,
+            "rationale": "Diabetes mellitus."
+          },
+          {
+            "text": "Pain, Pyuria, Proteinuria",
+            "isCorrect": false,
+            "rationale": "UTI."
+          },
+          {
+            "text": "Ptosis, Palsy, Pupillary dilation",
+            "isCorrect": false,
+            "rationale": "CN III palsy."
+          }
+        ]
+      },
+      {
+        "stem": "After a total hip arthroplasty, which position must the nurse teach the patient to AVOID?",
+        "choices": [
+          {
+            "text": "Hip flexion >90 degrees and crossing the legs (adduction)",
+            "isCorrect": true,
+            "rationale": "Prevents prosthetic hip dislocation."
+          },
+          {
+            "text": "Keeping an abduction pillow between legs",
+            "isCorrect": false,
+            "rationale": "Recommended."
+          },
+          {
+            "text": "Sleeping on the back",
+            "isCorrect": false,
+            "rationale": "Safe."
+          },
+          {
+            "text": "Using a raised toilet seat",
+            "isCorrect": false,
+            "rationale": "Recommended."
+          }
+        ]
+      },
+      {
+        "stem": "How should the nurse handle a wet plaster cast?",
+        "choices": [
+          {
+            "text": "Support with the palms of the hands, not fingertips",
+            "isCorrect": true,
+            "rationale": "Fingertips indent the wet cast, creating pressure sores inside."
+          },
+          {
+            "text": "Dry it with a hot hairdryer",
+            "isCorrect": false,
+            "rationale": "Can burn skin beneath cast."
+          },
+          {
+            "text": "Cover immediately with a plastic bag",
+            "isCorrect": false,
+            "rationale": "Traps moisture."
+          },
+          {
+            "text": "Insert a knitting needle to scratch",
+            "isCorrect": false,
+            "rationale": "Causes skin breakdown and infection."
+          }
+        ]
+      },
+      {
+        "stem": "A client with a femur fracture suddenly develops dyspnea, confusion, and petechiae on the chest. Suspect:",
+        "choices": [
+          {
+            "text": "Fat embolism syndrome",
+            "isCorrect": true,
+            "rationale": "Classic triad: respiratory distress, neuro changes, petechial rash."
+          },
+          {
+            "text": "Simple anxiety",
+            "isCorrect": false,
+            "rationale": "Dangerous misdiagnosis."
+          },
+          {
+            "text": "Allergic rhinitis",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Dehydration",
+            "isCorrect": false,
+            "rationale": "Does not cause petechiae."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Oncology & Chemotherapy Safety",
+    "stemTemplate": "A {age}-year-old client receiving chemotherapy develops a WBC count of 1,200/mm3.",
+    "items": [
+      {
+        "stem": "A neutrophil count (ANC) below 500/mm3 places the patient at extreme risk for:",
+        "choices": [
+          {
+            "text": "Neutropenic sepsis (life-threatening infection)",
+            "isCorrect": true,
+            "rationale": "Implement neutropenic precautions immediately."
+          },
+          {
+            "text": "Fluid overload",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Polycythemia",
+            "isCorrect": false,
+            "rationale": "Opposite condition."
+          },
+          {
+            "text": "Hypoglycemia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which item should be REMOVED from the room of a severely neutropenic patient?",
+        "choices": [
+          {
+            "text": "Fresh cut flowers and raw unpeeled fruits",
+            "isCorrect": true,
+            "rationale": "Harbor bacteria and fungi that can cause fatal infection."
+          },
+          {
+            "text": "Sealed bottled water",
+            "isCorrect": false,
+            "rationale": "Safe."
+          },
+          {
+            "text": "Clean cotton blankets",
+            "isCorrect": false,
+            "rationale": "Safe."
+          },
+          {
+            "text": "Digital thermometer",
+            "isCorrect": false,
+            "rationale": "Essential for monitoring fever."
+          }
+        ]
+      },
+      {
+        "stem": "Which fever reading in a neutropenic patient constitutes a medical emergency?",
+        "choices": [
+          {
+            "text": "Single oral temperature ≥38.3°C (101°F) or ≥38.0°C for 1 hour",
+            "isCorrect": true,
+            "rationale": "Requires immediate blood cultures and broad-spectrum IV antibiotics."
+          },
+          {
+            "text": "36.5°C",
+            "isCorrect": false,
+            "rationale": "Normal."
+          },
+          {
+            "text": "37.0°C",
+            "isCorrect": false,
+            "rationale": "Normal."
+          },
+          {
+            "text": "37.2°C",
+            "isCorrect": false,
+            "rationale": "Normal."
+          }
+        ]
+      },
+      {
+        "stem": "Which nursing intervention helps prevent mucositis (mouth sores) during chemotherapy?",
+        "choices": [
+          {
+            "text": "Frequent gentle rinses with normal saline or baking soda solution",
+            "isCorrect": true,
+            "rationale": "Maintains mucosal moisture without irritation."
+          },
+          {
+            "text": "Using alcohol-based mouthwash",
+            "isCorrect": false,
+            "rationale": "Dries and burns mucosa."
+          },
+          {
+            "text": "Eating spicy, acidic foods",
+            "isCorrect": false,
+            "rationale": "Worsens pain."
+          },
+          {
+            "text": "Brushing vigorously with a hard-bristle brush",
+            "isCorrect": false,
+            "rationale": "Causes bleeding."
+          }
+        ]
+      },
+      {
+        "stem": "What is the purpose of giving ondansetron (Zofran) BEFORE chemotherapy?",
+        "choices": [
+          {
+            "text": "Prevent chemotherapy-induced nausea and vomiting (CINV)",
+            "isCorrect": true,
+            "rationale": "5-HT3 receptor antagonist is most effective when given prophylactically."
+          },
+          {
+            "text": "Kill cancer cells",
+            "isCorrect": false,
+            "rationale": "Antiemetic, not cytotoxic."
+          },
+          {
+            "text": "Boost RBC count",
+            "isCorrect": false,
+            "rationale": "Epoetin does that."
+          },
+          {
+            "text": "Lower fever",
+            "isCorrect": false,
+            "rationale": "Not an antipyretic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Sensory: Glaucoma & Cataracts",
+    "stemTemplate": "A {age}-year-old client visits the eye clinic with blurred vision.",
+    "items": [
+      {
+        "stem": "Which type of glaucoma is a true ophthalmic emergency presenting with severe eye pain, halos around lights, and nausea?",
+        "choices": [
+          {
+            "text": "Acute angle-closure glaucoma",
+            "isCorrect": true,
+            "rationale": "Rapid rise in intraocular pressure can cause permanent blindness within hours."
+          },
+          {
+            "text": "Open-angle glaucoma",
+            "isCorrect": false,
+            "rationale": "Painless, gradual loss of peripheral vision ('tunnel vision')."
+          },
+          {
+            "text": "Cataract",
+            "isCorrect": false,
+            "rationale": "Painless cloudy lens."
+          },
+          {
+            "text": "Conjunctivitis",
+            "isCorrect": false,
+            "rationale": "Pink eye, no halos/severe IOP spike."
+          }
+        ]
+      },
+      {
+        "stem": "Which class of eye drops MUST be avoided in acute angle-closure glaucoma?",
+        "choices": [
+          {
+            "text": "Mydriatics / anticholinergics (e.g., atropine)",
+            "isCorrect": true,
+            "rationale": "Dilating the pupil further blocks aqueous humor outflow."
+          },
+          {
+            "text": "Miotics (pilocarpine)",
+            "isCorrect": false,
+            "rationale": "Constricts pupil to open drainage angle."
+          },
+          {
+            "text": "Beta-blockers (timolol)",
+            "isCorrect": false,
+            "rationale": "Decreases aqueous humor production."
+          },
+          {
+            "text": "Carbonic anhydrase inhibitors",
+            "isCorrect": false,
+            "rationale": "Lowers IOP."
+          }
+        ]
+      },
+      {
+        "stem": "After cataract surgery, which activity should the patient AVOID?",
+        "choices": [
+          {
+            "text": "Bending at the waist, heavy lifting, or straining",
+            "isCorrect": true,
+            "rationale": "Increases intraocular pressure and risks wound dehiscence."
+          },
+          {
+            "text": "Wearing dark sunglasses outdoors",
+            "isCorrect": false,
+            "rationale": "Recommended."
+          },
+          {
+            "text": "Taking prescribed antibiotic drops",
+            "isCorrect": false,
+            "rationale": "Recommended."
+          },
+          {
+            "text": "Wearing the eye shield while sleeping",
+            "isCorrect": false,
+            "rationale": "Recommended."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding is classic for a detached retina?",
+        "choices": [
+          {
+            "text": "Sudden flashes of light, floaters, and a 'curtain' over the visual field",
+            "isCorrect": true,
+            "rationale": "Surgical emergency requiring bedrest and immediate ophthalmology consult."
+          },
+          {
+            "text": "Gradual yellowing of vision",
+            "isCorrect": false,
+            "rationale": "Cataract."
+          },
+          {
+            "text": "Itchy watery eyes",
+            "isCorrect": false,
+            "rationale": "Allergic conjunctivitis."
+          },
+          {
+            "text": "Yellow crusting on lashes",
+            "isCorrect": false,
+            "rationale": "Bacterial conjunctivitis."
+          }
+        ]
+      },
+      {
+        "stem": "When instilling eye drops, where should the nurse apply gentle pressure to prevent systemic absorption?",
+        "choices": [
+          {
+            "text": "Inner canthus (nasolacrimal duct) for 30–60 seconds",
+            "isCorrect": true,
+            "rationale": "Punctal occlusion keeps the drug in the eye."
+          },
+          {
+            "text": "Directly on the cornea",
+            "isCorrect": false,
+            "rationale": "Damages cornea."
+          },
+          {
+            "text": "Outer canthus",
+            "isCorrect": false,
+            "rationale": "Ineffective."
+          },
+          {
+            "text": "Upper eyelid crease",
+            "isCorrect": false,
+            "rationale": "Ineffective."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Immune: Lupus & HIV",
+    "stemTemplate": "A {age}-year-old client is evaluated for chronic autoimmune symptoms.",
+    "items": [
+      {
+        "stem": "A classic butterfly-shaped (malar) rash across the cheeks and bridge of the nose suggests:",
+        "choices": [
+          {
+            "text": "Systemic Lupus Erythematosus (SLE)",
+            "isCorrect": true,
+            "rationale": "Often triggered or worsened by sun exposure."
+          },
+          {
+            "text": "Rheumatoid arthritis",
+            "isCorrect": false,
+            "rationale": "Joint symmetry without malar rash."
+          },
+          {
+            "text": "Gout",
+            "isCorrect": false,
+            "rationale": "Affects great toe/joints."
+          },
+          {
+            "text": "Psoriasis",
+            "isCorrect": false,
+            "rationale": "Silvery plaques on extensor surfaces."
+          }
+        ]
+      },
+      {
+        "stem": "What is the MOST important lifestyle instruction for a client with SLE to prevent flares?",
+        "choices": [
+          {
+            "text": "Avoid direct sunlight and wear broad-spectrum sunscreen",
+            "isCorrect": true,
+            "rationale": "UV light triggers severe SLE flares."
+          },
+          {
+            "text": "Take hot sunbathing sessions",
+            "isCorrect": false,
+            "rationale": "Triggers flares."
+          },
+          {
+            "text": "Stop prescribed steroids abruptly",
+            "isCorrect": false,
+            "rationale": "Causes adrenal crisis."
+          },
+          {
+            "text": "Ignore fever or joint pain",
+            "isCorrect": false,
+            "rationale": "Can signal flare or infection."
+          }
+        ]
+      },
+      {
+        "stem": "Which lab count tracks immune status and guides initiation of opportunistic infection prophylaxis in HIV?",
+        "choices": [
+          {
+            "text": "CD4+ T-cell count",
+            "isCorrect": true,
+            "rationale": "CD4 <200 cells/mm3 defines AIDS."
+          },
+          {
+            "text": "Serum calcium",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Platelets alone",
+            "isCorrect": false,
+            "rationale": "Not the main HIV immune marker."
+          },
+          {
+            "text": "Troponin",
+            "isCorrect": false,
+            "rationale": "Cardiac marker."
+          }
+        ]
+      },
+      {
+        "stem": "Which opportunistic infection is strongly associated with CD4 <200/mm3 and requires TMP-SMX (Bactrim) prophylaxis?",
+        "choices": [
+          {
+            "text": "Pneumocystis jirovecii pneumonia (PCP)",
+            "isCorrect": true,
+            "rationale": "Common AIDS-defining fungal pneumonia."
+          },
+          {
+            "text": "Common cold",
+            "isCorrect": false,
+            "rationale": "Viral URI."
+          },
+          {
+            "text": "Strep throat",
+            "isCorrect": false,
+            "rationale": "Bacterial pharyngitis."
+          },
+          {
+            "text": "Chickenpox",
+            "isCorrect": false,
+            "rationale": "Viral."
+          }
+        ]
+      },
+      {
+        "stem": "In a client receiving antiretroviral therapy (ART), what is the key to preventing drug resistance?",
+        "choices": [
+          {
+            "text": "Strict daily adherence to the medication schedule",
+            "isCorrect": true,
+            "rationale": "Missing doses allows viral mutation and resistance."
+          },
+          {
+            "text": "Taking pills only when feeling sick",
+            "isCorrect": false,
+            "rationale": "Causes rapid resistance."
+          },
+          {
+            "text": "Sharing medications with family",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Stopping ART once viral load is undetectable",
+            "isCorrect": false,
+            "rationale": "Causes viral rebound."
+          }
+        ]
+      }
+    ]
+  }
+]
