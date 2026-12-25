@@ -20,10 +20,8 @@
       --border-warm: #EDE0B3;
       --correct-bg: #EAF7EE;
       --correct-border: #27AE60;
-      --correct-text: #196F3D;
       --wrong-bg: #FDECEA;
       --wrong-border: #E74C3C;
-      --wrong-text: #922B21;
     }
 
     * { box-sizing: border-box; }
@@ -111,11 +109,11 @@
             Nursing Licensure Practice Hub
           </h1>
           <p class="text-sm text-[#566573] leading-relaxed mb-6">
-            Warm cream interface for <strong>Nursing Practice I–V</strong> drills with instant clinical rationales and cross-device score sync.
+            Warm cream interface for <strong>Nursing Practice I–V</strong> drills and <strong>RN Pedia (1–50)</strong> sets with instant clinical rationales and cross-device score sync.
           </p>
           <ul class="space-y-2.5 text-sm text-[#2C3E50]">
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>100 items per exam</strong> — 20 clinical situations × 5 consecutive items</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>Instant rationales</strong> — Full explanations on every attempt</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>100 items per NP exam</strong> — 20 clinical situations × 5 consecutive items</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>50 items per RN Pedia set</strong> — Separate NP1–NP5 JSON decks</span></li>
             <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>9-Dot Pattern Lock</strong> — Synced per username</span></li>
           </ul>
         </div>
@@ -186,24 +184,13 @@
     </header>
 
     <main id="dashboard-view" class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
-      <!-- RN Pedia Banner Card (matches mockup) -->
-      <section id="rnpedia-banner" class="cream-card rounded-3xl p-6 sm:p-7 animate-fade">
-        <div class="flex flex-wrap items-start justify-between gap-4">
-          <div>
-            <h1 class="text-2xl font-extrabold text-[#2C3E50] mb-1.5">RN Pedia exams</h1>
-            <p class="text-sm text-[#566573] leading-relaxed max-w-3xl">
-              Interactive PNLE practice sets across <strong>NP1 – NP5</strong> inspired by RN Pedia topic coverage, with shuffled options, instant rationales, and synced attempt history.
-            </p>
-          </div>
-          <span class="px-3 py-1 rounded-full bg-[#F9E79F] border border-[#E2C864] text-xs font-bold text-[#7D6608]">
-            NP1 – NP5
-          </span>
-        </div>
-      </section>
+      <!-- Dynamic Top Info Banner (different per NP and for RN Pedia) -->
+      <section id="tab-info-banner" class="cream-card rounded-3xl p-6 sm:p-7 animate-fade"></section>
 
-      <!-- Active NP Hero + History Bar -->
-      <div id="np-hero-card" class="cream-card rounded-3xl overflow-hidden animate-fade"></div>
+      <!-- Active NP Hero OR RN Pedia 5-Set Grid -->
+      <div id="np-hero-card" class="space-y-4 animate-fade"></div>
 
+      <!-- Attempt History Section -->
       <section id="history-section" class="cream-card rounded-3xl p-6 scroll-mt-24 animate-fade">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
           <h3 class="text-base sm:text-lg font-bold text-[#2C3E50]">Attempt History</h3>
@@ -234,7 +221,7 @@
               <span id="exam-timer" class="text-xs sm:text-sm font-mono font-bold text-[#2C3E50]">02:00:00</span>
               <button id="btn-timer-toggle" class="ml-1 text-[11px] font-bold text-[#9A7D0A] hover:underline">Pause</button>
             </div>
-            <button id="btn-open-nav" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[#F9E79F] hover:bg-[#F5DA6B] border border-[#DFC45E] text-[#2C3E50] transition">1–100 Grid</button>
+            <button id="btn-open-nav" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[#F9E79F] hover:bg-[#F5DA6B] border border-[#DFC45E] text-[#2C3E50] transition">Grid</button>
             <button id="btn-finish-exam" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[#B7950B] hover:bg-[#9A7D0A] text-white transition">Finish</button>
           </div>
         </div>
@@ -263,12 +250,12 @@
     <div id="results-view" class="hidden max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 animate-fade"></div>
   </div>
 
-  <!-- 1-100 Navigator Drawer -->
+  <!-- Navigator Drawer -->
   <div id="nav-drawer-overlay" class="fixed inset-0 z-40 hidden bg-slate-900/35 backdrop-blur-sm">
     <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-[#FFFDF5] border-l border-[#E5D6A8] shadow-2xl flex flex-col">
       <div class="p-4 border-b border-[#E5D6A8] flex items-center justify-between">
         <div>
-          <h3 class="font-bold text-base text-[#2C3E50]">Question Navigator (1–100)</h3>
+          <h3 id="nav-drawer-title" class="font-bold text-base text-[#2C3E50]">Question Navigator</h3>
           <p class="text-[11px] text-[#566573]">Click any item number to jump directly to it.</p>
         </div>
         <button id="btn-close-nav" class="p-2 rounded-lg hover:bg-[#F3E9C6] font-bold text-[#2C3E50]">✕</button>
@@ -303,12 +290,35 @@
         description: 'Covers therapeutic communication, psychiatric disorders, crisis intervention, nursing jurisprudence (RA 9173), bioethics, delegation, and management.' }
     ];
 
+    const TAB_BANNERS = {
+      NP1: { title: 'NP I — Community Health & Foundations', badge: '100 Items • 20 Situations',
+        body: 'Dedicated PHN deck covering EPI cold chain, epidemiology, DOH programs, COPAR, and foundational care.' },
+      NP2: { title: 'NP II — Maternal & Child Health', badge: '100 Items • 20 Situations',
+        body: 'Dedicated MCH deck covering high-risk pregnancy, labor/delivery, PPH, newborn resuscitation, and pediatrics.' },
+      NP3: { title: 'NP III — Medical-Surgical I', badge: '100 Items • 20 Situations',
+        body: 'Dedicated Med-Surg I deck covering acid-base, electrolytes, cardiopulmonary, GI, and prioritization.' },
+      NP4: { title: 'NP IV — Medical-Surgical II', badge: '100 Items • 20 Situations',
+        body: 'Dedicated Med-Surg II deck covering endocrine, neuro, renal, oncology, burns, and emergency triage.' },
+      NP5: { title: 'NP V — Psych, Leadership & Ethics', badge: '100 Items • 20 Situations',
+        body: 'Dedicated Psych & Management deck covering crisis care, RA 9173, bioethics, delegation, and conflict resolution.' },
+      RNPEDIA: { title: 'RN Pedia exams (NP1 – NP5 • 1–50)', badge: '50 Items Each',
+        body: 'Separate 50-item quizzes mapped to RN Pedia’s PNLE practice sets, backed by their own data/rnpedia_np1.json–rnpedia_np5.json files and separate history.' }
+    };
+
     const EXTERNAL_DECK_MAP = {
       NP1: { set1: ['./data/np1.json'], set2: ['./data/np1_2.json'], combined: ['./data/np1.json', './data/np1_2.json'] },
       NP2: { set1: ['./data/np2.json'], set2: ['./data/np2_2.json'], combined: ['./data/np2.json', './data/np2_2.json'] },
       NP3: { set1: ['./data/np3.json'], set2: ['./data/np3_2.json'], combined: ['./data/np3.json', './data/np3_2.json'] },
       NP4: { set1: ['./data/np4.json'], set2: ['./data/np4_2.json'], combined: ['./data/np4.json', './data/np4_2.json'] },
       NP5: { set1: ['./data/np5.json'], set2: ['./data/np5_2.json'], combined: ['./data/np5.json'] }
+    };
+
+    const RNPEDIA_DECK_MAP = {
+      NP1: ['./data/rnpedia_np1.json'],
+      NP2: ['./data/rnpedia_np2.json'],
+      NP3: ['./data/rnpedia_np3.json'],
+      NP4: ['./data/rnpedia_np4.json'],
+      NP5: ['./data/rnpedia_np5.json']
     };
 
     const BARANGAYS = ['Barangay Malanday', 'Barangay Concepcion', 'Barangay Sto. Niño', 'Barangay Parang', 'Barangay San Roque', 'Barangay Poblacion', 'Barangay Tañong', 'Barangay Barangka'];
@@ -319,7 +329,8 @@
     let usersDB = loadUsers();
     let currentUser = null;
     let activeTabId = 'NP1';
-    let rnPediaPinned = false;
+    let isRnPediaTab = false;
+    let rnPediaHistoryKey = 'RNP_NP1';
     let authMode = 'signin';
     let currentExam = null;
     let timerInterval = null;
@@ -430,7 +441,7 @@
     }
 
     function clearPattern() { selectedPattern = []; isDrawingPattern = false; document.getElementById('pattern-live-line').setAttribute('opacity', '0'); renderPattern(); }
-    function handlePatternStart(evt) { evt.preventDefault(); clearPattern(); isDrawingPattern = true; const hit = findHitDot(...Object.values(getSVGCoords(evt))); if (hit) { selectedPattern.push(hit.id); renderPattern(); } }
+    function handlePatternStart(evt) { evt.preventDefault(); clearPattern(); isDrawingPattern = true; const pt = getSVGCoords(evt); const hit = findHitDot(pt.x, pt.y); if (hit) { selectedPattern.push(hit.id); renderPattern(); } }
     function handlePatternMove(evt) {
       if (!isDrawingPattern) return; evt.preventDefault();
       const pt = getSVGCoords(evt); const hit = findHitDot(pt.x, pt.y);
@@ -483,7 +494,7 @@
 
       if (authMode === 'register') {
         if (usersDB[username]) { errBox.textContent = `Username "${usernameRaw}" is already taken.`; errBox.classList.remove('hidden'); return; }
-        usersDB[username] = { displayName: usernameRaw, patternHash, createdAt: new Date().toISOString(), history: { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [] } };
+        usersDB[username] = { displayName: usernameRaw, patternHash, createdAt: new Date().toISOString(), history: {} };
         saveUsers();
         await cloudRegisterAccount(username, patternHash);
         loginAs(username);
@@ -493,7 +504,7 @@
         if (!user) {
           const cloudRes = await cloudCheckUser(username);
           if (cloudRes && cloudRes.ok && cloudRes.exists) {
-            user = { displayName: cloudRes.username || usernameRaw, patternHash: cloudRes.pattern, createdAt: new Date().toISOString(), history: { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [] } };
+            user = { displayName: cloudRes.username || usernameRaw, patternHash: cloudRes.pattern, createdAt: new Date().toISOString(), history: {} };
             usersDB[username] = user; saveUsers();
           }
         }
@@ -532,9 +543,7 @@
     }
     function pickRandom(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
 
-    async function loadExternalSituations(npId, bankMode = 'combined') {
-      const deck = EXTERNAL_DECK_MAP[npId] || {};
-      const files = deck[bankMode] || deck.combined || [];
+    async function loadFiles(files, fallbackPrefix) {
       const loaded = [];
       for (const path of files) {
         try {
@@ -545,30 +554,37 @@
         } catch (_) {}
       }
       return loaded.map(sit => ({
-        topic: sit.topic || `${npId} Case`,
+        topic: sit.topic || `${fallbackPrefix} Case`,
         makeStem: (v) => (sit.stemTemplate || sit.stem || '').replaceAll('{barangay}', v.barangay).replaceAll('{age}', String(v.age)),
         items: Array.isArray(sit.items) ? sit.items : []
       })).filter(sit => sit.items.length > 0);
     }
 
-    async function buildExamFromBank(npId, bankMode = 'combined') {
-      const cat = NP_CATEGORIES.find(c => c.id === npId);
-      const templates = await loadExternalSituations(npId, bankMode);
+    async function buildExam({ source = 'np', npId = 'NP1', situationLimit = 20, bankMode = 'combined' }) {
+      const cat = NP_CATEGORIES.find(c => c.id === npId) || NP_CATEGORIES[0];
+      const files = source === 'rnpedia'
+        ? (RNPEDIA_DECK_MAP[npId] || [])
+        : ((EXTERNAL_DECK_MAP[npId] && (EXTERNAL_DECK_MAP[npId][bankMode] || EXTERNAL_DECK_MAP[npId].combined)) || []);
+
+      const templates = await loadFiles(files, source === 'rnpedia' ? `RN Pedia ${npId}` : npId);
       const seenTopicMap = new Map();
       templates.forEach(t => {
         const key = `${t.topic}::${(t.items[0] && t.items[0].stem) || ''}`;
         if (!seenTopicMap.has(key)) seenTopicMap.set(key, t);
       });
       const uniquePool = shuffleArray(Array.from(seenTopicMap.values()));
-      const seenKey = `pnle_seen_${currentUser || 'guest'}_${npId}_${bankMode}`;
+
+      const historyKey = source === 'rnpedia' ? `RNP_${npId}` : npId;
+      const seenKey = `pnle_seen_${currentUser || 'guest'}_${historyKey}`;
       let seenSet = new Set();
       try { seenSet = new Set(JSON.parse(localStorage.getItem(seenKey) || '[]')); } catch (_) {}
 
       const ranked = uniquePool.map(t => ({ t, seen: seenSet.has(t.topic) ? 1 : 0, r: Math.random() }))
         .sort((a, b) => (a.seen - b.seen) || (a.r - b.r)).map(x => x.t);
 
-      const chosenSituations = ranked.slice(0, 20);
+      const chosenSituations = ranked.slice(0, situationLimit);
       const situations = [], items = [], nextSeen = new Set(seenSet);
+      let runningNum = 1;
 
       chosenSituations.forEach((tpl, s) => {
         nextSeen.add(tpl.topic);
@@ -576,21 +592,36 @@
           barangay: pickRandom(BARANGAYS),
           age: npId === 'NP1' && tpl.topic.includes('Immunization') ? pickRandom(AGES_INFANT) : npId === 'NP2' ? pickRandom(AGES_MATERNAL) : pickRandom(AGES_ADULT)
         };
-        const startItem = s * 5 + 1;
-        const endItem = startItem + tpl.items.length - 1;
-        situations.push({ number: s + 1, startItem, endItem, topic: tpl.topic, stem: tpl.makeStem(variant) });
-        tpl.items.forEach((rawItem, idx) => {
+        const startItem = runningNum;
+        const sitItems = [];
+        tpl.items.forEach((rawItem) => {
           const shuffledChoices = shuffleArray(rawItem.choices).map((ch, cIdx) => ({
             letter: ['A', 'B', 'C', 'D'][cIdx], text: ch.text, isCorrect: !!ch.isCorrect, rationale: ch.rationale || ''
           }));
-          items.push({ number: startItem + idx, situationNumber: s + 1, topic: tpl.topic, stem: rawItem.stem, choices: shuffledChoices });
+          sitItems.push({ number: runningNum++, situationNumber: s + 1, topic: tpl.topic, stem: rawItem.stem, choices: shuffledChoices });
         });
+        situations.push({ number: s + 1, startItem, endItem: runningNum - 1, topic: tpl.topic, stem: tpl.makeStem(variant) });
+        items.push(...sitItems);
       });
 
       if (nextSeen.size >= uniquePool.length) nextSeen.clear();
       try { localStorage.setItem(seenKey, JSON.stringify(Array.from(nextSeen))); } catch (_) {}
 
-      return { npId, npTitle: cat.title, npSubtitle: cat.subtitle, startedAt: new Date().toISOString(), finishedAt: null, situations, items, answers: {}, flags: {}, reviewMode: false, showAllRationales: false };
+      return {
+        source,
+        npId,
+        historyKey,
+        npTitle: source === 'rnpedia' ? `RN Pedia — ${cat.title}` : cat.title,
+        npSubtitle: source === 'rnpedia' ? `50-Item Set (${cat.short})` : cat.subtitle,
+        startedAt: new Date().toISOString(),
+        finishedAt: null,
+        situations,
+        items,
+        answers: {},
+        flags: {},
+        reviewMode: false,
+        showAllRationales: false
+      };
     }
 
     /* ==================== DASHBOARD & TABS ==================== */
@@ -598,87 +629,139 @@
       const nav = document.getElementById('np-tabs');
       nav.innerHTML = '';
       NP_CATEGORIES.forEach(cat => {
-        const active = !rnPediaPinned && cat.id === activeTabId;
+        const active = !isRnPediaTab && cat.id === activeTabId;
         const btn = document.createElement('button');
         btn.className = `px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap border-b-2 ${
           active ? 'bg-[#F9E79F]/70 border-[#B7950B] text-[#2C3E50]' : 'border-transparent text-[#6E633A] hover:bg-[#FAF3D7] hover:text-[#2C3E50]'
         }`;
         btn.textContent = `${cat.icon} ${cat.short}`;
-        btn.onclick = () => { rnPediaPinned = false; activeTabId = cat.id; renderTabs(); renderDashboardHero(); renderHistory(); };
+        btn.onclick = () => { isRnPediaTab = false; activeTabId = cat.id; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
         nav.appendChild(btn);
       });
 
       const rnBtn = document.createElement('button');
       rnBtn.className = `px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-extrabold transition whitespace-nowrap ${
-        rnPediaPinned ? 'bg-[#B7950B] text-white' : 'bg-[#F9E79F] text-[#2C3E50] hover:bg-[#F5DA6B]'
+        isRnPediaTab ? 'bg-[#B7950B] text-white' : 'bg-[#F9E79F] text-[#2C3E50] hover:bg-[#F5DA6B]'
       }`;
       rnBtn.textContent = 'RN PEDIA';
-      rnBtn.onclick = () => {
-        rnPediaPinned = true;
-        renderTabs();
-        document.getElementById('rnpedia-banner').scrollIntoView({ behavior: 'smooth', block: 'start' });
-      };
+      rnBtn.onclick = () => { isRnPediaTab = true; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
       nav.appendChild(rnBtn);
     }
 
+    function renderTopBanner() {
+      const info = TAB_BANNERS[isRnPediaTab ? 'RNPEDIA' : activeTabId];
+      document.getElementById('tab-info-banner').innerHTML = `
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <h1 class="text-2xl font-extrabold text-[#2C3E50] mb-1.5">${info.title}</h1>
+            <p class="text-sm text-[#566573] leading-relaxed max-w-3xl">${info.body}</p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-[#F9E79F] border border-[#E2C864] text-xs font-bold text-[#7D6608]">${info.badge}</span>
+        </div>
+      `;
+    }
+
     function renderDashboardHero() {
-      const cat = NP_CATEGORIES.find(c => c.id === activeTabId);
       const userData = getUserData();
+      const hero = document.getElementById('np-hero-card');
+
+      if (isRnPediaTab) {
+        hero.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 gap-4">${NP_CATEGORIES.map(cat => {
+          const histKey = `RNP_${cat.id}`;
+          const hist = (userData && userData.history && userData.history[histKey]) || [];
+          const best = hist.length ? Math.max(...hist.map(h => h.score)) : null;
+          const total = hist.length ? (hist[hist.length - 1].total || 50) : 50;
+          return `
+            <div class="cream-card rounded-3xl p-5 flex flex-col justify-between gap-4">
+              <div>
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#F9E79F]/70 border border-[#E5D38E] text-xs font-bold text-[#7D6608] mb-2">
+                  <span>${cat.icon}</span> ${cat.short} • 50 Items (1–50)
+                </div>
+                <h2 class="text-lg font-extrabold text-[#2C3E50]">RN Pedia — ${cat.title}</h2>
+                <p class="text-xs text-[#566573] mt-1">Source file: <code>data/rnpedia_${cat.id.toLowerCase()}.json</code></p>
+              </div>
+              <div class="flex items-center justify-between gap-3 pt-2 border-t border-[#EDE2BC]">
+                <div class="text-xs text-[#566573]">Best: <strong class="text-[#1E8449]">${best !== null ? best + '/' + total : '—'}</strong> • Attempts: <strong>${hist.length}</strong></div>
+                <div class="flex gap-2">
+                  <button data-rnp-hist="${histKey}" class="px-3 py-2 rounded-xl bg-[#FAF6E8] border border-[#E2D4A6] text-xs font-bold text-[#2C3E50] hover:bg-[#F3E9C6]">History</button>
+                  <button data-rnp-start="${cat.id}" class="px-3.5 py-2 rounded-xl bg-[#B7950B] hover:bg-[#9A7D0A] text-white text-xs font-bold">Start 50-Item</button>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('')}</div>`;
+
+        hero.querySelectorAll('button[data-rnp-start]').forEach(btn => {
+          btn.onclick = () => startExam({ source: 'rnpedia', npId: btn.getAttribute('data-rnp-start'), situationLimit: 10 });
+        });
+        hero.querySelectorAll('button[data-rnp-hist]').forEach(btn => {
+          btn.onclick = () => {
+            rnPediaHistoryKey = btn.getAttribute('data-rnp-hist');
+            renderHistory();
+            document.getElementById('history-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+          };
+        });
+        return;
+      }
+
+      const cat = NP_CATEGORIES.find(c => c.id === activeTabId);
       const history = (userData && userData.history && userData.history[activeTabId]) || [];
       const bestScore = history.length ? Math.max(...history.map(h => h.score)) : null;
-      const totalItems = activeTabId === 'NP5' ? 100 : 100;
 
-      const hero = document.getElementById('np-hero-card');
       hero.innerHTML = `
-        <div class="p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
-          <div class="flex-1">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F9E79F]/60 border border-[#E5D38E] text-xs font-bold text-[#7D6608] mb-3">
-              <span>${cat.icon}</span> ${cat.short} • ${totalItems} Items • 20 Situations
-            </div>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#2C3E50] mb-1">${cat.title}</h2>
-            <p class="text-sm font-semibold text-[#9A7D0A] mb-3">${cat.subtitle}</p>
-            <p class="text-sm text-[#566573] leading-relaxed max-w-2xl">${cat.description}</p>
-          </div>
-          <div class="flex flex-col gap-3 min-w-[230px]">
-            <div class="grid grid-cols-2 gap-2">
-              <div class="rounded-2xl bg-[#FAF6E8] border border-[#E5D6A8] p-3 text-center">
-                <div class="text-[11px] font-bold uppercase text-[#6E633A]">Best Score</div>
-                <div class="text-xl font-extrabold text-[#1E8449] mt-0.5">${bestScore !== null ? bestScore + '/100' : '—'}</div>
+        <div class="cream-card rounded-3xl overflow-hidden">
+          <div class="p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="flex-1">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F9E79F]/60 border border-[#E5D38E] text-xs font-bold text-[#7D6608] mb-3">
+                <span>${cat.icon}</span> ${cat.short} • 100 Items • 20 Situations
               </div>
-              <div class="rounded-2xl bg-[#FAF6E8] border border-[#E5D6A8] p-3 text-center">
-                <div class="text-[11px] font-bold uppercase text-[#6E633A]">Attempts</div>
-                <div class="text-xl font-extrabold text-[#2C3E50] mt-0.5">${history.length}</div>
-              </div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-[#2C3E50] mb-1">${cat.title}</h2>
+              <p class="text-sm font-semibold text-[#9A7D0A] mb-3">${cat.subtitle}</p>
+              <p class="text-sm text-[#566573] leading-relaxed max-w-2xl">${cat.description}</p>
             </div>
-            <button id="btn-start-exam" class="w-full py-3.5 px-5 rounded-2xl bg-[#B7950B] hover:bg-[#9A7D0A] text-white font-bold text-sm shadow-md transition active:scale-[0.98]">
-              START NEW 100-ITEM EXAM
-            </button>
+            <div class="flex flex-col gap-3 min-w-[230px]">
+              <div class="grid grid-cols-2 gap-2">
+                <div class="rounded-2xl bg-[#FAF6E8] border border-[#E5D6A8] p-3 text-center">
+                  <div class="text-[11px] font-bold uppercase text-[#6E633A]">Best Score</div>
+                  <div class="text-xl font-extrabold text-[#1E8449] mt-0.5">${bestScore !== null ? bestScore + '/100' : '—'}</div>
+                </div>
+                <div class="rounded-2xl bg-[#FAF6E8] border border-[#E5D6A8] p-3 text-center">
+                  <div class="text-[11px] font-bold uppercase text-[#6E633A]">Attempts</div>
+                  <div class="text-xl font-extrabold text-[#2C3E50] mt-0.5">${history.length}</div>
+                </div>
+              </div>
+              <button id="btn-start-exam" class="w-full py-3.5 px-5 rounded-2xl bg-[#B7950B] hover:bg-[#9A7D0A] text-white font-bold text-sm shadow-md transition active:scale-[0.98]">
+                START NEW 100-ITEM EXAM
+              </button>
+            </div>
           </div>
+          <button id="btn-jump-history" type="button" class="w-full py-2.5 px-6 bg-[#F9E79F]/85 hover:bg-[#F5DA6B] border-t border-[#E5D38E] text-xs sm:text-sm font-extrabold text-[#7D6608] transition">
+            View ${cat.short} attempt history scores
+          </button>
         </div>
-        <button id="btn-jump-history" type="button" class="w-full py-2.5 px-6 bg-[#F9E79F]/85 hover:bg-[#F5DA6B] border-t border-[#E5D38E] text-xs sm:text-sm font-extrabold text-[#7D6608] transition">
-          View ${cat.short} attempt history scores
-        </button>
       `;
-      document.getElementById('btn-start-exam').onclick = () => startNewExam(activeTabId);
+      document.getElementById('btn-start-exam').onclick = () => startExam({ source: 'np', npId: activeTabId, situationLimit: 20 });
       document.getElementById('btn-jump-history').onclick = () => document.getElementById('history-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 
     function renderHistory() {
-      const cat = NP_CATEGORIES.find(c => c.id === activeTabId);
+      const key = isRnPediaTab ? rnPediaHistoryKey : activeTabId;
+      const label = key.startsWith('RNP_') ? `RN Pedia ${key.replace('RNP_', '')}` : key;
       const userData = getUserData();
-      const history = (userData && userData.history && userData.history[activeTabId]) || [];
-      document.getElementById('history-subtitle').textContent = `${history.length} recorded attempt${history.length === 1 ? '' : 's'} for ${cat.short}`;
+      const history = (userData && userData.history && userData.history[key]) || [];
+      document.getElementById('history-subtitle').textContent = `${history.length} recorded attempt${history.length === 1 ? '' : 's'} for ${label}`;
       const list = document.getElementById('history-list');
       if (!history.length) {
-        list.innerHTML = `<div class="rounded-2xl bg-[#FAF6E8] border border-dashed border-[#DFCFA0] p-8 text-center"><div class="text-2xl mb-2">📝</div><div class="text-sm font-bold text-[#2C3E50]">No attempts yet for ${cat.short}</div></div>`;
+        list.innerHTML = `<div class="rounded-2xl bg-[#FAF6E8] border border-dashed border-[#DFCFA0] p-8 text-center"><div class="text-2xl mb-2">📝</div><div class="text-sm font-bold text-[#2C3E50]">No attempts yet for ${label}</div></div>`;
         return;
       }
       list.innerHTML = `<div class="space-y-2.5">${history.slice().reverse().map((h, idx) => {
-        const dt = new Date(h.date).toLocaleString();
-        const pass = h.score >= 75;
+        const total = h.total || 100;
+        const pct = Math.round((h.score / total) * 100);
+        const pass = pct >= 75;
         return `<div class="rounded-2xl bg-[#FAF6E8] border border-[#E8DCBA] p-4 flex flex-wrap items-center justify-between gap-3">
-          <div><div class="text-sm font-bold text-[#2C3E50]">Attempt #${history.length - idx} — ${cat.title}</div><div class="text-xs text-[#566573]">${dt} • Answered: ${h.answered}/${h.total || 100}</div></div>
-          <span class="px-3 py-1 rounded-full text-xs font-bold ${pass ? 'bg-[#EAF7EE] text-[#196F3D] border border-[#27AE60]' : 'bg-[#FDECEA] text-[#922B21] border border-[#E74C3C]'}">${pass ? 'PASSING' : 'NEEDS REVIEW'} • ${h.score}%</span>
+          <div><div class="text-sm font-bold text-[#2C3E50]">Attempt #${history.length - idx} — ${label}</div><div class="text-xs text-[#566573]">${new Date(h.date).toLocaleString()} • Answered: ${h.answered}/${total}</div></div>
+          <span class="px-3 py-1 rounded-full text-xs font-bold ${pass ? 'bg-[#EAF7EE] text-[#196F3D] border border-[#27AE60]' : 'bg-[#FDECEA] text-[#922B21] border border-[#E74C3C]'}">${pass ? 'PASSING' : 'NEEDS REVIEW'} • ${h.score}/${total} (${pct}%)</span>
         </div>`;
       }).join('')}</div>`;
     }
@@ -689,7 +772,7 @@
       document.getElementById('dashboard-view').classList.remove('hidden');
       document.getElementById('exam-view').classList.add('hidden');
       document.getElementById('results-view').classList.add('hidden');
-      renderTabs(); renderDashboardHero(); renderHistory();
+      renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
@@ -705,14 +788,15 @@
       document.getElementById('exam-timer').textContent = `${pad(Math.floor(remainingSeconds / 3600))}:${pad(Math.floor((remainingSeconds % 3600) / 60))}:${pad(remainingSeconds % 60)}`;
     }
 
-    async function startNewExam(npId) {
-      currentExam = await buildExamFromBank(npId, window.selectedBankMode || 'combined');
+    async function startExam({ source = 'np', npId = 'NP1', situationLimit = 20 }) {
+      currentExam = await buildExam({ source, npId, situationLimit, bankMode: window.selectedBankMode || 'combined' });
       document.getElementById('dashboard-header').classList.add('hidden');
       document.getElementById('dashboard-view').classList.add('hidden');
       document.getElementById('results-view').classList.add('hidden');
       document.getElementById('review-banner').classList.add('hidden');
       document.getElementById('exam-view').classList.remove('hidden');
       document.getElementById('exam-bar-title').textContent = `${currentExam.npTitle} (${currentExam.npSubtitle})`;
+      document.getElementById('nav-drawer-title').textContent = `Question Navigator (1–${currentExam.items.length || 0})`;
       renderExamQuestions(); updateExamHeaderStats(); startTimer();
       window.scrollTo({ top: 0 });
     }
@@ -801,10 +885,11 @@
       const { answered, correct, total } = getExamStats();
       const userData = getUserData();
       if (userData) {
-        userData.history[currentExam.npId] = userData.history[currentExam.npId] || [];
-        userData.history[currentExam.npId].push({ date: currentExam.finishedAt, score: correct, answered, total });
+        userData.history = userData.history || {};
+        userData.history[currentExam.historyKey] = userData.history[currentExam.historyKey] || [];
+        userData.history[currentExam.historyKey].push({ date: currentExam.finishedAt, score: correct, answered, total });
         saveUsers();
-        await cloudSaveScore({ username: currentUser || userData.displayName || '', subject: currentExam.npId, score: correct, total });
+        await cloudSaveScore({ username: currentUser || userData.displayName || '', subject: currentExam.historyKey, score: correct, total });
       }
       renderResultsView();
     }
@@ -812,11 +897,13 @@
     function renderResultsView() {
       document.getElementById('exam-view').classList.add('hidden');
       const resView = document.getElementById('results-view'); resView.classList.remove('hidden');
-      const { answered, correct, total } = getExamStats(); const pass = correct >= 75;
+      const { answered, correct, total } = getExamStats();
+      const pct = total ? Math.round((correct / total) * 100) : 0;
+      const pass = pct >= 75;
       resView.innerHTML = `<div class="cream-card rounded-3xl p-6 sm:p-8 text-center">
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold mb-3 ${pass ? 'bg-[#EAF7EE] text-[#196F3D] border border-[#27AE60]' : 'bg-[#FDECEA] text-[#922B21] border border-[#E74C3C]'}">${pass ? '🎉 Passing Rate!' : '📚 Keep Reviewing'}</div>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-[#2C3E50] mb-1">${currentExam.npTitle} Results</h2>
-        <p class="text-sm text-[#566573] mb-6">Score: <strong>${correct}/${total}</strong> • Answered: <strong>${answered}</strong></p>
+        <p class="text-sm text-[#566573] mb-6">Score: <strong>${correct}/${total} (${pct}%)</strong> • Answered: <strong>${answered}</strong></p>
         <div class="flex flex-wrap justify-center gap-3">
           <button id="btn-review-rationales" class="px-5 py-2.5 rounded-xl bg-[#B7950B] text-white font-bold text-sm">Review All Rationales</button>
           <button id="btn-retake-new" class="px-5 py-2.5 rounded-xl bg-[#F9E79F] border border-[#DFC45E] text-[#2C3E50] font-bold text-sm">Retake (New Set)</button>
@@ -824,7 +911,7 @@
         </div>
       </div>`;
       document.getElementById('btn-review-rationales').onclick = () => { currentExam.reviewMode = true; currentExam.showAllRationales = true; resView.classList.add('hidden'); document.getElementById('exam-view').classList.remove('hidden'); document.getElementById('review-banner').classList.remove('hidden'); renderExamQuestions(); };
-      document.getElementById('btn-retake-new').onclick = () => startNewExam(currentExam.npId);
+      document.getElementById('btn-retake-new').onclick = () => startExam({ source: currentExam.source, npId: currentExam.npId, situationLimit: currentExam.source === 'rnpedia' ? 10 : 20 });
       document.getElementById('btn-results-home').onclick = showDashboard;
     }
 
@@ -883,14 +970,25 @@
       const rows = Array.isArray(res) ? res : (res && (res.scores || res.data || res.rows)) || [];
       if (!Array.isArray(rows) || !rows.length) return;
       const db = JSON.parse(localStorage.getItem("pnle_hub_users_v1") || "{}");
-      if (!db[cleanUser]) db[cleanUser] = { displayName: username, patternHash: "", createdAt: new Date().toISOString(), history: { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [] } };
-      const grouped = { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [] };
+      if (!db[cleanUser]) db[cleanUser] = { displayName: username, patternHash: "", createdAt: new Date().toISOString(), history: {} };
+      const grouped = { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [], RNP_NP1: [], RNP_NP2: [], RNP_NP3: [], RNP_NP4: [], RNP_NP5: [] };
       rows.forEach((r) => {
         const rowUser = String(r.username || r.Username || "").trim().toLowerCase();
         if (rowUser && rowUser !== cleanUser) return;
         const rawSubj = String(r.subject || r.Subject || r.npId || r.NP || "NP1").toUpperCase();
-        const subj = rawSubj.includes("5") || rawSubj.includes("V") ? "NP5" : rawSubj.includes("4") || rawSubj.includes("IV") ? "NP4" : rawSubj.includes("3") || rawSubj.includes("III") ? "NP3" : rawSubj.includes("2") || rawSubj.includes("II") ? "NP2" : "NP1";
-        grouped[subj].push({ date: r.date || r.Date || r.timestamp || new Date().toISOString(), score: Number(r.score ?? r.Score ?? 0) || 0, answered: Number(r.answered ?? r.Answered ?? 100) || 100, total: Number(r.total ?? r.Total ?? 100) || 100 });
+        const isRnp = rawSubj.startsWith("RNP_");
+        const npNum = rawSubj.includes("5") || rawSubj.includes("V") ? "NP5"
+          : rawSubj.includes("4") || rawSubj.includes("IV") ? "NP4"
+          : rawSubj.includes("3") || rawSubj.includes("III") ? "NP3"
+          : rawSubj.includes("2") || rawSubj.includes("II") ? "NP2" : "NP1";
+        const subj = isRnp ? `RNP_${npNum}` : npNum;
+        const totalVal = Number(r.total ?? r.Total ?? (isRnp ? 50 : 100)) || (isRnp ? 50 : 100);
+        grouped[subj].push({
+          date: r.date || r.Date || r.timestamp || new Date().toISOString(),
+          score: Number(r.score ?? r.Score ?? 0) || 0,
+          answered: Number(r.answered ?? r.Answered ?? totalVal) || totalVal,
+          total: totalVal
+        });
       });
       if (Object.values(grouped).some(arr => arr.length > 0)) {
         db[cleanUser].history = grouped;
