@@ -1,0 +1,1312 @@
+[
+  {
+    "topic": "Therapeutic Communication",
+    "stemTemplate": "A {age}-year-old client on the psychiatric unit says, 'Nobody cares about me. I feel like giving up.'",
+    "items": [
+      {
+        "stem": "Which nursing response is MOST therapeutic?",
+        "choices": [
+          {
+            "text": "'It sounds like you're feeling very overwhelmed and alone right now. Can you tell me more about what's been happening?'",
+            "isCorrect": true,
+            "rationale": "Uses reflection and open-ended questioning to explore feelings safely."
+          },
+          {
+            "text": "'Don't say that! Your family loves you!'",
+            "isCorrect": false,
+            "rationale": "False reassurance and minimizes feelings."
+          },
+          {
+            "text": "'Why do you feel that way?'",
+            "isCorrect": false,
+            "rationale": "'Why' questions put clients on the defensive."
+          },
+          {
+            "text": "'You'll feel better after you eat lunch.'",
+            "isCorrect": false,
+            "rationale": "Dismissive cliché."
+          }
+        ]
+      },
+      {
+        "stem": "Which communication block occurs when the nurse says, 'If I were you, I would quit that job'?",
+        "choices": [
+          {
+            "text": "Giving advice",
+            "isCorrect": true,
+            "rationale": "Takes decision-making power away from the client."
+          },
+          {
+            "text": "Active listening",
+            "isCorrect": false,
+            "rationale": "Therapeutic."
+          },
+          {
+            "text": "Clarifying",
+            "isCorrect": false,
+            "rationale": "Therapeutic."
+          },
+          {
+            "text": "Summarizing",
+            "isCorrect": false,
+            "rationale": "Therapeutic."
+          }
+        ]
+      },
+      {
+        "stem": "A client with schizophrenia says, 'The FBI planted a microphone inside my tooth.' What is the BEST response?",
+        "choices": [
+          {
+            "text": "'I don't see or hear a microphone, and it must feel frightening to believe that. You are safe here.'",
+            "isCorrect": true,
+            "rationale": "Present reality calmly while acknowledging the underlying emotion."
+          },
+          {
+            "text": "'You're right, let's call the police!'",
+            "isCorrect": false,
+            "rationale": "Reinforces the delusion."
+          },
+          {
+            "text": "'You are crazy; that's impossible!'",
+            "isCorrect": false,
+            "rationale": "Arguing increases agitation and breaks trust."
+          },
+          {
+            "text": "'Let's pull the tooth out.'",
+            "isCorrect": false,
+            "rationale": "Dangerous and reinforces delusion."
+          }
+        ]
+      },
+      {
+        "stem": "What is the priority assessment when a client expresses hopelessness and says 'I feel like giving up'?",
+        "choices": [
+          {
+            "text": "Assess directly for suicidal ideation, plan, and means",
+            "isCorrect": true,
+            "rationale": "Asking directly does NOT plant the idea; it ensures immediate safety."
+          },
+          {
+            "text": "Change the subject to hobbies",
+            "isCorrect": false,
+            "rationale": "Ignores lethal risk."
+          },
+          {
+            "text": "Leave the client alone to cool off",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Promise to keep suicidal plans a secret",
+            "isCorrect": false,
+            "rationale": "Safety overrides confidentiality."
+          }
+        ]
+      },
+      {
+        "stem": "Which therapeutic technique involves sitting quietly with a grieving client without forcing conversation?",
+        "choices": [
+          {
+            "text": "Using silence / offering self",
+            "isCorrect": true,
+            "rationale": "Shows acceptance and presence during emotional pain."
+          },
+          {
+            "text": "Probing",
+            "isCorrect": false,
+            "rationale": "Non-therapeutic."
+          },
+          {
+            "text": "Belittling",
+            "isCorrect": false,
+            "rationale": "Non-therapeutic."
+          },
+          {
+            "text": "Changing the subject",
+            "isCorrect": false,
+            "rationale": "Non-therapeutic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Mood Disorders & Suicide Safety",
+    "stemTemplate": "A {age}-year-old client is admitted with major depressive disorder and recent suicidal thoughts.",
+    "items": [
+      {
+        "stem": "During which stage of antidepressant therapy is the risk of suicide often HIGHEST?",
+        "choices": [
+          {
+            "text": "Early recovery (when energy returns before mood fully lifts)",
+            "isCorrect": true,
+            "rationale": "Clients suddenly gain enough energy to carry out a previously formed plan."
+          },
+          {
+            "text": "When completely catatonic",
+            "isCorrect": false,
+            "rationale": "Lacks energy to act."
+          },
+          {
+            "text": "After 5 years of remission",
+            "isCorrect": false,
+            "rationale": "Lower risk."
+          },
+          {
+            "text": "Never",
+            "isCorrect": false,
+            "rationale": "Unsafe assumption."
+          }
+        ]
+      },
+      {
+        "stem": "Which class of antidepressants requires avoiding aged cheese, cured meats, and red wine to prevent hypertensive crisis?",
+        "choices": [
+          {
+            "text": "Monoamine Oxidase Inhibitors (MAOIs)",
+            "isCorrect": true,
+            "rationale": "Tyramine interacts with MAOIs causing severe hypertensive crisis."
+          },
+          {
+            "text": "SSRIs (Fluoxetine)",
+            "isCorrect": false,
+            "rationale": "No tyramine restriction."
+          },
+          {
+            "text": "SNRIs (Venlafaxine)",
+            "isCorrect": false,
+            "rationale": "No strict tyramine restriction."
+          },
+          {
+            "text": "Bupropion",
+            "isCorrect": false,
+            "rationale": "No tyramine restriction."
+          }
+        ]
+      },
+      {
+        "stem": "For a client taking Lithium carbonate for bipolar disorder, what is the normal therapeutic serum range?",
+        "choices": [
+          {
+            "text": "0.6–1.2 mEq/L",
+            "isCorrect": true,
+            "rationale": "Narrow therapeutic index; >1.5 mEq/L signals toxicity."
+          },
+          {
+            "text": "5.0–10.0 mEq/L",
+            "isCorrect": false,
+            "rationale": "Fatal."
+          },
+          {
+            "text": "10–20 mcg/mL",
+            "isCorrect": false,
+            "rationale": "That is theophylline/phenytoin range."
+          },
+          {
+            "text": "135–145 mEq/L",
+            "isCorrect": false,
+            "rationale": "Normal sodium level."
+          }
+        ]
+      },
+      {
+        "stem": "Which teaching is MOST important for a client starting Lithium?",
+        "choices": [
+          {
+            "text": "Maintain consistent sodium and adequate fluid intake daily",
+            "isCorrect": true,
+            "rationale": "Low sodium causes the kidneys to retain lithium, leading to toxicity."
+          },
+          {
+            "text": "Avoid all salt completely",
+            "isCorrect": false,
+            "rationale": "Causes lithium toxicity."
+          },
+          {
+            "text": "Restrict water to 500 mL/day",
+            "isCorrect": false,
+            "rationale": "Causes dehydration and toxicity."
+          },
+          {
+            "text": "Double the dose after vomiting",
+            "isCorrect": false,
+            "rationale": "Dangerous."
+          }
+        ]
+      },
+      {
+        "stem": "What is the BEST room assignment for a client in acute mania?",
+        "choices": [
+          {
+            "text": "A quiet, private room with low stimulation",
+            "isCorrect": true,
+            "rationale": "Reduces sensory overload and agitation."
+          },
+          {
+            "text": "Shared room with 4 talkative patients",
+            "isCorrect": false,
+            "rationale": "Overstimulating."
+          },
+          {
+            "text": "Room next to the loud TV lounge",
+            "isCorrect": false,
+            "rationale": "Worsens hyperactivity."
+          },
+          {
+            "text": "No bed, only standing",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Psychotic Disorders & Antipsychotics",
+    "stemTemplate": "A {age}-year-old client taking haloperidol develops fever, severe muscle rigidity, and autonomic instability.",
+    "items": [
+      {
+        "stem": "High fever, 'lead-pipe' rigidity, and labile BP on antipsychotics indicate:",
+        "choices": [
+          {
+            "text": "Neuroleptic Malignant Syndrome (NMS)",
+            "isCorrect": true,
+            "rationale": "Medical emergency; stop antipsychotic immediately and provide supportive care/dantrolene."
+          },
+          {
+            "text": "Mild akathisia",
+            "isCorrect": false,
+            "rationale": "Restlessness without fever/rigidity."
+          },
+          {
+            "text": "Tardive dyskinesia",
+            "isCorrect": false,
+            "rationale": "Late involuntary lip-smacking/tongue movements."
+          },
+          {
+            "text": "Normal expected effect",
+            "isCorrect": false,
+            "rationale": "Fatal if missed."
+          }
+        ]
+      },
+      {
+        "stem": "Which side effect of antipsychotics involves involuntary chewing, lip-smacking, and tongue protrusion?",
+        "choices": [
+          {
+            "text": "Tardive dyskinesia",
+            "isCorrect": true,
+            "rationale": "Assessed using the AIMS scale; often irreversible if caught late."
+          },
+          {
+            "text": "Dystonia",
+            "isCorrect": false,
+            "rationale": "Acute muscle spasms (e.g., torticollis)."
+          },
+          {
+            "text": "Akathisia",
+            "isCorrect": false,
+            "rationale": "Internal restlessness and pacing."
+          },
+          {
+            "text": "Pseudoparkinsonism",
+            "isCorrect": false,
+            "rationale": "Pill-rolling tremor and shuffling gait."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication is commonly given IM/IV for an acute dystonic reaction (e.g., oculogyric crisis)?",
+        "choices": [
+          {
+            "text": "Benztropine (Cogentin) or Diphenhydramine",
+            "isCorrect": true,
+            "rationale": "Anticholinergics rapidly relieve acute dystonia."
+          },
+          {
+            "text": "More haloperidol",
+            "isCorrect": false,
+            "rationale": "Worsens dystonia."
+          },
+          {
+            "text": "Naloxone",
+            "isCorrect": false,
+            "rationale": "Opioid antidote."
+          },
+          {
+            "text": "Insulin",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Clozapine therapy requires regular weekly/biweekly monitoring of which lab value?",
+        "choices": [
+          {
+            "text": "WBC / Absolute Neutrophil Count (ANC)",
+            "isCorrect": true,
+            "rationale": "Clozapine carries a black-box risk of life-threatening agranulocytosis."
+          },
+          {
+            "text": "Serum amylase",
+            "isCorrect": false,
+            "rationale": "Pancreatic marker."
+          },
+          {
+            "text": "Serum uric acid",
+            "isCorrect": false,
+            "rationale": "Gout marker."
+          },
+          {
+            "text": "Troponin",
+            "isCorrect": false,
+            "rationale": "Cardiac marker."
+          }
+        ]
+      },
+      {
+        "stem": "What is the BEST nursing intervention for a client experiencing command hallucinations to hurt someone?",
+        "choices": [
+          {
+            "text": "Ensure immediate safety, ask what the voices are saying, and notify the provider",
+            "isCorrect": true,
+            "rationale": "Command hallucinations carry high risk of harm."
+          },
+          {
+            "text": "Tell them to obey the voices",
+            "isCorrect": false,
+            "rationale": "Dangerous."
+          },
+          {
+            "text": "Ignore the report",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Leave them unattended with sharp objects",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Anxiety, PTSD & Defense Mechanisms",
+    "stemTemplate": "A {age}-year-old client arrives at the clinic with chest tightness, trembling, and feeling of impending doom.",
+    "items": [
+      {
+        "stem": "Which defense mechanism involves redirecting anger from a boss toward one's own dog or spouse?",
+        "choices": [
+          {
+            "text": "Displacement",
+            "isCorrect": true,
+            "rationale": "Transferring emotion from a threatening target to a safer one."
+          },
+          {
+            "text": "Projection",
+            "isCorrect": false,
+            "rationale": "Attributing one's own feelings to another."
+          },
+          {
+            "text": "Sublimation",
+            "isCorrect": false,
+            "rationale": "Channeling impulses into socially constructive activities (e.g., sports)."
+          },
+          {
+            "text": "Reaction formation",
+            "isCorrect": false,
+            "rationale": "Acting opposite to true feelings."
+          }
+        ]
+      },
+      {
+        "stem": "During an acute PANIC attack, what is the nurse's FIRST intervention?",
+        "choices": [
+          {
+            "text": "Stay with the client, speak calmly in short simple sentences, and guide slow breathing",
+            "isCorrect": true,
+            "rationale": "Provides safety and reduces overwhelming anxiety."
+          },
+          {
+            "text": "Give a 20-minute lecture on stress management",
+            "isCorrect": false,
+            "rationale": "Learning cannot occur during panic."
+          },
+          {
+            "text": "Leave the client completely alone",
+            "isCorrect": false,
+            "rationale": "Increases terror."
+          },
+          {
+            "text": "Restrain the client immediately",
+            "isCorrect": false,
+            "rationale": "Unnecessary and traumatic."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication is an antidote for benzodiazepine overdose?",
+        "choices": [
+          {
+            "text": "Flumazenil",
+            "isCorrect": true,
+            "rationale": "Flumazenil reverses benzodiazepine sedation."
+          },
+          {
+            "text": "Naloxone",
+            "isCorrect": false,
+            "rationale": "Reverses opioids."
+          },
+          {
+            "text": "Protamine",
+            "isCorrect": false,
+            "rationale": "Reverses heparin."
+          },
+          {
+            "text": "Atropine",
+            "isCorrect": false,
+            "rationale": "Anticholinergic."
+          }
+        ]
+      },
+      {
+        "stem": "A client with OCD washes his hands 40 times a day. Initially, what should the nurse do?",
+        "choices": [
+          {
+            "text": "Allow time for the ritual while ensuring skin integrity, then gradually set limits",
+            "isCorrect": true,
+            "rationale": "Abruptly blocking rituals triggers severe panic."
+          },
+          {
+            "text": "Lock the bathroom immediately",
+            "isCorrect": false,
+            "rationale": "Causes extreme panic."
+          },
+          {
+            "text": "Mock the behavior",
+            "isCorrect": false,
+            "rationale": "Untherapeutic."
+          },
+          {
+            "text": "Encourage 80 washes",
+            "isCorrect": false,
+            "rationale": "Reinforces compulsion."
+          }
+        ]
+      },
+      {
+        "stem": "Which hallmark symptom triad characterizes Post-Traumatic Stress Disorder (PTSD)?",
+        "choices": [
+          {
+            "text": "Re-experiencing (flashbacks), avoidance, and hyperarousal",
+            "isCorrect": true,
+            "rationale": "Lasts >1 month after a traumatic event."
+          },
+          {
+            "text": "Euphoria, flight of ideas, grandiosity",
+            "isCorrect": false,
+            "rationale": "Mania."
+          },
+          {
+            "text": "Memory loss only",
+            "isCorrect": false,
+            "rationale": "Not sufficient for PTSD."
+          },
+          {
+            "text": "Somatic pain only",
+            "isCorrect": false,
+            "rationale": "Somatic symptom disorder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Substance Abuse & Crisis Intervention",
+    "stemTemplate": "A {age}-year-old client with heavy alcohol use is admitted 24 hours after his last drink.",
+    "items": [
+      {
+        "stem": "Which condition is the MOST severe, life-threatening form of alcohol withdrawal?",
+        "choices": [
+          {
+            "text": "Delirium tremens (DTs)",
+            "isCorrect": true,
+            "rationale": "Occurs 48–72 hours after cessation with hallucinations, autonomic storm, and seizures."
+          },
+          {
+            "text": "Hangover",
+            "isCorrect": false,
+            "rationale": "Mild next-day symptoms."
+          },
+          {
+            "text": "Mild thirst",
+            "isCorrect": false,
+            "rationale": "Minor."
+          },
+          {
+            "text": "Sleepiness",
+            "isCorrect": false,
+            "rationale": "Withdrawal causes agitation, not sedation."
+          }
+        ]
+      },
+      {
+        "stem": "Which class of medications is the standard treatment to prevent seizures during alcohol withdrawal?",
+        "choices": [
+          {
+            "text": "Benzodiazepines (e.g., Lorazepam, Chlordiazepoxide)",
+            "isCorrect": true,
+            "rationale": "Cross-tolerant with alcohol to safely calm CNS hyperexcitability."
+          },
+          {
+            "text": "Opioids",
+            "isCorrect": false,
+            "rationale": "Not indicated."
+          },
+          {
+            "text": "SSRIs",
+            "isCorrect": false,
+            "rationale": "Not for acute withdrawal."
+          },
+          {
+            "text": "Antihistamines",
+            "isCorrect": false,
+            "rationale": "Inadequate."
+          }
+        ]
+      },
+      {
+        "stem": "Which vitamin is routinely given to chronic alcohol users to prevent Wernicke-Korsakoff syndrome?",
+        "choices": [
+          {
+            "text": "Thiamine (Vitamin B1)",
+            "isCorrect": true,
+            "rationale": "Must be given BEFORE IV glucose to prevent precipitating Wernicke's encephalopathy."
+          },
+          {
+            "text": "Vitamin K",
+            "isCorrect": false,
+            "rationale": "Used for clotting."
+          },
+          {
+            "text": "Vitamin D",
+            "isCorrect": false,
+            "rationale": "Bone health."
+          },
+          {
+            "text": "Vitamin C",
+            "isCorrect": false,
+            "rationale": "Scurvy prevention."
+          }
+        ]
+      },
+      {
+        "stem": "Pinpoint pupils, respiratory rate of 6/min, and unresponsiveness indicate overdose of:",
+        "choices": [
+          {
+            "text": "Opioids (give Naloxone)",
+            "isCorrect": true,
+            "rationale": "Classic opioid toxidrome."
+          },
+          {
+            "text": "Stimulants (methamphetamine)",
+            "isCorrect": false,
+            "rationale": "Causes dilated pupils and tachycardia."
+          },
+          {
+            "text": "Alcohol alone",
+            "isCorrect": false,
+            "rationale": "Usually causes normal/sluggish pupils."
+          },
+          {
+            "text": "Marijuana",
+            "isCorrect": false,
+            "rationale": "Does not cause RR 6/min."
+          }
+        ]
+      },
+      {
+        "stem": "What is the PRIMARY goal of crisis intervention?",
+        "choices": [
+          {
+            "text": "Help the client return to their pre-crisis level of functioning",
+            "isCorrect": true,
+            "rationale": "Short-term (4–6 weeks), focused on immediate coping and safety."
+          },
+          {
+            "text": "Complete psychoanalysis of childhood",
+            "isCorrect": false,
+            "rationale": "Long-term therapy, not crisis intervention."
+          },
+          {
+            "text": "Permanent institutionalization",
+            "isCorrect": false,
+            "rationale": "Contradicts least-restrictive care."
+          },
+          {
+            "text": "Ignore the stressor",
+            "isCorrect": false,
+            "rationale": "Unhelpful."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Philippine Nursing Act (RA 9173) & Law",
+    "stemTemplate": "The nurse manager reviews professional standards and legal obligations under Philippine nursing law.",
+    "items": [
+      {
+        "stem": "Which Republic Act is the Philippine Nursing Act of 2002?",
+        "choices": [
+          {
+            "text": "RA 9173",
+            "isCorrect": true,
+            "rationale": "RA 9173 repealed RA 7164 and governs nursing practice, education, and licensure."
+          },
+          {
+            "text": "RA 7160",
+            "isCorrect": false,
+            "rationale": "Local Government Code."
+          },
+          {
+            "text": "RA 7305",
+            "isCorrect": false,
+            "rationale": "Magna Carta of Public Health Workers."
+          },
+          {
+            "text": "RA 9288",
+            "isCorrect": false,
+            "rationale": "Newborn Screening Act."
+          }
+        ]
+      },
+      {
+        "stem": "Which intentional tort occurs when a nurse threatens to hit a combative patient without touching him?",
+        "choices": [
+          {
+            "text": "Assault",
+            "isCorrect": true,
+            "rationale": "Assault is the threat or attempt to harm; battery is actual unauthorized physical contact."
+          },
+          {
+            "text": "Battery",
+            "isCorrect": false,
+            "rationale": "Involves actual touching."
+          },
+          {
+            "text": "Slander",
+            "isCorrect": false,
+            "rationale": "Spoken defamation."
+          },
+          {
+            "text": "Libel",
+            "isCorrect": false,
+            "rationale": "Written defamation."
+          }
+        ]
+      },
+      {
+        "stem": "Leaving a patient's side rails down resulting in a fall and hip fracture is an example of:",
+        "choices": [
+          {
+            "text": "Negligence (malpractice)",
+            "isCorrect": true,
+            "rationale": "Unintentional failure to provide the standard of care causing harm."
+          },
+          {
+            "text": "Assault",
+            "isCorrect": false,
+            "rationale": "Intentional tort."
+          },
+          {
+            "text": "False imprisonment",
+            "isCorrect": false,
+            "rationale": "Restraining without legal/medical justification."
+          },
+          {
+            "text": "Invasion of privacy",
+            "isCorrect": false,
+            "rationale": "Unauthorized disclosure."
+          }
+        ]
+      },
+      {
+        "stem": "A nurse discloses a patient's HIV status on Facebook without consent. This violates:",
+        "choices": [
+          {
+            "text": "Data Privacy Act / Confidentiality (Invasion of Privacy)",
+            "isCorrect": true,
+            "rationale": "Severe breach of patient confidentiality and legal duty."
+          },
+          {
+            "text": "Veracity",
+            "isCorrect": false,
+            "rationale": "Veracity is telling the truth."
+          },
+          {
+            "text": "Fidelity",
+            "isCorrect": false,
+            "rationale": "Fidelity is keeping promises."
+          },
+          {
+            "text": "Justice",
+            "isCorrect": false,
+            "rationale": "Fair allocation of resources."
+          }
+        ]
+      },
+      {
+        "stem": "How often must a Filipino Registered Nurse renew their PRC license?",
+        "choices": [
+          {
+            "text": "Every 3 years (with CPD compliance)",
+            "isCorrect": true,
+            "rationale": "PRC IDs are renewed triennially."
+          },
+          {
+            "text": "Every year",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Every 10 years",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Lifetime without renewal",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Bioethics & Patient Rights",
+    "stemTemplate": "The nursing team faces an ethical dilemma in the ICU of a hospital near {barangay}.",
+    "items": [
+      {
+        "stem": "A competent adult refuses a life-saving blood transfusion based on religious beliefs. Respecting this choice upholds:",
+        "choices": [
+          {
+            "text": "Autonomy",
+            "isCorrect": true,
+            "rationale": "Right to self-determination."
+          },
+          {
+            "text": "Paternalism",
+            "isCorrect": false,
+            "rationale": "Overriding patient wishes 'for their own good.'"
+          },
+          {
+            "text": "Maleficence",
+            "isCorrect": false,
+            "rationale": "Doing harm."
+          },
+          {
+            "text": "Veracity",
+            "isCorrect": false,
+            "rationale": "Truth-telling."
+          }
+        ]
+      },
+      {
+        "stem": "Which ethical principle literally means 'do no harm'?",
+        "choices": [
+          {
+            "text": "Non-maleficence",
+            "isCorrect": true,
+            "rationale": "Core duty to avoid inflicting intentional or preventable harm."
+          },
+          {
+            "text": "Beneficence",
+            "isCorrect": false,
+            "rationale": "Doing active good."
+          },
+          {
+            "text": "Justice",
+            "isCorrect": false,
+            "rationale": "Fairness."
+          },
+          {
+            "text": "Fidelity",
+            "isCorrect": false,
+            "rationale": "Loyalty/keeping promises."
+          }
+        ]
+      },
+      {
+        "stem": "When a nurse honestly answers a client's question about side effects, which principle is demonstrated?",
+        "choices": [
+          {
+            "text": "Veracity",
+            "isCorrect": true,
+            "rationale": "Duty to tell the truth."
+          },
+          {
+            "text": "Autonomy",
+            "isCorrect": false,
+            "rationale": "Self-determination."
+          },
+          {
+            "text": "Justice",
+            "isCorrect": false,
+            "rationale": "Fairness."
+          },
+          {
+            "text": "Confidentiality",
+            "isCorrect": false,
+            "rationale": "Protecting private information."
+          }
+        ]
+      },
+      {
+        "stem": "Treating all patients in the ER based on medical urgency rather than wealth upholds:",
+        "choices": [
+          {
+            "text": "Justice",
+            "isCorrect": true,
+            "rationale": "Fair and equitable distribution of care."
+          },
+          {
+            "text": "Fidelity",
+            "isCorrect": false,
+            "rationale": "Keeping promises."
+          },
+          {
+            "text": "Veracity",
+            "isCorrect": false,
+            "rationale": "Truthfulness."
+          },
+          {
+            "text": "Non-maleficence",
+            "isCorrect": false,
+            "rationale": "Avoid harm."
+          }
+        ]
+      },
+      {
+        "stem": "A nurse promises to return in 15 minutes with pain medication and does so promptly. This illustrates:",
+        "choices": [
+          {
+            "text": "Fidelity",
+            "isCorrect": true,
+            "rationale": "Faithfulness to commitments and promises."
+          },
+          {
+            "text": "Justice",
+            "isCorrect": false,
+            "rationale": "Fairness."
+          },
+          {
+            "text": "Autonomy",
+            "isCorrect": false,
+            "rationale": "Self-determination."
+          },
+          {
+            "text": "Paternalism",
+            "isCorrect": false,
+            "rationale": "Deciding for the patient."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Delegation & Prioritization",
+    "stemTemplate": "A charge nurse assigns tasks to an RN, an LPN/midwife, and a Nursing Aide (UAP).",
+    "items": [
+      {
+        "stem": "Which task is MOST appropriate to delegate to a Nursing Aide / UAP?",
+        "choices": [
+          {
+            "text": "Assisting a stable post-op patient to ambulate and recording routine vital signs",
+            "isCorrect": true,
+            "rationale": "Non-invasive, stable, routine tasks may be delegated to UAP."
+          },
+          {
+            "text": "Initial admission assessment of a new chest pain patient",
+            "isCorrect": false,
+            "rationale": "Requires RN clinical judgment."
+          },
+          {
+            "text": "IV push morphine administration",
+            "isCorrect": false,
+            "rationale": "Requires RN license."
+          },
+          {
+            "text": "Developing the nursing care plan",
+            "isCorrect": false,
+            "rationale": "Requires RN."
+          }
+        ]
+      },
+      {
+        "stem": "What are the 'Five Rights' of Delegation?",
+        "choices": [
+          {
+            "text": "Right task, circumstance, person, direction/communication, supervision/evaluation",
+            "isCorrect": true,
+            "rationale": "Standard NCSBN/nursing delegation framework."
+          },
+          {
+            "text": "Right room, bed, pillow, meal, sheet",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Right time, drug, dose, route, patient",
+            "isCorrect": false,
+            "rationale": "Five Rights of medication administration."
+          },
+          {
+            "text": "None of the above",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Who remains legally ACCOUNTABLE for a delegated task?",
+        "choices": [
+          {
+            "text": "The RN who delegated the task",
+            "isCorrect": true,
+            "rationale": "Responsibility can be transferred for performance, but accountability remains with the RN."
+          },
+          {
+            "text": "Only the UAP",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "The hospital security guard",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "The patient's family",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      },
+      {
+        "stem": "Which patient should the RN assess FIRST during shift handoff?",
+        "choices": [
+          {
+            "text": "Post-thyroidectomy client with sudden stridor",
+            "isCorrect": true,
+            "rationale": "Airway compromise is always Priority #1."
+          },
+          {
+            "text": "Client asking for a warm blanket",
+            "isCorrect": false,
+            "rationale": "Low priority."
+          },
+          {
+            "text": "Stable diabetic waiting for lunch tray",
+            "isCorrect": false,
+            "rationale": "Routine."
+          },
+          {
+            "text": "Client scheduled for discharge tomorrow",
+            "isCorrect": false,
+            "rationale": "Non-urgent."
+          }
+        ]
+      },
+      {
+        "stem": "If a UAP refuses a task claiming lack of training, what should the RN do?",
+        "choices": [
+          {
+            "text": "Reassign the task to a qualified staff member and ensure training later",
+            "isCorrect": true,
+            "rationale": "Never force an untrained staff member to perform a task."
+          },
+          {
+            "text": "Force the UAP to do it anyway",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "Fire the UAP on the spot",
+            "isCorrect": false,
+            "rationale": "Inappropriate."
+          },
+          {
+            "text": "Ignore the task completely",
+            "isCorrect": false,
+            "rationale": "Endangers the patient."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Leadership Styles & Management",
+    "stemTemplate": "The unit head nurse adjusts leadership approaches depending on the situation.",
+    "items": [
+      {
+        "stem": "Which leadership style is MOST effective during a sudden cardiac arrest (Code Blue)?",
+        "choices": [
+          {
+            "text": "Autocratic / Authoritative",
+            "isCorrect": true,
+            "rationale": "Clear, decisive, top-down commands save lives during emergencies."
+          },
+          {
+            "text": "Laissez-faire",
+            "isCorrect": false,
+            "rationale": "Hands-off approach causes chaos in emergencies."
+          },
+          {
+            "text": "Passive-aggressive",
+            "isCorrect": false,
+            "rationale": "Unprofessional."
+          },
+          {
+            "text": "Democratic debate",
+            "isCorrect": false,
+            "rationale": "No time to vote during CPR."
+          }
+        ]
+      },
+      {
+        "stem": "A leader who involves experienced staff in scheduling decisions and unit policies uses which style?",
+        "choices": [
+          {
+            "text": "Democratic / Participative",
+            "isCorrect": true,
+            "rationale": "Builds morale and ownership among competent teams."
+          },
+          {
+            "text": "Autocratic",
+            "isCorrect": false,
+            "rationale": "Strictly top-down."
+          },
+          {
+            "text": "Laissez-faire",
+            "isCorrect": false,
+            "rationale": "Completely hands-off."
+          },
+          {
+            "text": "Bureaucratic only",
+            "isCorrect": false,
+            "rationale": "Strictly rule-bound."
+          }
+        ]
+      },
+      {
+        "stem": "In conflict management, which approach seeks a 'win-win' solution where both sides achieve their core goals?",
+        "choices": [
+          {
+            "text": "Collaborating",
+            "isCorrect": true,
+            "rationale": "High assertiveness and high cooperativeness."
+          },
+          {
+            "text": "Avoiding",
+            "isCorrect": false,
+            "rationale": "Lose-lose."
+          },
+          {
+            "text": "Competing",
+            "isCorrect": false,
+            "rationale": "Win-lose."
+          },
+          {
+            "text": "Accommodating",
+            "isCorrect": false,
+            "rationale": "Lose-win."
+          }
+        ]
+      },
+      {
+        "stem": "Which quality improvement step occurs when comparing actual unit outcomes against established standards?",
+        "choices": [
+          {
+            "text": "Evaluation / Monitoring (Audit)",
+            "isCorrect": true,
+            "rationale": "Determines if quality benchmarks were met."
+          },
+          {
+            "text": "Hiring",
+            "isCorrect": false,
+            "rationale": "Staffing function."
+          },
+          {
+            "text": "Orientation",
+            "isCorrect": false,
+            "rationale": "Onboarding."
+          },
+          {
+            "text": "Budgeting",
+            "isCorrect": false,
+            "rationale": "Financial planning."
+          }
+        ]
+      },
+      {
+        "stem": "In the SBAR handoff tool, what does the 'R' stand for?",
+        "choices": [
+          {
+            "text": "Recommendation",
+            "isCorrect": true,
+            "rationale": "Situation, Background, Assessment, Recommendation."
+          },
+          {
+            "text": "Response",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Restraint",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          },
+          {
+            "text": "Refusal",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Nursing Research Basics",
+    "stemTemplate": "Senior nursing students in {barangay} prepare their undergraduate thesis.",
+    "items": [
+      {
+        "stem": "Which research design uses random assignment to experimental and control groups to test causality?",
+        "choices": [
+          {
+            "text": "True experimental (RCT)",
+            "isCorrect": true,
+            "rationale": "Randomization, control, and manipulation establish strong cause-and-effect."
+          },
+          {
+            "text": "Descriptive survey",
+            "isCorrect": false,
+            "rationale": "Describes variables without manipulation."
+          },
+          {
+            "text": "Case study",
+            "isCorrect": false,
+            "rationale": "In-depth look at one subject."
+          },
+          {
+            "text": "Ethnography",
+            "isCorrect": false,
+            "rationale": "Qualitative cultural study."
+          }
+        ]
+      },
+      {
+        "stem": "Which variable is manipulated by the researcher to observe its effect?",
+        "choices": [
+          {
+            "text": "Independent variable",
+            "isCorrect": true,
+            "rationale": "The presumed cause."
+          },
+          {
+            "text": "Dependent variable",
+            "isCorrect": false,
+            "rationale": "The measured outcome/effect."
+          },
+          {
+            "text": "Extraneous variable",
+            "isCorrect": false,
+            "rationale": "Unwanted confounding variable."
+          },
+          {
+            "text": "Demographic variable",
+            "isCorrect": false,
+            "rationale": "Participant traits like age/sex."
+          }
+        ]
+      },
+      {
+        "stem": "The degree to which an instrument consistently yields the same results over repeated measurements is:",
+        "choices": [
+          {
+            "text": "Reliability",
+            "isCorrect": true,
+            "rationale": "Consistency/stability."
+          },
+          {
+            "text": "Validity",
+            "isCorrect": false,
+            "rationale": "Accuracy—measuring what it claims to measure."
+          },
+          {
+            "text": "Feasibility",
+            "isCorrect": false,
+            "rationale": "Practicality."
+          },
+          {
+            "text": "Anonymity",
+            "isCorrect": false,
+            "rationale": "Privacy."
+          }
+        ]
+      },
+      {
+        "stem": "Which ethical safeguard ensures participants' identities cannot be linked to their responses even by the researcher?",
+        "choices": [
+          {
+            "text": "Anonymity",
+            "isCorrect": true,
+            "rationale": "Stronger than confidentiality."
+          },
+          {
+            "text": "Confidentiality",
+            "isCorrect": false,
+            "rationale": "Researcher knows the identity but protects it."
+          },
+          {
+            "text": "Beneficence",
+            "isCorrect": false,
+            "rationale": "Doing good."
+          },
+          {
+            "text": "Plagiarism",
+            "isCorrect": false,
+            "rationale": "Academic dishonesty."
+          }
+        ]
+      },
+      {
+        "stem": "Which qualitative design studies the lived experiences of people (e.g., living with chronic dialysis)?",
+        "choices": [
+          {
+            "text": "Phenomenology",
+            "isCorrect": true,
+            "rationale": "Explores the essence of lived human experience."
+          },
+          {
+            "text": "Ethnography",
+            "isCorrect": false,
+            "rationale": "Studies cultural groups."
+          },
+          {
+            "text": "Grounded theory",
+            "isCorrect": false,
+            "rationale": "Develops theory from social processes."
+          },
+          {
+            "text": "Correlational",
+            "isCorrect": false,
+            "rationale": "Quantitative design."
+          }
+        ]
+      }
+    ]
+  }
+]
