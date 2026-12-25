@@ -1325,14 +1325,13 @@ if (user.patternHash !== patternHash) {
     const AGES_INFANT = [2, 4, 6, 9, 12];
 
     // Procedural variant engine to build a complete 100-item exam (20 situations × 5 items each)
-    async function loadExternalSituations(npId, bankMode = 'combined') {
-      const files = npId === 'NP1'
-        ? (bankMode === 'set1'
-            ? ['./data/np1.json']
-            : bankMode === 'set2'
-              ? ['./data/np1_2.json']
-              : ['./data/np1.json', './data/np1_2.json'])
-        : [];
+    const EXTERNAL_DECK_MAP = {
+  NP1: { set1: ['./data/np1.json'], set2: ['./data/np1_2.json'], combined: ['./data/np1.json', './data/np1_2.json'] },
+  NP2: { set1: ['./data/np2.json'], set2: ['./data/np2_2.json'], combined: ['./data/np2.json', './data/np2_2.json'] },
+  NP3: { set1: ['./data/np3.json'], set2: ['./data/np3_2.json'], combined: ['./data/np3.json', './data/np3_2.json'] },
+  NP4: { set1: ['./data/np4.json'], set2: ['./data/np4_2.json'], combined: ['./data/np4.json', './data/np4_2.json'] },
+  NP5: { set1: ['./data/np5.json'], set2: ['./data/np5_2.json'], combined: ['./data/np5.json'] }
+    };
 
       const loaded = [];
       for (const path of files) {
@@ -1683,7 +1682,7 @@ if (user.patternHash !== patternHash) {
        EXAM RENDERING & INTERACTIVE RATIONALES
        ===================================================================== */
     async function startNewExam(npId) {
-      const bankOverride = npId === 'NP1' ? (window.selectedNp1Bank || 'combined') : 'default';
+      const bankOverride = window.selectedBankMode || 'combined';
       currentExam = await buildExamFromBank(npId, bankOverride);
       document.getElementById('dashboard-header').classList.add('hidden');
       document.getElementById('dashboard-view').classList.add('hidden');
