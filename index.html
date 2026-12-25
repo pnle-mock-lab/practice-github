@@ -678,7 +678,7 @@
                   <span>${cat.icon}</span> ${cat.short} • 50 Items (1–50)
                 </div>
                 <h2 class="text-lg font-extrabold text-[#2C3E50]">RN Pedia — ${cat.title}</h2>
-                <p class="text-xs text-[#566573] mt-1">Source file: <code>data/rnpedia_${cat.id.toLowerCase()}.json</code></p>
+                <p class="text-xs text-[#566573] mt-1 leading-relaxed">${cat.description}</p>
               </div>
               <div class="flex items-center justify-between gap-3 pt-2 border-t border-[#EDE2BC]">
                 <div class="text-xs text-[#566573]">Best: <strong class="text-[#1E8449]">${best !== null ? best + '/' + total : '—'}</strong> • Attempts: <strong>${hist.length}</strong></div>
