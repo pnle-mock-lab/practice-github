@@ -1332,7 +1332,9 @@ if (user.patternHash !== patternHash) {
   NP4: { set1: ['./data/np4.json'], set2: ['./data/np4_2.json'], combined: ['./data/np4.json', './data/np4_2.json'] },
   NP5: { set1: ['./data/np5.json'], set2: ['./data/np5_2.json'], combined: ['./data/np5.json'] }
     };
-
+async function loadExternalSituations(npId, bankMode = 'combined') {
+      const deck = EXTERNAL_DECK_MAP[npId] || {};
+      const files = deck[bankMode] || deck.combined || [];
       const loaded = [];
       for (const path of files) {
         try {
