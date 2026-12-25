@@ -1,0 +1,1312 @@
+[
+  {
+    "topic": "Prenatal Care & Leopold's Maneuver",
+    "stemTemplate": "A {age}-year-old primigravida at 32 weeks AOG visits the prenatal clinic in {barangay} for her routine check-up.",
+    "items": [
+      {
+        "stem": "Using Naegele's rule, if her LMP was May 10, 2026, what is her Estimated Date of Delivery (EDD)?",
+        "choices": [
+          {
+            "text": "February 17, 2027",
+            "isCorrect": true,
+            "rationale": "Subtract 3 months from May = February; add 7 days to 10 = 17."
+          },
+          {
+            "text": "February 3, 2027",
+            "isCorrect": false,
+            "rationale": "Incorrect day addition."
+          },
+          {
+            "text": "March 17, 2027",
+            "isCorrect": false,
+            "rationale": "Incorrect month subtraction."
+          },
+          {
+            "text": "January 17, 2027",
+            "isCorrect": false,
+            "rationale": "Incorrect month subtraction."
+          }
+        ]
+      },
+      {
+        "stem": "Which Leopold's maneuver identifies the fetal part occupying the uterine fundus?",
+        "choices": [
+          {
+            "text": "First maneuver (Fundal grip)",
+            "isCorrect": true,
+            "rationale": "The 1st maneuver determines whether the breech or head is in the fundus."
+          },
+          {
+            "text": "Second maneuver (Umbilical grip)",
+            "isCorrect": false,
+            "rationale": "Identifies the location of the fetal back and small parts."
+          },
+          {
+            "text": "Third maneuver (Pawlik's grip)",
+            "isCorrect": false,
+            "rationale": "Determines the presenting part and engagement."
+          },
+          {
+            "text": "Fourth maneuver (Pelvic grip)",
+            "isCorrect": false,
+            "rationale": "Determines fetal attitude and descent."
+          }
+        ]
+      },
+      {
+        "stem": "What is the normal baseline Fetal Heart Rate (FHR) range?",
+        "choices": [
+          {
+            "text": "110–160 beats/minute",
+            "isCorrect": true,
+            "rationale": "Normal baseline FHR is 110–160 bpm."
+          },
+          {
+            "text": "80–110 beats/minute",
+            "isCorrect": false,
+            "rationale": "<110 bpm is fetal bradycardia."
+          },
+          {
+            "text": "160–200 beats/minute",
+            "isCorrect": false,
+            "rationale": ">160 bpm is fetal tachycardia."
+          },
+          {
+            "text": "60–100 beats/minute",
+            "isCorrect": false,
+            "rationale": "This is normal adult HR, not fetal."
+          }
+        ]
+      },
+      {
+        "stem": "Which prenatal vitamin is ESSENTIAL in early pregnancy to prevent neural tube defects?",
+        "choices": [
+          {
+            "text": "Folic acid",
+            "isCorrect": true,
+            "rationale": "Folic acid (400–800 mcg daily) prevents spina bifida and anencephaly."
+          },
+          {
+            "text": "Vitamin K",
+            "isCorrect": false,
+            "rationale": "Vitamin K is given to newborns to prevent hemorrhagic disease."
+          },
+          {
+            "text": "Calcium carbonate",
+            "isCorrect": false,
+            "rationale": "Supports bone health, not neural tube closure."
+          },
+          {
+            "text": "Vitamin E",
+            "isCorrect": false,
+            "rationale": "Not the primary nutrient for neural tube defects."
+          }
+        ]
+      },
+      {
+        "stem": "A pregnant client complains of painless bright red vaginal bleeding at 32 weeks. What should the nurse AVOID?",
+        "choices": [
+          {
+            "text": "Performing a digital vaginal examination",
+            "isCorrect": true,
+            "rationale": "Placenta previa must be ruled out first; a vaginal exam can trigger catastrophic hemorrhage."
+          },
+          {
+            "text": "Monitoring maternal vital signs",
+            "isCorrect": false,
+            "rationale": "Vital signs are essential."
+          },
+          {
+            "text": "Assessing fetal heart tones",
+            "isCorrect": false,
+            "rationale": "FHR monitoring is required."
+          },
+          {
+            "text": "Starting a large-bore IV line",
+            "isCorrect": false,
+            "rationale": "IV access prepares for potential bleeding."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Labor & Delivery (Intrapartum)",
+    "stemTemplate": "A {age}-year-old G2P1 client in {barangay} birthing center is admitted in active labor at 39 weeks AOG.",
+    "items": [
+      {
+        "stem": "Which finding confirms the client has entered the SECOND stage of labor?",
+        "choices": [
+          {
+            "text": "Complete cervical dilation (10 cm)",
+            "isCorrect": true,
+            "rationale": "The second stage begins at full dilation (10 cm) and ends with delivery of the baby."
+          },
+          {
+            "text": "Regular contractions every 10 minutes",
+            "isCorrect": false,
+            "rationale": "Indicates latent/early labor."
+          },
+          {
+            "text": "Delivery of the placenta",
+            "isCorrect": false,
+            "rationale": "Delivery of the placenta is the third stage."
+          },
+          {
+            "text": "Rupture of membranes",
+            "isCorrect": false,
+            "rationale": "Can happen before or during any stage."
+          }
+        ]
+      },
+      {
+        "stem": "During labor, the fetal heart rate tracing shows late decelerations. What is the nurse's FIRST action?",
+        "choices": [
+          {
+            "text": "Turn the mother to her left side (lateral position)",
+            "isCorrect": true,
+            "rationale": "Late decelerations signal uteroplacental insufficiency; lateral positioning improves perfusion immediately."
+          },
+          {
+            "text": "Increase the oxytocin drip",
+            "isCorrect": false,
+            "rationale": "Oxytocin must be stopped, not increased."
+          },
+          {
+            "text": "Prepare for immediate vaginal exam",
+            "isCorrect": false,
+            "rationale": "Correcting perfusion is the first priority."
+          },
+          {
+            "text": "Encourage forceful pushing",
+            "isCorrect": false,
+            "rationale": "Pushing worsens fetal hypoxia."
+          }
+        ]
+      },
+      {
+        "stem": "Which sign indicates imminent placental separation during the third stage of labor?",
+        "choices": [
+          {
+            "text": "Lengthening of the umbilical cord and sudden gush of blood",
+            "isCorrect": true,
+            "rationale": "Classic signs: Calkin's sign (globular uterus), lengthening cord, and gush of blood."
+          },
+          {
+            "text": "Soft, boggy uterus",
+            "isCorrect": false,
+            "rationale": "Indicates uterine atony, not normal separation."
+          },
+          {
+            "text": "Slowing maternal pulse",
+            "isCorrect": false,
+            "rationale": "Not a sign of placental separation."
+          },
+          {
+            "text": "Sudden decrease in fundal height",
+            "isCorrect": false,
+            "rationale": "The uterus actually rises slightly before delivery."
+          }
+        ]
+      },
+      {
+        "stem": "What is the normal duration of the transition phase (8–10 cm) in active labor?",
+        "choices": [
+          {
+            "text": "Short and intense (typically <1 hour)",
+            "isCorrect": true,
+            "rationale": "Transition is the shortest but most intense phase of the first stage of labor."
+          },
+          {
+            "text": "8–12 hours",
+            "isCorrect": false,
+            "rationale": "Typical of the entire latent phase."
+          },
+          {
+            "text": "3–4 days",
+            "isCorrect": false,
+            "rationale": "Abnormal/prolonged labor."
+          },
+          {
+            "text": "2–3 hours after birth",
+            "isCorrect": false,
+            "rationale": "That is the fourth stage (recovery)."
+          }
+        ]
+      },
+      {
+        "stem": "Why is the side-lying or semi-Fowler's position preferred over supine during labor?",
+        "choices": [
+          {
+            "text": "Prevents supine hypotensive syndrome (vena cava compression)",
+            "isCorrect": true,
+            "rationale": "The gravid uterus compresses the IVC when supine, reducing maternal BP and fetal perfusion."
+          },
+          {
+            "text": "Speeds up cervical ripening instantly",
+            "isCorrect": false,
+            "rationale": "Does not directly ripen the cervix."
+          },
+          {
+            "text": "Eliminates labor pain completely",
+            "isCorrect": false,
+            "rationale": "Positioning improves comfort and flow, not complete analgesia."
+          },
+          {
+            "text": "Prevents cord prolapse",
+            "isCorrect": false,
+            "rationale": "Does not prevent prolapse."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Postpartum Care & PPH",
+    "stemTemplate": "A {age}-year-old client delivered a healthy 3.2 kg infant 2 hours ago at {barangay} Lying-In Clinic.",
+    "items": [
+      {
+        "stem": "On palpation, the fundus is soft, boggy, and displaced to the right of the midline. What is the nurse's FIRST action?",
+        "choices": [
+          {
+            "text": "Assess the bladder and assist the client to void",
+            "isCorrect": true,
+            "rationale": "A full bladder displaces the uterus upward and to the right, preventing contraction and causing bleeding."
+          },
+          {
+            "text": "Give oral analgesics",
+            "isCorrect": false,
+            "rationale": "Does not relieve uterine displacement."
+          },
+          {
+            "text": "Document as normal",
+            "isCorrect": false,
+            "rationale": "Boggy, displaced uterus indicates risk for postpartum hemorrhage."
+          },
+          {
+            "text": "Encourage breastfeeding only",
+            "isCorrect": false,
+            "rationale": "Emptying the bladder comes first."
+          }
+        ]
+      },
+      {
+        "stem": "Which drug is commonly given IM or IV immediately after placental delivery to prevent uterine atony?",
+        "choices": [
+          {
+            "text": "Oxytocin (Pitocin)",
+            "isCorrect": true,
+            "rationale": "Oxytocin promotes strong uterine contractions and reduces PPH risk."
+          },
+          {
+            "text": "Magnesium sulfate",
+            "isCorrect": false,
+            "rationale": "MgSO4 is a tocolytic/anticonvulsant that can relax the uterus."
+          },
+          {
+            "text": "Terbutaline",
+            "isCorrect": false,
+            "rationale": "Terbutaline relaxes the uterus."
+          },
+          {
+            "text": "Atropine",
+            "isCorrect": false,
+            "rationale": "Used for bradycardia, not uterine tone."
+          }
+        ]
+      },
+      {
+        "stem": "How is lochia expected to progress normally over the first 2 weeks postpartum?",
+        "choices": [
+          {
+            "text": "Rubra → Serosa → Alba",
+            "isCorrect": true,
+            "rationale": "Red (days 1–3) → pink/brown (days 4–10) → white/yellow (days 10+)."
+          },
+          {
+            "text": "Alba → Serosa → Rubra",
+            "isCorrect": false,
+            "rationale": "Reverse order is abnormal."
+          },
+          {
+            "text": "Serosa → Rubra → Alba",
+            "isCorrect": false,
+            "rationale": "Return to bright red indicates secondary PPH."
+          },
+          {
+            "text": "Bright red for 6 weeks",
+            "isCorrect": false,
+            "rationale": "Persistent heavy red bleeding is abnormal."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding during the fourth stage of labor requires IMMEDIATE notification of the physician?",
+        "choices": [
+          {
+            "text": "Saturating a perineal pad in 15 minutes",
+            "isCorrect": true,
+            "rationale": "Soaking >1 pad per hour (especially in 15 minutes) indicates severe postpartum hemorrhage."
+          },
+          {
+            "text": "Mild uterine cramping during breastfeeding",
+            "isCorrect": false,
+            "rationale": "Normal afterpains caused by oxytocin release."
+          },
+          {
+            "text": "Oral temperature of 37.5°C",
+            "isCorrect": false,
+            "rationale": "Mild elevation from exertion/dehydration can occur in the first 24 hours."
+          },
+          {
+            "text": "Pulse rate of 68 bpm",
+            "isCorrect": false,
+            "rationale": "Postpartum bradycardia (50–70 bpm) is normal."
+          }
+        ]
+      },
+      {
+        "stem": "What is the BEST nursing advice to prevent engorgement in a breastfeeding mother?",
+        "choices": [
+          {
+            "text": "Breastfeed frequently on demand and ensure proper latch",
+            "isCorrect": true,
+            "rationale": "Frequent, effective emptying prevents painful engorgement."
+          },
+          {
+            "text": "Limit feedings to twice a day",
+            "isCorrect": false,
+            "rationale": "Worsens milk stasis and engorgement."
+          },
+          {
+            "text": "Apply tight binder immediately",
+            "isCorrect": false,
+            "rationale": "Tight binding is for non-breastfeeding mothers wishing to suppress lactation."
+          },
+          {
+            "text": "Switch exclusively to formula",
+            "isCorrect": false,
+            "rationale": "Contradicts exclusive breastfeeding for 6 months."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Essential Intrapartum & Newborn Care (EINC)",
+    "stemTemplate": "A term newborn has just been delivered at {barangay} Lying-In Clinic. The nurse initiates Unang Yakap (EINC).",
+    "items": [
+      {
+        "stem": "What is the FIRST time-bound step of EINC immediately after birth?",
+        "choices": [
+          {
+            "text": "Immediate and thorough drying (within 30 seconds)",
+            "isCorrect": true,
+            "rationale": "Drying prevents hypothermia and stimulates breathing."
+          },
+          {
+            "text": "Immediate cord clamping",
+            "isCorrect": false,
+            "rationale": "Cord clamping is delayed until pulsations stop (1–3 minutes)."
+          },
+          {
+            "text": "Bathing the newborn right away",
+            "isCorrect": false,
+            "rationale": "Bathing is delayed for at least 6 hours."
+          },
+          {
+            "text": "Suctioning the mouth and nose routinely",
+            "isCorrect": false,
+            "rationale": "Routine suctioning is NOT recommended unless obstructed."
+          }
+        ]
+      },
+      {
+        "stem": "Which vitamin is administered IM to the newborn to prevent hemorrhagic disease?",
+        "choices": [
+          {
+            "text": "Vitamin K (Phytonadione)",
+            "isCorrect": true,
+            "rationale": "Newborns lack gut flora to synthesize Vitamin K; give 1 mg IM in vastus lateralis."
+          },
+          {
+            "text": "Vitamin A",
+            "isCorrect": false,
+            "rationale": "Given starting at 6 months."
+          },
+          {
+            "text": "Vitamin D",
+            "isCorrect": false,
+            "rationale": "Not routinely given IM at birth."
+          },
+          {
+            "text": "Vitamin C",
+            "isCorrect": false,
+            "rationale": "Not indicated IM at birth."
+          }
+        ]
+      },
+      {
+        "stem": "Erythromycin ophthalmic ointment is applied to the newborn's eyes primarily to prevent:",
+        "choices": [
+          {
+            "text": "Ophthalmia neonatorum (gonococcal/chlamydial infection)",
+            "isCorrect": true,
+            "rationale": "Credé's prophylaxis prevents blindness from maternal STI transmission."
+          },
+          {
+            "text": "Congenital cataracts",
+            "isCorrect": false,
+            "rationale": "Cataracts are not prevented by erythromycin."
+          },
+          {
+            "text": "Physiologic jaundice",
+            "isCorrect": false,
+            "rationale": "Jaundice is treated with phototherapy."
+          },
+          {
+            "text": "Retinopathy of prematurity",
+            "isCorrect": false,
+            "rationale": "Related to excess oxygen, not infection."
+          }
+        ]
+      },
+      {
+        "stem": "An APGAR score taken at 1 minute shows: HR 120, strong cry, active motion, grimace to stimulation, body pink with blue hands/feet. What is the score?",
+        "choices": [
+          {
+            "text": "9",
+            "isCorrect": true,
+            "rationale": "HR=2, Resp=2, Tone=2, Reflex=2, Color=1 (acrocyanosis) = 9."
+          },
+          {
+            "text": "10",
+            "isCorrect": false,
+            "rationale": "Acrocyanosis scores 1 for color, not 2."
+          },
+          {
+            "text": "7",
+            "isCorrect": false,
+            "rationale": "Too low for these normal findings."
+          },
+          {
+            "text": "8",
+            "isCorrect": false,
+            "rationale": "Only color loses 1 point."
+          }
+        ]
+      },
+      {
+        "stem": "How is the newborn's skin-to-skin contact initiated under EINC?",
+        "choices": [
+          {
+            "text": "Directly on the mother's bare chest/abdomen for at least 90 minutes",
+            "isCorrect": true,
+            "rationale": "Promotes thermoregulation, bonding, and early breastfeeding initiation."
+          },
+          {
+            "text": "Wrapped tightly in a blanket in a separate nursery",
+            "isCorrect": false,
+            "rationale": "Separates mother and infant."
+          },
+          {
+            "text": "Only after the newborn receives a bath",
+            "isCorrect": false,
+            "rationale": "Bathing is delayed."
+          },
+          {
+            "text": "For only 2 minutes before weighing",
+            "isCorrect": false,
+            "rationale": "Weighing and injections are delayed until after the first full breastfeed."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "High-Risk Pregnancy: Preeclampsia",
+    "stemTemplate": "A {age}-year-old G1P0 client at 34 weeks AOG presents with BP 160/108 mmHg, 3+ proteinuria, and severe headache.",
+    "items": [
+      {
+        "stem": "Which medication is the DRUG OF CHOICE to prevent seizures (eclampsia) in severe preeclampsia?",
+        "choices": [
+          {
+            "text": "Magnesium sulfate",
+            "isCorrect": true,
+            "rationale": "Magnesium sulfate is the anticonvulsant of choice for severe preeclampsia/eclampsia."
+          },
+          {
+            "text": "Hydralazine",
+            "isCorrect": false,
+            "rationale": "Hydralazine lowers blood pressure but does not prevent seizures."
+          },
+          {
+            "text": "Oxytocin",
+            "isCorrect": false,
+            "rationale": "Induces contractions."
+          },
+          {
+            "text": "Furosemide",
+            "isCorrect": false,
+            "rationale": "Diuretics are generally avoided because preeclampsia involves intravascular depletion."
+          }
+        ]
+      },
+      {
+        "stem": "Before administering the next dose of magnesium sulfate, which assessment finding signals TOXICITY and requires HOLDING the drug?",
+        "choices": [
+          {
+            "text": "Absent deep tendon reflexes and respiratory rate of 10/min",
+            "isCorrect": true,
+            "rationale": "Loss of DTRs, RR <12/min, and urine output <30 mL/hr indicate magnesium toxicity."
+          },
+          {
+            "text": "Respiratory rate of 18/min",
+            "isCorrect": false,
+            "rationale": "Normal RR."
+          },
+          {
+            "text": "Urine output of 60 mL/hr",
+            "isCorrect": false,
+            "rationale": "Adequate renal output."
+          },
+          {
+            "text": "2+ patellar reflexes",
+            "isCorrect": false,
+            "rationale": "Normal reflex finding."
+          }
+        ]
+      },
+      {
+        "stem": "What is the specific ANTIDOTE for magnesium sulfate toxicity?",
+        "choices": [
+          {
+            "text": "Calcium gluconate",
+            "isCorrect": true,
+            "rationale": "Keep 10% calcium gluconate at the bedside at all times."
+          },
+          {
+            "text": "Naloxone",
+            "isCorrect": false,
+            "rationale": "Antidote for opioids."
+          },
+          {
+            "text": "Protamine sulfate",
+            "isCorrect": false,
+            "rationale": "Antidote for heparin."
+          },
+          {
+            "text": "Atropine sulfate",
+            "isCorrect": false,
+            "rationale": "Antidote for cholinergic/organophosphate toxicity."
+          }
+        ]
+      },
+      {
+        "stem": "Which triad of symptoms defines classic preeclampsia?",
+        "choices": [
+          {
+            "text": "Hypertension, proteinuria (and/or end-organ dysfunction)",
+            "isCorrect": true,
+            "rationale": "New-onset BP ≥140/90 after 20 weeks with proteinuria or organ dysfunction defines preeclampsia."
+          },
+          {
+            "text": "Hypotension, glycosuria, bradycardia",
+            "isCorrect": false,
+            "rationale": "Not preeclampsia."
+          },
+          {
+            "text": "Fever, rash, joint pain",
+            "isCorrect": false,
+            "rationale": "Suggests infection or autoimmune disease."
+          },
+          {
+            "text": "Painless bleeding, soft abdomen, tachycardia",
+            "isCorrect": false,
+            "rationale": "Suggests placenta previa."
+          }
+        ]
+      },
+      {
+        "stem": "Which room environment is MOST appropriate for a client with severe preeclampsia?",
+        "choices": [
+          {
+            "text": "Quiet, dimly lit room with seizure precautions",
+            "isCorrect": true,
+            "rationale": "Minimizes CNS stimulation that can precipitate eclamptic seizures."
+          },
+          {
+            "text": "Bright room with frequent loud visitors",
+            "isCorrect": false,
+            "rationale": "Increases seizure risk."
+          },
+          {
+            "text": "Room next to the busy nurse's station with lights on",
+            "isCorrect": false,
+            "rationale": "Overstimulating."
+          },
+          {
+            "text": "Flat supine position without side rails",
+            "isCorrect": false,
+            "rationale": "Unsafe during a seizure."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pediatric Growth & Development",
+    "stemTemplate": "The nurse in {barangay} evaluates developmental milestones during a well-child visit.",
+    "items": [
+      {
+        "stem": "According to Erikson, what is the primary psychosocial task of a toddler (1–3 years)?",
+        "choices": [
+          {
+            "text": "Autonomy vs. Shame and Doubt",
+            "isCorrect": true,
+            "rationale": "Toddlers strive for independence in walking, feeding, and toileting."
+          },
+          {
+            "text": "Trust vs. Mistrust",
+            "isCorrect": false,
+            "rationale": "Infancy (0–1 year)."
+          },
+          {
+            "text": "Initiative vs. Guilt",
+            "isCorrect": false,
+            "rationale": "Preschooler (3–6 years)."
+          },
+          {
+            "text": "Industry vs. Inferiority",
+            "isCorrect": false,
+            "rationale": "School-age (6–12 years)."
+          }
+        ]
+      },
+      {
+        "stem": "By what age should an infant's birth weight typically TRIPLE?",
+        "choices": [
+          {
+            "text": "12 months (1 year)",
+            "isCorrect": true,
+            "rationale": "Birth weight doubles by 5–6 months and triples by 12 months."
+          },
+          {
+            "text": "6 months",
+            "isCorrect": false,
+            "rationale": "Weight doubles by 6 months."
+          },
+          {
+            "text": "3 months",
+            "isCorrect": false,
+            "rationale": "Too early."
+          },
+          {
+            "text": "24 months",
+            "isCorrect": false,
+            "rationale": "Weight quadruples by ~2.5 years."
+          }
+        ]
+      },
+      {
+        "stem": "Which toy is MOST appropriate for a hospitalized 10-month-old infant?",
+        "choices": [
+          {
+            "text": "Large stacking rings or soft rattle",
+            "isCorrect": true,
+            "rationale": "Safe, large, washable toys encourage grasping and sensorimotor play without choking risk."
+          },
+          {
+            "text": "Small marbles",
+            "isCorrect": false,
+            "rationale": "Severe choking hazard."
+          },
+          {
+            "text": "1000-piece jigsaw puzzle",
+            "isCorrect": false,
+            "rationale": "Appropriate for school-age/adolescents."
+          },
+          {
+            "text": "Bicycle",
+            "isCorrect": false,
+            "rationale": "Unsafe for an infant."
+          }
+        ]
+      },
+      {
+        "stem": "At what age does the anterior fontanel normally close?",
+        "choices": [
+          {
+            "text": "12–18 months",
+            "isCorrect": true,
+            "rationale": "Posterior closes at 2–3 months; anterior closes at 12–18 months."
+          },
+          {
+            "text": "2–3 months",
+            "isCorrect": false,
+            "rationale": "That is the posterior fontanel."
+          },
+          {
+            "text": "4–6 years",
+            "isCorrect": false,
+            "rationale": "Much too late."
+          },
+          {
+            "text": "At birth",
+            "isCorrect": false,
+            "rationale": "Fontanels remain open at birth to allow brain growth."
+          }
+        ]
+      },
+      {
+        "stem": "When communicating with a 4-year-old preschooler about an upcoming injection, what is the BEST approach?",
+        "choices": [
+          {
+            "text": "Use simple, concrete words just before the procedure and offer a bandage",
+            "isCorrect": true,
+            "rationale": "Preschoolers fear bodily mutilation; simple honesty and Band-Aids help them cope."
+          },
+          {
+            "text": "Explain the procedure 3 days in advance",
+            "isCorrect": false,
+            "rationale": "Increases anticipatory anxiety."
+          },
+          {
+            "text": "Tell them it won't hurt at all",
+            "isCorrect": false,
+            "rationale": "Dishonesty destroys trust."
+          },
+          {
+            "text": "Use medical jargon like 'intramuscular deltoid injection'",
+            "isCorrect": false,
+            "rationale": "Too abstract for a 4-year-old."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pediatric Respiratory Emergencies",
+    "stemTemplate": "A 3-year-old child arrives at the RHU in {barangay} with a barking cough and inspiratory stridor.",
+    "items": [
+      {
+        "stem": "A barking seal-like cough with hoarseness and inspiratory stridor is classic for:",
+        "choices": [
+          {
+            "text": "Croup (Laryngotracheobronchitis)",
+            "isCorrect": true,
+            "rationale": "Croup causes subglottic swelling producing a characteristic barking cough."
+          },
+          {
+            "text": "Bronchiolitis (RSV)",
+            "isCorrect": false,
+            "rationale": "Causes wheezing and nasal flaring in infants."
+          },
+          {
+            "text": "Acute asthma",
+            "isCorrect": false,
+            "rationale": "Causes expiratory wheezing."
+          },
+          {
+            "text": "Pertussis",
+            "isCorrect": false,
+            "rationale": "Causes paroxysmal whooping cough."
+          }
+        ]
+      },
+      {
+        "stem": "If acute epiglottitis is suspected (drooling, tripod position, muffled voice), what action is STRICTLY CONTRAINDICATED?",
+        "choices": [
+          {
+            "text": "Inspecting the throat with a tongue depressor",
+            "isCorrect": true,
+            "rationale": "Can trigger sudden fatal laryngospasm and complete airway obstruction."
+          },
+          {
+            "text": "Keeping the child calm on the parent's lap",
+            "isCorrect": false,
+            "rationale": "Reduces anxiety and airway spasm."
+          },
+          {
+            "text": "Preparing emergency intubation equipment",
+            "isCorrect": false,
+            "rationale": "Essential safety prep."
+          },
+          {
+            "text": "Administering humidified oxygen as tolerated",
+            "isCorrect": false,
+            "rationale": "Supports oxygenation."
+          }
+        ]
+      },
+      {
+        "stem": "Which drug is the FIRST-line quick-relief medication for an acute pediatric asthma attack?",
+        "choices": [
+          {
+            "text": "Short-acting beta-agonist (Salbutamol / Albuterol)",
+            "isCorrect": true,
+            "rationale": "SABA provides rapid bronchodilation."
+          },
+          {
+            "text": "Inhaled corticosteroid (Fluticasone)",
+            "isCorrect": false,
+            "rationale": "Used for long-term maintenance, not acute rescue."
+          },
+          {
+            "text": "Montelukast",
+            "isCorrect": false,
+            "rationale": "Maintenance leukotriene modifier."
+          },
+          {
+            "text": "Amoxicillin",
+            "isCorrect": false,
+            "rationale": "Antibiotics do not treat bronchospasm."
+          }
+        ]
+      },
+      {
+        "stem": "What is the priority nursing assessment in a child with RSV bronchiolitis?",
+        "choices": [
+          {
+            "text": "Work of breathing and oxygen saturation",
+            "isCorrect": true,
+            "rationale": "Hypoxia and respiratory fatigue are the biggest threats in RSV."
+          },
+          {
+            "text": "Height percentile",
+            "isCorrect": false,
+            "rationale": "Non-urgent during acute distress."
+          },
+          {
+            "text": "Tooth eruption",
+            "isCorrect": false,
+            "rationale": "Irrelevant acutely."
+          },
+          {
+            "text": "Toilet training readiness",
+            "isCorrect": false,
+            "rationale": "Irrelevant acutely."
+          }
+        ]
+      },
+      {
+        "stem": "Which isolation precaution is essential for hospitalized infants with RSV?",
+        "choices": [
+          {
+            "text": "Contact and droplet precautions",
+            "isCorrect": true,
+            "rationale": "RSV spreads via contaminated surfaces and respiratory droplets."
+          },
+          {
+            "text": "Airborne only",
+            "isCorrect": false,
+            "rationale": "Not primarily airborne."
+          },
+          {
+            "text": "No precautions needed",
+            "isCorrect": false,
+            "rationale": "RSV is highly contagious."
+          },
+          {
+            "text": "Protective isolation only",
+            "isCorrect": false,
+            "rationale": "Not indicated."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pediatric Fluid & GI Disorders",
+    "stemTemplate": "An infant is admitted with severe vomiting, diarrhea, and sunken fontanels.",
+    "items": [
+      {
+        "stem": "A 4-month-old with projectile, non-bilious vomiting and an olive-shaped mass in the RUQ likely has:",
+        "choices": [
+          {
+            "text": "Pyloric stenosis",
+            "isCorrect": true,
+            "rationale": "Classic triad: projectile non-bilious vomiting, visible peristalsis, olive-shaped mass."
+          },
+          {
+            "text": "Intussusception",
+            "isCorrect": false,
+            "rationale": "Presents with currant-jelly stools and sausage-shaped mass."
+          },
+          {
+            "text": "Hirschsprung's disease",
+            "isCorrect": false,
+            "rationale": "Presents with failure to pass meconium and ribbon-like stools."
+          },
+          {
+            "text": "Celiac disease",
+            "isCorrect": false,
+            "rationale": "Presents with gluten intolerance after solids are introduced."
+          }
+        ]
+      },
+      {
+        "stem": "Currant-jelly stools in a 9-month-old with intermittent crying and drawing knees to chest indicate:",
+        "choices": [
+          {
+            "text": "Intussusception",
+            "isCorrect": true,
+            "rationale": "Telescoping of the bowel causes ischemic sloughing producing red currant-jelly stools."
+          },
+          {
+            "text": "Appendicitis",
+            "isCorrect": false,
+            "rationale": "Classic in older children with RLQ pain."
+          },
+          {
+            "text": "GERD",
+            "isCorrect": false,
+            "rationale": "Causes spitting up, not bloody jelly stools."
+          },
+          {
+            "text": "Constipation",
+            "isCorrect": false,
+            "rationale": "Produces hard, dry stools."
+          }
+        ]
+      },
+      {
+        "stem": "Which electrolyte imbalance is MOST expected after prolonged vomiting in an infant?",
+        "choices": [
+          {
+            "text": "Metabolic alkalosis and hypokalemia",
+            "isCorrect": true,
+            "rationale": "Loss of gastric HCl and potassium causes metabolic alkalosis and hypokalemia."
+          },
+          {
+            "text": "Metabolic acidosis",
+            "isCorrect": false,
+            "rationale": "Diarrhea causes metabolic acidosis; vomiting causes alkalosis."
+          },
+          {
+            "text": "Hyperkalemia",
+            "isCorrect": false,
+            "rationale": "Potassium is lost, not retained."
+          },
+          {
+            "text": "Respiratory acidosis",
+            "isCorrect": false,
+            "rationale": "Not primary from vomiting."
+          }
+        ]
+      },
+      {
+        "stem": "For a child weighing 10 kg, what is the DAILY maintenance fluid requirement using the Holliday-Segar (4-2-1) rule?",
+        "choices": [
+          {
+            "text": "1,000 mL/day",
+            "isCorrect": true,
+            "rationale": "First 10 kg = 100 mL/kg/day = 1,000 mL/day."
+          },
+          {
+            "text": "500 mL/day",
+            "isCorrect": false,
+            "rationale": "Too low."
+          },
+          {
+            "text": "2,000 mL/day",
+            "isCorrect": false,
+            "rationale": "Too high for 10 kg."
+          },
+          {
+            "text": "250 mL/day",
+            "isCorrect": false,
+            "rationale": "Severe under-hydration."
+          }
+        ]
+      },
+      {
+        "stem": "What is the BEST indicator of effective rehydration therapy in a dehydrated infant?",
+        "choices": [
+          {
+            "text": "Adequate urine output (1–2 mL/kg/hr) and moist mucous membranes",
+            "isCorrect": true,
+            "rationale": "Urine output directly reflects improved renal perfusion."
+          },
+          {
+            "text": "Persistent tachycardia",
+            "isCorrect": false,
+            "rationale": "Signals ongoing dehydration."
+          },
+          {
+            "text": "Sunken fontanel",
+            "isCorrect": false,
+            "rationale": "Indicates deficit."
+          },
+          {
+            "text": "Absent tears",
+            "isCorrect": false,
+            "rationale": "Indicates dehydration."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Common Childhood Communicable Diseases",
+    "stemTemplate": "The nurse teaches mothers in {barangay} how to recognize and manage common viral rashes.",
+    "items": [
+      {
+        "stem": "Small bluish-white spots on the buccal mucosa (Koplik's spots) are pathognomonic for:",
+        "choices": [
+          {
+            "text": "Measles (Rubeola)",
+            "isCorrect": true,
+            "rationale": "Koplik's spots appear 1–2 days before the maculopapular rash of measles."
+          },
+          {
+            "text": "Rubella (German measles)",
+            "isCorrect": false,
+            "rationale": "No Koplik's spots; milder rash with postauricular nodes."
+          },
+          {
+            "text": "Varicella (Chickenpox)",
+            "isCorrect": false,
+            "rationale": "Vesicular rash in different stages ('dewdrops on a rose petal')."
+          },
+          {
+            "text": "Scarlet fever",
+            "isCorrect": false,
+            "rationale": "Strawberry tongue and sandpaper rash."
+          }
+        ]
+      },
+      {
+        "stem": "A child with chickenpox (varicella) is considered NO longer contagious when:",
+        "choices": [
+          {
+            "text": "All lesions have crusted over",
+            "isCorrect": true,
+            "rationale": "Varicella remains contagious until every vesicle has crusted."
+          },
+          {
+            "text": "The fever drops for 24 hours",
+            "isCorrect": false,
+            "rationale": "Wet vesicles can still spread virus."
+          },
+          {
+            "text": "The rash first appears",
+            "isCorrect": false,
+            "rationale": "Peak contagiousness."
+          },
+          {
+            "text": "Antibiotics are started",
+            "isCorrect": false,
+            "rationale": "Chickenpox is viral."
+          }
+        ]
+      },
+      {
+        "stem": "Why is Vitamin A supplementation routinely given to children diagnosed with measles?",
+        "choices": [
+          {
+            "text": "Reduces severity, blindness risk, and mortality",
+            "isCorrect": true,
+            "rationale": "WHO/DOH recommend high-dose Vitamin A for measles cases."
+          },
+          {
+            "text": "Cures the measles virus directly",
+            "isCorrect": false,
+            "rationale": "It supports epithelial immunity rather than acting as an antiviral."
+          },
+          {
+            "text": "Prevents itching from rashes",
+            "isCorrect": false,
+            "rationale": "Does not relieve pruritus."
+          },
+          {
+            "text": "Replaces measles vaccination",
+            "isCorrect": false,
+            "rationale": "Does not confer immunity."
+          }
+        ]
+      },
+      {
+        "stem": "Which complication of mumps is most concerning in adolescent males?",
+        "choices": [
+          {
+            "text": "Orchitis (potential sterility)",
+            "isCorrect": true,
+            "rationale": "Mumps can cause painful testicular inflammation."
+          },
+          {
+            "text": "Psoriasis",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Appendicitis",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Rickets",
+            "isCorrect": false,
+            "rationale": "Vitamin D deficiency."
+          }
+        ]
+      },
+      {
+        "stem": "Which transmission precaution is used for a hospitalized child with Rubella?",
+        "choices": [
+          {
+            "text": "Droplet precautions (especially away from pregnant staff)",
+            "isCorrect": true,
+            "rationale": "Rubella spreads by droplets and causes severe congenital anomalies (CRS)."
+          },
+          {
+            "text": "Contact only",
+            "isCorrect": false,
+            "rationale": "Insufficient."
+          },
+          {
+            "text": "No precautions",
+            "isCorrect": false,
+            "rationale": "Unsafe for pregnant women."
+          },
+          {
+            "text": "Neutropenic precautions",
+            "isCorrect": false,
+            "rationale": "Unnecessary."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Newborn Complications: Jaundice & Hypoglycemia",
+    "stemTemplate": "A 2-day-old newborn is evaluated for yellow sclera and jitteriness.",
+    "items": [
+      {
+        "stem": "Jaundice appearing within the FIRST 24 HOURS of life is classified as:",
+        "choices": [
+          {
+            "text": "Pathologic jaundice (requires immediate evaluation)",
+            "isCorrect": true,
+            "rationale": "Early-onset jaundice (<24 hrs) suggests hemolysis, ABO/Rh incompatibility, or sepsis."
+          },
+          {
+            "text": "Physiologic jaundice",
+            "isCorrect": false,
+            "rationale": "Physiologic jaundice appears after 24 hours (days 2–3)."
+          },
+          {
+            "text": "Normal vernix staining",
+            "isCorrect": false,
+            "rationale": "Not bilirubin."
+          },
+          {
+            "text": "Breast milk jaundice",
+            "isCorrect": false,
+            "rationale": "Usually appears after day 7."
+          }
+        ]
+      },
+      {
+        "stem": "During phototherapy for hyperbilirubinemia, what is the priority nursing action?",
+        "choices": [
+          {
+            "text": "Apply eye shields and monitor temperature/hydration",
+            "isCorrect": true,
+            "rationale": "Eye shields protect the retinas; phototherapy increases insensible water loss."
+          },
+          {
+            "text": "Apply thick baby oil under the lights",
+            "isCorrect": false,
+            "rationale": "Oil causes severe burns under phototherapy lights."
+          },
+          {
+            "text": "Keep baby fully dressed",
+            "isCorrect": false,
+            "rationale": "Maximum skin exposure is needed."
+          },
+          {
+            "text": "Turn off lights every 10 minutes",
+            "isCorrect": false,
+            "rationale": "Phototherapy should be continuous except for feeding/care."
+          }
+        ]
+      },
+      {
+        "stem": "A newborn born to a diabetic mother shows tremors, weak cry, and blood glucose of 32 mg/dL. What is the priority?",
+        "choices": [
+          {
+            "text": "Feed the infant immediately (or give IV dextrose if symptomatic/unable to feed)",
+            "isCorrect": true,
+            "rationale": "Early feeding or IV D10W corrects neonatal hypoglycemia and protects the brain."
+          },
+          {
+            "text": "Wait 4 hours and recheck",
+            "isCorrect": false,
+            "rationale": "Risks permanent brain injury."
+          },
+          {
+            "text": "Bathe the infant first",
+            "isCorrect": false,
+            "rationale": "Cold stress worsens hypoglycemia."
+          },
+          {
+            "text": "Give plain water",
+            "isCorrect": false,
+            "rationale": "Water has no glucose."
+          }
+        ]
+      },
+      {
+        "stem": "Which condition is prevented by giving RhoGAM to an Rh-negative mother at 28 weeks and within 72 hours of delivering an Rh-positive baby?",
+        "choices": [
+          {
+            "text": "Rh isoimmunization / hemolytic disease of the newborn",
+            "isCorrect": true,
+            "rationale": "RhoGAM destroys fetal Rh+ RBCs before the mother forms antibodies."
+          },
+          {
+            "text": "Neonatal tetanus",
+            "isCorrect": false,
+            "rationale": "Prevented by maternal tetanus toxoid and clean cord care."
+          },
+          {
+            "text": "Spina bifida",
+            "isCorrect": false,
+            "rationale": "Prevented by folic acid."
+          },
+          {
+            "text": "PKU",
+            "isCorrect": false,
+            "rationale": "Metabolic disorder screened by newborn screening."
+          }
+        ]
+      },
+      {
+        "stem": "When is the Philippine Newborn Screening (RA 9288) ideally performed?",
+        "choices": [
+          {
+            "text": "After 24 hours of life (ideally 24–72 hours)",
+            "isCorrect": true,
+            "rationale": "Waiting 24 hours ensures the infant has ingested protein/milk for accurate metabolic testing."
+          },
+          {
+            "text": "Immediately at 1 minute of life",
+            "isCorrect": false,
+            "rationale": "Too early for reliable metabolic results."
+          },
+          {
+            "text": "At 1 year of age",
+            "isCorrect": false,
+            "rationale": "Far too late to prevent irreversible disability."
+          },
+          {
+            "text": "Before the cord is cut",
+            "isCorrect": false,
+            "rationale": "Incorrect."
+          }
+        ]
+      }
+    ]
+  }
+]
