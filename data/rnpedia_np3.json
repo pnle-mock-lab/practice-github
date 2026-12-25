@@ -1,0 +1,1312 @@
+[
+  {
+    "topic": "Fluid, Electrolytes & Acid-Base",
+    "stemTemplate": "A {age}-year-old client is admitted to the Medical-Surgical ward in {barangay} with severe diarrhea and fatigue.",
+    "items": [
+      {
+        "stem": "ABG results show: pH 7.30, PaCO2 40 mmHg, HCO3- 18 mEq/L. What is the interpretation?",
+        "choices": [
+          {
+            "text": "Uncompensated metabolic acidosis",
+            "isCorrect": true,
+            "rationale": "Low pH (<7.35), low HCO3- (<22), and normal PaCO2 (35–45) = uncompensated metabolic acidosis."
+          },
+          {
+            "text": "Metabolic alkalosis",
+            "isCorrect": false,
+            "rationale": "pH would be >7.45."
+          },
+          {
+            "text": "Respiratory acidosis",
+            "isCorrect": false,
+            "rationale": "PaCO2 would be >45 mmHg."
+          },
+          {
+            "text": "Respiratory alkalosis",
+            "isCorrect": false,
+            "rationale": "PaCO2 would be <35 mmHg."
+          }
+        ]
+      },
+      {
+        "stem": "Which ECG finding is most characteristic of severe HYPERKALEMIA (K+ 6.8 mEq/L)?",
+        "choices": [
+          {
+            "text": "Tall, peaked T waves",
+            "isCorrect": true,
+            "rationale": "Hyperkalemia accelerates repolarization causing peaked T waves and widened QRS."
+          },
+          {
+            "text": "Prominent U waves",
+            "isCorrect": false,
+            "rationale": "U waves are classic for hypokalemia."
+          },
+          {
+            "text": "ST elevation in V1–V4 only",
+            "isCorrect": false,
+            "rationale": "Suggests anterior MI."
+          },
+          {
+            "text": "Narrow, flat T waves",
+            "isCorrect": false,
+            "rationale": "Seen in hypokalemia."
+          }
+        ]
+      },
+      {
+        "stem": "Which IV medication is given FIRST to stabilize the cardiac membrane in life-threatening hyperkalemia?",
+        "choices": [
+          {
+            "text": "IV Calcium gluconate",
+            "isCorrect": true,
+            "rationale": "Calcium gluconate antagonizes potassium's cardiac membrane excitability within minutes."
+          },
+          {
+            "text": "Oral Kayexalate",
+            "isCorrect": false,
+            "rationale": "Works slowly over hours."
+          },
+          {
+            "text": "IV Furosemide alone",
+            "isCorrect": false,
+            "rationale": "Takes longer and requires kidney function."
+          },
+          {
+            "text": "IV Potassium chloride",
+            "isCorrect": false,
+            "rationale": "Lethal in hyperkalemia."
+          }
+        ]
+      },
+      {
+        "stem": "A client with heart failure receiving furosemide (Lasix) has a serum K+ of 2.9 mEq/L. Which nursing action is priority?",
+        "choices": [
+          {
+            "text": "Hold the next furosemide dose and notify the physician for K+ replacement",
+            "isCorrect": true,
+            "rationale": "Hypokalemia increases risk of lethal ventricular arrhythmias."
+          },
+          {
+            "text": "Administer IV push potassium chloride undiluted",
+            "isCorrect": false,
+            "rationale": "Fatal—never give KCl IV push."
+          },
+          {
+            "text": "Encourage a low-potassium diet",
+            "isCorrect": false,
+            "rationale": "Worsens hypokalemia."
+          },
+          {
+            "text": "Double the digoxin dose",
+            "isCorrect": false,
+            "rationale": "Hypokalemia precipitates digoxin toxicity."
+          }
+        ]
+      },
+      {
+        "stem": "Which IV fluid is considered ISOTONIC to human plasma?",
+        "choices": [
+          {
+            "text": "0.9% Sodium Chloride (Normal Saline)",
+            "isCorrect": true,
+            "rationale": "0.9% NaCl and Lactated Ringer's are isotonic."
+          },
+          {
+            "text": "0.45% Sodium Chloride",
+            "isCorrect": false,
+            "rationale": "Hypotonic."
+          },
+          {
+            "text": "3% Sodium Chloride",
+            "isCorrect": false,
+            "rationale": "Hypertonic."
+          },
+          {
+            "text": "D10W",
+            "isCorrect": false,
+            "rationale": "Hypertonic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Cardiovascular: Acute Coronary Syndrome",
+    "stemTemplate": "A {age}-year-old male arrives at the ER with crushing substernal chest pain radiating to the left arm and diaphoresis.",
+    "items": [
+      {
+        "stem": "Which medication is given FIRST to improve oxygenation and reduce pain while obtaining a 12-lead ECG?",
+        "choices": [
+          {
+            "text": "Sublingual nitroglycerin and oxygen (if SpO2 <90% or dyspneic) plus aspirin",
+            "isCorrect": true,
+            "rationale": "Classic MONA-inspired protocol prioritizes aspirin (antiplatelet), nitrates (vasodilator), O2 for hypoxia, and morphine for refractory pain."
+          },
+          {
+            "text": "Oral ibuprofen",
+            "isCorrect": false,
+            "rationale": "NSAIDs increase cardiovascular risk in MI."
+          },
+          {
+            "text": "IV antibiotics",
+            "isCorrect": false,
+            "rationale": "Not indicated for ACS."
+          },
+          {
+            "text": "Laxatives",
+            "isCorrect": false,
+            "rationale": "Used later to prevent straining, not acute rescue."
+          }
+        ]
+      },
+      {
+        "stem": "Which cardiac biomarker is MOST specific and sensitive for myocardial necrosis?",
+        "choices": [
+          {
+            "text": "Troponin I / T",
+            "isCorrect": true,
+            "rationale": "Troponins are the gold standard biomarkers for myocardial infarction."
+          },
+          {
+            "text": "AST",
+            "isCorrect": false,
+            "rationale": "Nonspecific."
+          },
+          {
+            "text": "LDH",
+            "isCorrect": false,
+            "rationale": "Outdated and nonspecific."
+          },
+          {
+            "text": "Serum amylase",
+            "isCorrect": false,
+            "rationale": "Used for pancreatitis."
+          }
+        ]
+      },
+      {
+        "stem": "Before administering sublingual nitroglycerin, the nurse MUST ask if the client recently took:",
+        "choices": [
+          {
+            "text": "Sildenafil (Viagra) or other PDE-5 inhibitors",
+            "isCorrect": true,
+            "rationale": "Combined with nitrates, PDE-5 inhibitors cause fatal hypotension."
+          },
+          {
+            "text": "Acetaminophen",
+            "isCorrect": false,
+            "rationale": "No interaction with nitrates."
+          },
+          {
+            "text": "Vitamin C",
+            "isCorrect": false,
+            "rationale": "No interaction."
+          },
+          {
+            "text": "Omeprazole",
+            "isCorrect": false,
+            "rationale": "No interaction."
+          }
+        ]
+      },
+      {
+        "stem": "A client receiving IV heparin infusion has an aPTT of 115 seconds (control: 30 sec). What is the priority?",
+        "choices": [
+          {
+            "text": "Stop the heparin infusion and prepare protamine sulfate",
+            "isCorrect": true,
+            "rationale": "Therapeutic aPTT is 1.5–2.5× control (~45–75 sec). 115 sec poses severe bleeding risk."
+          },
+          {
+            "text": "Increase the heparin rate",
+            "isCorrect": false,
+            "rationale": "Dangerous."
+          },
+          {
+            "text": "Administer Vitamin K",
+            "isCorrect": false,
+            "rationale": "Vitamin K reverses warfarin, not heparin."
+          },
+          {
+            "text": "Continue infusion and recheck tomorrow",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          }
+        ]
+      },
+      {
+        "stem": "Which ECG change is the hallmark of an acute ST-elevation myocardial infarction (STEMI)?",
+        "choices": [
+          {
+            "text": "ST-segment elevation in contiguous leads",
+            "isCorrect": true,
+            "rationale": "Indicates acute transmural myocardial injury."
+          },
+          {
+            "text": "Isolated sinus tachycardia",
+            "isCorrect": false,
+            "rationale": "Nonspecific."
+          },
+          {
+            "text": "Shortened PR interval",
+            "isCorrect": false,
+            "rationale": "Seen in WPW syndrome."
+          },
+          {
+            "text": "Absent P waves",
+            "isCorrect": false,
+            "rationale": "Seen in atrial fibrillation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Heart Failure & Shock",
+    "stemTemplate": "A {age}-year-old client with chronic heart failure develops crackles in both lung bases, pink frothy sputum, and dyspnea.",
+    "items": [
+      {
+        "stem": "Pink frothy sputum and bilateral crackles indicate:",
+        "choices": [
+          {
+            "text": "Acute pulmonary edema",
+            "isCorrect": true,
+            "rationale": "Severe left-sided heart failure causes fluid backup into alveoli."
+          },
+          {
+            "text": "Simple viral bronchitis",
+            "isCorrect": false,
+            "rationale": "Does not cause pink frothy sputum."
+          },
+          {
+            "text": "Chronic constipation",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Hypoglycemia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which position should the nurse place this client in IMMEDIATELY?",
+        "choices": [
+          {
+            "text": "High Fowler's with legs dangling (dependent)",
+            "isCorrect": true,
+            "rationale": "Decreases venous return (preload) and maximizes lung expansion."
+          },
+          {
+            "text": "Trendelenburg",
+            "isCorrect": false,
+            "rationale": "Worsens pulmonary congestion."
+          },
+          {
+            "text": "Supine flat",
+            "isCorrect": false,
+            "rationale": "Worsens orthopnea."
+          },
+          {
+            "text": "Left lateral flat",
+            "isCorrect": false,
+            "rationale": "Less effective than High Fowler's."
+          }
+        ]
+      },
+      {
+        "stem": "Which lab test helps distinguish heart failure dyspnea from COPD exacerbation?",
+        "choices": [
+          {
+            "text": "B-type Natriuretic Peptide (BNP)",
+            "isCorrect": true,
+            "rationale": "Elevated BNP (>100 pg/mL) strongly indicates ventricular stretch/heart failure."
+          },
+          {
+            "text": "Serum calcium",
+            "isCorrect": false,
+            "rationale": "Not specific for HF."
+          },
+          {
+            "text": "Serum lipase",
+            "isCorrect": false,
+            "rationale": "Used for pancreatitis."
+          },
+          {
+            "text": "Blood urea nitrogen alone",
+            "isCorrect": false,
+            "rationale": "Nonspecific."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding is an early sign of RIGHT-sided heart failure?",
+        "choices": [
+          {
+            "text": "Jugular vein distention (JVD) and peripheral edema",
+            "isCorrect": true,
+            "rationale": "Right-sided failure causes systemic venous congestion."
+          },
+          {
+            "text": "Crackles in lungs",
+            "isCorrect": false,
+            "rationale": "Left-sided failure."
+          },
+          {
+            "text": "Pink frothy sputum",
+            "isCorrect": false,
+            "rationale": "Left-sided failure."
+          },
+          {
+            "text": "Orthopnea",
+            "isCorrect": false,
+            "rationale": "Left-sided failure."
+          }
+        ]
+      },
+      {
+        "stem": "In cardiogenic shock, what is the primary hemodynamic problem?",
+        "choices": [
+          {
+            "text": "Failure of the heart to pump effectively (low cardiac output)",
+            "isCorrect": true,
+            "rationale": "Myocardial dysfunction reduces tissue perfusion."
+          },
+          {
+            "text": "Massive vasodilation from histamine",
+            "isCorrect": false,
+            "rationale": "Anaphylactic shock."
+          },
+          {
+            "text": "Severe blood loss",
+            "isCorrect": false,
+            "rationale": "Hypovolemic shock."
+          },
+          {
+            "text": "Spinal cord injury",
+            "isCorrect": false,
+            "rationale": "Neurogenic shock."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Respiratory: COPD & Pneumonia",
+    "stemTemplate": "A {age}-year-old client with a 40-pack-year smoking history is admitted with a COPD exacerbation.",
+    "items": [
+      {
+        "stem": "What is the safe target oxygen saturation (SpO2) range for most patients with chronic COPD?",
+        "choices": [
+          {
+            "text": "88%–92%",
+            "isCorrect": true,
+            "rationale": "Over-oxygenating chronic CO2 retainers can blunt hypoxic drive and worsen hypercapnia."
+          },
+          {
+            "text": "99%–100%",
+            "isCorrect": false,
+            "rationale": "Excessive O2 risks CO2 narcosis."
+          },
+          {
+            "text": "70%–75%",
+            "isCorrect": false,
+            "rationale": "Severe hypoxia."
+          },
+          {
+            "text": "80%–84%",
+            "isCorrect": false,
+            "rationale": "Too low."
+          }
+        ]
+      },
+      {
+        "stem": "Which breathing technique helps COPD clients prevent airway collapse during exhalation?",
+        "choices": [
+          {
+            "text": "Pursed-lip breathing",
+            "isCorrect": true,
+            "rationale": "Creates gentle back-pressure (PEEP) to keep small airways open."
+          },
+          {
+            "text": "Rapid shallow breathing",
+            "isCorrect": false,
+            "rationale": "Increases air trapping."
+          },
+          {
+            "text": "Breath holding for 30 seconds",
+            "isCorrect": false,
+            "rationale": "Worsens CO2 retention."
+          },
+          {
+            "text": "Coughing continuously",
+            "isCorrect": false,
+            "rationale": "Causes fatigue."
+          }
+        ]
+      },
+      {
+        "stem": "What is the primary nursing intervention to mobilize thick respiratory secretions in pneumonia?",
+        "choices": [
+          {
+            "text": "Increase oral fluid intake (unless contraindicated)",
+            "isCorrect": true,
+            "rationale": "Hydration thins mucus so it can be expectorated more easily."
+          },
+          {
+            "text": "Restrict all fluids",
+            "isCorrect": false,
+            "rationale": "Makes secretions thicker."
+          },
+          {
+            "text": "Keep client flat in bed",
+            "isCorrect": false,
+            "rationale": "Promotes stasis."
+          },
+          {
+            "text": "Give high-dose sedatives",
+            "isCorrect": false,
+            "rationale": "Suppresses cough reflex."
+          }
+        ]
+      },
+      {
+        "stem": "A client with a chest tube for pneumothorax has continuous bubbling in the WATER-SEAL chamber. What does this indicate?",
+        "choices": [
+          {
+            "text": "An air leak in the system",
+            "isCorrect": true,
+            "rationale": "Gentle intermittent tidaling is normal; continuous bubbling in the water-seal chamber means an air leak."
+          },
+          {
+            "text": "Normal lung re-expansion",
+            "isCorrect": false,
+            "rationale": "Re-expansion stops tidaling/bubbling."
+          },
+          {
+            "text": "Expected finding in suction control chamber only",
+            "isCorrect": false,
+            "rationale": "Gentle bubbling belongs in the suction control chamber, not water-seal."
+          },
+          {
+            "text": "Blocked tubing",
+            "isCorrect": false,
+            "rationale": "Blockage stops tidaling."
+          }
+        ]
+      },
+      {
+        "stem": "If a chest tube accidentally dislodges from the patient's chest, what is the nurse's FIRST action?",
+        "choices": [
+          {
+            "text": "Cover the insertion site with sterile occlusive dressing taped on 3 sides",
+            "isCorrect": true,
+            "rationale": "Allows air to escape during exhalation while preventing air entry on inspiration (prevents tension pneumothorax)."
+          },
+          {
+            "text": "Push the tube back into the chest",
+            "isCorrect": false,
+            "rationale": "Never reinsert a dislodged chest tube."
+          },
+          {
+            "text": "Clamp the chest tube immediately",
+            "isCorrect": false,
+            "rationale": "Causes tension pneumothorax."
+          },
+          {
+            "text": "Leave the site open to air",
+            "isCorrect": false,
+            "rationale": "Allows air to enter pleural space."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Perioperative Nursing",
+    "stemTemplate": "A {age}-year-old client is scheduled for an elective open cholecystectomy.",
+    "items": [
+      {
+        "stem": "Who is legally responsible for obtaining informed consent for surgery?",
+        "choices": [
+          {
+            "text": "The surgeon performing the procedure",
+            "isCorrect": true,
+            "rationale": "The nurse witnesses the signature and verifies understanding, but the surgeon explains risks/benefits."
+          },
+          {
+            "text": "The circulating nurse",
+            "isCorrect": false,
+            "rationale": "Nurse is only a witness."
+          },
+          {
+            "text": "The unit clerk",
+            "isCorrect": false,
+            "rationale": "Not qualified."
+          },
+          {
+            "text": "The nursing student",
+            "isCorrect": false,
+            "rationale": "Not authorized."
+          }
+        ]
+      },
+      {
+        "stem": "What is the PRIMARY purpose of preoperative NPO status (usually 6–8 hours)?",
+        "choices": [
+          {
+            "text": "Prevent aspiration during anesthesia",
+            "isCorrect": true,
+            "rationale": "Anesthesia abolishes the gag reflex; an empty stomach prevents aspiration pneumonia."
+          },
+          {
+            "text": "Reduce hospital food costs",
+            "isCorrect": false,
+            "rationale": "Irrelevant."
+          },
+          {
+            "text": "Cause postoperative dehydration",
+            "isCorrect": false,
+            "rationale": "Unintended."
+          },
+          {
+            "text": "Speed up wound healing",
+            "isCorrect": false,
+            "rationale": "Not the reason for NPO."
+          }
+        ]
+      },
+      {
+        "stem": "Postoperatively, the client has a sudden gush of serosanguinous fluid followed by protrusion of bowel loops through the incision (evisceration). What is the FIRST action?",
+        "choices": [
+          {
+            "text": "Cover the protruding organs with sterile saline-soaked gauze and notify the surgeon",
+            "isCorrect": true,
+            "rationale": "Keeps tissues moist and sterile while awaiting emergency surgical repair."
+          },
+          {
+            "text": "Push the bowel back into the abdomen",
+            "isCorrect": false,
+            "rationale": "Never reinsert protruding organs."
+          },
+          {
+            "text": "Place the client in High Fowler's",
+            "isCorrect": false,
+            "rationale": "Increases abdominal tension; use low Fowler's with knees flexed."
+          },
+          {
+            "text": "Apply dry gauze tightly",
+            "isCorrect": false,
+            "rationale": "Dry gauze adheres to and damages bowel tissue."
+          }
+        ]
+      },
+      {
+        "stem": "Which early postoperative intervention best prevents deep vein thrombosis (DVT)?",
+        "choices": [
+          {
+            "text": "Early ambulation and leg exercises",
+            "isCorrect": true,
+            "rationale": "Muscle contraction promotes venous return."
+          },
+          {
+            "text": "Prolonged strict bedrest",
+            "isCorrect": false,
+            "rationale": "Increases stasis and DVT risk."
+          },
+          {
+            "text": "Placing pillows directly under the knees",
+            "isCorrect": false,
+            "rationale": "Compresses popliteal veins and worsens stasis."
+          },
+          {
+            "text": "Massaging a painful swollen calf",
+            "isCorrect": false,
+            "rationale": "Can dislodge a clot and cause fatal pulmonary embolism."
+          }
+        ]
+      },
+      {
+        "stem": "A client returns from PACU after general anesthesia. What is the priority initial assessment?",
+        "choices": [
+          {
+            "text": "Airway patency and breathing (ABC)",
+            "isCorrect": true,
+            "rationale": "Airway obstruction from tongue/secretions is the most immediate threat."
+          },
+          {
+            "text": "Surgical scar appearance",
+            "isCorrect": false,
+            "rationale": "Secondary."
+          },
+          {
+            "text": "Visitor satisfaction",
+            "isCorrect": false,
+            "rationale": "Non-urgent."
+          },
+          {
+            "text": "Discharge instructions",
+            "isCorrect": false,
+            "rationale": "Done later."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "GI & Hepatobiliary Disorders",
+    "stemTemplate": "A {age}-year-old client with cirrhosis presents with ascites, jaundice, and asterixis (flapping tremor).",
+    "items": [
+      {
+        "stem": "Asterixis (liver flap) and confusion in cirrhosis indicate:",
+        "choices": [
+          {
+            "text": "Hepatic encephalopathy (elevated ammonia)",
+            "isCorrect": true,
+            "rationale": "The failing liver cannot convert ammonia to urea, causing neurotoxicity."
+          },
+          {
+            "text": "Acute appendicitis",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Hypercalcemia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Iron deficiency anemia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication is ordered to lower serum ammonia levels in hepatic encephalopathy?",
+        "choices": [
+          {
+            "text": "Lactulose",
+            "isCorrect": true,
+            "rationale": "Lactulose traps ammonia in the gut and excretes it via osmotic diarrhea."
+          },
+          {
+            "text": "Furosemide",
+            "isCorrect": false,
+            "rationale": "Treats ascites, not ammonia directly."
+          },
+          {
+            "text": "Morphine",
+            "isCorrect": false,
+            "rationale": "Sedatives worsen encephalopathy."
+          },
+          {
+            "text": "Aspirin",
+            "isCorrect": false,
+            "rationale": "Increases GI bleeding risk."
+          }
+        ]
+      },
+      {
+        "stem": "In a client with acute pancreatitis, which lab value rises most specifically?",
+        "choices": [
+          {
+            "text": "Serum lipase (and amylase)",
+            "isCorrect": true,
+            "rationale": "Lipase is more specific and remains elevated longer than amylase."
+          },
+          {
+            "text": "Serum troponin",
+            "isCorrect": false,
+            "rationale": "Cardiac marker."
+          },
+          {
+            "text": "HbA1c",
+            "isCorrect": false,
+            "rationale": "Long-term glucose control."
+          },
+          {
+            "text": "BUN",
+            "isCorrect": false,
+            "rationale": "Renal marker."
+          }
+        ]
+      },
+      {
+        "stem": "Which position helps relieve pain in a patient with acute pancreatitis?",
+        "choices": [
+          {
+            "text": "Side-lying or leaning forward (fetal position)",
+            "isCorrect": true,
+            "rationale": "Relieves tension on the inflamed retroperitoneal pancreas."
+          },
+          {
+            "text": "Flat supine",
+            "isCorrect": false,
+            "rationale": "Often worsens epigastric pain."
+          },
+          {
+            "text": "Trendelenburg",
+            "isCorrect": false,
+            "rationale": "Worsens pain and breathing."
+          },
+          {
+            "text": "Prone flat",
+            "isCorrect": false,
+            "rationale": "Uncomfortable."
+          }
+        ]
+      },
+      {
+        "stem": "What is the BEST dietary instruction for a client with GERD?",
+        "choices": [
+          {
+            "text": "Eat small frequent meals and avoid lying down for 2–3 hours after eating",
+            "isCorrect": true,
+            "rationale": "Reduces gastric volume and acid reflux."
+          },
+          {
+            "text": "Drink peppermint tea before bed",
+            "isCorrect": false,
+            "rationale": "Peppermint relaxes the lower esophageal sphincter, worsening reflux."
+          },
+          {
+            "text": "Eat a large dinner right before sleep",
+            "isCorrect": false,
+            "rationale": "Worsens reflux."
+          },
+          {
+            "text": "Increase caffeine and chocolate intake",
+            "isCorrect": false,
+            "rationale": "Triggers reflux."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Hematology & Blood Transfusion",
+    "stemTemplate": "A {age}-year-old client with severe anemia (Hgb 6.5 g/dL) is prescribed 1 unit of Packed RBCs.",
+    "items": [
+      {
+        "stem": "Before hanging the blood product, how many licensed nurses must verify the patient identity and blood bag?",
+        "choices": [
+          {
+            "text": "Two licensed nurses",
+            "isCorrect": true,
+            "rationale": "Independent double-check by two licensed personnel prevents fatal ABO mismatch."
+          },
+          {
+            "text": "One nurse alone",
+            "isCorrect": false,
+            "rationale": "Violates blood safety policy."
+          },
+          {
+            "text": "The nursing aide only",
+            "isCorrect": false,
+            "rationale": "Must be licensed staff."
+          },
+          {
+            "text": "The patient's family",
+            "isCorrect": false,
+            "rationale": "Cannot replace professional verification."
+          }
+        ]
+      },
+      {
+        "stem": "Which IV solution is the ONLY standard solution compatible for priming blood administration tubing?",
+        "choices": [
+          {
+            "text": "0.9% Sodium Chloride (Normal Saline)",
+            "isCorrect": true,
+            "rationale": "Dextrose causes hemolysis; LR contains calcium that can clot blood."
+          },
+          {
+            "text": "D5W",
+            "isCorrect": false,
+            "rationale": "Causes hemolysis of RBCs."
+          },
+          {
+            "text": "Lactated Ringer's",
+            "isCorrect": false,
+            "rationale": "Calcium binds citrate anticoagulant causing clots."
+          },
+          {
+            "text": "D5LR",
+            "isCorrect": false,
+            "rationale": "Incompatible."
+          }
+        ]
+      },
+      {
+        "stem": "Ten minutes into the transfusion, the client reports low back pain, chills, and fever. What is the FIRST action?",
+        "choices": [
+          {
+            "text": "STOP the transfusion immediately",
+            "isCorrect": true,
+            "rationale": "Low back pain and chills signal acute hemolytic transfusion reaction; stop blood immediately."
+          },
+          {
+            "text": "Slow the infusion rate",
+            "isCorrect": false,
+            "rationale": "Never continue a suspected hemolytic reaction."
+          },
+          {
+            "text": "Give aspirin and finish the bag",
+            "isCorrect": false,
+            "rationale": "Fatal mistake."
+          },
+          {
+            "text": "Flush the blood inside the tubing into the patient",
+            "isCorrect": false,
+            "rationale": "Disconnect tubing at hub and keep vein open with new NS line."
+          }
+        ]
+      },
+      {
+        "stem": "Within how many hours must a unit of Packed RBCs be completely infused once removed from the blood bank?",
+        "choices": [
+          {
+            "text": "4 hours",
+            "isCorrect": true,
+            "rationale": "Beyond 4 hours, risk of bacterial proliferation increases sharply."
+          },
+          {
+            "text": "12 hours",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "24 hours",
+            "isCorrect": false,
+            "rationale": "Unsafe."
+          },
+          {
+            "text": "10 minutes",
+            "isCorrect": false,
+            "rationale": "Too fast; causes circulatory overload."
+          }
+        ]
+      },
+      {
+        "stem": "Which dietary source is BEST to recommend for iron-deficiency anemia?",
+        "choices": [
+          {
+            "text": "Red meat, liver, and dark leafy greens with Vitamin C",
+            "isCorrect": true,
+            "rationale": "Vitamin C significantly enhances non-heme iron absorption."
+          },
+          {
+            "text": "Milk and cheese with every iron pill",
+            "isCorrect": false,
+            "rationale": "Calcium inhibits iron absorption."
+          },
+          {
+            "text": "Black tea with meals",
+            "isCorrect": false,
+            "rationale": "Tannins inhibit iron absorption."
+          },
+          {
+            "text": "Pure white bread",
+            "isCorrect": false,
+            "rationale": "Low iron content."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Oxygenation & ABG Practice",
+    "stemTemplate": "The nurse evaluates a {age}-year-old client with acute respiratory distress in the ER.",
+    "items": [
+      {
+        "stem": "ABG: pH 7.48, PaCO2 30 mmHg, HCO3- 24 mEq/L. What is this?",
+        "choices": [
+          {
+            "text": "Uncompensated respiratory alkalosis",
+            "isCorrect": true,
+            "rationale": "High pH (>7.45) and low PaCO2 (<35) with normal HCO3- indicate hyperventilation."
+          },
+          {
+            "text": "Metabolic alkalosis",
+            "isCorrect": false,
+            "rationale": "HCO3- would be >26."
+          },
+          {
+            "text": "Respiratory acidosis",
+            "isCorrect": false,
+            "rationale": "PaCO2 would be >45."
+          },
+          {
+            "text": "Metabolic acidosis",
+            "isCorrect": false,
+            "rationale": "pH would be <7.35."
+          }
+        ]
+      },
+      {
+        "stem": "Which oxygen delivery device provides the HIGHEST fixed concentration (up to 90–100% FiO2)?",
+        "choices": [
+          {
+            "text": "Non-rebreather mask",
+            "isCorrect": true,
+            "rationale": "With a tight seal and inflated reservoir bag, NRB delivers high-concentration oxygen."
+          },
+          {
+            "text": "Nasal cannula",
+            "isCorrect": false,
+            "rationale": "Delivers 24–44% FiO2."
+          },
+          {
+            "text": "Simple face mask",
+            "isCorrect": false,
+            "rationale": "Delivers 40–60% FiO2."
+          },
+          {
+            "text": "Room air",
+            "isCorrect": false,
+            "rationale": "21% O2."
+          }
+        ]
+      },
+      {
+        "stem": "Before performing a radial arterial blood gas (ABG) puncture, which test confirms adequate ulnar collateral flow?",
+        "choices": [
+          {
+            "text": "Allen's test",
+            "isCorrect": true,
+            "rationale": "Positive/normal Allen's test ensures the hand stays perfused via the ulnar artery."
+          },
+          {
+            "text": "Babinski test",
+            "isCorrect": false,
+            "rationale": "Neurologic reflex test."
+          },
+          {
+            "text": "Romberg test",
+            "isCorrect": false,
+            "rationale": "Balance test."
+          },
+          {
+            "text": "Tourniquet test",
+            "isCorrect": false,
+            "rationale": "Dengue capillary fragility test."
+          }
+        ]
+      },
+      {
+        "stem": "Which complication can occur from prolonged suctioning of an endotracheal tube?",
+        "choices": [
+          {
+            "text": "Hypoxia and cardiac dysrhythmias",
+            "isCorrect": true,
+            "rationale": "Limit each suction pass to ≤10–15 seconds and hyperoxygenate before/after."
+          },
+          {
+            "text": "Hyperglycemia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Hyponatremia",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          },
+          {
+            "text": "Constipation",
+            "isCorrect": false,
+            "rationale": "Unrelated."
+          }
+        ]
+      },
+      {
+        "stem": "Which physical sign indicates adequate ventilation after intubation?",
+        "choices": [
+          {
+            "text": "Bilateral equal chest rise and end-tidal CO2 detection",
+            "isCorrect": true,
+            "rationale": "Capnography (ETCO2) is the gold standard for confirming tracheal placement."
+          },
+          {
+            "text": "Gastric gurgling only",
+            "isCorrect": false,
+            "rationale": "Suggests esophageal intubation!"
+          },
+          {
+            "text": "Cyanosis of lips",
+            "isCorrect": false,
+            "rationale": "Indicates hypoxia."
+          },
+          {
+            "text": "Absent breath sounds bilaterally",
+            "isCorrect": false,
+            "rationale": "Medical emergency."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Peptic Ulcer & GI Bleeding",
+    "stemTemplate": "A {age}-year-old client arrives vomiting dark coffee-ground material and passing black tarry stools.",
+    "items": [
+      {
+        "stem": "Black, tarry, foul-smelling stools (melena) indicate bleeding from the:",
+        "choices": [
+          {
+            "text": "Upper GI tract",
+            "isCorrect": true,
+            "rationale": "Digested blood from the stomach/duodenum turns stool black and tarry."
+          },
+          {
+            "text": "Lower rectum only",
+            "isCorrect": false,
+            "rationale": "Lower GI bleeding produces bright red blood (hematochezia)."
+          },
+          {
+            "text": "Urinary tract",
+            "isCorrect": false,
+            "rationale": "Hematuria."
+          },
+          {
+            "text": "Biliary tree",
+            "isCorrect": false,
+            "rationale": "Obstruction produces clay-colored stools."
+          }
+        ]
+      },
+      {
+        "stem": "What is the FIRST priority in managing acute upper GI bleeding?",
+        "choices": [
+          {
+            "text": "Establish two large-bore IV lines and initiate fluid resuscitation",
+            "isCorrect": true,
+            "rationale": "Preventing hypovolemic shock is always the first priority."
+          },
+          {
+            "text": "Schedule a colonoscopy next week",
+            "isCorrect": false,
+            "rationale": "Delays urgent stabilization."
+          },
+          {
+            "text": "Give oral milk",
+            "isCorrect": false,
+            "rationale": "Unsafe before endoscopy."
+          },
+          {
+            "text": "Encourage ambulation",
+            "isCorrect": false,
+            "rationale": "Increases syncope/fall risk."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication is a Proton Pump Inhibitor (PPI) used to suppress gastric acid?",
+        "choices": [
+          {
+            "text": "Omeprazole",
+            "isCorrect": true,
+            "rationale": "PPIs irreversibly block the H+/K+ ATPase pump."
+          },
+          {
+            "text": "Sucralfate",
+            "isCorrect": false,
+            "rationale": "Mucosal protectant."
+          },
+          {
+            "text": "Aluminum hydroxide",
+            "isCorrect": false,
+            "rationale": "Antacid."
+          },
+          {
+            "text": "Loperamide",
+            "isCorrect": false,
+            "rationale": "Antidiarrheal."
+          }
+        ]
+      },
+      {
+        "stem": "Pain that occurs 2–3 hours after eating and is relieved by food or antacids is classic for:",
+        "choices": [
+          {
+            "text": "Duodenal ulcer",
+            "isCorrect": true,
+            "rationale": "Duodenal ulcer pain improves with food and often wakes clients at night."
+          },
+          {
+            "text": "Gastric ulcer",
+            "isCorrect": false,
+            "rationale": "Gastric ulcer pain is typically worsened by eating."
+          },
+          {
+            "text": "Gallstones",
+            "isCorrect": false,
+            "rationale": "RUQ pain worsened by fatty meals."
+          },
+          {
+            "text": "Renal colic",
+            "isCorrect": false,
+            "rationale": "Flank pain radiating to groin."
+          }
+        ]
+      },
+      {
+        "stem": "Which bacteria is a major cause of peptic ulcer disease?",
+        "choices": [
+          {
+            "text": "Helicobacter pylori",
+            "isCorrect": true,
+            "rationale": "H. pylori weakens the mucosal barrier and is treated with triple/quadruple therapy."
+          },
+          {
+            "text": "Escherichia coli",
+            "isCorrect": false,
+            "rationale": "Common cause of UTIs."
+          },
+          {
+            "text": "Streptococcus pneumoniae",
+            "isCorrect": false,
+            "rationale": "Causes pneumonia."
+          },
+          {
+            "text": "Clostridium tetani",
+            "isCorrect": false,
+            "rationale": "Causes tetanus."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Anemia & Coagulation",
+    "stemTemplate": "A {age}-year-old client with chronic kidney disease and easy bruising is evaluated in the ward.",
+    "items": [
+      {
+        "stem": "Vitamin B12 deficiency caused by lack of intrinsic factor results in:",
+        "choices": [
+          {
+            "text": "Pernicious anemia",
+            "isCorrect": true,
+            "rationale": "Requires parenteral/IM Vitamin B12 lifelong."
+          },
+          {
+            "text": "Iron-deficiency anemia",
+            "isCorrect": false,
+            "rationale": "Microcytic anemia."
+          },
+          {
+            "text": "Sickle cell anemia",
+            "isCorrect": false,
+            "rationale": "Genetic hemoglobinopathy."
+          },
+          {
+            "text": "Aplastic anemia",
+            "isCorrect": false,
+            "rationale": "Bone marrow failure."
+          }
+        ]
+      },
+      {
+        "stem": "Which symptom is characteristic of Vitamin B12 deficiency (pernicious anemia) but NOT simple iron deficiency?",
+        "choices": [
+          {
+            "text": "Paresthesias (tingling) and beefy red tongue",
+            "isCorrect": true,
+            "rationale": "B12 is required for myelin sheath integrity."
+          },
+          {
+            "text": "Brittle spoon-shaped nails",
+            "isCorrect": false,
+            "rationale": "Koilonychia is classic for iron deficiency."
+          },
+          {
+            "text": "Pica (craving ice)",
+            "isCorrect": false,
+            "rationale": "Seen in iron deficiency."
+          },
+          {
+            "text": "Dark urine",
+            "isCorrect": false,
+            "rationale": "Not typical of pernicious anemia."
+          }
+        ]
+      },
+      {
+        "stem": "A client on warfarin (Coumadin) should have which lab value monitored regularly?",
+        "choices": [
+          {
+            "text": "PT / INR (target generally 2.0–3.0)",
+            "isCorrect": true,
+            "rationale": "INR monitors warfarin efficacy and bleeding risk."
+          },
+          {
+            "text": "aPTT",
+            "isCorrect": false,
+            "rationale": "Monitors unfractionated heparin."
+          },
+          {
+            "text": "Platelet count alone",
+            "isCorrect": false,
+            "rationale": "Not the primary warfarin monitor."
+          },
+          {
+            "text": "Serum amylase",
+            "isCorrect": false,
+            "rationale": "Pancreatic enzyme."
+          }
+        ]
+      },
+      {
+        "stem": "Which leafy green foods should a client on warfarin keep CONSISTENT (not drastically increase)?",
+        "choices": [
+          {
+            "text": "Spinach, kale, and broccoli (high in Vitamin K)",
+            "isCorrect": true,
+            "rationale": "Sudden surges in Vitamin K antagonize warfarin."
+          },
+          {
+            "text": "Bananas and oranges",
+            "isCorrect": false,
+            "rationale": "High in potassium, not Vitamin K."
+          },
+          {
+            "text": "Rice and bread",
+            "isCorrect": false,
+            "rationale": "Low Vitamin K."
+          },
+          {
+            "text": "Apples and pears",
+            "isCorrect": false,
+            "rationale": "Low Vitamin K."
+          }
+        ]
+      },
+      {
+        "stem": "What is the antidote for warfarin overdose?",
+        "choices": [
+          {
+            "text": "Vitamin K (Phytonadione)",
+            "isCorrect": true,
+            "rationale": "Vitamin K reverses warfarin-induced coagulopathy."
+          },
+          {
+            "text": "Protamine sulfate",
+            "isCorrect": false,
+            "rationale": "Reverses heparin."
+          },
+          {
+            "text": "Naloxone",
+            "isCorrect": false,
+            "rationale": "Reverses opioids."
+          },
+          {
+            "text": "Flumazenil",
+            "isCorrect": false,
+            "rationale": "Reverses benzodiazepines."
+          }
+        ]
+      }
+    ]
+  }
+]
