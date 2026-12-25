@@ -1,0 +1,1312 @@
+[
+  {
+    "topic": "Primary Health Care & DOH Programs",
+    "stemTemplate": "Nurse Ana is assigned to {barangay} RHU to strengthen Primary Health Care (PHC) and DOH program implementation.",
+    "items": [
+      {
+        "stem": "Which pillar of Primary Health Care emphasizes using locally available herbal plants and low-cost interventions?",
+        "choices": [
+          {
+            "text": "Appropriate technology",
+            "isCorrect": true,
+            "rationale": "Appropriate technology uses affordable, accessible, and culturally acceptable methods such as DOH-approved herbal plants."
+          },
+          {
+            "text": "Intersectoral linkages",
+            "isCorrect": false,
+            "rationale": "Intersectoral linkages involve collaboration with other sectors like agriculture and education."
+          },
+          {
+            "text": "Support mechanisms",
+            "isCorrect": false,
+            "rationale": "Support mechanisms refer to policies, funding, and logistics."
+          },
+          {
+            "text": "Active community participation",
+            "isCorrect": false,
+            "rationale": "Community participation involves empowering people in planning and decision-making."
+          }
+        ]
+      },
+      {
+        "stem": "A {age}-year-old resident asks which herbal plant is DOH-approved for mild gouty arthritis.",
+        "choices": [
+          {
+            "text": "Ulasimang bato (Pansit-pansitan)",
+            "isCorrect": true,
+            "rationale": "Ulasimang bato lowers uric acid and is approved by DOH for arthritis and gout."
+          },
+          {
+            "text": "Sambong",
+            "isCorrect": false,
+            "rationale": "Sambong is a diuretic and anti-urolithiasis agent."
+          },
+          {
+            "text": "Lagundi",
+            "isCorrect": false,
+            "rationale": "Lagundi is used for cough, asthma, and fever."
+          },
+          {
+            "text": "Akapulko",
+            "isCorrect": false,
+            "rationale": "Akapulko is an antifungal for skin infections."
+          }
+        ]
+      },
+      {
+        "stem": "During home visits, the nurse prioritizes families according to health deficit, health threat, and foreseeable crisis. Which is a health deficit?",
+        "choices": [
+          {
+            "text": "A 2-year-old with severe kwashiorkor",
+            "isCorrect": true,
+            "rationale": "Health deficits are actual failures in health maintenance or illness states such as malnutrition."
+          },
+          {
+            "text": "Stagnant water in discarded tires",
+            "isCorrect": false,
+            "rationale": "Stagnant water is a health threat (risk factor for dengue)."
+          },
+          {
+            "text": "Upcoming retirement of the breadwinner",
+            "isCorrect": false,
+            "rationale": "Retirement is a foreseeable crisis."
+          },
+          {
+            "text": "Inadequate garbage disposal",
+            "isCorrect": false,
+            "rationale": "Poor sanitation is a health threat."
+          }
+        ]
+      },
+      {
+        "stem": "Which level of prevention is represented by conducting regular blood pressure screenings in the barangay plaza?",
+        "choices": [
+          {
+            "text": "Secondary prevention",
+            "isCorrect": true,
+            "rationale": "Screening detects disease early before complications occur, which is secondary prevention."
+          },
+          {
+            "text": "Primary prevention",
+            "isCorrect": false,
+            "rationale": "Primary prevention focuses on health promotion and specific protection like vaccination."
+          },
+          {
+            "text": "Tertiary prevention",
+            "isCorrect": false,
+            "rationale": "Tertiary prevention focuses on rehabilitation after disease."
+          },
+          {
+            "text": "Primordial prevention",
+            "isCorrect": false,
+            "rationale": "Primordial prevention prevents the emergence of risk factors at the population level."
+          }
+        ]
+      },
+      {
+        "stem": "What is the legal basis that devolved basic health services to Local Government Units (LGUs) in the Philippines?",
+        "choices": [
+          {
+            "text": "RA 7160 (Local Government Code of 1991)",
+            "isCorrect": true,
+            "rationale": "RA 7160 decentralized and devolved health services from DOH to LGUs."
+          },
+          {
+            "text": "RA 9173",
+            "isCorrect": false,
+            "rationale": "RA 9173 is the Philippine Nursing Act of 2002."
+          },
+          {
+            "text": "RA 7305",
+            "isCorrect": false,
+            "rationale": "RA 7305 is the Magna Carta of Public Health Workers."
+          },
+          {
+            "text": "RA 6675",
+            "isCorrect": false,
+            "rationale": "RA 6675 is the Generics Act of 1988."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Expanded Program on Immunization (EPI)",
+    "stemTemplate": "A mother brings her {age}-month-old infant to {barangay} Health Center for scheduled EPI vaccinations.",
+    "items": [
+      {
+        "stem": "At what age should the first dose of the Measles-Containing Vaccine (MMR/MCV1) be administered?",
+        "choices": [
+          {
+            "text": "9 months",
+            "isCorrect": true,
+            "rationale": "MCV1 is routinely given at 9 months of age under the Philippine NIP/EPI."
+          },
+          {
+            "text": "6 weeks",
+            "isCorrect": false,
+            "rationale": "At 6 weeks, Penta 1, OPV 1, and PCV 1 are given."
+          },
+          {
+            "text": "14 weeks",
+            "isCorrect": false,
+            "rationale": "At 14 weeks, Penta 3, OPV 3, IPV, and PCV 3 are given."
+          },
+          {
+            "text": "At birth",
+            "isCorrect": false,
+            "rationale": "BCG and Hepatitis B birth dose are given at birth."
+          }
+        ]
+      },
+      {
+        "stem": "Which vaccine is MOST sensitive to freezing and should NEVER be stored in the freezer compartment?",
+        "choices": [
+          {
+            "text": "Hepatitis B / DPT-containing (Pentavalent) vaccine",
+            "isCorrect": true,
+            "rationale": "Toxoid and hepatitis vaccines are freeze-sensitive and lose potency if frozen."
+          },
+          {
+            "text": "OPV",
+            "isCorrect": false,
+            "rationale": "OPV is the most heat-sensitive vaccine and is stored at -15°C to -25°C."
+          },
+          {
+            "text": "Measles vaccine",
+            "isCorrect": false,
+            "rationale": "Measles is heat-sensitive and stored in the freezer or upper shelf."
+          },
+          {
+            "text": "BCG",
+            "isCorrect": false,
+            "rationale": "BCG is stored in the cold chain refrigerator at +2°C to +8°C."
+          }
+        ]
+      },
+      {
+        "stem": "What is the correct route and site for BCG vaccination in newborns?",
+        "choices": [
+          {
+            "text": "Intradermal, right deltoid region",
+            "isCorrect": true,
+            "rationale": "BCG is given intradermally (0.05 mL) in the right deltoid area."
+          },
+          {
+            "text": "Intramuscular, vastus lateralis",
+            "isCorrect": false,
+            "rationale": "IM vastus lateralis is used for Pentavalent and PCV vaccines."
+          },
+          {
+            "text": "Subcutaneous, outer upper arm",
+            "isCorrect": false,
+            "rationale": "Subcutaneous upper arm is used for MMR/measles."
+          },
+          {
+            "text": "Oral, 2 drops",
+            "isCorrect": false,
+            "rationale": "Oral drops are used for OPV."
+          }
+        ]
+      },
+      {
+        "stem": "After opening a multi-dose BCG vial, how long can it be safely used during an immunization session?",
+        "choices": [
+          {
+            "text": "Up to 6 hours",
+            "isCorrect": true,
+            "rationale": "Reconstituted BCG and measles vials must be discarded after 6 hours or at the end of the session, whichever comes first."
+          },
+          {
+            "text": "Up to 28 days",
+            "isCorrect": false,
+            "rationale": "28 days applies to certain liquid multi-dose vaccines under MDVP, not reconstituted BCG."
+          },
+          {
+            "text": "Up to 24 hours",
+            "isCorrect": false,
+            "rationale": "6 hours is the strict WHO/DOH limit for reconstituted BCG."
+          },
+          {
+            "text": "Up to 7 days",
+            "isCorrect": false,
+            "rationale": "This is unsafe due to bacterial contamination risk."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding is an absolute contraindication to giving a subsequent dose of Pentavalent vaccine?",
+        "choices": [
+          {
+            "text": "Anaphylaxis to a previous dose",
+            "isCorrect": true,
+            "rationale": "Severe allergic reaction/anaphylaxis is a true contraindication."
+          },
+          {
+            "text": "Mild low-grade fever (37.8°C)",
+            "isCorrect": false,
+            "rationale": "Mild fever is not a contraindication."
+          },
+          {
+            "text": "Mild upper respiratory infection without distress",
+            "isCorrect": false,
+            "rationale": "Minor illness without severe symptoms is not a contraindication."
+          },
+          {
+            "text": "History of mild soreness at injection site",
+            "isCorrect": false,
+            "rationale": "Local soreness is an expected minor reaction."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Communicable Disease Control (NTP & Dengue)",
+    "stemTemplate": "The RHU team in {barangay} investigates a cluster of prolonged cough and febrile illnesses among residents.",
+    "items": [
+      {
+        "stem": "A {age}-year-old client presents with a cough lasting 3 weeks, night sweats, and weight loss. What is the priority diagnostic test under the NTP?",
+        "choices": [
+          {
+            "text": "GeneXpert MTB/RIF or Direct Sputum Smear Microscopy",
+            "isCorrect": true,
+            "rationale": "Xpert MTB/RIF is now the primary rapid molecular diagnostic test recommended by NTP for presumptive TB."
+          },
+          {
+            "text": "Chest X-ray alone",
+            "isCorrect": false,
+            "rationale": "CXR is supportive but cannot confirm bacteriologic TB or rifampicin resistance."
+          },
+          {
+            "text": "Tuberculin skin test (PPD)",
+            "isCorrect": false,
+            "rationale": "PPD detects latent infection, not active pulmonary disease."
+          },
+          {
+            "text": "Complete blood count",
+            "isCorrect": false,
+            "rationale": "CBC is nonspecific for TB diagnosis."
+          }
+        ]
+      },
+      {
+        "stem": "Which anti-TB medication is MOST associated with peripheral neuropathy, requiring pyridoxine (Vitamin B6) supplementation?",
+        "choices": [
+          {
+            "text": "Isoniazid (INH)",
+            "isCorrect": true,
+            "rationale": "INH interferes with vitamin B6 metabolism, causing peripheral neuropathy."
+          },
+          {
+            "text": "Rifampicin",
+            "isCorrect": false,
+            "rationale": "Rifampicin causes orange-red discoloration of body fluids."
+          },
+          {
+            "text": "Pyrazinamide",
+            "isCorrect": false,
+            "rationale": "Pyrazinamide can cause hyperuricemia/gout."
+          },
+          {
+            "text": "Ethambutol",
+            "isCorrect": false,
+            "rationale": "Ethambutol can cause optic neuritis and red-green color blindness."
+          }
+        ]
+      },
+      {
+        "stem": "In the DOH 4S strategy against dengue, what does the FIRST 'S' stand for?",
+        "choices": [
+          {
+            "text": "Search and destroy mosquito breeding places",
+            "isCorrect": true,
+            "rationale": "Search and destroy breeding sites is the primary environmental control step."
+          },
+          {
+            "text": "Seek early consultation",
+            "isCorrect": false,
+            "rationale": "Seek early consultation is the third 'S'."
+          },
+          {
+            "text": "Self-protection measures",
+            "isCorrect": false,
+            "rationale": "Self-protection is the second 'S'."
+          },
+          {
+            "text": "Say no to indiscriminate fogging",
+            "isCorrect": false,
+            "rationale": "Support fogging only during outbreaks is the fourth 'S'."
+          }
+        ]
+      },
+      {
+        "stem": "Which antipyretic should the nurse advise a parent to AVOID in a child with suspected dengue fever?",
+        "choices": [
+          {
+            "text": "Aspirin (and NSAIDs)",
+            "isCorrect": true,
+            "rationale": "Aspirin and NSAIDs increase bleeding risk and aspirin carries a risk of Reye's syndrome."
+          },
+          {
+            "text": "Paracetamol",
+            "isCorrect": false,
+            "rationale": "Paracetamol is the safe drug of choice for fever in dengue."
+          },
+          {
+            "text": "Tepid sponge bath",
+            "isCorrect": false,
+            "rationale": "Tepid sponge bath is a safe non-pharmacologic measure."
+          },
+          {
+            "text": "Oral rehydration solution",
+            "isCorrect": false,
+            "rationale": "ORS helps prevent dehydration."
+          }
+        ]
+      },
+      {
+        "stem": "What is the causative agent of leprosy (Hansen's disease)?",
+        "choices": [
+          {
+            "text": "Mycobacterium leprae",
+            "isCorrect": true,
+            "rationale": "M. leprae is an acid-fast bacillus transmitted via prolonged close contact through respiratory droplets."
+          },
+          {
+            "text": "Treponema pallidum",
+            "isCorrect": false,
+            "rationale": "T. pallidum causes syphilis."
+          },
+          {
+            "text": "Yersinia pestis",
+            "isCorrect": false,
+            "rationale": "Y. pestis causes plague."
+          },
+          {
+            "text": "Plasmodium falciparum",
+            "isCorrect": false,
+            "rationale": "P. falciparum causes malaria."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "COPAR & Community Organizing",
+    "stemTemplate": "Student nurses begin Community Organizing Participatory Action Research (COPAR) in {barangay}.",
+    "items": [
+      {
+        "stem": "During which phase of COPAR does the nurse immerse in the community, establish rapport, and identify potential leaders?",
+        "choices": [
+          {
+            "text": "Entry phase (Social Preparation)",
+            "isCorrect": true,
+            "rationale": "Immersion, rapport-building, and spotting potential leaders occur in the Entry phase."
+          },
+          {
+            "text": "Pre-entry phase",
+            "isCorrect": false,
+            "rationale": "Pre-entry involves site selection and preliminary social investigation."
+          },
+          {
+            "text": "Organization-building phase",
+            "isCorrect": false,
+            "rationale": "This phase forms the core group and elects community officers."
+          },
+          {
+            "text": "Sustenance and strengthening phase",
+            "isCorrect": false,
+            "rationale": "This phase focuses on linkage building and self-reliance."
+          }
+        ]
+      },
+      {
+        "stem": "What is the primary purpose of conducting a community assembly during COPAR?",
+        "choices": [
+          {
+            "text": "To validate community problems and mobilize collective action",
+            "isCorrect": true,
+            "rationale": "Community assemblies foster participatory decision-making and validate gathered data."
+          },
+          {
+            "text": "To impose the nurse's pre-planned programs",
+            "isCorrect": false,
+            "rationale": "Programs must be community-driven, not imposed."
+          },
+          {
+            "text": "To evaluate nursing students' grades",
+            "isCorrect": false,
+            "rationale": "Assemblies are for the community, not student grading."
+          },
+          {
+            "text": "To distribute free medications permanently",
+            "isCorrect": false,
+            "rationale": "COPAR aims for sustainability, not dole-outs."
+          }
+        ]
+      },
+      {
+        "stem": "Which type of data collection involves walking through the barangay to observe housing, water sources, and sanitation?",
+        "choices": [
+          {
+            "text": "Windshield survey",
+            "isCorrect": true,
+            "rationale": "A windshield survey uses structured observation of the community environment."
+          },
+          {
+            "text": "Key informant interview",
+            "isCorrect": false,
+            "rationale": "KII involves interviewing formal or informal leaders."
+          },
+          {
+            "text": "Focus group discussion",
+            "isCorrect": false,
+            "rationale": "FGD collects qualitative data from small groups."
+          },
+          {
+            "text": "Secondary record review",
+            "isCorrect": false,
+            "rationale": "Record review uses existing clinic or census statistics."
+          }
+        ]
+      },
+      {
+        "stem": "When prioritizing community health problems, which criterion carries the HIGHEST weight?",
+        "choices": [
+          {
+            "text": "Nature of the condition / problem",
+            "isCorrect": true,
+            "rationale": "In the Maglaya scoring system, nature of the problem is weighted heavily alongside modifiability."
+          },
+          {
+            "text": "Aesthetic appeal",
+            "isCorrect": false,
+            "rationale": "Not a criterion in community problem prioritization."
+          },
+          {
+            "text": "Ease of paperwork",
+            "isCorrect": false,
+            "rationale": "Not a valid prioritization criterion."
+          },
+          {
+            "text": "Nurse's personal preference",
+            "isCorrect": false,
+            "rationale": "Prioritization must be objective and community-centered."
+          }
+        ]
+      },
+      {
+        "stem": "Which statement best describes the ultimate goal of COPAR?",
+        "choices": [
+          {
+            "text": "Self-reliant community capable of solving its own health problems",
+            "isCorrect": true,
+            "rationale": "Empowerment and sustainability define COPAR's end goal."
+          },
+          {
+            "text": "Permanent dependence on the RHU nurse",
+            "isCorrect": false,
+            "rationale": "Dependency contradicts community organizing principles."
+          },
+          {
+            "text": "Immediate construction of a tertiary hospital",
+            "isCorrect": false,
+            "rationale": "COPAR focuses on primary health care and grassroots mobilization."
+          },
+          {
+            "text": "Eliminating all local traditional healers",
+            "isCorrect": false,
+            "rationale": "Culturally sensitive care collaborates safely with local health workers."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Vital Statistics & Epidemiology",
+    "stemTemplate": "The Public Health Nurse reviews the annual health statistics of {barangay} for planning.",
+    "items": [
+      {
+        "stem": "Which rate measures the risk of dying from pregnancy, childbirth, or puerperium causes per 100,000 live births?",
+        "choices": [
+          {
+            "text": "Maternal Mortality Rate (Ratio)",
+            "isCorrect": true,
+            "rationale": "MMR uses maternal deaths divided by total live births × 100,000."
+          },
+          {
+            "text": "Infant Mortality Rate",
+            "isCorrect": false,
+            "rationale": "IMR measures deaths under 1 year per 1,000 live births."
+          },
+          {
+            "text": "Crude Death Rate",
+            "isCorrect": false,
+            "rationale": "CDR measures total deaths per 1,000 mid-year population."
+          },
+          {
+            "text": "Case Fatality Rate",
+            "isCorrect": false,
+            "rationale": "CFR measures deaths among diagnosed cases of a specific disease."
+          }
+        ]
+      },
+      {
+        "stem": "What denominator is used when calculating the Infant Mortality Rate (IMR)?",
+        "choices": [
+          {
+            "text": "Total number of live births in the same year",
+            "isCorrect": true,
+            "rationale": "IMR = (deaths < 1 year ÷ total live births) × 1,000."
+          },
+          {
+            "text": "Mid-year population",
+            "isCorrect": false,
+            "rationale": "Mid-year population is used for crude birth and death rates."
+          },
+          {
+            "text": "Total number of pregnant women",
+            "isCorrect": false,
+            "rationale": "Not the standard denominator for IMR."
+          },
+          {
+            "text": "Total population under 5 years",
+            "isCorrect": false,
+            "rationale": "Used for under-5 mortality comparisons, not IMR."
+          }
+        ]
+      },
+      {
+        "stem": "Which indicator reflects the proportion of ALL existing cases (old and new) of a disease in a population at a given time?",
+        "choices": [
+          {
+            "text": "Prevalence",
+            "isCorrect": true,
+            "rationale": "Prevalence counts both old and new cases."
+          },
+          {
+            "text": "Incidence",
+            "isCorrect": false,
+            "rationale": "Incidence counts only NEW cases during a specified period."
+          },
+          {
+            "text": "Attack rate",
+            "isCorrect": false,
+            "rationale": "Attack rate is a cumulative incidence used in outbreaks."
+          },
+          {
+            "text": "Specific mortality rate",
+            "isCorrect": false,
+            "rationale": "Measures deaths from a particular cause."
+          }
+        ]
+      },
+      {
+        "stem": "What is the BEST indicator of the overall health status of a nation?",
+        "choices": [
+          {
+            "text": "Infant Mortality Rate (IMR)",
+            "isCorrect": true,
+            "rationale": "IMR is universally recognized as the most sensitive index of overall community health and socioeconomic conditions."
+          },
+          {
+            "text": "Crude Birth Rate",
+            "isCorrect": false,
+            "rationale": "CBR reflects fertility, not overall health status."
+          },
+          {
+            "text": "Doctor-to-patient ratio",
+            "isCorrect": false,
+            "rationale": "This is a resource indicator, not a health outcome indicator."
+          },
+          {
+            "text": "Number of hospitals",
+            "isCorrect": false,
+            "rationale": "Infrastructure count alone does not guarantee health outcomes."
+          }
+        ]
+      },
+      {
+        "stem": "Which type of epidemic occurs when cases cluster tightly around a single exposure event (e.g., contaminated food at a fiesta)?",
+        "choices": [
+          {
+            "text": "Point-source epidemic",
+            "isCorrect": true,
+            "rationale": "Point-source outbreaks show a sharp rise and rapid fall within one incubation period."
+          },
+          {
+            "text": "Propagated epidemic",
+            "isCorrect": false,
+            "rationale": "Propagated outbreaks spread person-to-person with progressively taller peaks."
+          },
+          {
+            "text": "Endemic",
+            "isCorrect": false,
+            "rationale": "Endemic refers to constant baseline presence of disease."
+          },
+          {
+            "text": "Pandemic",
+            "isCorrect": false,
+            "rationale": "Pandemic is a worldwide epidemic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Environmental Sanitation",
+    "stemTemplate": "A sanitary inspector and nurse evaluate water supply and waste disposal in {barangay}.",
+    "items": [
+      {
+        "stem": "A protected well serving 15–25 households within 250 meters is classified as which level of water supply?",
+        "choices": [
+          {
+            "text": "Level II (Communal Faucet System)",
+            "isCorrect": true,
+            "rationale": "Level II provides piped water with a communal faucet serving about 4–6 households per faucet within 25m."
+          },
+          {
+            "text": "Level I (Point Source)",
+            "isCorrect": false,
+            "rationale": "Level I is a protected well/spring without distribution lines."
+          },
+          {
+            "text": "Level III (Waterworks System)",
+            "isCorrect": false,
+            "rationale": "Level III has individual household taps."
+          },
+          {
+            "text": "Level IV",
+            "isCorrect": false,
+            "rationale": "There is no Level IV classification in DOH water standards."
+          }
+        ]
+      },
+      {
+        "stem": "What is the recommended minimum distance of a pit privy/septic tank from a water well?",
+        "choices": [
+          {
+            "text": "25 meters (and downhill)",
+            "isCorrect": true,
+            "rationale": "Excreta disposal facilities must be at least 25 meters away and on lower ground than water sources."
+          },
+          {
+            "text": "5 meters",
+            "isCorrect": false,
+            "rationale": "5 meters poses high fecal contamination risk."
+          },
+          {
+            "text": "10 meters",
+            "isCorrect": false,
+            "rationale": "10 meters is insufficient."
+          },
+          {
+            "text": "1 meter",
+            "isCorrect": false,
+            "rationale": "1 meter guarantees contamination."
+          }
+        ]
+      },
+      {
+        "stem": "Which color-coded trash bag is used for infectious and pathological healthcare waste?",
+        "choices": [
+          {
+            "text": "Yellow",
+            "isCorrect": true,
+            "rationale": "Yellow bags are designated for infectious and pathological waste."
+          },
+          {
+            "text": "Black",
+            "isCorrect": false,
+            "rationale": "Black is for non-biodegradable general waste."
+          },
+          {
+            "text": "Green",
+            "isCorrect": false,
+            "rationale": "Green is for biodegradable waste."
+          },
+          {
+            "text": "Orange",
+            "isCorrect": false,
+            "rationale": "Orange is for radioactive waste."
+          }
+        ]
+      },
+      {
+        "stem": "Which household water treatment method is MOST effective against bacterial, viral, and protozoal contamination during emergencies?",
+        "choices": [
+          {
+            "text": "Rolling boil for at least 1–3 minutes",
+            "isCorrect": true,
+            "rationale": "Boiling effectively destroys waterborne pathogens."
+          },
+          {
+            "text": "Filtering with a cloth alone",
+            "isCorrect": false,
+            "rationale": "Cloth only removes large debris."
+          },
+          {
+            "text": "Adding sugar and salt",
+            "isCorrect": false,
+            "rationale": "Sugar and salt make ORS, not safe drinking water."
+          },
+          {
+            "text": "Letting water sit in shade",
+            "isCorrect": false,
+            "rationale": "Does not kill pathogens."
+          }
+        ]
+      },
+      {
+        "stem": "What is the FIRST priority in managing a community waterborne cholera outbreak?",
+        "choices": [
+          {
+            "text": "Oral/IV rehydration and ensuring safe drinking water",
+            "isCorrect": true,
+            "rationale": "Preventing hypovolemic shock via rapid rehydration saves lives immediately."
+          },
+          {
+            "text": "Mass antibiotic prophylaxis for everyone",
+            "isCorrect": false,
+            "rationale": "Antibiotics are reserved for severe cases, not mass prophylaxis."
+          },
+          {
+            "text": "Closing the barangay hall",
+            "isCorrect": false,
+            "rationale": "Does not address hydration or water safety."
+          },
+          {
+            "text": "Isolating all asymptomatic neighbors",
+            "isCorrect": false,
+            "rationale": "Unnecessary and impractical."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Nutrition & IMCI",
+    "stemTemplate": "A {age}-month-old child is brought to {barangay} Health Center for assessment using IMCI guidelines.",
+    "items": [
+      {
+        "stem": "Which of the following is a GENERAL DANGER SIGN in IMCI requiring urgent referral?",
+        "choices": [
+          {
+            "text": "Inability to drink or breastfeed",
+            "isCorrect": true,
+            "rationale": "General danger signs include unable to drink/breastfeed, vomits everything, convulsions, or lethargic/unconscious."
+          },
+          {
+            "text": "Mild runny nose",
+            "isCorrect": false,
+            "rationale": "Not a general danger sign."
+          },
+          {
+            "text": "Small bruise on knee",
+            "isCorrect": false,
+            "rationale": "Not a general danger sign."
+          },
+          {
+            "text": "Active playfulness",
+            "isCorrect": false,
+            "rationale": "Indicates well-being."
+          }
+        ]
+      },
+      {
+        "stem": "A 10-month-old child with cough has a respiratory rate of 54 breaths/minute and NO chest indrawing. How is this classified?",
+        "choices": [
+          {
+            "text": "Pneumonia (Yellow)",
+            "isCorrect": true,
+            "rationale": "For ages 2–12 months, fast breathing is ≥50 breaths/min; without chest indrawing, it is classified as Pneumonia (Yellow)."
+          },
+          {
+            "text": "Severe Pneumonia (Pink)",
+            "isCorrect": false,
+            "rationale": "Requires chest indrawing or general danger signs."
+          },
+          {
+            "text": "No Pneumonia: Cough or Cold (Green)",
+            "isCorrect": false,
+            "rationale": "RR ≥50 is fast breathing, indicating pneumonia."
+          },
+          {
+            "text": "Very Severe Febrile Disease",
+            "isCorrect": false,
+            "rationale": "Not indicated by RR alone."
+          }
+        ]
+      },
+      {
+        "stem": "What is the universal sign of severe dehydration in a child with diarrhea under IMCI?",
+        "choices": [
+          {
+            "text": "Very slow skin pinch (>2 seconds) and lethargy",
+            "isCorrect": true,
+            "rationale": "Two or more signs: lethargic/unconscious, sunken eyes, unable to drink, skin pinch goes back very slowly (>2 sec)."
+          },
+          {
+            "text": "Thirsty, drinks eagerly",
+            "isCorrect": false,
+            "rationale": "Drinks eagerly indicates 'Some dehydration' (Plan B)."
+          },
+          {
+            "text": "Normal skin pinch",
+            "isCorrect": false,
+            "rationale": "Indicates no dehydration (Plan A)."
+          },
+          {
+            "text": "Pink, moist oral mucosa",
+            "isCorrect": false,
+            "rationale": "Indicates normal hydration."
+          }
+        ]
+      },
+      {
+        "stem": "Which vitamin deficiency causes Bitot's spots and night blindness?",
+        "choices": [
+          {
+            "text": "Vitamin A",
+            "isCorrect": true,
+            "rationale": "Vitamin A deficiency leads to xerophthalmia, night blindness, and Bitot's spots."
+          },
+          {
+            "text": "Vitamin C",
+            "isCorrect": false,
+            "rationale": "Vitamin C deficiency causes scurvy."
+          },
+          {
+            "text": "Vitamin D",
+            "isCorrect": false,
+            "rationale": "Vitamin D deficiency causes rickets."
+          },
+          {
+            "text": "Vitamin B1 (Thiamine)",
+            "isCorrect": false,
+            "rationale": "Thiamine deficiency causes beriberi."
+          }
+        ]
+      },
+      {
+        "stem": "For a child classified with 'Some Dehydration' (Plan B), how is ORS administered at the clinic?",
+        "choices": [
+          {
+            "text": "Over the first 4 hours based on weight (75 mL/kg)",
+            "isCorrect": true,
+            "rationale": "IMCI Plan B recommends 75 mL/kg of ORS over 4 hours, then reassessment."
+          },
+          {
+            "text": "Rapid IV bolus immediately",
+            "isCorrect": false,
+            "rationale": "IV fluids are for Plan C (severe dehydration)."
+          },
+          {
+            "text": "Withhold all fluids for 4 hours",
+            "isCorrect": false,
+            "rationale": "Worsens dehydration."
+          },
+          {
+            "text": "Give cola or sweetened juice",
+            "isCorrect": false,
+            "rationale": "High sugar worsens osmotic diarrhea."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Fundamentals: Infection Control & Safety",
+    "stemTemplate": "A newly hired nurse reviews infection control protocols at the outpatient clinic in {barangay}.",
+    "items": [
+      {
+        "stem": "What is the SINGLE most effective measure to prevent healthcare-associated infections?",
+        "choices": [
+          {
+            "text": "Proper hand hygiene",
+            "isCorrect": true,
+            "rationale": "Hand hygiene is the cornerstone of infection prevention."
+          },
+          {
+            "text": "Wearing sterile gloves for all tasks",
+            "isCorrect": false,
+            "rationale": "Gloves do not replace hand hygiene."
+          },
+          {
+            "text": "Routine prophylactic antibiotics",
+            "isCorrect": false,
+            "rationale": "Causes antimicrobial resistance."
+          },
+          {
+            "text": "Double-masking everyone",
+            "isCorrect": false,
+            "rationale": "Not the primary measure for all transmission routes."
+          }
+        ]
+      },
+      {
+        "stem": "Which transmission-based precaution is required for a patient with active Pulmonary Tuberculosis?",
+        "choices": [
+          {
+            "text": "Airborne precautions (N95, negative pressure room)",
+            "isCorrect": true,
+            "rationale": "M. tuberculosis spreads via airborne droplet nuclei (<5 microns)."
+          },
+          {
+            "text": "Droplet precautions only",
+            "isCorrect": false,
+            "rationale": "Droplet is for larger particles like influenza or pertussis."
+          },
+          {
+            "text": "Contact precautions only",
+            "isCorrect": false,
+            "rationale": "Contact is for MRSA, VRE, or C. difficile."
+          },
+          {
+            "text": "Reverse isolation only",
+            "isCorrect": false,
+            "rationale": "Reverse isolation is for severely immunocompromised patients."
+          }
+        ]
+      },
+      {
+        "stem": "When removing PPE, which item is generally removed FIRST because it is the most contaminated?",
+        "choices": [
+          {
+            "text": "Gloves",
+            "isCorrect": true,
+            "rationale": "Gloves are removed first to avoid transferring organisms to other surfaces."
+          },
+          {
+            "text": "Mask/respirator",
+            "isCorrect": false,
+            "rationale": "Mask/respirator is removed last (outside the room for N95)."
+          },
+          {
+            "text": "Goggles",
+            "isCorrect": false,
+            "rationale": "Removed after gloves."
+          },
+          {
+            "text": "Hair cap",
+            "isCorrect": false,
+            "rationale": "Not the primary contaminated item removed first."
+          }
+        ]
+      },
+      {
+        "stem": "Before inserting an indwelling urinary catheter, the nurse realizes the sterile glove brushed against the bedside rail. What is the correct action?",
+        "choices": [
+          {
+            "text": "Discard the glove and obtain a new sterile pair",
+            "isCorrect": true,
+            "rationale": "Maintaining strict surgical asepsis requires immediately replacing contaminated sterile items."
+          },
+          {
+            "text": "Wipe the glove with alcohol",
+            "isCorrect": false,
+            "rationale": "Alcohol does not restore sterility."
+          },
+          {
+            "text": "Continue carefully",
+            "isCorrect": false,
+            "rationale": "Compromises patient safety and risks CAUTI."
+          },
+          {
+            "text": "Turn the glove inside out",
+            "isCorrect": false,
+            "rationale": "Improper and contaminates the sterile field."
+          }
+        ]
+      },
+      {
+        "stem": "Which position is best for a patient experiencing acute dyspnea from heart failure?",
+        "choices": [
+          {
+            "text": "High Fowler's position",
+            "isCorrect": true,
+            "rationale": "High Fowler's promotes lung expansion and decreases venous return to the heart."
+          },
+          {
+            "text": "Trendelenburg position",
+            "isCorrect": false,
+            "rationale": "Trendelenburg pushes abdominal organs against the diaphragm, worsening dyspnea."
+          },
+          {
+            "text": "Prone flat position",
+            "isCorrect": false,
+            "rationale": "May restrict comfort unless specifically ordered for ARDS."
+          },
+          {
+            "text": "Supine without pillows",
+            "isCorrect": false,
+            "rationale": "Worsens orthopnea."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Fundamentals: Medication Safety & Vital Signs",
+    "stemTemplate": "During clinic hours in {barangay}, the nurse administers medications and checks vital signs for a {age}-year-old client.",
+    "items": [
+      {
+        "stem": "Which of the following is NOT one of the traditional 'Five Rights' of medication administration?",
+        "choices": [
+          {
+            "text": "Right room",
+            "isCorrect": true,
+            "rationale": "The classic Five Rights are patient, drug, dose, route, and time (not room)."
+          },
+          {
+            "text": "Right patient",
+            "isCorrect": false,
+            "rationale": "Core safety right."
+          },
+          {
+            "text": "Right dose",
+            "isCorrect": false,
+            "rationale": "Core safety right."
+          },
+          {
+            "text": "Right route",
+            "isCorrect": false,
+            "rationale": "Core safety right."
+          }
+        ]
+      },
+      {
+        "stem": "Before administering digoxin to an adult client, the nurse assesses the apical pulse for 1 full minute. Which reading requires HOLDING the dose?",
+        "choices": [
+          {
+            "text": "52 beats/minute",
+            "isCorrect": true,
+            "rationale": "Hold digoxin in adults if the apical pulse is below 60 bpm and notify the physician."
+          },
+          {
+            "text": "68 beats/minute",
+            "isCorrect": false,
+            "rationale": "Within safe range (>60 bpm)."
+          },
+          {
+            "text": "76 beats/minute",
+            "isCorrect": false,
+            "rationale": "Normal adult heart rate."
+          },
+          {
+            "text": "88 beats/minute",
+            "isCorrect": false,
+            "rationale": "Within safe range."
+          }
+        ]
+      },
+      {
+        "stem": "To ensure an accurate blood pressure reading, how wide should the BP cuff bladder be?",
+        "choices": [
+          {
+            "text": "About 40% of the upper arm circumference",
+            "isCorrect": true,
+            "rationale": "A cuff that is too narrow gives a falsely high reading; too wide gives a falsely low reading."
+          },
+          {
+            "text": "At least 80% of the entire arm length",
+            "isCorrect": false,
+            "rationale": "80% refers to bladder length encircling the arm, not width."
+          },
+          {
+            "text": "Same size for all adults",
+            "isCorrect": false,
+            "rationale": "Improper cuff sizing causes measurement error."
+          },
+          {
+            "text": "Half the width of the forearm",
+            "isCorrect": false,
+            "rationale": "Standard measurement uses upper arm circumference."
+          }
+        ]
+      },
+      {
+        "stem": "When administering ear drops to an adult, how should the nurse pull the pinna?",
+        "choices": [
+          {
+            "text": "Up and back",
+            "isCorrect": true,
+            "rationale": "For adults and children >3 years, pull pinna up and back to straighten the ear canal."
+          },
+          {
+            "text": "Down and back",
+            "isCorrect": false,
+            "rationale": "Down and back is for children under 3 years old."
+          },
+          {
+            "text": "Straight outward",
+            "isCorrect": false,
+            "rationale": "Does not straighten the adult canal adequately."
+          },
+          {
+            "text": "Forward toward the cheek",
+            "isCorrect": false,
+            "rationale": "Incorrect technique."
+          }
+        ]
+      },
+      {
+        "stem": "Which pulse site is MOST reliable during a cardiac arrest in an adult?",
+        "choices": [
+          {
+            "text": "Carotid pulse",
+            "isCorrect": true,
+            "rationale": "The carotid artery is central and remains palpable longest during low-perfusion states."
+          },
+          {
+            "text": "Radial pulse",
+            "isCorrect": false,
+            "rationale": "Peripheral pulses disappear early in shock/arrest."
+          },
+          {
+            "text": "Dorsalis pedis pulse",
+            "isCorrect": false,
+            "rationale": "Too distal."
+          },
+          {
+            "text": "Temporal pulse",
+            "isCorrect": false,
+            "rationale": "Not used for arrest checks."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Home Visit & Bag Technique",
+    "stemTemplate": "Nurse Ana performs a scheduled home visit in {barangay} using her public health nursing bag.",
+    "items": [
+      {
+        "stem": "What is the fundamental principle of the public health nursing bag technique?",
+        "choices": [
+          {
+            "text": "Prevent cross-contamination between the bag and client homes",
+            "isCorrect": true,
+            "rationale": "The bag must be kept clean and free from contamination to protect all families visited."
+          },
+          {
+            "text": "Impress the family with expensive equipment",
+            "isCorrect": false,
+            "rationale": "Irrelevant to infection control."
+          },
+          {
+            "text": "Carry as many supplies as possible",
+            "isCorrect": false,
+            "rationale": "Only essential items should be carried."
+          },
+          {
+            "text": "Finish the visit in under 5 minutes",
+            "isCorrect": false,
+            "rationale": "Quality care matters more than speed."
+          }
+        ]
+      },
+      {
+        "stem": "Where should the nurse place the nursing bag upon entering the client's home?",
+        "choices": [
+          {
+            "text": "On a clean paper lining on a flat surface",
+            "isCorrect": true,
+            "rationale": "Always place the bag on a paper lining or plastic sheet away from dirt, pets, and children."
+          },
+          {
+            "text": "Directly on the floor",
+            "isCorrect": false,
+            "rationale": "Floors are heavily contaminated."
+          },
+          {
+            "text": "On the client's bed next to a sick child",
+            "isCorrect": false,
+            "rationale": "Risks contaminating the bag."
+          },
+          {
+            "text": "Hanging on the bathroom doorknob",
+            "isCorrect": false,
+            "rationale": "Bathrooms are high-contamination areas."
+          }
+        ]
+      },
+      {
+        "stem": "What should the nurse do FIRST after opening the nursing bag and setting up the work area?",
+        "choices": [
+          {
+            "text": "Wash hands",
+            "isCorrect": true,
+            "rationale": "Handwashing is performed before touching clean articles inside the bag or assessing the client."
+          },
+          {
+            "text": "Take the client's BP immediately",
+            "isCorrect": false,
+            "rationale": "Hand hygiene comes first."
+          },
+          {
+            "text": "Document the visit findings",
+            "isCorrect": false,
+            "rationale": "Documentation occurs after care."
+          },
+          {
+            "text": "Give health teaching leaflets",
+            "isCorrect": false,
+            "rationale": "Hands must be washed before handling supplies."
+          }
+        ]
+      },
+      {
+        "stem": "Which factor is MOST important in determining the frequency of home visits?",
+        "choices": [
+          {
+            "text": "Acceptance of the family and complexity of health needs",
+            "isCorrect": true,
+            "rationale": "Visit frequency depends on family health needs, acceptance, and willingness to cooperate."
+          },
+          {
+            "text": "Distance from the RHU",
+            "isCorrect": false,
+            "rationale": "Distance affects logistics, not primary clinical need."
+          },
+          {
+            "text": "The nurse's favorite barangay",
+            "isCorrect": false,
+            "rationale": "Unprofessional bias."
+          },
+          {
+            "text": "Income tax bracket of the family",
+            "isCorrect": false,
+            "rationale": "Health needs drive care."
+          }
+        ]
+      },
+      {
+        "stem": "At the end of the home visit, what is the nurse's final step regarding the nursing bag?",
+        "choices": [
+          {
+            "text": "Close the bag and fold the paper lining with the contaminated side inward",
+            "isCorrect": true,
+            "rationale": "Prevents environmental contamination when disposing of the lining."
+          },
+          {
+            "text": "Leave the paper lining on the table for reuse",
+            "isCorrect": false,
+            "rationale": "Paper linings are single-use."
+          },
+          {
+            "text": "Store used thermometer straight back without cleaning",
+            "isCorrect": false,
+            "rationale": "Equipment must be cleaned/disinfected before storage."
+          },
+          {
+            "text": "Place dirty cotton balls inside the bag",
+            "isCorrect": false,
+            "rationale": "Waste must be disposed of properly outside the bag."
+          }
+        ]
+      }
+    ]
+  }
+]
