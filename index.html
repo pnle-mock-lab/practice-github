@@ -301,6 +301,8 @@
         body: 'Dedicated Med-Surg II deck covering endocrine, neuro, renal, oncology, burns, and emergency triage.' },
       NP5: { title: 'NP V — Psych, Leadership & Ethics', badge: '100 Items • 20 Situations',
         body: 'Dedicated Psych & Management deck covering crisis care, RA 9173, bioethics, delegation, and conflict resolution.' },
+      LAB: { title: 'Lab Values Exam', badge: '50 Items • 30 Minutes',
+        body: 'Situational drills on electrolytes, ABGs, blood counts, coagulation, organ function, and drug levels.' },
       RNPEDIA: { title: 'RN Pedia exams (NP1 – NP5 • 1–50)', badge: '50 Items Each',
         body: 'Separate 50-item situational quizzes covering RN Pedia’s PNLE practice sets across Nursing Practice I through V.' }
     };
@@ -321,6 +323,8 @@
       NP5: ['./data/rnpedia_np5.json']
     };
 
+    const LAB_REFERENCE = [["Electrolytes", [["Sodium", "135–145 mEq/L"], ["Potassium", "3.5–5.0 mEq/L"], ["Chloride", "98–106 mEq/L"], ["Calcium (total)", "8.5–10.5 mg/dL"], ["Magnesium", "1.5–2.5 mEq/L"], ["Phosphorus", "2.5–4.5 mg/dL"]]], ["ABG", [["pH", "7.35–7.45"], ["PaCO2", "35–45 mmHg"], ["HCO3", "22–26 mEq/L"], ["PaO2", "80–100 mmHg"], ["SaO2", "95–100%"]]], ["Blood counts", [["Hemoglobin (M)", "13.5–17.5 g/dL"], ["Hemoglobin (F)", "12.0–15.5 g/dL"], ["Hematocrit (M)", "41–50%"], ["Hematocrit (F)", "36–44%"], ["WBC", "5,000–10,000/mm³"], ["Platelets", "150,000–450,000/mm³"]]], ["Coagulation", [["PT", "11–13.5 sec"], ["INR on warfarin (AF)", "2.0–3.0"], ["aPTT", "25–35 sec"], ["aPTT on heparin", "1.5–2.5 × control"]]], ["Kidney, glucose, liver", [["BUN", "10–20 mg/dL"], ["Creatinine", "0.6–1.2 mg/dL"], ["Fasting glucose", "70–99 mg/dL"], ["HbA1c (normal)", "below 5.7%"], ["Albumin", "3.5–5.0 g/dL"]]], ["Drug levels", [["Digoxin", "0.5–2.0 ng/mL"], ["Lithium", "0.6–1.2 mEq/L"], ["Phenytoin", "10–20 mcg/mL"], ["Theophylline", "10–20 mcg/mL"], ["Magnesium (preeclampsia)", "4–7 mEq/L"]]]];
+
     const BARANGAYS = ['Barangay Malanday', 'Barangay Concepcion', 'Barangay Sto. Niño', 'Barangay Parang', 'Barangay San Roque', 'Barangay Poblacion', 'Barangay Tañong', 'Barangay Barangka'];
     const AGES_ADULT = [34, 42, 48, 55, 61, 68, 72];
     const AGES_MATERNAL = [21, 24, 27, 29, 32, 35];
@@ -330,6 +334,7 @@
     let currentUser = null;
     let activeTabId = 'NP1';
     let isRnPediaTab = false;
+    let isLabTab = false;
     let rnPediaHistoryKey = 'RNP_NP1';
     let authMode = 'signin';
     let currentExam = null;
@@ -563,7 +568,7 @@
 
     async function buildExam({ source = 'np', npId = 'NP1', situationLimit = 20, bankMode = 'combined' }) {
       const cat = NP_CATEGORIES.find(c => c.id === npId) || NP_CATEGORIES[0];
-      const files = source === 'rnpedia'
+      const files = source === 'lab' ? ['./data/labvalues.json'] : source === 'rnpedia'
         ? (RNPEDIA_DECK_MAP[npId] || [])
         : ((EXTERNAL_DECK_MAP[npId] && (EXTERNAL_DECK_MAP[npId][bankMode] || EXTERNAL_DECK_MAP[npId].combined)) || []);
 
@@ -575,7 +580,7 @@
       });
       const uniquePool = shuffleArray(Array.from(seenTopicMap.values()));
 
-      const historyKey = source === 'rnpedia' ? `RNP_${npId}` : npId;
+      const historyKey = source === 'lab' ? 'LAB' : source === 'rnpedia' ? `RNP_${npId}` : npId;
       const seenKey = `pnle_seen_${currentUser || 'guest'}_${historyKey}`;
       let seenSet = new Set();
       try { seenSet = new Set(JSON.parse(localStorage.getItem(seenKey) || '[]')); } catch (_) {}
@@ -612,8 +617,8 @@
         source,
         npId,
         historyKey,
-        npTitle: source === 'rnpedia' ? `RN Pedia — ${cat.title}` : cat.title,
-        npSubtitle: source === 'rnpedia' ? `50-Item Set (${cat.short})` : cat.subtitle,
+        npTitle: source === 'lab' ? 'Lab Values' : source === 'rnpedia' ? `RN Pedia — ${cat.title}` : cat.title,
+        npSubtitle: source === 'lab' ? '50-Item Drill' : source === 'rnpedia' ? `50-Item Set (${cat.short})` : cat.subtitle,
         startedAt: new Date().toISOString(),
         finishedAt: null,
         situations,
@@ -630,13 +635,13 @@
       const nav = document.getElementById('np-tabs');
       nav.innerHTML = '';
       NP_CATEGORIES.forEach(cat => {
-        const active = !isRnPediaTab && cat.id === activeTabId;
+        const active = !isRnPediaTab && !isLabTab && cat.id === activeTabId;
         const btn = document.createElement('button');
         btn.className = `px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap border-b-2 ${
           active ? 'bg-[#F9E79F]/70 border-[#B7950B] text-[#2C3E50]' : 'border-transparent text-[#6E633A] hover:bg-[#FAF3D7] hover:text-[#2C3E50]'
         }`;
         btn.textContent = `${cat.icon} ${cat.short}`;
-        btn.onclick = () => { isRnPediaTab = false; activeTabId = cat.id; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
+        btn.onclick = () => { isRnPediaTab = false; isLabTab = false; activeTabId = cat.id; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
         nav.appendChild(btn);
       });
 
@@ -645,12 +650,20 @@
         isRnPediaTab ? 'bg-[#B7950B] text-white' : 'bg-[#F9E79F] text-[#2C3E50] hover:bg-[#F5DA6B]'
       }`;
       rnBtn.textContent = 'RN PEDIA';
-      rnBtn.onclick = () => { isRnPediaTab = true; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
+      rnBtn.onclick = () => { isRnPediaTab = true; isLabTab = false; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
       nav.appendChild(rnBtn);
+
+      const labBtn = document.createElement('button');
+      labBtn.className = `px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap border-b-2 ${
+        isLabTab ? 'bg-[#F9E79F]/70 border-[#B7950B] text-[#2C3E50]' : 'border-transparent text-[#6E633A] hover:bg-[#FAF3D7]'
+      }`;
+      labBtn.textContent = '🧪 Lab Values';
+      labBtn.onclick = () => { isLabTab = true; isRnPediaTab = false; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
+      nav.appendChild(labBtn);
     }
 
     function renderTopBanner() {
-      const info = TAB_BANNERS[isRnPediaTab ? 'RNPEDIA' : activeTabId];
+      const info = TAB_BANNERS[isLabTab ? 'LAB' : isRnPediaTab ? 'RNPEDIA' : activeTabId];
       document.getElementById('tab-info-banner').innerHTML = `
         <div class="flex flex-wrap items-start justify-between gap-4">
           <div>
@@ -665,6 +678,26 @@
     function renderDashboardHero() {
       const userData = getUserData();
       const hero = document.getElementById('np-hero-card');
+
+      if (isLabTab) {
+        const hist = (userData && userData.history && userData.history.LAB) || [];
+        const best = hist.length ? Math.max(...hist.map(h => h.score)) : null;
+        hero.innerHTML = `
+          <div class="cream-card rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
+            <div class="text-sm text-[#566573]">Best: <strong class="text-[#1E8449]">${best !== null ? best + '/50' : '—'}</strong> • Attempts: <strong>${hist.length}</strong></div>
+            <button id="btn-start-lab" class="py-3 px-5 rounded-2xl bg-[#B7950B] hover:bg-[#9A7D0A] text-white font-bold text-sm">START 50-ITEM LAB EXAM</button>
+          </div>
+          <details class="cream-card rounded-3xl p-6">
+            <summary class="cursor-pointer font-bold text-[#2C3E50]">📋 Reference sheet (adult values; ranges vary by laboratory)</summary>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">${LAB_REFERENCE.map(([group, rows]) => `
+              <div><h4 class="text-sm font-extrabold text-[#7D6608] mb-1.5">${group}</h4>${rows.map(([name, value]) => `
+                <div class="flex justify-between gap-3 text-xs py-1 border-b border-[#EDE2BC]"><span>${name}</span><strong class="text-right">${value}</strong></div>`).join('')}
+              </div>`).join('')}
+            </div>
+          </details>`;
+        document.getElementById('btn-start-lab').onclick = () => startExam({ source: 'lab', npId: 'NP3', situationLimit: 10 });
+        return;
+      }
 
       if (isRnPediaTab) {
         hero.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 gap-4">${NP_CATEGORIES.map(cat => {
@@ -746,8 +779,8 @@
     }
 
     function renderHistory() {
-      const key = isRnPediaTab ? rnPediaHistoryKey : activeTabId;
-      const label = key.startsWith('RNP_') ? `RN Pedia ${key.replace('RNP_', '')}` : key;
+      const key = isLabTab ? 'LAB' : isRnPediaTab ? rnPediaHistoryKey : activeTabId;
+      const label = key === 'LAB' ? 'Lab Values' : key.startsWith('RNP_') ? `RN Pedia ${key.replace('RNP_', '')}` : key;
       const userData = getUserData();
       const history = (userData && userData.history && userData.history[key]) || [];
       document.getElementById('history-subtitle').textContent = `${history.length} recorded attempt${history.length === 1 ? '' : 's'} for ${label}`;
@@ -778,8 +811,8 @@
     }
 
     /* ==================== TIMER & EXAM ==================== */
-    function startTimer() {
-      stopTimer(); remainingSeconds = 2 * 60 * 60; timerPaused = false; updateTimerDisplay();
+    function startTimer(seconds = 2 * 60 * 60) {
+      stopTimer(); remainingSeconds = seconds; timerPaused = false; updateTimerDisplay();
       document.getElementById('btn-timer-toggle').textContent = 'Pause';
       timerInterval = setInterval(() => { if (!timerPaused && remainingSeconds > 0) { remainingSeconds--; updateTimerDisplay(); } else if (remainingSeconds === 0) { stopTimer(); finishExam(); } }, 1000);
     }
@@ -798,7 +831,7 @@
       document.getElementById('exam-view').classList.remove('hidden');
       document.getElementById('exam-bar-title').textContent = `${currentExam.npTitle} (${currentExam.npSubtitle})`;
       document.getElementById('nav-drawer-title').textContent = `Question Navigator (1–${currentExam.items.length || 0})`;
-      renderExamQuestions(); updateExamHeaderStats(); startTimer();
+      renderExamQuestions(); updateExamHeaderStats(); startTimer(source === 'lab' ? 30 * 60 : undefined);
       window.scrollTo({ top: 0 });
     }
 
@@ -890,7 +923,8 @@
         userData.history[currentExam.historyKey] = userData.history[currentExam.historyKey] || [];
         userData.history[currentExam.historyKey].push({ date: currentExam.finishedAt, score: correct, answered, total });
         saveUsers();
-        await cloudSaveScore({ username: currentUser || userData.displayName || '', subject: currentExam.historyKey, score: correct, total });
+        cloudSaveScore({ username: currentUser || userData.displayName || '', subject: currentExam.historyKey, score: correct, total })
+          .catch(() => showToast('Saved on this device only. Cloud sync failed.', 'warning'));
       }
       renderResultsView();
     }
@@ -912,7 +946,7 @@
         </div>
       </div>`;
       document.getElementById('btn-review-rationales').onclick = () => { currentExam.reviewMode = true; currentExam.showAllRationales = true; resView.classList.add('hidden'); document.getElementById('exam-view').classList.remove('hidden'); document.getElementById('review-banner').classList.remove('hidden'); renderExamQuestions(); };
-      document.getElementById('btn-retake-new').onclick = () => startExam({ source: currentExam.source, npId: currentExam.npId, situationLimit: currentExam.source === 'rnpedia' ? 10 : 20 });
+      document.getElementById('btn-retake-new').onclick = () => startExam({ source: currentExam.source, npId: currentExam.npId, situationLimit: currentExam.source === 'np' ? 20 : 10 });
       document.getElementById('btn-results-home').onclick = showDashboard;
     }
 
@@ -972,7 +1006,7 @@
       if (!Array.isArray(rows) || !rows.length) return;
       const db = JSON.parse(localStorage.getItem("pnle_hub_users_v1") || "{}");
       if (!db[cleanUser]) db[cleanUser] = { displayName: username, patternHash: "", createdAt: new Date().toISOString(), history: {} };
-      const grouped = { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [], RNP_NP1: [], RNP_NP2: [], RNP_NP3: [], RNP_NP4: [], RNP_NP5: [] };
+      const grouped = { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [], RNP_NP1: [], RNP_NP2: [], RNP_NP3: [], RNP_NP4: [], RNP_NP5: [], LAB: [] };
       rows.forEach((r) => {
         const rowUser = String(r.username || r.Username || "").trim().toLowerCase();
         if (rowUser && rowUser !== cleanUser) return;
@@ -982,8 +1016,8 @@
           : rawSubj.includes("4") || rawSubj.includes("IV") ? "NP4"
           : rawSubj.includes("3") || rawSubj.includes("III") ? "NP3"
           : rawSubj.includes("2") || rawSubj.includes("II") ? "NP2" : "NP1";
-        const subj = isRnp ? `RNP_${npNum}` : npNum;
-        const totalVal = Number(r.total ?? r.Total ?? (isRnp ? 50 : 100)) || (isRnp ? 50 : 100);
+        const subj = rawSubj === 'LAB' ? 'LAB' : isRnp ? `RNP_${npNum}` : npNum;
+        const totalVal = Number(r.total ?? r.Total ?? (isRnp || subj === 'LAB' ? 50 : 100)) || (isRnp || subj === 'LAB' ? 50 : 100);
         grouped[subj].push({
           date: r.date || r.Date || r.timestamp || new Date().toISOString(),
           score: Number(r.score ?? r.Score ?? 0) || 0,
