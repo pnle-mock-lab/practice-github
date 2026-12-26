@@ -119,7 +119,7 @@
     .menu-btn:focus-visible { outline: 3px solid #B7950B; outline-offset: 3px; }
     @keyframes menuPop { from { opacity: 0; transform: scale(0.75); } to { opacity: 1; transform: scale(1); } }
 
-    /* ===== Code Blue Rush ===== */
+    /* ===== Pathog Rush ===== */
     .rush-open { width: 100%; max-width: 320px; min-height: 84px; padding: 16px 24px; border: 0; border-radius: 999px; background: #7FAEFF; color: #fff; font: 800 1.5rem/1.35 'Inter', sans-serif; cursor: pointer; }
     .rush-open:hover { background: #6A9CF5; }
     @media (min-width: 960px) { .rush-open { position: absolute; top: 76px; right: calc(100% + 36px); width: 250px; } }
@@ -131,6 +131,22 @@
     .rush-btn { display: block; width: 100%; margin-top: 10px; padding: 14px; border-radius: 999px; border: 2px solid #E8DCBA; background: #FBEFC0; font-weight: 700; cursor: pointer; }
     .rush-btn.ok { background: #EAF7EE; border-color: #27AE60; }
     .rush-btn.no { background: #FDECEA; border-color: #E74C3C; }
+
+    /* ===== Pathog Rush look ===== */
+    .rush-open { animation: floaty 2.4s ease-in-out infinite; box-shadow: 0 12px 24px rgba(79,124,230,.35); }
+    #rush { background: radial-gradient(circle at 50% 0%, #243B7A, #0F1B3D 70%); color: #fff; }
+    .rush-box { position: relative; z-index: 1; }
+    .germ { position: fixed; font-size: 3rem; opacity: .25; pointer-events: none; animation: drift 7s ease-in-out infinite alternate; }
+    @keyframes drift { to { transform: translate(30px, -60px) rotate(200deg); } }
+    .rush-clue { background: #fff; color: #172554; border: 4px solid #5CE1E6; box-shadow: 0 0 28px rgba(92,225,230,.45); animation: riseIn .25s ease; }
+    .rush-stats { font-size: 1.2rem; }
+    .rush-bar { height: 12px; border-radius: 99px; background: #ffffff33; overflow: hidden; margin-bottom: 16px; }
+    .rush-bar div { height: 100%; background: #5CE1E6; }
+    .rush-btn { background: #fff; color: #172554; border-color: #9DB8FF; box-shadow: 0 5px 0 #6D87CF; animation: riseIn .25s ease; }
+    .rush-btn:hover:not(:disabled) { background: #E0F9FA; }
+    .rush-btn.ok { background: #B9F6CA; border-color: #27AE60; animation: pop .35s ease; }
+    .rush-btn.no { background: #FFC9C2; border-color: #E74C3C; animation: shake .4s ease; }
+    .rush-rank { display: flex; justify-content: space-between; background: #ffffff1f; border-radius: 14px; padding: 10px 16px; margin-top: 8px; font-weight: 700; }
   </style>
 </head>
 <body class="min-h-screen">
@@ -240,7 +256,7 @@
     <div id="menu-view" class="hidden">
       <div class="menu-panel">
         <h1 class="menu-title">MENU</h1>
-        <button type="button" id="rush-open" class="rush-open">CODE BLUE<br>RUSH</button>
+        <button type="button" id="rush-open" class="rush-open">🦠 PATHOG<br>RUSH</button>
         <button type="button" class="menu-btn" data-section="np">NP 1 - NP 5<br>MOCK EXAMS</button>
         <button type="button" class="menu-btn" data-section="rnpedia">RN PEDIA<br>MOCK EXAMS</button>
         <button type="button" class="menu-btn" data-section="lab">LAB VALUES</button>
@@ -315,7 +331,9 @@
     <div id="results-view" class="hidden max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 animate-fade"></div>
   </div>
 
-<div id="rush" role="dialog" aria-label="Code Blue Rush"><div class="rush-box">
+<div id="rush" role="dialog" aria-label="Pathog Rush">
+  <span class="germ" style="left:8%;top:18%">🦠</span><span class="germ" style="right:10%;top:30%;animation-delay:-3s">🧫</span><span class="germ" style="left:14%;bottom:12%;animation-delay:-5s">💉</span><span class="germ" style="right:16%;bottom:16%;animation-delay:-2s">🦠</span>
+  <div class="rush-box">
     <button type="button" id="rush-close" class="rush-btn">Back to menu</button>
     <div id="rush-body"></div>
   </div></div>
@@ -399,7 +417,7 @@
 
     const SIGNS_REFERENCE = [["Cardiac and Vascular", [["Beck triad", "Distended neck veins, muffled heart sounds, and hypotension → Cardiac tamponade"], ["Virchow triad", "Blood stasis, vessel wall injury, and hypercoagulability → Venous thrombosis risk"], ["Levine sign", "A clenched fist held over the chest while describing pain → Cardiac ischemia"], ["Pulsus paradoxus", "Systolic BP falls more than 10 mmHg during inspiration → Cardiac tamponade"], ["Kussmaul sign", "Neck vein distention that increases on inspiration → Constrictive pericarditis"], ["Homans sign", "Calf pain on forced dorsiflexion of the foot (unreliable, not routinely done) → Deep vein thrombosis"], ["Corrigan pulse", "Forceful bounding pulse that rapidly collapses → Aortic regurgitation"], ["de Musset sign", "Head bobbing in time with each heartbeat → Aortic regurgitation"], ["Janeway lesions", "Painless red macules on the palms and soles → Infective endocarditis"], ["Osler nodes", "Tender nodules on the finger and toe pads → Infective endocarditis"], ["Roth spots", "Retinal hemorrhages with pale centers → Infective endocarditis"], ["Six Ps", "Pain, pallor, pulselessness, paresthesia, paralysis, and poikilothermia → Acute arterial occlusion"]]], ["Neurologic", [["Cushing triad", "Widening pulse pressure, bradycardia, and irregular respirations → Increased intracranial pressure"], ["Kernig sign", "Pain and resistance when extending the knee with the hip flexed → Meningitis"], ["Brudzinski sign", "Hips and knees flex when the neck is flexed → Meningitis"], ["Battle sign", "Bruising behind the ear over the mastoid → Basilar skull fracture"], ["Raccoon eyes", "Bruising around both eyes after head trauma → Basilar skull fracture"], ["Halo sign", "A clear ring around a blood spot from nasal drainage → Cerebrospinal fluid leak"], ["Lhermitte sign", "Electric shock sensation down the spine on neck flexion → Multiple sclerosis"], ["Charcot neurologic triad", "Nystagmus, intention tremor, and scanning speech → Multiple sclerosis"], ["Parkinson cardinal signs", "Resting tremor, rigidity, bradykinesia, and postural instability → Parkinson disease"], ["Babinski sign in adults", "Big toe extends and toes fan when the sole is stroked → Upper motor neuron lesion"], ["Hakim-Adams triad", "Gait disturbance, urinary incontinence, and dementia → Normal pressure hydrocephalus"], ["Fatigable ptosis", "Drooping eyelids that worsen with use and improve with rest → Myasthenia gravis"]]], ["Abdominal", [["Charcot cholangitis triad", "Fever, right upper quadrant pain, and jaundice → Acute cholangitis"], ["Reynolds pentad", "Fever, jaundice, RUQ pain, hypotension, and confusion → Acute cholangitis"], ["Murphy sign", "Inspiration stops on deep palpation under the right ribs → Acute cholecystitis"], ["McBurney point tenderness", "Tenderness one third of the way from the right iliac spine to the navel → Appendicitis"], ["Rovsing sign", "Right lower quadrant pain when the left lower quadrant is pressed → Appendicitis"], ["Cullen sign", "Bluish discoloration around the umbilicus → Internal abdominal or retroperitoneal bleeding"], ["Grey Turner sign", "Bluish discoloration of the flanks → Internal abdominal or retroperitoneal bleeding"], ["Kehr sign", "Left shoulder pain referred from the abdomen → Splenic rupture"], ["Sausage-shaped mass", "Sausage-shaped abdominal mass with currant jelly stool in an infant → Intussusception"], ["Olive-shaped mass", "Olive-shaped epigastric mass with projectile vomiting in an infant → Hypertrophic pyloric stenosis"], ["Ribbon-like stool", "Ribbon-like, foul-smelling stool with chronic constipation in a child → Hirschsprung disease"], ["Asterixis", "Flapping tremor of the outstretched hands → Hepatic encephalopathy"]]], ["Endocrine and Metabolic", [["Whipple triad", "Hypoglycemic symptoms, low blood glucose, and relief after glucose → True hypoglycemia"], ["Three Ps of diabetes", "Polyuria, polydipsia, and polyphagia → Diabetes mellitus"], ["Chvostek sign", "Facial twitching when the cheek is tapped in front of the ear → Hypocalcemia"], ["Trousseau sign", "Carpal spasm when a BP cuff is inflated → Hypocalcemia"], ["Exophthalmos", "Bulging eyes with heat intolerance and weight loss → Graves disease"], ["Moon face and buffalo hump", "Rounded face, fat pad on the upper back, and purple striae → Cushing syndrome"], ["Bronze skin", "Darkened skin with fatigue, hypotension, and salt craving → Addison disease"], ["Myxedema", "Puffy face, cold intolerance, and slowed thinking → Severe hypothyroidism"], ["Fruity breath with Kussmaul breathing", "Deep rapid breathing with a sweet acetone odor → Diabetic ketoacidosis"], ["Pheochromocytoma triad", "Episodic headache, sweating, and palpitations → Pheochromocytoma"]]], ["Musculoskeletal and Immune", [["Swan neck deformity", "Finger with hyperextended middle joint and flexed tip joint → Rheumatoid arthritis"], ["Boutonniere deformity", "Finger with flexed middle joint and hyperextended tip joint → Central slip extensor tendon injury"], ["Heberden nodes", "Bony enlargements at the joints nearest the fingertips → Osteoarthritis"], ["Tophi", "Chalky urate deposits on the ear or joints → Gout"], ["Butterfly rash", "Red rash across both cheeks and the nose bridge → Systemic lupus erythematosus"], ["Phalen sign", "Tingling in the hand when the wrists are held fully flexed → Carpal tunnel syndrome"], ["Thompson test", "Foot does not plantar flex when the calf is squeezed → Achilles tendon rupture"], ["Bamboo spine", "Fused vertebrae giving a bamboo appearance on x-ray → Ankylosing spondylitis"], ["Fat embolism triad", "Breathing difficulty, confusion, and petechiae after a long bone fracture → Fat embolism syndrome"], ["Shortened externally rotated leg", "One leg shorter and turned outward after a fall → Hip fracture"], ["CREST features", "Calcinosis, Raynaud, esophageal dysmotility, sclerodactyly, and telangiectasia → Limited systemic sclerosis"]]], ["Respiratory and Renal", [["Samter triad", "Asthma, nasal polyps, and aspirin sensitivity → Aspirin-exacerbated respiratory disease"], ["Steeple sign", "Narrowed upper trachea on neck x-ray with a barking cough → Croup"], ["Thumb sign", "Swollen epiglottis on lateral neck x-ray with drooling → Epiglottitis"], ["Barrel chest", "Increased front-to-back chest diameter with air trapping → Emphysema"], ["Tracheal deviation with absent breath sounds", "Trachea pushed away from a silent hyperresonant side → Tension pneumothorax"], ["Paradoxical chest movement", "A chest segment moves inward on inspiration → Flail chest"], ["Rust-colored sputum", "Fever with rust-colored sputum → Pneumococcal pneumonia"], ["Pink frothy sputum", "Sudden dyspnea with pink frothy sputum → Acute pulmonary edema"], ["CVA tenderness", "Pain on tapping the back at the lower rib angle → Pyelonephritis"], ["Cola-colored urine", "Cola-colored urine and periorbital edema after a sore throat → Acute glomerulonephritis"], ["Nephrotic features", "Heavy proteinuria, low albumin, edema, and high lipids → Nephrotic syndrome"]]], ["Maternal and Newborn", [["HELLP features", "Hemolysis, elevated liver enzymes, and low platelets → HELLP syndrome"], ["Chadwick sign", "Bluish color of the cervix and vagina → Early pregnancy"], ["Goodell sign", "Softening of the cervix → Early pregnancy"], ["Hegar sign", "Softening of the lower uterine segment → Early pregnancy"], ["Painless bright red bleeding", "Painless bright red vaginal bleeding in the third trimester → Placenta previa"], ["Painful rigid abdomen", "Painful dark bleeding with a board-like uterus → Abruptio placentae"], ["Turtle sign", "Fetal head retracts against the perineum after delivering → Shoulder dystocia"], ["Snowstorm pattern", "Snowstorm appearance on ultrasound with very high hCG → Hydatidiform mole"], ["Ortolani sign", "A clunk as the newborn's hip is abducted and reduced → Developmental hip dysplasia"], ["Caput succedaneum", "Scalp swelling that crosses suture lines → Scalp edema from birth pressure"], ["Cephalhematoma", "Scalp swelling that stops at suture lines → Subperiosteal bleeding"]]], ["Pediatric and Infectious", [["Koplik spots", "Tiny white spots on the buccal mucosa → Measles"], ["Forchheimer spots", "Small red spots on the soft palate with postauricular nodes → Rubella"], ["Strawberry tongue with sandpaper rash", "Red bumpy tongue and rough rash after sore throat → Scarlet fever"], ["Pseudomembrane with bull neck", "Gray throat membrane and marked neck swelling → Diphtheria"], ["Whooping cough", "Coughing fits ending in a high-pitched inspiratory sound → Pertussis"], ["Risus sardonicus", "Fixed grinning spasm with lockjaw → Tetanus"], ["Hydrophobia", "Painful throat spasms at the sight of water → Rabies"], ["Herman rash", "Red rash with islands of normal skin during recovery from fever → Dengue fever"], ["Rose spots", "Faint pink spots on the trunk with prolonged fever → Typhoid fever"], ["Tet spells", "Infant turns blue with crying and improves in knee-chest position → Tetralogy of Fallot"], ["Gower sign", "Child uses hands to climb up the legs when standing → Duchenne muscular dystrophy"]]], ["Psychiatric and Toxicology", [["Wernicke triad", "Confusion, eye movement problems, and ataxia → Wernicke encephalopathy"], ["Serotonin toxicity triad", "Mental status change, autonomic hyperactivity, and clonus → Serotonin syndrome"], ["NMS features", "Lead-pipe rigidity, high fever, and unstable vital signs → Neuroleptic malignant syndrome"], ["Opioid overdose triad", "Pinpoint pupils, slow breathing, and decreased consciousness → Opioid toxicity"], ["Depressive cognitive triad", "Negative views of self, world, and future → Depression"], ["Kayser-Fleischer rings", "Brown-green rings around the cornea → Wilson disease"], ["Lead lines", "Blue line along the gums with abdominal pain → Lead poisoning"]]], ["Blood and Cancer", [["Auer rods", "Rod-shaped inclusions inside myeloid blast cells → Acute myeloid leukemia"], ["Reed-Sternberg cells", "Large owl-eye cells on lymph node biopsy → Hodgkin lymphoma"], ["Philadelphia chromosome", "A translocation between chromosomes 9 and 22 → Chronic myeloid leukemia"]]]];
 
-/* ===== Code Blue Rush ===== */
+/* ===== Pathog Rush ===== */
     (() => {
       const $ = id => document.getElementById(id);
       let cards, deck, score, combo, ms, tick, wait, current;
@@ -410,7 +428,9 @@
       function intro(heading) {
         $('rush-body').innerHTML = `<div class="rush-clue" style="margin-top:20px">${heading}<br><small>Best: ${best()}</small></div>
           <p>60 seconds. Match each clue to its answer. A wrong tap costs 3 seconds.</p>
-          <button type="button" class="rush-btn" id="rush-start">Start</button>`;
+          <button type="button" class="rush-btn" id="rush-start">Start</button>
+          <button type="button" class="rush-btn" id="rush-board">See leaderboards</button>`;
+        $('rush-board').onclick = board;
         $('rush-start').onclick = start;
       }
       function start() {
@@ -419,7 +439,7 @@
           return { group, clue, answer };
         }));
         deck = []; score = 0; combo = 0; ms = 60000;
-        $('rush-body').innerHTML = `<div class="rush-stats"><span id="rush-time"></span><span id="rush-combo"></span><span id="rush-score"></span></div><div id="rush-q"></div>`;
+        $('rush-body').innerHTML = `<div class="rush-stats"><span id="rush-time"></span><span id="rush-combo"></span><span id="rush-score"></span></div><div class="rush-bar"><div id="rush-fill"></div></div><div id="rush-q"></div>`;
         next(); run();
       }
       function run() {
@@ -433,6 +453,7 @@
         $('rush-time').textContent = `⏱ ${Math.max(0, Math.ceil(ms / 1000))}s`;
         $('rush-combo').textContent = combo > 1 ? `🔥 x${combo}` : '';
         $('rush-score').textContent = `Score ${score}`;
+        $('rush-fill').style.width = `${Math.max(0, ms / 600)}%`;
       }
       function next() {
         if (!deck.length) deck = shuffleArray(cards);
@@ -457,13 +478,38 @@
         stats();
         wait = setTimeout(() => { if (ms <= 0) return end(); next(); run(); }, right ? 350 : 1600);
       }
+      async function board() {
+        $('rush-body').innerHTML = `<div class="rush-clue" style="margin-top:20px">🏆 Top 10</div><div id="rush-list">Loading…</div><button type="button" class="rush-btn" id="rush-back">Back</button>`;
+        $('rush-back').onclick = () => intro('Pathog Rush');
+        const list = $('rush-list');
+        try {
+          const res = await cloudGetScores('');
+          const rows = Array.isArray(res) ? res : (res && (res.scores || res.data || res.rows));
+          if (!Array.isArray(rows)) throw new Error('No score list');
+          const top = {};
+          rows.forEach(r => {
+            if (String(r.subject || r.Subject).toUpperCase() !== 'RUSH') return;
+            const name = String(r.username || r.Username || '?').toLowerCase();
+            top[name] = Math.max(top[name] || 0, Number(r.score ?? r.Score) || 0);
+          });
+          const ranked = Object.entries(top).sort((a, b) => b[1] - a[1]).slice(0, 10);
+          list.textContent = ranked.length ? '' : 'No scores yet. Play a round!';
+          ranked.forEach(([name, points], i) => {
+            const row = document.createElement('div'); row.className = 'rush-rank';
+            const who = document.createElement('span'); who.textContent = `${['🥇','🥈','🥉'][i] || i + 1} ${name}`;
+            const pts = document.createElement('span'); pts.textContent = points;
+            row.append(who, pts); list.appendChild(row);
+          });
+        } catch (_) { list.textContent = 'Couldn’t load scores. Try again in a moment.'; }
+      }
       function end() {
         stop();
         const record = score > best();
+        if (currentUser && score > 0) cloudSaveScore({ username: currentUser, subject: 'RUSH', score, total: score }).catch(() => {});
         if (record) { try { localStorage.setItem(bestKey(), score); } catch (_) {} }
         intro(`${record ? 'New best!' : 'Time’s up!'} Score ${score}`);
       }
-      $('rush-open').onclick = () => { $('rush').classList.add('on'); intro('Code Blue Rush'); };
+      $('rush-open').onclick = () => { $('rush').classList.add('on'); intro('Pathog Rush'); };
       $('rush-close').onclick = () => { stop(); $('rush').classList.remove('on'); };
     })();
 
@@ -1194,6 +1240,7 @@
       if (!db[cleanUser]) db[cleanUser] = { displayName: username, patternHash: "", createdAt: new Date().toISOString(), history: {} };
       const grouped = { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [], RNP_NP1: [], RNP_NP2: [], RNP_NP3: [], RNP_NP4: [], RNP_NP5: [], LAB: [], SIGNS: [] };
       rows.forEach((r) => {
+        if (String(r.subject || r.Subject || '').toUpperCase() === 'RUSH') return;
         const rowUser = String(r.username || r.Username || "").trim().toLowerCase();
         if (rowUser && rowUser !== cleanUser) return;
         const rawSubj = String(r.subject || r.Subject || r.npId || r.NP || "NP1").toUpperCase();
