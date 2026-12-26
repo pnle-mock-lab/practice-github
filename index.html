@@ -327,6 +327,8 @@
         body: 'Dedicated Psych & Management deck covering crisis care, RA 9173, bioethics, delegation, and conflict resolution.' },
       LAB: { title: 'Lab Values Exam', badge: '50 Items • 30 Minutes',
         body: 'Situational drills on electrolytes, ABGs, blood counts, coagulation, organ function, and drug levels.' },
+      SIGNS: { title: 'Triads & Signs', badge: '50 Items • 30 Minutes',
+        body: 'High-yield triads, named signs, and classic findings, with a searchable-by-eye cheat sheet.' },
       RNPEDIA: { title: 'RN Pedia exams (NP1 – NP5 • 1–50)', badge: '50 Items Each',
         body: 'Separate 50-item situational quizzes covering RN Pedia’s PNLE practice sets across Nursing Practice I through V.' }
     };
@@ -349,6 +351,8 @@
 
     const LAB_REFERENCE = [["Electrolytes", [["Sodium", "135–145 mEq/L"], ["Potassium", "3.5–5.0 mEq/L"], ["Chloride", "98–106 mEq/L"], ["Calcium (total)", "8.5–10.5 mg/dL"], ["Magnesium", "1.5–2.5 mEq/L"], ["Phosphorus", "2.5–4.5 mg/dL"]]], ["ABG", [["pH", "7.35–7.45"], ["PaCO2", "35–45 mmHg"], ["HCO3", "22–26 mEq/L"], ["PaO2", "80–100 mmHg"], ["SaO2", "95–100%"]]], ["Blood counts", [["Hemoglobin (M)", "13.5–17.5 g/dL"], ["Hemoglobin (F)", "12.0–15.5 g/dL"], ["Hematocrit (M)", "41–50%"], ["Hematocrit (F)", "36–44%"], ["WBC", "5,000–10,000/mm³"], ["Platelets", "150,000–450,000/mm³"]]], ["Coagulation", [["PT", "11–13.5 sec"], ["INR on warfarin (AF)", "2.0–3.0"], ["aPTT", "25–35 sec"], ["aPTT on heparin", "1.5–2.5 × control"]]], ["Kidney, glucose, liver", [["BUN", "10–20 mg/dL"], ["Creatinine", "0.6–1.2 mg/dL"], ["Fasting glucose", "70–99 mg/dL"], ["HbA1c (normal)", "below 5.7%"], ["Albumin", "3.5–5.0 g/dL"]]], ["Drug levels", [["Digoxin", "0.5–2.0 ng/mL"], ["Lithium", "0.6–1.2 mEq/L"], ["Phenytoin", "10–20 mcg/mL"], ["Theophylline", "10–20 mcg/mL"], ["Magnesium (preeclampsia)", "4–7 mEq/L"]]]];
 
+    const SIGNS_REFERENCE = [["Cardiac and Vascular", [["Beck triad", "Distended neck veins, muffled heart sounds, and hypotension → Cardiac tamponade"], ["Virchow triad", "Blood stasis, vessel wall injury, and hypercoagulability → Venous thrombosis risk"], ["Levine sign", "A clenched fist held over the chest while describing pain → Cardiac ischemia"], ["Pulsus paradoxus", "Systolic BP falls more than 10 mmHg during inspiration → Cardiac tamponade"], ["Kussmaul sign", "Neck vein distention that increases on inspiration → Constrictive pericarditis"], ["Homans sign", "Calf pain on forced dorsiflexion of the foot (unreliable, not routinely done) → Deep vein thrombosis"], ["Corrigan pulse", "Forceful bounding pulse that rapidly collapses → Aortic regurgitation"], ["de Musset sign", "Head bobbing in time with each heartbeat → Aortic regurgitation"], ["Janeway lesions", "Painless red macules on the palms and soles → Infective endocarditis"], ["Osler nodes", "Tender nodules on the finger and toe pads → Infective endocarditis"], ["Roth spots", "Retinal hemorrhages with pale centers → Infective endocarditis"], ["Six Ps", "Pain, pallor, pulselessness, paresthesia, paralysis, and poikilothermia → Acute arterial occlusion"]]], ["Neurologic", [["Cushing triad", "Widening pulse pressure, bradycardia, and irregular respirations → Increased intracranial pressure"], ["Kernig sign", "Pain and resistance when extending the knee with the hip flexed → Meningitis"], ["Brudzinski sign", "Hips and knees flex when the neck is flexed → Meningitis"], ["Battle sign", "Bruising behind the ear over the mastoid → Basilar skull fracture"], ["Raccoon eyes", "Bruising around both eyes after head trauma → Basilar skull fracture"], ["Halo sign", "A clear ring around a blood spot from nasal drainage → Cerebrospinal fluid leak"], ["Lhermitte sign", "Electric shock sensation down the spine on neck flexion → Multiple sclerosis"], ["Charcot neurologic triad", "Nystagmus, intention tremor, and scanning speech → Multiple sclerosis"], ["Parkinson cardinal signs", "Resting tremor, rigidity, bradykinesia, and postural instability → Parkinson disease"], ["Babinski sign in adults", "Big toe extends and toes fan when the sole is stroked → Upper motor neuron lesion"], ["Hakim-Adams triad", "Gait disturbance, urinary incontinence, and dementia → Normal pressure hydrocephalus"], ["Fatigable ptosis", "Drooping eyelids that worsen with use and improve with rest → Myasthenia gravis"]]], ["Abdominal", [["Charcot cholangitis triad", "Fever, right upper quadrant pain, and jaundice → Acute cholangitis"], ["Reynolds pentad", "Fever, jaundice, RUQ pain, hypotension, and confusion → Acute cholangitis"], ["Murphy sign", "Inspiration stops on deep palpation under the right ribs → Acute cholecystitis"], ["McBurney point tenderness", "Tenderness one third of the way from the right iliac spine to the navel → Appendicitis"], ["Rovsing sign", "Right lower quadrant pain when the left lower quadrant is pressed → Appendicitis"], ["Cullen sign", "Bluish discoloration around the umbilicus → Internal abdominal or retroperitoneal bleeding"], ["Grey Turner sign", "Bluish discoloration of the flanks → Internal abdominal or retroperitoneal bleeding"], ["Kehr sign", "Left shoulder pain referred from the abdomen → Splenic rupture"], ["Sausage-shaped mass", "Sausage-shaped abdominal mass with currant jelly stool in an infant → Intussusception"], ["Olive-shaped mass", "Olive-shaped epigastric mass with projectile vomiting in an infant → Hypertrophic pyloric stenosis"], ["Ribbon-like stool", "Ribbon-like, foul-smelling stool with chronic constipation in a child → Hirschsprung disease"], ["Asterixis", "Flapping tremor of the outstretched hands → Hepatic encephalopathy"]]], ["Endocrine and Metabolic", [["Whipple triad", "Hypoglycemic symptoms, low blood glucose, and relief after glucose → True hypoglycemia"], ["Three Ps of diabetes", "Polyuria, polydipsia, and polyphagia → Diabetes mellitus"], ["Chvostek sign", "Facial twitching when the cheek is tapped in front of the ear → Hypocalcemia"], ["Trousseau sign", "Carpal spasm when a BP cuff is inflated → Hypocalcemia"], ["Exophthalmos", "Bulging eyes with heat intolerance and weight loss → Graves disease"], ["Moon face and buffalo hump", "Rounded face, fat pad on the upper back, and purple striae → Cushing syndrome"], ["Bronze skin", "Darkened skin with fatigue, hypotension, and salt craving → Addison disease"], ["Myxedema", "Puffy face, cold intolerance, and slowed thinking → Severe hypothyroidism"], ["Fruity breath with Kussmaul breathing", "Deep rapid breathing with a sweet acetone odor → Diabetic ketoacidosis"], ["Pheochromocytoma triad", "Episodic headache, sweating, and palpitations → Pheochromocytoma"]]], ["Musculoskeletal and Immune", [["Swan neck deformity", "Finger with hyperextended middle joint and flexed tip joint → Rheumatoid arthritis"], ["Boutonniere deformity", "Finger with flexed middle joint and hyperextended tip joint → Central slip extensor tendon injury"], ["Heberden nodes", "Bony enlargements at the joints nearest the fingertips → Osteoarthritis"], ["Tophi", "Chalky urate deposits on the ear or joints → Gout"], ["Butterfly rash", "Red rash across both cheeks and the nose bridge → Systemic lupus erythematosus"], ["Phalen sign", "Tingling in the hand when the wrists are held fully flexed → Carpal tunnel syndrome"], ["Thompson test", "Foot does not plantar flex when the calf is squeezed → Achilles tendon rupture"], ["Bamboo spine", "Fused vertebrae giving a bamboo appearance on x-ray → Ankylosing spondylitis"], ["Fat embolism triad", "Breathing difficulty, confusion, and petechiae after a long bone fracture → Fat embolism syndrome"], ["Shortened externally rotated leg", "One leg shorter and turned outward after a fall → Hip fracture"], ["CREST features", "Calcinosis, Raynaud, esophageal dysmotility, sclerodactyly, and telangiectasia → Limited systemic sclerosis"]]], ["Respiratory and Renal", [["Samter triad", "Asthma, nasal polyps, and aspirin sensitivity → Aspirin-exacerbated respiratory disease"], ["Steeple sign", "Narrowed upper trachea on neck x-ray with a barking cough → Croup"], ["Thumb sign", "Swollen epiglottis on lateral neck x-ray with drooling → Epiglottitis"], ["Barrel chest", "Increased front-to-back chest diameter with air trapping → Emphysema"], ["Tracheal deviation with absent breath sounds", "Trachea pushed away from a silent hyperresonant side → Tension pneumothorax"], ["Paradoxical chest movement", "A chest segment moves inward on inspiration → Flail chest"], ["Rust-colored sputum", "Fever with rust-colored sputum → Pneumococcal pneumonia"], ["Pink frothy sputum", "Sudden dyspnea with pink frothy sputum → Acute pulmonary edema"], ["CVA tenderness", "Pain on tapping the back at the lower rib angle → Pyelonephritis"], ["Cola-colored urine", "Cola-colored urine and periorbital edema after a sore throat → Acute glomerulonephritis"], ["Nephrotic features", "Heavy proteinuria, low albumin, edema, and high lipids → Nephrotic syndrome"]]], ["Maternal and Newborn", [["HELLP features", "Hemolysis, elevated liver enzymes, and low platelets → HELLP syndrome"], ["Chadwick sign", "Bluish color of the cervix and vagina → Early pregnancy"], ["Goodell sign", "Softening of the cervix → Early pregnancy"], ["Hegar sign", "Softening of the lower uterine segment → Early pregnancy"], ["Painless bright red bleeding", "Painless bright red vaginal bleeding in the third trimester → Placenta previa"], ["Painful rigid abdomen", "Painful dark bleeding with a board-like uterus → Abruptio placentae"], ["Turtle sign", "Fetal head retracts against the perineum after delivering → Shoulder dystocia"], ["Snowstorm pattern", "Snowstorm appearance on ultrasound with very high hCG → Hydatidiform mole"], ["Ortolani sign", "A clunk as the newborn's hip is abducted and reduced → Developmental hip dysplasia"], ["Caput succedaneum", "Scalp swelling that crosses suture lines → Scalp edema from birth pressure"], ["Cephalhematoma", "Scalp swelling that stops at suture lines → Subperiosteal bleeding"]]], ["Pediatric and Infectious", [["Koplik spots", "Tiny white spots on the buccal mucosa → Measles"], ["Forchheimer spots", "Small red spots on the soft palate with postauricular nodes → Rubella"], ["Strawberry tongue with sandpaper rash", "Red bumpy tongue and rough rash after sore throat → Scarlet fever"], ["Pseudomembrane with bull neck", "Gray throat membrane and marked neck swelling → Diphtheria"], ["Whooping cough", "Coughing fits ending in a high-pitched inspiratory sound → Pertussis"], ["Risus sardonicus", "Fixed grinning spasm with lockjaw → Tetanus"], ["Hydrophobia", "Painful throat spasms at the sight of water → Rabies"], ["Herman rash", "Red rash with islands of normal skin during recovery from fever → Dengue fever"], ["Rose spots", "Faint pink spots on the trunk with prolonged fever → Typhoid fever"], ["Tet spells", "Infant turns blue with crying and improves in knee-chest position → Tetralogy of Fallot"], ["Gower sign", "Child uses hands to climb up the legs when standing → Duchenne muscular dystrophy"]]], ["Psychiatric and Toxicology", [["Wernicke triad", "Confusion, eye movement problems, and ataxia → Wernicke encephalopathy"], ["Serotonin toxicity triad", "Mental status change, autonomic hyperactivity, and clonus → Serotonin syndrome"], ["NMS features", "Lead-pipe rigidity, high fever, and unstable vital signs → Neuroleptic malignant syndrome"], ["Opioid overdose triad", "Pinpoint pupils, slow breathing, and decreased consciousness → Opioid toxicity"], ["Depressive cognitive triad", "Negative views of self, world, and future → Depression"], ["Kayser-Fleischer rings", "Brown-green rings around the cornea → Wilson disease"], ["Lead lines", "Blue line along the gums with abdominal pain → Lead poisoning"]]], ["Blood and Cancer", [["Auer rods", "Rod-shaped inclusions inside myeloid blast cells → Acute myeloid leukemia"], ["Reed-Sternberg cells", "Large owl-eye cells on lymph node biopsy → Hodgkin lymphoma"], ["Philadelphia chromosome", "A translocation between chromosomes 9 and 22 → Chronic myeloid leukemia"]]]];
+
     const BARANGAYS = ['Barangay Malanday', 'Barangay Concepcion', 'Barangay Sto. Niño', 'Barangay Parang', 'Barangay San Roque', 'Barangay Poblacion', 'Barangay Tañong', 'Barangay Barangka'];
     const AGES_ADULT = [34, 42, 48, 55, 61, 68, 72];
     const AGES_MATERNAL = [21, 24, 27, 29, 32, 35];
@@ -359,6 +363,7 @@
     let activeTabId = 'NP1';
     let isRnPediaTab = false;
     let isLabTab = false;
+    let isSignsTab = false;
     let rnPediaHistoryKey = 'RNP_NP1';
     let authMode = 'signin';
     let currentExam = null;
@@ -592,7 +597,7 @@
 
     async function buildExam({ source = 'np', npId = 'NP1', situationLimit = 20, bankMode = 'combined' }) {
       const cat = NP_CATEGORIES.find(c => c.id === npId) || NP_CATEGORIES[0];
-      const files = source === 'lab' ? ['./data/labvalues.json'] : source === 'rnpedia'
+      const files = source === 'lab' ? ['./data/labvalues.json'] : source === 'signs' ? ['./data/signs.json'] : source === 'rnpedia'
         ? (RNPEDIA_DECK_MAP[npId] || [])
         : ((EXTERNAL_DECK_MAP[npId] && (EXTERNAL_DECK_MAP[npId][bankMode] || EXTERNAL_DECK_MAP[npId].combined)) || []);
 
@@ -604,7 +609,7 @@
       });
       const uniquePool = shuffleArray(Array.from(seenTopicMap.values()));
 
-      const historyKey = source === 'lab' ? 'LAB' : source === 'rnpedia' ? `RNP_${npId}` : npId;
+      const historyKey = source === 'signs' ? 'SIGNS' : source === 'lab' ? 'LAB' : source === 'rnpedia' ? `RNP_${npId}` : npId;
       const seenKey = `pnle_seen_${currentUser || 'guest'}_${historyKey}`;
       let seenSet = new Set();
       try { seenSet = new Set(JSON.parse(localStorage.getItem(seenKey) || '[]')); } catch (_) {}
@@ -641,8 +646,8 @@
         source,
         npId,
         historyKey,
-        npTitle: source === 'lab' ? 'Lab Values' : source === 'rnpedia' ? `RN Pedia — ${cat.title}` : cat.title,
-        npSubtitle: source === 'lab' ? '50-Item Drill' : source === 'rnpedia' ? `50-Item Set (${cat.short})` : cat.subtitle,
+        npTitle: source === 'signs' ? 'Triads & Signs' : source === 'lab' ? 'Lab Values' : source === 'rnpedia' ? `RN Pedia — ${cat.title}` : cat.title,
+        npSubtitle: source === 'signs' ? '50-Item Drill' : source === 'lab' ? '50-Item Drill' : source === 'rnpedia' ? `50-Item Set (${cat.short})` : cat.subtitle,
         startedAt: new Date().toISOString(),
         finishedAt: null,
         situations,
@@ -659,13 +664,13 @@
       const nav = document.getElementById('np-tabs');
       nav.innerHTML = '';
       NP_CATEGORIES.forEach(cat => {
-        const active = !isRnPediaTab && !isLabTab && cat.id === activeTabId;
+        const active = !isRnPediaTab && !isLabTab && !isSignsTab && cat.id === activeTabId;
         const btn = document.createElement('button');
         btn.className = `px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap border-b-2 ${
           active ? 'bg-[#F9E79F]/70 border-[#B7950B] text-[#2C3E50]' : 'border-transparent text-[#6E633A] hover:bg-[#FAF3D7] hover:text-[#2C3E50]'
         }`;
         btn.textContent = `${cat.icon} ${cat.short}`;
-        btn.onclick = () => { isRnPediaTab = false; isLabTab = false; activeTabId = cat.id; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
+        btn.onclick = () => { isRnPediaTab = false; isLabTab = false; isSignsTab = false; activeTabId = cat.id; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
         nav.appendChild(btn);
       });
 
@@ -674,7 +679,7 @@
         isRnPediaTab ? 'bg-[#B7950B] text-white' : 'bg-[#F9E79F] text-[#2C3E50] hover:bg-[#F5DA6B]'
       }`;
       rnBtn.textContent = 'RN PEDIA';
-      rnBtn.onclick = () => { isRnPediaTab = true; isLabTab = false; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
+      rnBtn.onclick = () => { isRnPediaTab = true; isLabTab = false; isSignsTab = false; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
       nav.appendChild(rnBtn);
 
       const labBtn = document.createElement('button');
@@ -682,12 +687,20 @@
         isLabTab ? 'bg-[#F9E79F]/70 border-[#B7950B] text-[#2C3E50]' : 'border-transparent text-[#6E633A] hover:bg-[#FAF3D7]'
       }`;
       labBtn.textContent = '🧪 Lab Values';
-      labBtn.onclick = () => { isLabTab = true; isRnPediaTab = false; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
+      labBtn.onclick = () => { isSignsTab = false; isLabTab = true; isRnPediaTab = false; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
       nav.appendChild(labBtn);
+
+      const signsBtn = document.createElement('button');
+      signsBtn.className = `px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap border-b-2 ${
+        isSignsTab ? 'bg-[#F9E79F]/70 border-[#B7950B] text-[#2C3E50]' : 'border-transparent text-[#6E633A] hover:bg-[#FAF3D7]'
+      }`;
+      signsBtn.textContent = '🔺 Triads & Signs';
+      signsBtn.onclick = () => { isSignsTab = true; isLabTab = false; isRnPediaTab = false; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
+      nav.appendChild(signsBtn);
     }
 
     function renderTopBanner() {
-      const info = TAB_BANNERS[isLabTab ? 'LAB' : isRnPediaTab ? 'RNPEDIA' : activeTabId];
+      const info = TAB_BANNERS[isSignsTab ? 'SIGNS' : isLabTab ? 'LAB' : isRnPediaTab ? 'RNPEDIA' : activeTabId];
       document.getElementById('tab-info-banner').innerHTML = `
         <div class="flex flex-wrap items-start justify-between gap-4">
           <div>
@@ -702,6 +715,23 @@
     function renderDashboardHero() {
       const userData = getUserData();
       const hero = document.getElementById('np-hero-card');
+
+      if (isSignsTab) {
+        const hist = (userData && userData.history && userData.history.SIGNS) || [];
+        const best = hist.length ? Math.max(...hist.map(h => h.score)) : null;
+        hero.innerHTML = `
+          <div class="cream-card rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
+            <div class="text-sm text-[#566573]">Best: <strong class="text-[#1E8449]">${best !== null ? best + '/50' : '—'}</strong> • Attempts: <strong>${hist.length}</strong></div>
+            <button id="btn-start-signs" class="py-3 px-5 rounded-2xl bg-[#B7950B] hover:bg-[#9A7D0A] text-white font-bold text-sm">START 50-ITEM SIGNS EXAM</button>
+          </div>
+          <details class="cream-card rounded-3xl p-6">
+            <summary class="cursor-pointer font-bold text-[#2C3E50]">📋 Cheat sheet: 100 triads and signs</summary>${SIGNS_REFERENCE.map(([group, rows]) => `
+            <h4 class="text-sm font-extrabold text-[#7D6608] mt-4 mb-1.5">${group}</h4>${rows.map(([name, value]) => `
+            <div class="text-xs py-1 border-b border-[#EDE2BC]"><strong>${name}:</strong> ${value}</div>`).join('')}`).join('')}
+          </details>`;
+        document.getElementById('btn-start-signs').onclick = () => startExam({ source: 'signs', npId: 'NP3', situationLimit: 10 });
+        return;
+      }
 
       if (isLabTab) {
         const hist = (userData && userData.history && userData.history.LAB) || [];
@@ -803,8 +833,8 @@
     }
 
     function renderHistory() {
-      const key = isLabTab ? 'LAB' : isRnPediaTab ? rnPediaHistoryKey : activeTabId;
-      const label = key === 'LAB' ? 'Lab Values' : key.startsWith('RNP_') ? `RN Pedia ${key.replace('RNP_', '')}` : key;
+      const key = isSignsTab ? 'SIGNS' : isLabTab ? 'LAB' : isRnPediaTab ? rnPediaHistoryKey : activeTabId;
+      const label = key === 'SIGNS' ? 'Triads & Signs' : key === 'LAB' ? 'Lab Values' : key.startsWith('RNP_') ? `RN Pedia ${key.replace('RNP_', '')}` : key;
       const userData = getUserData();
       const history = (userData && userData.history && userData.history[key]) || [];
       document.getElementById('history-subtitle').textContent = `${history.length} recorded attempt${history.length === 1 ? '' : 's'} for ${label}`;
@@ -855,7 +885,7 @@
       document.getElementById('exam-view').classList.remove('hidden');
       document.getElementById('exam-bar-title').textContent = `${currentExam.npTitle} (${currentExam.npSubtitle})`;
       document.getElementById('nav-drawer-title').textContent = `Question Navigator (1–${currentExam.items.length || 0})`;
-      renderExamQuestions(); updateExamHeaderStats(); startTimer(source === 'lab' ? 30 * 60 : undefined);
+      renderExamQuestions(); updateExamHeaderStats(); startTimer(source === 'lab' || source === 'signs' ? 30 * 60 : undefined);
       window.scrollTo({ top: 0 });
     }
 
@@ -1045,7 +1075,7 @@
       if (!Array.isArray(rows) || !rows.length) return;
       const db = JSON.parse(localStorage.getItem("pnle_hub_users_v1") || "{}");
       if (!db[cleanUser]) db[cleanUser] = { displayName: username, patternHash: "", createdAt: new Date().toISOString(), history: {} };
-      const grouped = { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [], RNP_NP1: [], RNP_NP2: [], RNP_NP3: [], RNP_NP4: [], RNP_NP5: [], LAB: [] };
+      const grouped = { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [], RNP_NP1: [], RNP_NP2: [], RNP_NP3: [], RNP_NP4: [], RNP_NP5: [], LAB: [], SIGNS: [] };
       rows.forEach((r) => {
         const rowUser = String(r.username || r.Username || "").trim().toLowerCase();
         if (rowUser && rowUser !== cleanUser) return;
@@ -1055,8 +1085,8 @@
           : rawSubj.includes("4") || rawSubj.includes("IV") ? "NP4"
           : rawSubj.includes("3") || rawSubj.includes("III") ? "NP3"
           : rawSubj.includes("2") || rawSubj.includes("II") ? "NP2" : "NP1";
-        const subj = rawSubj === 'LAB' ? 'LAB' : isRnp ? `RNP_${npNum}` : npNum;
-        const totalVal = Number(r.total ?? r.Total ?? (isRnp || subj === 'LAB' ? 50 : 100)) || (isRnp || subj === 'LAB' ? 50 : 100);
+        const subj = rawSubj === 'SIGNS' ? 'SIGNS' : rawSubj === 'LAB' ? 'LAB' : isRnp ? `RNP_${npNum}` : npNum;
+        const totalVal = Number(r.total ?? r.Total ?? (isRnp || subj === 'LAB' || subj === 'SIGNS' ? 50 : 100)) || (isRnp || subj === 'LAB' || subj === 'SIGNS' ? 50 : 100);
         grouped[subj].push({
           date: r.date || r.Date || r.timestamp || new Date().toISOString(),
           score: Number(r.score ?? r.Score ?? 0) || 0,
