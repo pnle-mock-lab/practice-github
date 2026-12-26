@@ -350,6 +350,7 @@
     }
 
     function getUserData() { return currentUser ? usersDB[currentUser] : null; }
+    window.reloadUsers = () => { usersDB = loadUsers(); };
 
     function showToast(msg, type = 'info') {
       const container = document.getElementById('toast-container');
@@ -993,6 +994,7 @@
       if (Object.values(grouped).some(arr => arr.length > 0)) {
         db[cleanUser].history = grouped;
         localStorage.setItem("pnle_hub_users_v1", JSON.stringify(db));
+        window.reloadUsers();
         document.querySelector("#np-tabs button[class*='border-[#B7950B]']")?.click();
       }
     } catch (err) { console.warn("Score sync failed:", err); }
