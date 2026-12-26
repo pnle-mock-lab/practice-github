@@ -159,6 +159,9 @@
     .rush-btn.ok { background: var(--correct-bg); border-color: var(--correct-border); }
     .rush-btn.no { background: var(--wrong-bg); border-color: var(--wrong-border); }
     .rush-rank { background: var(--card-cream); border: 1px solid var(--border-warm); }
+
+    /* ===== Night mode ===== */
+    html.night { filter: invert(.88) hue-rotate(180deg); }
   </style>
 </head>
 <body class="min-h-screen">
@@ -254,6 +257,7 @@
         </div>
         <div class="flex items-center gap-2 ml-auto">
         <button id="btn-menu" class="hidden px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#E2D4A6] bg-[#F9E79F] hover:bg-[#F5DA6B] text-[#2C3E50] transition">← Menu</button>
+        <button type="button" id="btn-night" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#E2D4A6] bg-[#FAF6E8] text-[#2C3E50]"></button>
         <button id="btn-logout" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#E2D4A6] bg-[#FAF6E8] hover:bg-[#F3E9C6] text-[#2C3E50] transition">
           Log Out
         </button>
@@ -1284,6 +1288,23 @@
       }
     } catch (err) { console.warn("Score sync failed:", err); }
   };
+  </script>
+  <script>
+  (() => {
+    const button = document.getElementById('btn-night');
+    const apply = on => {
+      document.documentElement.classList.toggle('night', on);
+      button.textContent = on ? '☀️ Day' : '🌙 Night';
+    };
+    let saved = false;
+    try { saved = localStorage.getItem('pnle_night') === '1'; } catch (_) {}
+    apply(saved);
+    button.onclick = () => {
+      const on = !document.documentElement.classList.contains('night');
+      apply(on);
+      try { localStorage.setItem('pnle_night', on ? '1' : '0'); } catch (_) {}
+    };
+  })();
   </script>
 </body>
 </html>
