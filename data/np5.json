@@ -12,17 +12,17 @@
             "rationale": "Builds trust and lowers anxiety without arguing or reinforcing psychosis."
           },
           {
-            "text": "Argue logically to prove the IV pump cannot broadcast thoughts",
+            "text": "Present logical evidence that an IV pump cannot broadcast thoughts, repeating the explanation and asking the client to examine the device until they agree the belief is mistaken (e.g., 'Look closely, it only delivers fluid; there is no speaker inside')",
             "isCorrect": false,
             "rationale": "Increases defensiveness and agitation."
           },
           {
-            "text": "Agree that the pump is spying on them to build rapport",
+            "text": "Agree that the pump may be monitoring them so that rapport and trust can develop, then promise to switch it off or cover it whenever the voices return (e.g., 'You may be right, these machines can listen; I will keep an eye on it for you')",
             "isCorrect": false,
             "rationale": "Reinforces fixed false beliefs."
           },
           {
-            "text": "Leave the client alone in a dark room",
+            "text": "Move the client to a dark, isolated room away from the equipment and staff, close the door, and allow them to remain there undisturbed until the voices stop (e.g., 'You need to be by yourself for a while; I will come back once you have settled down')",
             "isCorrect": false,
             "rationale": "Heightens paranoia and safety risk."
           }
@@ -37,17 +37,17 @@
             "rationale": "Prevents sensory overload."
           },
           {
-            "text": "Bright flashing lights and group debate",
+            "text": "Brightly lit dayroom with group discussion so peers can challenge behavior",
             "isCorrect": false,
             "rationale": "Escalates arousal."
           },
           {
-            "text": "Standing directly in front of the doorway blocking exit",
+            "text": "Staff standing close in front of the doorway to show firm, visible control of the exit",
             "isCorrect": false,
             "rationale": "Triggers fear/aggression."
           },
           {
-            "text": "Whispering behind the client's back",
+            "text": "Private room with the door locked, several staff whispering nearby to limit stimulation",
             "isCorrect": false,
             "rationale": "Feeds persecutory ideas."
           }
@@ -62,17 +62,17 @@
             "rationale": "Least-restrictive intervention precedes chemical/physical restraint."
           },
           {
-            "text": "Apply 4-point restraints immediately",
+            "text": "Apply four-point restraints first, then give the injection once the client can no longer move, documenting after",
             "isCorrect": false,
             "rationale": "Last resort only after less restrictive measures fail."
           },
           {
-            "text": "Skip vital signs during crisis",
+            "text": "Give the injection immediately and defer vital signs and allergy review until the client is calm enough to cooperate",
             "isCorrect": false,
             "rationale": "Required for airway/BP monitoring."
           },
           {
-            "text": "Hide the medication in food without consent",
+            "text": "Mix an oral form of the medication into food or juice without telling the client, to avoid a confrontation over an injection",
             "isCorrect": false,
             "rationale": "Unethical/unsafe."
           }
@@ -87,17 +87,17 @@
             "rationale": "Sudden painful muscle spasms; laryngospasm threatens airway."
           },
           {
-            "text": "Mild dry mouth",
+            "text": "Persistent dry mouth with thirst and difficulty swallowing crackers",
             "isCorrect": false,
             "rationale": "Anticholinergic side effect, not EPS."
           },
           {
-            "text": "Constipation",
+            "text": "Constipation with no bowel movement for the past two days",
             "isCorrect": false,
             "rationale": "Manage with hydration/fiber."
           },
           {
-            "text": "Weight gain over months",
+            "text": "Gradual weight gain with increased appetite over several months",
             "isCorrect": false,
             "rationale": "Metabolic effect."
           }
@@ -112,17 +112,17 @@
             "rationale": "Stop antipsychotic STAT, cool, hydrate, notify provider/ICU."
           },
           {
-            "text": "Pinpoint pupils with diarrhea",
+            "text": "Pinpoint pupils, slow shallow breathing, decreased bowel sounds, drowsiness, and normal temperature",
             "isCorrect": false,
             "rationale": "Cholinergic toxicity."
           },
           {
-            "text": "Tremor relieved by rest",
+            "text": "Resting hand tremor, shuffling gait, masked face, drooling, and stable vital signs without fever",
             "isCorrect": false,
             "rationale": "Parkinsonian baseline."
           },
           {
-            "text": "Isolated insomnia",
+            "text": "Restlessness, pacing, inability to sit still, insomnia, and anxiety with a normal CK level",
             "isCorrect": false,
             "rationale": "Non-specific."
           }
@@ -143,17 +143,17 @@
             "rationale": "Safety precedes all other interventions."
           },
           {
-            "text": "Reassure them that 'things always work out' and leave them to rest",
+            "text": "Offer reassurance that things usually work out, encourage the client to sleep on it, keep the room quiet and private, and plan to revisit the statement with the psychiatrist during the next scheduled morning rounds",
             "isCorrect": false,
             "rationale": "Minimizes risk and abandons client."
           },
           {
-            "text": "Allow keeping the nail file if they promise verbally",
+            "text": "Obtain a verbal no-harm promise from the client, allow them to keep personal items including the nail file to preserve dignity and trust, and check on them at the usual routine intervals for the rest of the shift",
             "isCorrect": false,
             "rationale": "No-suicide contracts do not replace observation/means restriction."
           },
           {
-            "text": "Delay documentation until discharge",
+            "text": "Record the statement in general terms at the end of the shift, inform the family by phone, and wait for them to arrive before asking the client anything more so that the subject is not introduced prematurely",
             "isCorrect": false,
             "rationale": "Document risk and precautions immediately."
           }
@@ -168,17 +168,17 @@
             "rationale": "Direct, non-judgmental assessment clarifies imminence."
           },
           {
-            "text": "'You aren't thinking of hurting yourself, are you?'",
+            "text": "'You aren't really thinking about hurting yourself, are you? You have so much to live for.'",
             "isCorrect": false,
             "rationale": "Leading question inviting denial."
           },
           {
-            "text": "'Why would you be so selfish?'",
+            "text": "'Why would you want to do something like that when your family depends on you so much?'",
             "isCorrect": false,
             "rationale": "Punitive and destructive."
           },
           {
-            "text": "'Have you tried watching TV?'",
+            "text": "'Have you tried distracting yourself with television or a hobby when these moods come on?'",
             "isCorrect": false,
             "rationale": "Avoids assessment."
           }
@@ -193,17 +193,17 @@
             "rationale": "Actionable collaborative safety plan."
           },
           {
-            "text": "Leaving lethal medications unsecured at home",
+            "text": "Keeping all prescribed medicines within easy reach so that the client can practice self-control at home",
             "isCorrect": false,
             "rationale": "Increases mortality."
           },
           {
-            "text": "Avoiding family involvement completely when safe to involve",
+            "text": "Leaving family and friends uninvolved, even when it is safe and the client agrees, to protect the client's independence",
             "isCorrect": false,
             "rationale": "Support network aids recovery."
           },
           {
-            "text": "Relying solely on memory",
+            "text": "Asking the client to sign a no-suicide contract and rely on memory for warning signs and contacts instead of a written plan",
             "isCorrect": false,
             "rationale": "Write it down."
           }
@@ -218,17 +218,17 @@
             "rationale": "Energy can return before mood lifts."
           },
           {
-            "text": "Immediate full remission in 24 hours",
+            "text": "Expected full remission within 24 to 48 hours, with discharge planning based on that early response",
             "isCorrect": false,
             "rationale": "Antidepressants take weeks."
           },
           {
-            "text": "Complete immunity to side effects",
+            "text": "Daily serum drug levels to confirm a therapeutic range, which rules out mood or behavior side effects",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Skipping follow-up visits",
+            "text": "Blood pressure only, since mood changes in the first weeks are expected and need no separate follow-up",
             "isCorrect": false,
             "rationale": "Required."
           }
@@ -243,17 +243,17 @@
             "rationale": "Balances autonomy with imminent safety."
           },
           {
-            "text": "Abandonment",
+            "text": "Client autonomy, which bars any hold without written consent",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Defamation",
+            "text": "Therapeutic privilege, at the sole discretion of family members",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Assault by default",
+            "text": "Fidelity, honoring an earlier promise never to admit the client",
             "isCorrect": false,
             "rationale": "Follow lawful procedures."
           }
@@ -274,17 +274,17 @@
             "rationale": "Medical emergency with high mortality if untreated."
           },
           {
-            "text": "Simple hypoglycemia",
+            "text": "Acute hypoglycemia from skipped meals, without withdrawal involvement",
             "isCorrect": false,
             "rationale": "Check glucose, but autonomic storm + hallucinations fit withdrawal."
           },
           {
-            "text": "Hepatic asterixis only",
+            "text": "Hepatic encephalopathy with asterixis only",
             "isCorrect": false,
             "rationale": "Incomplete."
           },
           {
-            "text": "Normal sleep cycle",
+            "text": "Expected early sobriety discomfort that usually resolves with sleep",
             "isCorrect": false,
             "rationale": "False."
           }
@@ -299,17 +299,17 @@
             "rationale": "Cross-tolerant with alcohol at GABA-A receptors."
           },
           {
-            "text": "Disulfiram",
+            "text": "Disulfiram started at once to block further alcohol use and stabilize the nervous system",
             "isCorrect": false,
             "rationale": "Causes severe reaction if alcohol is present; not for acute withdrawal."
           },
           {
-            "text": "Naloxone",
+            "text": "Naloxone on a fixed schedule to reverse alcohol's effects",
             "isCorrect": false,
             "rationale": "Opioid antagonist."
           },
           {
-            "text": "Haloperidol monotherapy as sole withdrawal tx",
+            "text": "Haloperidol used alone to control the agitation and hallucinations of alcohol withdrawal",
             "isCorrect": false,
             "rationale": "Does not prevent withdrawal seizures and may lower seizure threshold."
           }
@@ -329,12 +329,12 @@
             "rationale": "Coagulation."
           },
           {
-            "text": "Vitamin D",
+            "text": "Vitamin D (cholecalciferol)",
             "isCorrect": false,
             "rationale": "Bone health."
           },
           {
-            "text": "Vitamin B12 alone",
+            "text": "Vitamin B12 (cyanocobalamin)",
             "isCorrect": false,
             "rationale": "Insufficient for Wernicke."
           }
@@ -349,17 +349,17 @@
             "rationale": "Prevents trauma and detects decompensation."
           },
           {
-            "text": "Restraining flat on back without monitoring",
+            "text": "Apply restraints with the client flat on the back, limiting checks to once a shift to avoid overstimulating them further",
             "isCorrect": false,
             "rationale": "Risks rhabdomyolysis and aspiration."
           },
           {
-            "text": "Dimming room to pitch black",
+            "text": "Darken the room completely and keep interaction to a minimum so that the hallucinations can fade during uninterrupted sleep",
             "isCorrect": false,
             "rationale": "Worsens visual misperceptions."
           },
           {
-            "text": "Withholding fluids entirely",
+            "text": "Restrict oral and IV fluids, keep the television on for distraction, and take vital signs only if the client reports new symptoms",
             "isCorrect": false,
             "rationale": "Dehydration worsens instability."
           }
@@ -374,17 +374,17 @@
             "rationale": "Supports abstinence alongside psychosocial care."
           },
           {
-            "text": "Acetaminophen",
+            "text": "Acetaminophen on a regular schedule (after hepatic review)",
             "isCorrect": false,
             "rationale": "No anti-craving effect."
           },
           {
-            "text": "Insulin",
+            "text": "Regular insulin with meals (after glucose monitoring review)",
             "isCorrect": false,
             "rationale": "Unrelated."
           },
           {
-            "text": "Epinephrine",
+            "text": "Epinephrine auto-injector as needed (after cardiac review)",
             "isCorrect": false,
             "rationale": "Unrelated."
           }
@@ -405,17 +405,17 @@
             "rationale": "Narrow therapeutic index; sodium depletion increases reabsorption."
           },
           {
-            "text": "Drinking extra electrolyte water",
+            "text": "Electrolyte drinks raised sodium and trapped lithium",
             "isCorrect": false,
             "rationale": "Protects clearance."
           },
           {
-            "text": "Eating bananas",
+            "text": "Potassium-rich foods such as bananas competed with lithium for renal excretion",
             "isCorrect": false,
             "rationale": "Unrelated."
           },
           {
-            "text": "Sleeping 8 hours",
+            "text": "Sleeping longer than usual slowed liver metabolism of the evening lithium dose",
             "isCorrect": false,
             "rationale": "Unrelated."
           }
@@ -430,17 +430,17 @@
             "rationale": "Prevents progression to seizures/coma."
           },
           {
-            "text": "Double the next lithium dose",
+            "text": "Give the next lithium dose early with extra water and recheck at shift end",
             "isCorrect": false,
             "rationale": "Fatal."
           },
           {
-            "text": "Give oral potassium",
+            "text": "Give an oral potassium supplement, continue lithium as scheduled, and repeat the neurologic assessment the following morning",
             "isCorrect": false,
             "rationale": "Does not clear lithium."
           },
           {
-            "text": "Discharge home",
+            "text": "Reassure the client that tremor and nausea are expected, give an antiemetic, and continue the current lithium dose as ordered",
             "isCorrect": false,
             "rationale": "Unsafe."
           }
@@ -455,17 +455,17 @@
             "rationale": "Stop serotonergic agents and support."
           },
           {
-            "text": "Bradycardia and hypothermia",
+            "text": "Lead-pipe rigidity, hyporeflexia, bradykinesia, and gradual onset over days (vs. clonus and hyperreflexia in NMS)",
             "isCorrect": false,
             "rationale": "Not classic."
           },
           {
-            "text": "Pinpoint pupils and apnea",
+            "text": "Bradycardia, hypothermia, reduced bowel sounds, and sedation (vs. tachycardia and hyperthermia in NMS)",
             "isCorrect": false,
             "rationale": "Opioid overdose."
           },
           {
-            "text": "Dry skin and constipation",
+            "text": "Pinpoint pupils, slow respirations, dry skin, and constipation (vs. dilated pupils and diaphoresis in NMS)",
             "isCorrect": false,
             "rationale": "Anticholinergic."
           }
@@ -480,17 +480,17 @@
             "rationale": "Short half-life may require repeat dosing."
           },
           {
-            "text": "Flumazenil",
+            "text": "Flumazenil (titrated to reverse sedation while monitoring for seizure activity)",
             "isCorrect": false,
             "rationale": "Benzodiazepine antagonist."
           },
           {
-            "text": "Atropine",
+            "text": "Atropine (titrated to raise the respiratory rate while monitoring for tachycardia)",
             "isCorrect": false,
             "rationale": "Cholinergic toxicity."
           },
           {
-            "text": "Calcium gluconate",
+            "text": "Calcium gluconate (infused slowly to restore breathing while monitoring the ECG)",
             "isCorrect": false,
             "rationale": "Hyperkalemia/CCB."
           }
@@ -505,17 +505,17 @@
             "rationale": "Prevents fluctuations and toxicity."
           },
           {
-            "text": "Low-sodium crash diet",
+            "text": "Low-sodium diet, limited fluids, and levels only when symptoms appear",
             "isCorrect": false,
             "rationale": "Increases lithium retention."
           },
           {
-            "text": "Skipping lab draws when asymptomatic",
+            "text": "High fluid and salt loading before each blood draw, levels once a year, and stopping the drug whenever mood is stable",
             "isCorrect": false,
             "rationale": "Toxicity can be insidious."
           },
           {
-            "text": "Taking with ibuprofen daily",
+            "text": "Taking doses with ibuprofen to prevent stomach upset, regular exercise with fluid restriction, and yearly urinalysis",
             "isCorrect": false,
             "rationale": "Reduces excretion."
           }
@@ -536,17 +536,17 @@
             "rationale": "Insulin surge shifts electrolytes intracellularly; risks arrhythmias/respiratory failure."
           },
           {
-            "text": "Hyperphosphatemia, hyperkalemia, hypercalcemia",
+            "text": "Severe hyperphosphatemia, hyperkalemia, and hypercalcemia",
             "isCorrect": false,
             "rationale": "Opposite."
           },
           {
-            "text": "Hypernatremia only",
+            "text": "Severe hypernatremia, hyperchloremia, and hypocalcemia",
             "isCorrect": false,
             "rationale": "Incomplete."
           },
           {
-            "text": "Elevated hemoglobin only",
+            "text": "Severe hyponatremia, hypercalcemia, and hypermagnesemia",
             "isCorrect": false,
             "rationale": "Incomplete."
           }
@@ -561,17 +561,17 @@
             "rationale": "Prevents purging/hiding food while maintaining therapeutic alliance."
           },
           {
-            "text": "Argue loudly about calories",
+            "text": "Discuss calorie counts in detail during the meal and insist the client finish everything before anyone leaves the table",
             "isCorrect": false,
             "rationale": "Damages rapport."
           },
           {
-            "text": "Allow unrestricted bathroom access immediately after eating",
+            "text": "Allow private, unrestricted bathroom access right after eating to show trust and reduce the client's anxiety about food",
             "isCorrect": false,
             "rationale": "Purging risk."
           },
           {
-            "text": "Weigh client after heavy meals with clothes on",
+            "text": "Weigh the client fully clothed after each meal and share the result",
             "isCorrect": false,
             "rationale": "Standardize morning post-void weighing."
           }
@@ -586,17 +586,17 @@
             "rationale": "Requires cardiac monitoring and medical stabilization."
           },
           {
-            "text": "Bounding hypertension",
+            "text": "Bounding pulse, hypertension, and shortened QT interval",
             "isCorrect": false,
             "rationale": "Less common in severe starvation."
           },
           {
-            "text": "Warm flushed edema",
+            "text": "Warm flushed skin, pitting edema, and widened pulses",
             "isCorrect": false,
             "rationale": "Check albumin/refeeding."
           },
           {
-            "text": "Tachypnea with fever",
+            "text": "Fever, tachypnea, productive cough, and lung crackles",
             "isCorrect": false,
             "rationale": "Evaluate for infection."
           }
@@ -611,17 +611,17 @@
             "rationale": "Avoids reinforcing appearance-based preoccupation."
           },
           {
-            "text": "Compliment how thin they look",
+            "text": "Compliment how thin and disciplined they look to strengthen the therapeutic relationship",
             "isCorrect": false,
             "rationale": "Reinforces disorder."
           },
           {
-            "text": "Tell them they look 'huge'",
+            "text": "Present weight charts and argue point by point until the client admits they are underweight",
             "isCorrect": false,
             "rationale": "Harmful."
           },
           {
-            "text": "Ignore the client",
+            "text": "Change the subject whenever appearance comes up",
             "isCorrect": false,
             "rationale": "Non-therapeutic."
           }
@@ -636,17 +636,17 @@
             "rationale": "Prevents Wernicke encephalopathy during carbohydrate reintroduction."
           },
           {
-            "text": "High-dose stimulant laxatives",
+            "text": "Stimulant laxatives and a fiber supplement to relieve early bloating per protocol",
             "isCorrect": false,
             "rationale": "Contraindicated."
           },
           {
-            "text": "Diuretics for perceived bloating",
+            "text": "Loop diuretics and fluid restriction to control perceived swelling per protocol",
             "isCorrect": false,
             "rationale": "Dangerous."
           },
           {
-            "text": "Fasting every other day",
+            "text": "Appetite suppressants and intermittent fasting to ease the gut into food per protocol",
             "isCorrect": false,
             "rationale": "Worsens malnutrition."
           }
@@ -667,17 +667,17 @@
             "rationale": "Always search for underlying triggers (infection, hypoxia, meds)."
           },
           {
-            "text": "Dementia resolves in 24 hours with antibiotics",
+            "text": "Delirium has a slow, progressive onset over years with intact attention and is irreversible; dementia starts abruptly, fluctuates hourly, and clears",
             "isCorrect": false,
             "rationale": "Delirium pattern."
           },
           {
-            "text": "Delirium never affects attention",
+            "text": "Delirium mainly affects long-term memory while attention stays normal; dementia mainly impairs attention and level of consciousness from the start",
             "isCorrect": false,
             "rationale": "Inattention is a hallmark."
           },
           {
-            "text": "They are identical",
+            "text": "Delirium and dementia are the same process at different ages; both begin gradually, follow a stable daily course, and seldom respond to treatment",
             "isCorrect": false,
             "rationale": "Incorrect."
           }
@@ -692,17 +692,17 @@
             "rationale": "Treats root cause and prevents injury."
           },
           {
-            "text": "Assume 'just old age' and ignore",
+            "text": "Attribute the behavior to old age and dementia, document the confusion, move the client farther from the nurses' station for quiet, and recheck next shift",
             "isCorrect": false,
             "rationale": "Misses life-threatening sepsis/hypoxia."
           },
           {
-            "text": "Apply tight wrist restraints immediately",
+            "text": "Apply tight wrist restraints at once and raise all side rails so that no line can be reached, then assess for possible causes when time permits during the shift",
             "isCorrect": false,
             "rationale": "Can worsen agitation and injury."
           },
           {
-            "text": "Give high-dose sedatives routinely",
+            "text": "Request a standing high-dose sedative order and reassess when the client wakes",
             "isCorrect": false,
             "rationale": "Can prolong delirium."
           }
@@ -717,17 +717,17 @@
             "rationale": "Supports circadian rhythm."
           },
           {
-            "text": "Loud TV all night",
+            "text": "Television left on overnight and ceiling lights kept bright so the client always has stimulation",
             "isCorrect": false,
             "rationale": "Disrupts sleep."
           },
           {
-            "text": "Frequent unnecessary waking",
+            "text": "Frequent waking through the night for orientation questions, followed by long daytime naps to recover",
             "isCorrect": false,
             "rationale": "Fragments rest."
           },
           {
-            "text": "Removing glasses",
+            "text": "Glasses and hearing aids removed all day to cut sensory input, with curtains kept closed at all times",
             "isCorrect": false,
             "rationale": "Increases confusion."
           }
@@ -742,17 +742,17 @@
             "rationale": "Review MAR for deprescribing opportunities."
           },
           {
-            "text": "Oral saline rinses",
+            "text": "Isotonic saline flushes, oral rinses, and topical emollients",
             "isCorrect": false,
             "rationale": "Low risk."
           },
           {
-            "text": "Physical therapy",
+            "text": "Physical therapy, early ambulation, and range-of-motion work",
             "isCorrect": false,
             "rationale": "Protective."
           },
           {
-            "text": "Water",
+            "text": "Bulk-forming laxatives, stool softeners, and oral hydration",
             "isCorrect": false,
             "rationale": "Protective."
           }
@@ -767,17 +767,17 @@
             "rationale": "Reduces caregiver fear and aids reorientation."
           },
           {
-            "text": "Tell family it is permanent brain death",
+            "text": "Explain that the confusion marks permanent brain damage, and advise them to prepare for long-term institutional care",
             "isCorrect": false,
             "rationale": "Inaccurate."
           },
           {
-            "text": "Ask family not to speak to the client",
+            "text": "Ask the family to stay away and avoid speaking with the client until the confusion has completely cleared on its own",
             "isCorrect": false,
             "rationale": "Unhelpful."
           },
           {
-            "text": "Discourage questions",
+            "text": "Tell the family that this is normal aging that needs no workup, and that correcting the client firmly and often will help",
             "isCorrect": false,
             "rationale": "Poor communication."
           }
@@ -798,17 +798,17 @@
             "rationale": "Short-term, focused, present-oriented support."
           },
           {
-            "text": "Conduct deep psychoanalysis of childhood",
+            "text": "Explore unresolved childhood conflicts through in-depth psychoanalysis to uncover the root cause of the present reaction",
             "isCorrect": false,
             "rationale": "Inappropriate in acute crisis."
           },
           {
-            "text": "Minimize feelings ('at least you're alive')",
+            "text": "Point out how much worse things could be and encourage only positive thoughts",
             "isCorrect": false,
             "rationale": "Invalidating."
           },
           {
-            "text": "Force immediate reliving of trauma details",
+            "text": "Have the client relive every detail of the traumatic event right away so that emotions are fully discharged in one sitting",
             "isCorrect": false,
             "rationale": "Can re-traumatize."
           }
@@ -823,17 +823,17 @@
             "rationale": "Normal grief expression; listen empathetically."
           },
           {
-            "text": "Complete acceptance with calm planning",
+            "text": "Calmly accepting the loss and making practical plans for the months ahead",
             "isCorrect": false,
             "rationale": "Acceptance."
           },
           {
-            "text": "Initial shock and disbelief",
+            "text": "Insisting the loss cannot be real and expecting the person to return soon",
             "isCorrect": false,
             "rationale": "Denial."
           },
           {
-            "text": "Outward blame and irritability",
+            "text": "Blaming doctors and relatives angrily for allowing the loss to take place",
             "isCorrect": false,
             "rationale": "Anger."
           }
@@ -848,17 +848,17 @@
             "rationale": "Trauma-informed care reduces triggering."
           },
           {
-            "text": "Approach silently from behind",
+            "text": "Work quickly and quietly from behind so the client has little time to become anxious about each step of the exam",
             "isCorrect": false,
             "rationale": "Triggers hypervigilance."
           },
           {
-            "text": "Dismiss flashbacks as attention-seeking",
+            "text": "Treat flashbacks as attention-seeking and continue the examination",
             "isCorrect": false,
             "rationale": "Harmful."
           },
           {
-            "text": "Use bright alarms unnecessarily",
+            "text": "Hold the client still if they pull away, then explain the purpose of each step once the examination is finished",
             "isCorrect": false,
             "rationale": "Escalates fear."
           }
@@ -873,17 +873,17 @@
             "rationale": "Requires specialized mental health referral."
           },
           {
-            "text": "Crying at anniversaries",
+            "text": "Intense crying and longing that return around birthdays, holidays, and the anniversary of the death in the first year",
             "isCorrect": false,
             "rationale": "Normal grief."
           },
           {
-            "text": "Missing the deceased",
+            "text": "Frequently missing the deceased and sharing memories with family",
             "isCorrect": false,
             "rationale": "Normal grief."
           },
           {
-            "text": "Gradual adjustment over time",
+            "text": "Waves of sadness that gradually lessen as the person resumes work, routines, and relationships over the following months",
             "isCorrect": false,
             "rationale": "Healthy."
           }
@@ -898,17 +898,17 @@
             "rationale": "Addresses holistic recovery."
           },
           {
-            "text": "Discharging without contact numbers",
+            "text": "Discharge once physical wounds heal, with advice to seek help only if problems arise",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Ignoring sleep deprivation",
+            "text": "A single mandatory debriefing that requires every survivor to retell the event",
             "isCorrect": false,
             "rationale": "Compounds distress."
           },
           {
-            "text": "Isolating from neighbors",
+            "text": "Temporary relocation away from neighbors and relatives to avoid shared reminders",
             "isCorrect": false,
             "rationale": "Reduces resilience."
           }
@@ -929,17 +929,17 @@
             "rationale": "Common coping pattern in emotional dysregulation."
           },
           {
-            "text": "Sublimation",
+            "text": "Sublimation (channeling unacceptable impulses into acceptable acts)",
             "isCorrect": false,
             "rationale": "Channeling impulses into constructive activity."
           },
           {
-            "text": "Rationalization",
+            "text": "Rationalization (offering logical excuses for unacceptable behavior)",
             "isCorrect": false,
             "rationale": "Creating logical excuses."
           },
           {
-            "text": "Undoing",
+            "text": "Reaction formation (acting in the opposite way to one's true feelings)",
             "isCorrect": false,
             "rationale": "Symbolic reversal."
           }
@@ -954,17 +954,17 @@
             "rationale": "Prevents manipulation and staff division."
           },
           {
-            "text": "Give special rule exceptions to be liked",
+            "text": "Let the preferred nurse grant small exceptions to the rules so the client feels valued and stops comparing staff members",
             "isCorrect": false,
             "rationale": "Destabilizes care and reinforces splitting."
           },
           {
-            "text": "Argue with the client about fairness",
+            "text": "Rotate who sets the rules and let each nurse decide how strictly to apply them",
             "isCorrect": false,
             "rationale": "Escalates conflict."
           },
           {
-            "text": "Refuse all interaction",
+            "text": "Meet the client's complaints about unfairness with detailed debate until they concede that the staff have treated them equally",
             "isCorrect": false,
             "rationale": "Punitive."
           }
@@ -979,17 +979,17 @@
             "rationale": "Respects dignity while keeping structure."
           },
           {
-            "text": "Threatening or sarcastic",
+            "text": "Firm and stern, stressing the penalties the client will face if the behavior happens again",
             "isCorrect": false,
             "rationale": "Erodes trust."
           },
           {
-            "text": "Apologizing excessively for safety rules",
+            "text": "Apologetic and hesitant, explaining that the nurse personally disagrees with the unit rule",
             "isCorrect": false,
             "rationale": "Unclear boundary."
           },
           {
-            "text": "Blaming another nurse",
+            "text": "Vague, leaving the boundary open to negotiation",
             "isCorrect": false,
             "rationale": "Feeds splitting."
           }
@@ -1004,17 +1004,17 @@
             "rationale": "Requires firm structure and safety vigilance."
           },
           {
-            "text": "Perfectionism and rigidity",
+            "text": "Preoccupation with order, rules, and perfectionism",
             "isCorrect": false,
             "rationale": "Obsessive-compulsive traits."
           },
           {
-            "text": "Social anxiety and avoidance",
+            "text": "Social inhibition, feelings of inadequacy, hypersensitivity to criticism, and avoidance",
             "isCorrect": false,
             "rationale": "Avoidant traits."
           },
           {
-            "text": "Fear of abandonment with clinging",
+            "text": "Fear of abandonment, unstable relationships, identity disturbance, and clinging behavior",
             "isCorrect": false,
             "rationale": "More typical of BPD."
           }
@@ -1029,17 +1029,17 @@
             "rationale": "Prevents burnout and countertransference."
           },
           {
-            "text": "Taking anger personally",
+            "text": "Handling difficult incidents privately so that colleagues do not question one's competence",
             "isCorrect": false,
             "rationale": "Leads to compassion fatigue."
           },
           {
-            "text": "Secret-keeping from the team",
+            "text": "Skipping breaks to stay visible and prevent incidents",
             "isCorrect": false,
             "rationale": "Undermines safety."
           },
           {
-            "text": "Skipping breaks",
+            "text": "Building close personal friendships with clients so that hostility is less likely to occur",
             "isCorrect": false,
             "rationale": "Impairs judgment."
           }
@@ -1060,17 +1060,17 @@
             "rationale": "Reduces hyperventilation and perceived threat."
           },
           {
-            "text": "Tell them 'just calm down, it's all in your head'",
+            "text": "Explain firmly that it is all in their head and will pass if ignored",
             "isCorrect": false,
             "rationale": "Dismissive and ineffective."
           },
           {
-            "text": "Leave them alone to 'get it out of their system'",
+            "text": "Give the client privacy in a quiet room alone to work through the episode, returning once the symptoms have fully resolved",
             "isCorrect": false,
             "rationale": "Increases terror."
           },
           {
-            "text": "Give a paper bag without medical evaluation/reassessment",
+            "text": "Hand the client a paper bag to rebreathe into and continue with other tasks, without first evaluating for a medical cause",
             "isCorrect": false,
             "rationale": "Always rule out hypoxia/cardiac causes and monitor CO2/SpO2."
           }
@@ -1085,17 +1085,17 @@
             "rationale": "Validate distress while focusing on coping and function."
           },
           {
-            "text": "They enjoy hospital stays",
+            "text": "They consciously produce or exaggerate symptoms to obtain rewards such as time off work, money, or medication",
             "isCorrect": false,
             "rationale": "Stereotype."
           },
           {
-            "text": "They are lying intentionally",
+            "text": "They lose motor or sensory function suddenly after stress and usually show little concern about what is happening",
             "isCorrect": false,
             "rationale": "Describes malingering."
           },
           {
-            "text": "They have no pain receptors",
+            "text": "They enjoy the attention of hospital care and invent a history so that admissions and procedures continue",
             "isCorrect": false,
             "rationale": "Incorrect."
           }
@@ -1110,17 +1110,17 @@
             "rationale": "Sustainable anxiolytic efficacy without dependence risk."
           },
           {
-            "text": "Daily high-dose alcohol",
+            "text": "Long-acting benzodiazepines taken daily as the sole maintenance therapy",
             "isCorrect": false,
             "rationale": "Worsens anxiety and addiction."
           },
           {
-            "text": "Stimulants",
+            "text": "Stimulants (with dose increases whenever worry disrupts concentration)",
             "isCorrect": false,
             "rationale": "Can trigger panic."
           },
           {
-            "text": "Antibiotics",
+            "text": "Low-dose antipsychotics (as routine first choice for persistent worry)",
             "isCorrect": false,
             "rationale": "Ineffective."
           }
@@ -1135,17 +1135,17 @@
             "rationale": "Avoids reinforcing illness behavior."
           },
           {
-            "text": "Order daily unnecessary scans",
+            "text": "Order repeat tests and scans for every new complaint so that the client feels heard and reassured that nothing is missed",
             "isCorrect": false,
             "rationale": "Increases anxiety/harm."
           },
           {
-            "text": "Reinforce bedrest indefinitely",
+            "text": "Excuse the client from daily duties until all symptoms disappear",
             "isCorrect": false,
             "rationale": "Deconditions client."
           },
           {
-            "text": "Argue that labs are normal to dismiss them",
+            "text": "Tell the client firmly that normal results prove nothing is wrong and redirect any further mention of physical symptoms",
             "isCorrect": false,
             "rationale": "Non-therapeutic."
           }
@@ -1160,17 +1160,17 @@
             "rationale": "Restores ventilatory balance calmly."
           },
           {
-            "text": "Rapid panting",
+            "text": "Rapid shallow chest breathing (e.g., about one breath per second) until the lightheadedness clears",
             "isCorrect": false,
             "rationale": "Worsens hypocapnia."
           },
           {
-            "text": "Breath-holding until syncope",
+            "text": "Repeated maximal breath-holding (e.g., as long as tolerated) to rebuild carbon dioxide levels quickly",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Ignoring SpO2",
+            "text": "Deep fast sighing breaths through the mouth (e.g., ten in a row) to deliver more oxygen to the brain",
             "isCorrect": false,
             "rationale": "Check oxygenation."
           }
@@ -1191,17 +1191,17 @@
             "rationale": "Coercion prevents disclosure; safety comes first."
           },
           {
-            "text": "Confront the partner aggressively in the hallway",
+            "text": "Ask the client about the injuries while the partner is present so that both accounts can be compared, documented, and clarified on the spot",
             "isCorrect": false,
             "rationale": "Can escalate retaliation against the client."
           },
           {
-            "text": "Force the client to press charges immediately",
+            "text": "Confront the partner directly about the suspected abuse and ask them to leave the facility before any further care is given to the client",
             "isCorrect": false,
             "rationale": "Undermines autonomy/safety planning."
           },
           {
-            "text": "Document blame ('client refuses to leave abuser')",
+            "text": "Tell the client that they must file a police report and leave the relationship today before the health team can offer any further help",
             "isCorrect": false,
             "rationale": "Objective non-judgmental charting required."
           }
@@ -1216,17 +1216,17 @@
             "rationale": "Supports medical and legal integrity."
           },
           {
-            "text": "Speculative opinions about motives",
+            "text": "Summarize the event in the nurse's own words, including an opinion about the partner's likely motive and intent",
             "isCorrect": false,
             "rationale": "Improper."
           },
           {
-            "text": "Vague summary ('looks beaten up')",
+            "text": "Use brief general phrases such as 'appears beaten up' to protect privacy and avoid legal wording",
             "isCorrect": false,
             "rationale": "Insufficient."
           },
           {
-            "text": "Omitted to avoid paperwork",
+            "text": "Leave out the client's statements unless a police case is filed, noting only that an injury was treated",
             "isCorrect": false,
             "rationale": "Unsafe."
           }
@@ -1241,17 +1241,17 @@
             "rationale": "Protects vulnerable populations."
           },
           {
-            "text": "Ask abuser for permission to report",
+            "text": "Obtain permission from the caregiver suspected of harm before submitting any report to authorities",
             "isCorrect": false,
             "rationale": "Endangers victim."
           },
           {
-            "text": "Wait for proof beyond a shadow of a doubt",
+            "text": "Gather conclusive proof and witness statements before notifying social work or the authorities",
             "isCorrect": false,
             "rationale": "Reasonable suspicion triggers report."
           },
           {
-            "text": "Handle privately with family mediation only",
+            "text": "Arrange a private family mediation first and report only if the abuse happens a second time",
             "isCorrect": false,
             "rationale": "Non-compliant."
           }
@@ -1266,17 +1266,17 @@
             "rationale": "Empowers safe choices."
           },
           {
-            "text": "Handing a bright brochure to the partner",
+            "text": "Give the partner a printed brochure on anger management to take home and review together with the client",
             "isCorrect": false,
             "rationale": "Retaliation risk."
           },
           {
-            "text": "Scheduling couple's counseling as sole fix",
+            "text": "Schedule joint couple's counseling as the main intervention so both sides can air their complaints safely",
             "isCorrect": false,
             "rationale": "Contraindicated in active abuse."
           },
           {
-            "text": "Dismissing concerns",
+            "text": "Advise the client to announce the decision to leave to the partner first, then look for shelter if needed",
             "isCorrect": false,
             "rationale": "Harmful."
           }
@@ -1291,17 +1291,17 @@
             "rationale": "Non-judgmental support."
           },
           {
-            "text": "'Why didn't you leave earlier?'",
+            "text": "'Why didn't you leave the first time this happened? You could have avoided all of this.'",
             "isCorrect": false,
             "rationale": "Victim-blaming."
           },
           {
-            "text": "'You should forgive them'",
+            "text": "'Every couple has problems; try to forgive and avoid doing things that upset your partner.'",
             "isCorrect": false,
             "rationale": "Invalidating."
           },
           {
-            "text": "'Stop crying'",
+            "text": "'Please stop crying so we can finish the paperwork.'",
             "isCorrect": false,
             "rationale": "Dismissive."
           }
@@ -1322,17 +1322,17 @@
             "rationale": "Requires urgent MRI, corticosteroids, and neuro/radiation oncology STAT to preserve function."
           },
           {
-            "text": "Routine muscle strain",
+            "text": "Routine muscle strain from reduced activity",
             "isCorrect": false,
             "rationale": "Dangerous delay."
           },
           {
-            "text": "Constipation",
+            "text": "Opioid-related constipation with referred pain",
             "isCorrect": false,
             "rationale": "Unrelated."
           },
           {
-            "text": "Dehydration",
+            "text": "Dehydration with generalized electrolyte cramps",
             "isCorrect": false,
             "rationale": "Unrelated."
           }
@@ -1347,17 +1347,17 @@
             "rationale": "Reduces venous pressure in head/neck."
           },
           {
-            "text": "Flat Trendelenburg",
+            "text": "Flat or Trendelenburg position to raise venous return, with arm IVs for rapid fluids",
             "isCorrect": false,
             "rationale": "Worsens cerebral/facial edema."
           },
           {
-            "text": "Tightly taped collar",
+            "text": "Supine with a snug cervical collar to support the neck and arm BP cuffs every 15 minutes",
             "isCorrect": false,
             "rationale": "Obstructs flow."
           },
           {
-            "text": "Vigorous neck massage",
+            "text": "Side-lying with arms dependent, with vigorous neck and upper chest massage to move edema",
             "isCorrect": false,
             "rationale": "Unsafe."
           }
@@ -1372,17 +1372,17 @@
             "rationale": "Treat with IV hydration, calcitonin/bisphosphonates per protocol, cardiac monitoring."
           },
           {
-            "text": "Hypocalcemia",
+            "text": "Hypocalcemia of malignancy",
             "isCorrect": false,
             "rationale": "Opposite."
           },
           {
-            "text": "Hypoglycemia",
+            "text": "Tumor-related hypoglycemia",
             "isCorrect": false,
             "rationale": "Opposite."
           },
           {
-            "text": "Hyponatremia",
+            "text": "Dilutional hyponatremia",
             "isCorrect": false,
             "rationale": "Opposite."
           }
@@ -1397,17 +1397,17 @@
             "rationale": "Loss of sphincter control is a late/grave sign."
           },
           {
-            "text": "Pupil size only",
+            "text": "Pupil size, extraocular movements, facial symmetry, and speech clarity",
             "isCorrect": false,
             "rationale": "Insufficient."
           },
           {
-            "text": "Nail color",
+            "text": "Capillary refill, nail color, pedal pulses, and skin temperature of the legs",
             "isCorrect": false,
             "rationale": "Insufficient."
           },
           {
-            "text": "Peak flow",
+            "text": "Respiratory rate, breath sounds, peak expiratory flow, and pulse oximetry",
             "isCorrect": false,
             "rationale": "Insufficient."
           }
@@ -1422,17 +1422,17 @@
             "rationale": "Bleeding precautions and transfusion review."
           },
           {
-            "text": "Mild fatigue",
+            "text": "Mild fatigue after activity, relieved by rest, with platelets near 180,000/mm³",
             "isCorrect": false,
             "rationale": "Common across counts."
           },
           {
-            "text": "Normal skin",
+            "text": "Intact skin without bruising, pink gums, brown stool, and clear yellow urine",
             "isCorrect": false,
             "rationale": "Reassuring."
           },
           {
-            "text": "Appetite change",
+            "text": "Reduced appetite, altered taste, and mild nausea on the days after chemotherapy",
             "isCorrect": false,
             "rationale": "Non-specific."
           }
@@ -1453,17 +1453,17 @@
             "rationale": "ALARA principle."
           },
           {
-            "text": "Maximum time at bedside, zero distance, no shielding",
+            "text": "Time (extend visits to cluster all care), Distance (stay close to work faster), Shielding (optional)",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Wearing lead apron inside out",
+            "text": "Gloves (double-glove at the bedside), Gowns (change hourly), Masks (fit-tested respirator for all staff)",
             "isCorrect": false,
             "rationale": "Ineffective."
           },
           {
-            "text": "Skipping dosimeter badge",
+            "text": "Rotation (share badges), Ventilation (open door), Dilution (flush linens)",
             "isCorrect": false,
             "rationale": "Required for monitoring."
           }
@@ -1478,17 +1478,17 @@
             "rationale": "Fetal tissues are highly radiosensitive."
           },
           {
-            "text": "Adult assigned RN for brief care",
+            "text": "The assigned adult RN providing brief, clustered care with a dosimeter badge",
             "isCorrect": false,
             "rationale": "Follow timed care."
           },
           {
-            "text": "Radiation oncology physicist",
+            "text": "The radiation oncology physicist checking room levels and source placement",
             "isCorrect": false,
             "rationale": "Authorized."
           },
           {
-            "text": "Physician checking implant",
+            "text": "The attending physician verifying implant position during a short visit",
             "isCorrect": false,
             "rationale": "Authorized."
           }
@@ -1503,17 +1503,17 @@
             "rationale": "Prevents severe localized radiation burn."
           },
           {
-            "text": "Pick it up with gloved fingers and pocket it",
+            "text": "Pick it up quickly with double-gloved fingers, reinsert it, and tell the provider at the next rounds",
             "isCorrect": false,
             "rationale": "Severe exposure."
           },
           {
-            "text": "Flush it down the toilet",
+            "text": "Wrap it in the bed linen, carry it to the soiled utility room, and notify housekeeping to collect it",
             "isCorrect": false,
             "rationale": "Environmental hazard."
           },
           {
-            "text": "Sweep it under the bed",
+            "text": "Leave it in the bed, cover it with a blanket, finish routine care, and report it at the end-of-shift handoff",
             "isCorrect": false,
             "rationale": "Unsafe."
           }
@@ -1528,17 +1528,17 @@
             "rationale": "Follow specific isotope instructions."
           },
           {
-            "text": "Yes, all linens must be burned",
+            "text": "Yes, so all urine, feces, and linens must be held in lead containers until the implant is removed",
             "isCorrect": false,
             "rationale": "Incorrect for sealed implants."
           },
           {
-            "text": "Yes, wear hazmat suit for vitals",
+            "text": "Yes, so staff need full hazmat suits for vital signs and the toilet must be flushed three times",
             "isCorrect": false,
             "rationale": "Overly broad."
           },
           {
-            "text": "No precautions needed at all",
+            "text": "Yes, but only for 24 hours, during which urine is collected and sent to radiation safety for disposal",
             "isCorrect": false,
             "rationale": "Maintain signage/rules."
           }
@@ -1553,17 +1553,17 @@
             "rationale": "Ensures awareness."
           },
           {
-            "text": "No sign to avoid anxiety",
+            "text": "No door sign, to protect privacy and reduce anxiety, with the dosimeter kept at the desk",
             "isCorrect": false,
             "rationale": "Violates safety."
           },
           {
-            "text": "Open door to hallway",
+            "text": "Contact precautions sign, shared room with a curtain drawn, and door left open for observation",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Unlabeled sharps bin",
+            "text": "Airborne precautions sign, negative-pressure room, and an N95 respirator placed at the door",
             "isCorrect": false,
             "rationale": "Unsafe."
           }
@@ -1584,17 +1584,17 @@
             "rationale": "Respiratory depression precedes cardiac arrest."
           },
           {
-            "text": "Press PCA demand button for them",
+            "text": "Press the PCA demand button for the client, recheck in one hour, and document the sedation level and pain score",
             "isCorrect": false,
             "rationale": "Fatal."
           },
           {
-            "text": "Increase basal PCA rate",
+            "text": "Increase the basal rate to keep pain controlled, dim the lights, and let the client rest until the next round",
             "isCorrect": false,
             "rationale": "Fatal."
           },
           {
-            "text": "Give oral laxative",
+            "text": "Silence the pulse oximeter alarm, reposition the client, and reassess after the current infusion bag is finished",
             "isCorrect": false,
             "rationale": "Unrelated."
           }
@@ -1609,17 +1609,17 @@
             "rationale": "Prevents accidental overdose during sedation."
           },
           {
-            "text": "Spouse when client sleeps",
+            "text": "The spouse, whenever the client is asleep and appears uncomfortable",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Visitor",
+            "text": "Any family member who attended the teaching",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Nursing aide",
+            "text": "The nursing aide, when the client reports pain during routine care",
             "isCorrect": false,
             "rationale": "Unsafe."
           }
@@ -1634,17 +1634,17 @@
             "rationale": "Does not resolve spontaneously."
           },
           {
-            "text": "Respiratory depression",
+            "text": "Respiratory depression (give scheduled naloxone with every opioid dose)",
             "isCorrect": false,
             "rationale": "Tolerance is variable; never rely on it."
           },
           {
-            "text": "Miosis",
+            "text": "Miosis (instill mydriatic eye drops daily for as long as opioids continue)",
             "isCorrect": false,
             "rationale": "Persists."
           },
           {
-            "text": "Urinary retention tolerance",
+            "text": "Sedation (start a daily stimulant for every client at the first opioid dose)",
             "isCorrect": false,
             "rationale": "Monitor bladder."
           }
@@ -1659,17 +1659,17 @@
             "rationale": "Improves analgesia and lowers opioid toxicity."
           },
           {
-            "text": "Double-dosing opioids",
+            "text": "Larger opioid doses given early to stay ahead of pain, with sedatives at bedtime to aid rest",
             "isCorrect": false,
             "rationale": "Increases risk."
           },
           {
-            "text": "Skipping pain reassessment",
+            "text": "Longer intervals between pain reassessments so the client is not prompted to think about discomfort",
             "isCorrect": false,
             "rationale": "Required."
           },
           {
-            "text": "Ignoring sleep apnea",
+            "text": "Continuous basal opioid infusion for all clients, including those with untreated obstructive sleep apnea",
             "isCorrect": false,
             "rationale": "High risk."
           }
@@ -1684,17 +1684,17 @@
             "rationale": "Maintains steady pain control."
           },
           {
-            "text": "Withholding meds until 10/10 pain",
+            "text": "As-needed doses only, given once pain becomes severe, so that tolerance develops as slowly as possible",
             "isCorrect": false,
             "rationale": "Harder to control."
           },
           {
-            "text": "Labeling all requests as drug-seeking",
+            "text": "Placebo doses alternated with opioids, with frequent requests documented as likely drug-seeking behavior",
             "isCorrect": false,
             "rationale": "Biased care."
           },
           {
-            "text": "Stopping abruptly without plan",
+            "text": "Short opioid courses that are stopped abruptly once scores improve, then restarted if pain returns",
             "isCorrect": false,
             "rationale": "Withdrawal risk."
           }
@@ -1715,17 +1715,17 @@
             "rationale": "Reduces catheter-related bloodstream infections."
           },
           {
-            "text": "Alcohol wipe for 1 second with non-sterile gloves",
+            "text": "Quick alcohol swipe of the site with clean gloves, new dressing applied while wet, and hubs wiped only if visibly soiled",
             "isCorrect": false,
             "rationale": "Insufficient."
           },
           {
-            "text": "Leaving line in indefinitely without review",
+            "text": "Sterile saline cleansing, antibiotic ointment under the dressing, routine line replacement every 48 hours, and no daily review",
             "isCorrect": false,
             "rationale": "Increases infection risk."
           },
           {
-            "text": "Submerging dressing in bathwater",
+            "text": "Povidone-iodine wiped off immediately, clean gauze, clean gloves, and the line kept until the client is discharged",
             "isCorrect": false,
             "rationale": "Contamination."
           }
@@ -1740,17 +1740,17 @@
             "rationale": "Duration is the strongest CAUTI risk factor."
           },
           {
-            "text": "Irrigating catheter routinely with tap water",
+            "text": "Irrigate the catheter every shift with tap water, open the system to collect samples, and change the bag daily to limit growth",
             "isCorrect": false,
             "rationale": "Breaks closed system."
           },
           {
-            "text": "Lifting bag above bladder during transport",
+            "text": "Raise the bag to bladder level during transport, secure tubing loosely, and clamp it for long periods to train the bladder",
             "isCorrect": false,
             "rationale": "Reflux risk."
           },
           {
-            "text": "Routine antibiotic prophylaxis solely for Foley",
+            "text": "Give prophylactic antibiotics for as long as the Foley is in, and keep the catheter until discharge to avoid reinsertion",
             "isCorrect": false,
             "rationale": "Promotes resistance."
           }
@@ -1765,17 +1765,17 @@
             "rationale": "Identifies pathogen and susceptibilities."
           },
           {
-            "text": "Collect only stool sample",
+            "text": "Collect a urine and stool sample and start antibiotics only after both are finalized",
             "isCorrect": false,
             "rationale": "Insufficient."
           },
           {
-            "text": "Wait 3 days before culturing",
+            "text": "Start the broad-spectrum antibiotic first, then draw blood cultures 24 hours later",
             "isCorrect": false,
             "rationale": "Delays targeted care."
           },
           {
-            "text": "Skip cultures",
+            "text": "Wait for a second fever spike before drawing cultures or ordering any antibiotic",
             "isCorrect": false,
             "rationale": "Poor stewardship."
           }
@@ -1790,17 +1790,17 @@
             "rationale": "Prevents spore transmission."
           },
           {
-            "text": "Airborne N95 only",
+            "text": "Airborne precautions with a fit-tested N95 and a negative-pressure room, without gowns",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Alcohol hand sanitizer alone",
+            "text": "Contact precautions with alcohol-based hand rub as the only hand hygiene on exit",
             "isCorrect": false,
             "rationale": "Ineffective against spores."
           },
           {
-            "text": "No isolation",
+            "text": "Droplet precautions with a surgical mask and alcohol-based hand rub after each contact",
             "isCorrect": false,
             "rationale": "Transmission risk."
           }
@@ -1815,17 +1815,17 @@
             "rationale": "Prevents droplet-nuclei inhalation."
           },
           {
-            "text": "Contact gown only",
+            "text": "Contact precautions with gown and gloves, a shared room, and hand hygiene on exit",
             "isCorrect": false,
             "rationale": "Insufficient."
           },
           {
-            "text": "Standard precautions only",
+            "text": "Droplet precautions with a surgical mask for staff and the door left open for observation",
             "isCorrect": false,
             "rationale": "Insufficient."
           },
           {
-            "text": "Reverse isolation only",
+            "text": "Protective isolation with positive-pressure airflow to shield the client from visitors",
             "isCorrect": false,
             "rationale": "Insufficient."
           }
@@ -1846,17 +1846,17 @@
             "rationale": "Patient safety comes first."
           },
           {
-            "text": "Hide the error to protect reputation",
+            "text": "Recheck the order later in the shift, watch for sweating or confusion, and report the error only if symptoms actually appear",
             "isCorrect": false,
             "rationale": "Unethical and dangerous."
           },
           {
-            "text": "Wait until next morning to check glucose",
+            "text": "Give the client juice, document the dose as correct to avoid alarm, and check glucose at the next scheduled time",
             "isCorrect": false,
             "rationale": "Severe hypoglycemia risk."
           },
           {
-            "text": "Alter the MAR retroactively",
+            "text": "Complete the incident report first, inform the nurse manager, and then assess the client once the paperwork is finished",
             "isCorrect": false,
             "rationale": "Falsification/fraud."
           }
@@ -1871,17 +1871,17 @@
             "rationale": "Accurate clinical record."
           },
           {
-            "text": "Blame pharmacy in chart",
+            "text": "Narrative stating who was at fault, including staffing and pharmacy problems, and noting that an incident report was filed",
             "isCorrect": false,
             "rationale": "Unprofessional."
           },
           {
-            "text": "Leave blank",
+            "text": "Brief entry showing only the intended dose, with the actual dose recorded in the incident report alone",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Write 'oops, mistake'",
+            "text": "No chart entry until risk management has reviewed the event and approved the wording to be used",
             "isCorrect": false,
             "rationale": "Inadequate."
           }
@@ -1896,17 +1896,17 @@
             "rationale": "Improves safety reporting and workflows."
           },
           {
-            "text": "Automatic termination for every mistake",
+            "text": "Individual punishment for every error, regardless of intent, to set a clear example for other staff members",
             "isCorrect": false,
             "rationale": "Suppresses reporting."
           },
           {
-            "text": "Ignoring repeat unsafe workarounds",
+            "text": "A blame-free policy where no one is held accountable",
             "isCorrect": false,
             "rationale": "Fails to fix root causes."
           },
           {
-            "text": "Public shaming",
+            "text": "Private handling of near-misses, with reporting required only when a client has suffered visible harm",
             "isCorrect": false,
             "rationale": "Counterproductive."
           }
@@ -1921,17 +1921,17 @@
             "rationale": "Reduces high-harm errors."
           },
           {
-            "text": "Relying on memory for U-500/IV insulin",
+            "text": "Single-nurse verification from memory for insulin and heparin, with barcode scanning skipped when the unit is busy",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Drawing from unlabeled syringes",
+            "text": "Preparing several clients' doses in advance in unlabeled syringes to reduce interruptions during the medication pass",
             "isCorrect": false,
             "rationale": "Never."
           },
           {
-            "text": "Skipping allergy check",
+            "text": "Using 'U' and trailing zeros so orders can be written faster",
             "isCorrect": false,
             "rationale": "Unsafe."
           }
@@ -1946,17 +1946,17 @@
             "rationale": "Prevents wrong-patient errors."
           },
           {
-            "text": "Bed number",
+            "text": "Room number and bed number as posted on the door",
             "isCorrect": false,
             "rationale": "Clients move/swap beds."
           },
           {
-            "text": "Diagnosis",
+            "text": "Admitting diagnosis and attending physician's name",
             "isCorrect": false,
             "rationale": "Not unique."
           },
           {
-            "text": "Visitor confirmation",
+            "text": "Family member's confirmation and the chart's location",
             "isCorrect": false,
             "rationale": "Insufficient."
           }
@@ -1977,17 +1977,17 @@
             "rationale": "Provider holds legal duty to obtain informed consent."
           },
           {
-            "text": "Explain the surgical risks yourself and proceed",
+            "text": "Explain the surgical risks and alternatives yourself, answer the client's questions, then witness the signature",
             "isCorrect": false,
             "rationale": "Outside nursing scope."
           },
           {
-            "text": "Tell them it's too late to ask questions",
+            "text": "Remind the client that the surgery is already scheduled, obtain the signature now, and pass the questions on afterward",
             "isCorrect": false,
             "rationale": "Violates autonomy."
           },
           {
-            "text": "Have family sign instead without authority",
+            "text": "Ask a family member to sign on the client's behalf so that the procedure is not delayed while questions are sorted out",
             "isCorrect": false,
             "rationale": "Invalid."
           }
@@ -2002,17 +2002,17 @@
             "rationale": "Accurate scope of witness."
           },
           {
-            "text": "Guarantee surgical success",
+            "text": "Explain the procedure's risks and alternatives, answer medical questions, and confirm the surgeon's plan is sound",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Provide legal advice",
+            "text": "Guarantee that the client fully understands the operation and accept legal responsibility for its outcome",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Coerce agreement",
+            "text": "Encourage a hesitant client to sign by stressing the benefits, then record that consent was freely given",
             "isCorrect": false,
             "rationale": "Invalidates consent."
           }
@@ -2027,17 +2027,17 @@
             "rationale": "Capacity is clinical/decision-specific."
           },
           {
-            "text": "Sedated/intoxicated client",
+            "text": "A sedated or intoxicated adult who can still hold a pen and sign",
             "isCorrect": false,
             "rationale": "Lacks capacity."
           },
           {
-            "text": "Client under active coercion",
+            "text": "An adult who agrees only because a relative threatens to withdraw support",
             "isCorrect": false,
             "rationale": "Invalid."
           },
           {
-            "text": "Unconscious client",
+            "text": "An unconscious adult whose previous verbal wishes are unknown to staff",
             "isCorrect": false,
             "rationale": "Follow emergency/surrogate rules."
           }
@@ -2052,17 +2052,17 @@
             "rationale": "Speaks for client's wishes."
           },
           {
-            "text": "A will for property distribution",
+            "text": "A legal will directing how property and savings are distributed after death",
             "isCorrect": false,
             "rationale": "Financial/estate."
           },
           {
-            "text": "Automatic DNR order",
+            "text": "A standing order that automatically makes the client DNR on every admission",
             "isCorrect": false,
             "rationale": "Separate order."
           },
           {
-            "text": "Nursing license",
+            "text": "A form giving the chosen person control of all care even while the client has capacity",
             "isCorrect": false,
             "rationale": "Unrelated."
           }
@@ -2077,17 +2077,17 @@
             "rationale": "Elements of malpractice/negligence."
           },
           {
-            "text": "Politely refusing an unsafe order",
+            "text": "Politely refusing to carry out an unsafe order and escalating it through the chain of command",
             "isCorrect": false,
             "rationale": "Protective duty."
           },
           {
-            "text": "Documenting accurate vitals",
+            "text": "Documenting accurate vital signs and promptly reporting an abnormal trend to the provider",
             "isCorrect": false,
             "rationale": "Standard care."
           },
           {
-            "text": "Calling rapid response for hypoxia",
+            "text": "Calling a rapid response for new hypoxia before the attending physician returns the page",
             "isCorrect": false,
             "rationale": "Appropriate."
           }
@@ -2108,17 +2108,17 @@
             "rationale": "Matches acuity to competence."
           },
           {
-            "text": "Routine discharge teaching for uncomplicated cellulitis",
+            "text": "Client with uncomplicated cellulitis awaiting routine discharge teaching",
             "isCorrect": false,
             "rationale": "Underutilizes complex skill."
           },
           {
-            "text": "Stable vitals check",
+            "text": "Client two days after cholecystectomy with stable vital signs and oral pain control",
             "isCorrect": false,
             "rationale": "UAP/appropriate delegate."
           },
           {
-            "text": "Empty bed",
+            "text": "Client with controlled hypertension waiting for transport to a routine outpatient test",
             "isCorrect": false,
             "rationale": "N/A."
           }
@@ -2133,17 +2133,17 @@
             "rationale": "Safe scope and competency matching."
           },
           {
-            "text": "Assign all 4 highest-acuity ICU transfers",
+            "text": "Assign the four highest-acuity transfers so the nurse learns the unit quickly, with help available only on request",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Refuse to communicate unit policies",
+            "text": "Let the nurse work independently without unit orientation, since a licensed RN can manage any client group",
             "isCorrect": false,
             "rationale": "Sets up errors."
           },
           {
-            "text": "Ignore safety concerns",
+            "text": "Limit the nurse to answering call lights all shift and postpone any safety concerns until the next staff meeting",
             "isCorrect": false,
             "rationale": "Unsafe."
           }
@@ -2158,17 +2158,17 @@
             "rationale": "Resolves root issue while protecting client."
           },
           {
-            "text": "Avoiding/ignoring until harm occurs",
+            "text": "Avoiding the disagreement until the shift ends so that team harmony is preserved during busy periods",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Personal attacks",
+            "text": "Competing for control by insisting on one's own view publicly until the other person backs down",
             "isCorrect": false,
             "rationale": "Unprofessional."
           },
           {
-            "text": "Compromising safe medication limits",
+            "text": "Compromising by splitting the difference, even when one option exceeds a safe medication limit",
             "isCorrect": false,
             "rationale": "Never."
           }
@@ -2183,17 +2183,17 @@
             "rationale": "Structured, concise communication."
           },
           {
-            "text": "Summary, Billing, Admission, Release",
+            "text": "Summary, Background, Admission, Release",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Safety, Beds, Alerts, Records",
+            "text": "Situation, Behavior, Action, Response",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Scope, Budget, Audit, Review",
+            "text": "Subjective, Baseline, Analysis, Report",
             "isCorrect": false,
             "rationale": "Incorrect."
           }
@@ -2208,17 +2208,17 @@
             "rationale": "Data-driven evaluation."
           },
           {
-            "text": "Anecdotal rumors",
+            "text": "Informal staff impressions and anecdotes gathered at the change of shift over coffee",
             "isCorrect": false,
             "rationale": "Not reliable."
           },
           {
-            "text": "Single-day guess",
+            "text": "A one-day spot check of a few charts, taken as proof of performance for the whole year",
             "isCorrect": false,
             "rationale": "Insufficient."
           },
           {
-            "text": "Blaming staff",
+            "text": "A count of which individual nurses were involved in events, used to rank staff for discipline",
             "isCorrect": false,
             "rationale": "Not QI."
           }
@@ -2239,17 +2239,17 @@
             "rationale": "Multifactorial fall prevention."
           },
           {
-            "text": "Strict bedrest with no mobility",
+            "text": "Strict bedrest with all four side rails raised, a sedative at night, and ambulation postponed until dizziness resolves on its own",
             "isCorrect": false,
             "rationale": "Causes deconditioning, clots, pressure injuries."
           },
           {
-            "text": "Removing walker because 'it looks cluttered'",
+            "text": "Removal of the walker to clear clutter, dim lighting for better sleep, loose slippers, and encouragement to walk unassisted",
             "isCorrect": false,
             "rationale": "Increases falls."
           },
           {
-            "text": "Ignoring dizziness",
+            "text": "Continuing all current medications unchanged, restricting fluids at night, and rechecking the dizziness at the next monthly review",
             "isCorrect": false,
             "rationale": "High risk."
           }
@@ -2264,17 +2264,17 @@
             "rationale": "Requires 'start low, go slow.'"
           },
           {
-            "text": "Faster liver metabolism",
+            "text": "Increased liver blood flow, faster renal clearance, higher lean muscle mass, and lower receptor sensitivity to most drugs",
             "isCorrect": false,
             "rationale": "Opposite."
           },
           {
-            "text": "Increased total body water",
+            "text": "Greater total body water and lower body fat, which concentrate fat-soluble drugs and shorten how long they act",
             "isCorrect": false,
             "rationale": "Decreases with age."
           },
           {
-            "text": "Immunity to interactions",
+            "text": "Stronger blood-brain barrier and faster gastric emptying, which raise peak levels of nearly every oral medication",
             "isCorrect": false,
             "rationale": "Higher risk."
           }
@@ -2289,17 +2289,17 @@
             "rationale": "Blunted thermoregulation can mask sepsis."
           },
           {
-            "text": "Classic rigors every time",
+            "text": "High fever with shaking chills and flank pain in every case",
             "isCorrect": false,
             "rationale": "Often absent."
           },
           {
-            "text": "Immediate rash",
+            "text": "Widespread itchy rash appearing before any other change",
             "isCorrect": false,
             "rationale": "Not typical."
           },
           {
-            "text": "Improved appetite",
+            "text": "Improved appetite, alertness, and energy compared with baseline",
             "isCorrect": false,
             "rationale": "Opposite."
           }
@@ -2314,17 +2314,17 @@
             "rationale": "Prevents sacral/heel breakdown."
           },
           {
-            "text": "Doughnut-shaped cushions",
+            "text": "Doughnut-shaped cushions under the sacrum, with repositioning once every shift",
             "isCorrect": false,
             "rationale": "Impairs local perfusion."
           },
           {
-            "text": "Massaging reddened bony prominences",
+            "text": "Firm massage of reddened bony prominences each time the client is turned",
             "isCorrect": false,
             "rationale": "Damages fragile capillaries."
           },
           {
-            "text": "Keeping skin damp",
+            "text": "Head of bed kept at 90 degrees with heels resting directly on the mattress",
             "isCorrect": false,
             "rationale": "Maceration risk."
           }
@@ -2339,17 +2339,17 @@
             "rationale": "Standardizes care planning."
           },
           {
-            "text": "Astrology",
+            "text": "A single set of admission vital signs, repeated only if the client or family reports a problem",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Guessing",
+            "text": "The nurse's general impression from the doorway, recorded as low, medium, or high overall risk",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Skipping admission exam",
+            "text": "Glasgow Coma Scale alone, used to rate delirium, fall, and pressure-injury risk together",
             "isCorrect": false,
             "rationale": "Unsafe."
           }
@@ -2370,17 +2370,17 @@
             "rationale": "Preserves continuity and medication safety."
           },
           {
-            "text": "Stop giving all medications until Wi-Fi returns",
+            "text": "Hold all medications and treatments until the system is restored, then resume the schedule from that point",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Chart on sticky notes and discard",
+            "text": "Record care on loose notes, discard them once the system returns, and enter summaries from memory",
             "isCorrect": false,
             "rationale": "Record-keeping failure."
           },
           {
-            "text": "Share passwords with visitors for speed",
+            "text": "Share one login among staff to reach any working terminal, and skip ID bands until scanners function",
             "isCorrect": false,
             "rationale": "Security breach."
           }
@@ -2395,17 +2395,17 @@
             "rationale": "Prevents unauthorized access."
           },
           {
-            "text": "Writing passwords on monitor",
+            "text": "Writing shared passwords on the monitor, leaving sessions open between clients, and verifying identity only once",
             "isCorrect": false,
             "rationale": "High risk."
           },
           {
-            "text": "Using public unencrypted Wi-Fi for PHI",
+            "text": "Using public Wi-Fi to send client records, saving copies to a personal phone, and skipping location checks",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Leaving charts open at nursing station",
+            "text": "Leaving charts open at the station for quick team access, with one generic account used by every shift",
             "isCorrect": false,
             "rationale": "Privacy breach."
           }
@@ -2420,17 +2420,17 @@
             "rationale": "Expands surge capacity."
           },
           {
-            "text": "Treating dead clients first",
+            "text": "Treating the clients with unsurvivable injuries first, before any others who are waiting",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Ignoring ED arrivals",
+            "text": "Turning away all incoming casualties until every current inpatient has finished treatment",
             "isCorrect": false,
             "rationale": "Incorrect."
           },
           {
-            "text": "Canceling infection control",
+            "text": "Admitting patients strictly in the order of arrival, regardless of severity or bed capacity",
             "isCorrect": false,
             "rationale": "Incorrect."
           }
@@ -2445,17 +2445,17 @@
             "rationale": "Addresses post-disaster morbidity."
           },
           {
-            "text": "Drinking raw floodwater",
+            "text": "Encouraging use of floodwater after settling, wading barefoot during cleanup, and deferring wound care until fever appears",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Ignoring foot wounds",
+            "text": "Mass antibiotic injections for all residents, suspension of surveillance, and postponing chronic medications until roads reopen",
             "isCorrect": false,
             "rationale": "Infection risk."
           },
           {
-            "text": "Closing clinics permanently",
+            "text": "Closing health centers until repairs are complete, referring only severe injuries, and resuming routine programs next year",
             "isCorrect": false,
             "rationale": "Opposite."
           }
@@ -2470,17 +2470,17 @@
             "rationale": "Augments—never replaces—clinical judgment."
           },
           {
-            "text": "Eliminating nurse assessment",
+            "text": "By replacing bedside nursing assessment with automated readings so that judgment is no longer needed",
             "isCorrect": false,
             "rationale": "False."
           },
           {
-            "text": "Replacing two-RN checks blindly",
+            "text": "By removing two-nurse verification for all high-alert drugs once any electronic record is installed",
             "isCorrect": false,
             "rationale": "Alert fatigue requires judgment."
           },
           {
-            "text": "Hiding errors",
+            "text": "By keeping error data hidden from frontline staff so that confidence in the system stays high",
             "isCorrect": false,
             "rationale": "Opposite."
           }
@@ -2501,17 +2501,17 @@
             "rationale": "Promotes equitable participation and group cohesion."
           },
           {
-            "text": "Allow one member to talk the entire hour",
+            "text": "Let the member continue for the whole session, since interrupting could damage their trust in the group",
             "isCorrect": false,
             "rationale": "Alienates others."
           },
           {
-            "text": "Publicly scold the talker",
+            "text": "Point out in front of the group that the member is being selfish and ask them to stay silent",
             "isCorrect": false,
             "rationale": "Damages psychological safety."
           },
           {
-            "text": "End the group immediately",
+            "text": "End the session early and tell the group it will resume when everyone can share fairly",
             "isCorrect": false,
             "rationale": "Unnecessary."
           }
@@ -2526,17 +2526,17 @@
             "rationale": "Working phase tackles core change; termination consolidates gains."
           },
           {
-            "text": "Termination phase",
+            "text": "Working (middle) phase",
             "isCorrect": false,
             "rationale": "Ending/closure."
           },
           {
-            "text": "Post-discharge",
+            "text": "Termination (final) phase",
             "isCorrect": false,
             "rationale": "Outside group."
           },
           {
-            "text": "Crisis triage",
+            "text": "Storming (conflict) phase",
             "isCorrect": false,
             "rationale": "Individual."
           }
@@ -2551,17 +2551,17 @@
             "rationale": "Environment itself acts as a therapeutic tool."
           },
           {
-            "text": "Punitive isolation for minor rule slips",
+            "text": "Strict isolation for minor rule violations, with privileges restored only after an apology to all staff",
             "isCorrect": false,
             "rationale": "Counterproductive."
           },
           {
-            "text": "Unpredictable schedule changes",
+            "text": "Frequent unannounced changes to the daily schedule so that clients learn to tolerate uncertainty",
             "isCorrect": false,
             "rationale": "Increases anxiety."
           },
           {
-            "text": "Ignoring peer conflicts",
+            "text": "Staff making all unit decisions, with peer interaction kept to a minimum to prevent disagreements",
             "isCorrect": false,
             "rationale": "Allows escalation."
           }
@@ -2576,17 +2576,17 @@
             "rationale": "Bridges inpatient-to-community transition."
           },
           {
-            "text": "Discharge without outpatient appointment",
+            "text": "Discharge with a prescription and advice to return to the emergency room only if symptoms become severe",
             "isCorrect": false,
             "rationale": "High relapse risk."
           },
           {
-            "text": "Stopping all therapy after 1 week",
+            "text": "Ending therapy and follow-up once symptoms improve, to avoid dependence on mental health services",
             "isCorrect": false,
             "rationale": "Insufficient."
           },
           {
-            "text": "Discouraging support groups",
+            "text": "Limiting family involvement and support groups so the client relies entirely on the inpatient psychiatrist",
             "isCorrect": false,
             "rationale": "Harmful."
           }
@@ -2601,17 +2601,17 @@
             "rationale": "Prevents abandonment feelings."
           },
           {
-            "text": "Abruptly vanishing without notice",
+            "text": "Ending without advance notice so that the client is spared the distress of anticipating separation",
             "isCorrect": false,
             "rationale": "Triggers distress."
           },
           {
-            "text": "Starting a brand-new trauma deep dive in the last 2 minutes",
+            "text": "Opening a new trauma exploration in the final session to make sure no issue is left untouched",
             "isCorrect": false,
             "rationale": "Unsafe."
           },
           {
-            "text": "Discouraging future help-seeking",
+            "text": "Offering ongoing social contact after discharge and advising against seeing another therapist",
             "isCorrect": false,
             "rationale": "Incorrect."
           }
@@ -2619,4 +2619,4 @@
       }
     ]
   }
-];
+]
