@@ -162,6 +162,13 @@
 
     /* ===== Night mode ===== */
     html.night { filter: invert(.88) hue-rotate(180deg); }
+
+    /* ===== Lab Alarm + Memory Match ===== */
+    #lab-open, #match-open { background: #F08A7E; }
+    #match-open { background: #5DBB8A; }
+    @media (min-width: 960px) { #lab-open, #match-open { right: auto; left: calc(100% + 36px); } #match-open { top: 190px; } }
+    .match-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .match-grid .rush-btn { margin: 0; padding: 4px; min-height: 92px; border-radius: 14px; font-size: .72rem; line-height: 1.25; overflow-wrap: anywhere; }
   </style>
 </head>
 <body class="min-h-screen">
@@ -273,6 +280,8 @@
       <div class="menu-panel">
         <h1 class="menu-title">MENU</h1>
         <button type="button" id="rush-open" class="rush-open">🦠 PATHOG<br>RUSH</button>
+        <button type="button" id="lab-open" class="rush-open">🚨 LAB<br>ALARM</button>
+        <button type="button" id="match-open" class="rush-open">🃏 MEMORY<br>MATCH</button>
         <button type="button" class="menu-btn" data-section="np">NP 1 - NP 5<br>MOCK EXAMS</button>
         <button type="button" class="menu-btn" data-section="rnpedia">RN PEDIA<br>MOCK EXAMS</button>
         <button type="button" class="menu-btn" data-section="lab">LAB VALUES</button>
@@ -525,12 +534,113 @@
         intro(`${record ? 'New best!' : 'Time’s up!'} Score ${score}`);
       }
       const close = () => { stop(); $('rush').classList.remove('on'); };
-      $('rush-open').onclick = () => {
+      const open = show => {
+        stop();
         $('rush').style.top = `${$('dashboard-header').offsetHeight}px`;
         $('rush').classList.add('on');
         $('btn-menu').classList.remove('hidden');
-        intro('Pathog Rush');
+        show();
       };
+      $('rush-open').onclick = () => open(() => intro('Pathog Rush'));
+      $('lab-open').onclick = () => open(labIntro);
+      $('match-open').onclick = () => open(matchIntro);
+
+      const read = key => { try { return Number(localStorage.getItem(`pnle_${key}_${currentUser || 'guest'}`)) || 0; } catch (_) { return 0; } };
+      const save = (key, value) => { try { localStorage.setItem(`pnle_${key}_${currentUser || 'guest'}`, value); } catch (_) {} };
+      function card(title, text, go) {
+        $('rush-body').innerHTML = `<div class="rush-clue" style="margin-top:20px">${title}</div><p>${text}</p><button type="button" class="rush-btn" id="game-go">Start</button>`;
+        $('game-go').onclick = go;
+      }
+
+      /* Lab Alarm */
+      function labIntro(heading = '🚨 Lab Alarm') {
+        card(`${heading}<br><small>Best: ${read('lab_best')}</small>`, '60 seconds. Is the adult value low, in range, or high? A wrong tap costs 3 seconds.', labStart);
+      }
+      function labStart() {
+        const tests = LAB_REFERENCE.flatMap(([, rows]) => rows).map(([name, range]) => {
+          const m = range.replace(/,/g, '').match(/^([\d.]+)–([\d.]+)(.*)$/);
+          if (!m || m[3].includes('control')) return null;
+          const places = Math.max(...[m[1], m[2]].map(n => (n.split('.')[1] || '').length));
+          return { name, range, low: +m[1], high: +m[2], unit: m[3], places };
+        }).filter(Boolean);
+        let points = 0, streak = 0, left = 60000, last = Date.now(), locked = false, value, truth, test;
+        $('rush-body').innerHTML = `<div class="rush-stats"><span id="lab-time"></span><span id="lab-score"></span></div><div class="rush-clue" id="lab-q"></div>` +
+          ['Low', 'In range', 'High'].map(t => `<button type="button" class="rush-btn" data-lab="${t}">${t}</button>`).join('');
+        const buttons = [...$('rush-body').querySelectorAll('[data-lab]')];
+        const stats = () => { $('lab-time').textContent = `⏱ ${Math.max(0, Math.ceil(left / 1000))}s`; $('lab-score').textContent = `Score ${points}`; };
+        function ask() {
+          test = pickRandom(tests);
+          const { low, high, places, name, unit } = test, step = 10 ** -places, width = high - low;
+          const capped = unit === '%' && high === 100;
+          truth = pickRandom(capped ? ['Low', 'In range'] : ['Low', 'In range', 'High']);
+          const off = width * (0.1 + Math.random() * 0.4);
+          let n = truth === 'Low' ? Math.min(low - step, Math.max(low - off, low * 0.5))
+            : truth === 'High' ? Math.max(high + step, high + off)
+            : low + Math.random() * width;
+          value = n.toFixed(places);
+          $('lab-q').innerHTML = `${name}<br><span style="font-size:2rem">${Number(value).toLocaleString('en-US', { minimumFractionDigits: places })}${unit}</span>`;
+          buttons.forEach(b => { b.disabled = false; b.classList.remove('ok', 'no'); });
+          locked = false; last = Date.now(); stats();
+        }
+        buttons.forEach(b => b.onclick = () => {
+          if (locked) return;
+          locked = true;
+          const right = b.dataset.lab === truth;
+          buttons.forEach(x => { x.disabled = true; if (x.dataset.lab === truth) x.classList.add('ok'); });
+          if (right) { streak++; points += 10 * Math.min(streak, 5); }
+          else { streak = 0; left -= 3000; b.classList.add('no'); $('lab-q').insertAdjacentHTML('beforeend', `<br><small>Range: ${test.range}</small>`); }
+          stats();
+          wait = setTimeout(ask, right ? 350 : 1600);
+        });
+        tick = setInterval(() => {
+          const now = Date.now();
+          if (!locked) left -= now - last;
+          last = now; stats();
+          if (left <= 0) {
+            stop();
+            if (points > read('lab_best')) save('lab_best', points);
+            labIntro(`Time’s up! Score ${points}`);
+          }
+        }, 100);
+        ask();
+      }
+
+      /* Memory Match */
+      function matchIntro(heading = '🃏 Memory Match') {
+        card(`${heading}<br><small>Fewest moves: ${read('match_best') || '—'}</small>`, 'Pair each sign with its condition. 8 pairs.', matchStart);
+      }
+      function matchStart() {
+        const seen = new Set();
+        const pairs = shuffleArray(SIGNS_REFERENCE.flatMap(([, rows]) => rows)).map(([name, v]) => ({ name, condition: v.split(' → ')[1] }))
+          .filter(x => !seen.has(x.condition) && seen.add(x.condition)).slice(0, 8);
+        const cards = shuffleArray(pairs.flatMap((x, id) => [{ id, text: x.name }, { id, text: x.condition }]));
+        let first = null, moves = 0, found = 0, busy = false;
+        $('rush-body').innerHTML = `<div class="rush-stats"><span id="match-moves">Moves 0</span></div><div class="match-grid" id="match-grid"></div>`;
+        cards.forEach(c => {
+          const b = document.createElement('button');
+          b.type = 'button'; b.className = 'rush-btn'; b.textContent = '🩺';
+          b.onclick = () => {
+            if (busy || b.textContent !== '🩺') return;
+            b.textContent = c.text;
+            if (!first) { first = { b, c }; return; }
+            const other = first; first = null; moves++;
+            $('match-moves').textContent = `Moves ${moves}`;
+            if (other.c.id === c.id) {
+              b.classList.add('ok'); other.b.classList.add('ok');
+              if (++found === pairs.length) {
+                wait = setTimeout(() => {
+                  if (!read('match_best') || moves < read('match_best')) save('match_best', moves);
+                  matchIntro(`Done in ${moves} moves!`);
+                }, 900);
+              }
+            } else {
+              busy = true;
+              wait = setTimeout(() => { b.textContent = other.b.textContent = '🩺'; busy = false; }, 1200);
+            }
+          };
+          $('match-grid').appendChild(b);
+        });
+      }
       $('btn-menu').addEventListener('click', () => { close(); $('btn-menu').classList.add('hidden'); });
       $('btn-logout').addEventListener('click', close);
     })();
