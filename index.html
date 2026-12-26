@@ -80,6 +80,30 @@
 
     .badge-correct { background-color: #27AE60; color: #fff; }
     .badge-wrong { background-color: #E74C3C; color: #fff; }
+
+    /* ===== Animations ===== */
+    @keyframes riseIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pop { 0% { transform: scale(1); } 45% { transform: scale(1.025); } 100% { transform: scale(1); } }
+    @keyframes shake { 0%, 100% { transform: translateX(0); } 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
+    @keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes confettiFall { to { transform: translateY(105vh) rotate(720deg); } }
+
+    #np-hero-card .cream-card { animation: riseIn 0.45s ease backwards; }
+    #np-hero-card .grid > .cream-card:nth-child(2) { animation-delay: 0.07s; }
+    #np-hero-card .grid > .cream-card:nth-child(3) { animation-delay: 0.14s; }
+    #np-hero-card .grid > .cream-card:nth-child(4) { animation-delay: 0.21s; }
+    #np-hero-card .grid > .cream-card:nth-child(5) { animation-delay: 0.28s; }
+    button { transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease; }
+    button:not(:disabled):active { transform: scale(0.96); }
+    .just-answered .is-correct { animation: pop 0.45s ease; }
+    .just-answered .is-wrong { animation: shake 0.4s ease; }
+    #dashboard-header .w-10.h-10 { animation: floaty 3s ease-in-out infinite; }
+    .confetti { position: fixed; top: -12px; width: 9px; height: 14px; z-index: 60; pointer-events: none; animation: confettiFall linear forwards; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .confetti { display: none; }
+    }
   </style>
 </head>
 <body class="min-h-screen">
@@ -894,9 +918,9 @@
     function bindQuestionEvents() {
       document.getElementById('questions-container').onclick = (e) => {
         const flagBtn = e.target.closest('button[data-flag]');
-        if (flagBtn) { const num = Number(flagBtn.getAttribute('data-flag')); currentExam.flags[num] = !currentExam.flags[num]; document.getElementById(`item-${num}`).innerHTML = buildItemHTML(currentExam.items.find(it => it.number === num)); return; }
+        if (flagBtn) { const num = Number(flagBtn.getAttribute('data-flag')); currentExam.flags[num] = !currentExam.flags[num]; document.getElementById(`item-${num}`).classList.remove('just-answered'); document.getElementById(`item-${num}`).innerHTML = buildItemHTML(currentExam.items.find(it => it.number === num)); return; }
         const optBtn = e.target.closest('button[data-choice]');
-        if (optBtn && !optBtn.disabled) { const num = Number(optBtn.getAttribute('data-item')); if (currentExam.answers[num]) return; currentExam.answers[num] = optBtn.getAttribute('data-choice'); document.getElementById(`item-${num}`).innerHTML = buildItemHTML(currentExam.items.find(it => it.number === num)); updateExamHeaderStats(); }
+        if (optBtn && !optBtn.disabled) { const num = Number(optBtn.getAttribute('data-item')); if (currentExam.answers[num]) return; currentExam.answers[num] = optBtn.getAttribute('data-choice'); document.getElementById(`item-${num}`).innerHTML = buildItemHTML(currentExam.items.find(it => it.number === num)); document.getElementById(`item-${num}`).classList.add('just-answered'); updateExamHeaderStats(); }
       };
     }
 
@@ -929,6 +953,20 @@
       renderResultsView();
     }
 
+    function launchConfetti() {
+      const colors = ['#F9E79F', '#D4AC0D', '#27AE60', '#E74C3C', '#5DADE2'];
+      for (let i = 0; i < 90; i++) {
+        const piece = document.createElement('div');
+        piece.className = 'confetti';
+        piece.style.left = `${Math.random() * 100}vw`;
+        piece.style.backgroundColor = pickRandom(colors);
+        piece.style.animationDuration = `${2 + Math.random() * 2}s`;
+        piece.style.animationDelay = `${Math.random() * 0.6}s`;
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 5000);
+      }
+    }
+
     function renderResultsView() {
       document.getElementById('exam-view').classList.add('hidden');
       const resView = document.getElementById('results-view'); resView.classList.remove('hidden');
@@ -945,6 +983,7 @@
           <button id="btn-results-home" class="px-5 py-2.5 rounded-xl bg-[#FAF6E8] border border-[#E2D4A6] text-[#2C3E50] font-bold text-sm">Back to Exam Tabs</button>
         </div>
       </div>`;
+      if (pass) launchConfetti();
       document.getElementById('btn-review-rationales').onclick = () => { currentExam.reviewMode = true; currentExam.showAllRationales = true; resView.classList.add('hidden'); document.getElementById('exam-view').classList.remove('hidden'); document.getElementById('review-banner').classList.remove('hidden'); renderExamQuestions(); };
       document.getElementById('btn-retake-new').onclick = () => startExam({ source: currentExam.source, npId: currentExam.npId, situationLimit: currentExam.source === 'np' ? 20 : 10 });
       document.getElementById('btn-results-home').onclick = showDashboard;
