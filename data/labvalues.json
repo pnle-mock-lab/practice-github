@@ -1,0 +1,2622 @@
+[
+  {
+    "topic": "Potassium Imbalance",
+    "stemTemplate": "A {age}-year-old client from {barangay} with chronic kidney disease missed two hemodialysis sessions. Serum potassium is 6.8 mEq/L.",
+    "items": [
+      {
+        "stem": "What is the normal serum potassium range?",
+        "choices": [
+          {
+            "text": "3.5–5.0 mEq/L",
+            "isCorrect": true,
+            "rationale": "This is the usual adult range."
+          },
+          {
+            "text": "1.5–2.5 mEq/L",
+            "isCorrect": false,
+            "rationale": "This is the usual range for magnesium."
+          },
+          {
+            "text": "5.5–6.5 mEq/L",
+            "isCorrect": false,
+            "rationale": "These values indicate hyperkalemia."
+          },
+          {
+            "text": "8.5–10.5 mEq/L",
+            "isCorrect": false,
+            "rationale": "These numbers match total calcium in mg/dL."
+          }
+        ]
+      },
+      {
+        "stem": "Which assessment is the PRIORITY?",
+        "choices": [
+          {
+            "text": "Continuous ECG monitoring",
+            "isCorrect": true,
+            "rationale": "Hyperkalemia can cause fatal dysrhythmias."
+          },
+          {
+            "text": "Daily body weight",
+            "isCorrect": false,
+            "rationale": "Useful for fluid status but not the most urgent."
+          },
+          {
+            "text": "Skin turgor check",
+            "isCorrect": false,
+            "rationale": "Does not detect the life-threatening effect of potassium."
+          },
+          {
+            "text": "Bowel sound count",
+            "isCorrect": false,
+            "rationale": "Changes are less urgent than cardiac effects."
+          }
+        ]
+      },
+      {
+        "stem": "Which ECG change is expected first?",
+        "choices": [
+          {
+            "text": "Tall, peaked T waves",
+            "isCorrect": true,
+            "rationale": "An early sign of hyperkalemia."
+          },
+          {
+            "text": "Prominent U waves",
+            "isCorrect": false,
+            "rationale": "Typical of hypokalemia."
+          },
+          {
+            "text": "Shortened PR interval",
+            "isCorrect": false,
+            "rationale": "Hyperkalemia tends to prolong the PR interval."
+          },
+          {
+            "text": "Deep Q waves",
+            "isCorrect": false,
+            "rationale": "Suggests myocardial infarction."
+          }
+        ]
+      },
+      {
+        "stem": "Which ordered drug protects the myocardium?",
+        "choices": [
+          {
+            "text": "Calcium gluconate IV",
+            "isCorrect": true,
+            "rationale": "Stabilizes the cardiac membrane but does not lower potassium."
+          },
+          {
+            "text": "Regular insulin with dextrose",
+            "isCorrect": false,
+            "rationale": "Shifts potassium into cells; it does not stabilize the membrane."
+          },
+          {
+            "text": "Sodium polystyrene sulfonate",
+            "isCorrect": false,
+            "rationale": "Removes potassium slowly through the bowel."
+          },
+          {
+            "text": "Furosemide IV",
+            "isCorrect": false,
+            "rationale": "Increases potassium loss only if the kidneys respond."
+          }
+        ]
+      },
+      {
+        "stem": "Which food should the client avoid?",
+        "choices": [
+          {
+            "text": "Bananas and oranges",
+            "isCorrect": true,
+            "rationale": "Both are high in potassium."
+          },
+          {
+            "text": "White rice and bread",
+            "isCorrect": false,
+            "rationale": "These are relatively low in potassium."
+          },
+          {
+            "text": "Apples and grapes",
+            "isCorrect": false,
+            "rationale": "These are lower-potassium fruits."
+          },
+          {
+            "text": "Egg whites",
+            "isCorrect": false,
+            "rationale": "Low in potassium."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Low Potassium and Digoxin",
+    "stemTemplate": "A {age}-year-old client from {barangay} takes furosemide and digoxin. Serum potassium is 2.9 mEq/L.",
+    "items": [
+      {
+        "stem": "How should this potassium level be interpreted?",
+        "choices": [
+          {
+            "text": "Hypokalemia",
+            "isCorrect": true,
+            "rationale": "It is below 3.5 mEq/L."
+          },
+          {
+            "text": "Hyperkalemia",
+            "isCorrect": false,
+            "rationale": "This would be above 5.0 mEq/L."
+          },
+          {
+            "text": "Normal value",
+            "isCorrect": false,
+            "rationale": "The level is under the normal range."
+          },
+          {
+            "text": "Hyponatremia",
+            "isCorrect": false,
+            "rationale": "This refers to sodium, not potassium."
+          }
+        ]
+      },
+      {
+        "stem": "Why is this a concern with digoxin?",
+        "choices": [
+          {
+            "text": "It raises the risk of digoxin toxicity",
+            "isCorrect": true,
+            "rationale": "Low potassium increases digoxin binding to the heart."
+          },
+          {
+            "text": "It stops digoxin from being absorbed",
+            "isCorrect": false,
+            "rationale": "Potassium does not control absorption."
+          },
+          {
+            "text": "It makes digoxin fully ineffective",
+            "isCorrect": false,
+            "rationale": "The effect is increased, not lost."
+          },
+          {
+            "text": "It speeds up digoxin excretion",
+            "isCorrect": false,
+            "rationale": "Excretion is mainly renal and not sped up by this."
+          }
+        ]
+      },
+      {
+        "stem": "What is the usual therapeutic digoxin level?",
+        "choices": [
+          {
+            "text": "0.5–2.0 ng/mL",
+            "isCorrect": true,
+            "rationale": "Commonly taught therapeutic range."
+          },
+          {
+            "text": "4.0–6.0 ng/mL",
+            "isCorrect": false,
+            "rationale": "This is in the toxic range."
+          },
+          {
+            "text": "10–20 ng/mL",
+            "isCorrect": false,
+            "rationale": "This matches the range for phenytoin in mcg/mL."
+          },
+          {
+            "text": "0.01–0.05 ng/mL",
+            "isCorrect": false,
+            "rationale": "Too low to be therapeutic."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding suggests digoxin toxicity?",
+        "choices": [
+          {
+            "text": "Nausea and yellow-green halos",
+            "isCorrect": true,
+            "rationale": "Classic gastrointestinal and visual signs."
+          },
+          {
+            "text": "Dry cough and lip swelling",
+            "isCorrect": false,
+            "rationale": "Seen with ACE inhibitors."
+          },
+          {
+            "text": "Ringing ears and hearing loss",
+            "isCorrect": false,
+            "rationale": "Seen with ototoxic drugs."
+          },
+          {
+            "text": "Red urine and orange tears",
+            "isCorrect": false,
+            "rationale": "Seen with rifampin."
+          }
+        ]
+      },
+      {
+        "stem": "How should IV potassium chloride be given?",
+        "choices": [
+          {
+            "text": "Diluted and infused by pump",
+            "isCorrect": true,
+            "rationale": "Controls the rate and prevents cardiac arrest."
+          },
+          {
+            "text": "Undiluted by rapid IV push",
+            "isCorrect": false,
+            "rationale": "This can cause fatal dysrhythmia."
+          },
+          {
+            "text": "By deep intramuscular injection",
+            "isCorrect": false,
+            "rationale": "Never given IM because it damages tissue."
+          },
+          {
+            "text": "Added to a hanging bag unmixed",
+            "isCorrect": false,
+            "rationale": "Can deliver a concentrated bolus."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Sodium Imbalance",
+    "stemTemplate": "A {age}-year-old client from {barangay} is confused. Serum sodium is 118 mEq/L.",
+    "items": [
+      {
+        "stem": "What is the normal serum sodium range?",
+        "choices": [
+          {
+            "text": "135–145 mEq/L",
+            "isCorrect": true,
+            "rationale": "This is the usual adult range."
+          },
+          {
+            "text": "95–105 mEq/L",
+            "isCorrect": false,
+            "rationale": "This is close to the chloride range."
+          },
+          {
+            "text": "150–160 mEq/L",
+            "isCorrect": false,
+            "rationale": "These values indicate hypernatremia."
+          },
+          {
+            "text": "120–130 mEq/L",
+            "isCorrect": false,
+            "rationale": "These values indicate hyponatremia."
+          }
+        ]
+      },
+      {
+        "stem": "What is the PRIORITY nursing concern?",
+        "choices": [
+          {
+            "text": "Seizures from cerebral edema",
+            "isCorrect": true,
+            "rationale": "Water shifts into brain cells."
+          },
+          {
+            "text": "Kidney stones from concentrated urine",
+            "isCorrect": false,
+            "rationale": "Not the immediate danger of low sodium."
+          },
+          {
+            "text": "Bleeding from poor clotting",
+            "isCorrect": false,
+            "rationale": "Sodium does not control clotting."
+          },
+          {
+            "text": "Fractures from bone loss",
+            "isCorrect": false,
+            "rationale": "Related to long-term calcium problems."
+          }
+        ]
+      },
+      {
+        "stem": "Which IV fluid is anticipated for severe symptoms?",
+        "choices": [
+          {
+            "text": "3% sodium chloride",
+            "isCorrect": true,
+            "rationale": "Hypertonic saline raises sodium."
+          },
+          {
+            "text": "0.45% sodium chloride",
+            "isCorrect": false,
+            "rationale": "Hypotonic fluid lowers sodium further."
+          },
+          {
+            "text": "5% dextrose in water",
+            "isCorrect": false,
+            "rationale": "Adds free water and worsens hyponatremia."
+          },
+          {
+            "text": "0.225% sodium chloride",
+            "isCorrect": false,
+            "rationale": "Hypotonic and unsafe here."
+          }
+        ]
+      },
+      {
+        "stem": "Why must sodium be corrected slowly?",
+        "choices": [
+          {
+            "text": "To prevent osmotic demyelination",
+            "isCorrect": true,
+            "rationale": "Rapid correction can permanently injure the brain."
+          },
+          {
+            "text": "To prevent kidney stone formation",
+            "isCorrect": false,
+            "rationale": "Not a result of rapid correction."
+          },
+          {
+            "text": "To prevent low platelet counts",
+            "isCorrect": false,
+            "rationale": "Not affected by sodium correction."
+          },
+          {
+            "text": "To prevent high blood glucose",
+            "isCorrect": false,
+            "rationale": "Saline contains no glucose."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding fits a sodium of 156 mEq/L?",
+        "choices": [
+          {
+            "text": "Intense thirst and dry mucosa",
+            "isCorrect": true,
+            "rationale": "Signs of hypernatremia."
+          },
+          {
+            "text": "Moist crackles and weight gain",
+            "isCorrect": false,
+            "rationale": "Signs of fluid overload."
+          },
+          {
+            "text": "Muscle cramps after water intake",
+            "isCorrect": false,
+            "rationale": "More consistent with low sodium."
+          },
+          {
+            "text": "Positive Chvostek sign",
+            "isCorrect": false,
+            "rationale": "Indicates low calcium."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Calcium Imbalance",
+    "stemTemplate": "A {age}-year-old client from {barangay} had a total thyroidectomy yesterday and reports tingling around the mouth.",
+    "items": [
+      {
+        "stem": "What is the normal total serum calcium?",
+        "choices": [
+          {
+            "text": "8.5–10.5 mg/dL",
+            "isCorrect": true,
+            "rationale": "Usual adult range."
+          },
+          {
+            "text": "2.5–4.5 mg/dL",
+            "isCorrect": false,
+            "rationale": "This is the phosphorus range."
+          },
+          {
+            "text": "1.5–2.5 mg/dL",
+            "isCorrect": false,
+            "rationale": "This is close to the magnesium range."
+          },
+          {
+            "text": "12–14 mg/dL",
+            "isCorrect": false,
+            "rationale": "Indicates hypercalcemia."
+          }
+        ]
+      },
+      {
+        "stem": "Which gland injury likely caused this?",
+        "choices": [
+          {
+            "text": "Parathyroid glands",
+            "isCorrect": true,
+            "rationale": "Their removal or injury lowers calcium."
+          },
+          {
+            "text": "Adrenal glands",
+            "isCorrect": false,
+            "rationale": "Mainly affect cortisol and aldosterone."
+          },
+          {
+            "text": "Pituitary gland",
+            "isCorrect": false,
+            "rationale": "Not located in the surgical area."
+          },
+          {
+            "text": "Thymus gland",
+            "isCorrect": false,
+            "rationale": "Does not regulate calcium."
+          }
+        ]
+      },
+      {
+        "stem": "Which sign is elicited by inflating a BP cuff?",
+        "choices": [
+          {
+            "text": "Trousseau sign",
+            "isCorrect": true,
+            "rationale": "Carpal spasm indicates hypocalcemia."
+          },
+          {
+            "text": "Chvostek sign",
+            "isCorrect": false,
+            "rationale": "Elicited by tapping the facial nerve."
+          },
+          {
+            "text": "Homans sign",
+            "isCorrect": false,
+            "rationale": "Calf pain on dorsiflexion."
+          },
+          {
+            "text": "Murphy sign",
+            "isCorrect": false,
+            "rationale": "Pain on gallbladder palpation."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication should be ready?",
+        "choices": [
+          {
+            "text": "Calcium gluconate",
+            "isCorrect": true,
+            "rationale": "Treats acute symptomatic hypocalcemia."
+          },
+          {
+            "text": "Calcitonin salmon",
+            "isCorrect": false,
+            "rationale": "Lowers calcium further."
+          },
+          {
+            "text": "Potassium chloride",
+            "isCorrect": false,
+            "rationale": "Does not correct calcium."
+          },
+          {
+            "text": "Protamine sulfate",
+            "isCorrect": false,
+            "rationale": "Reverses heparin."
+          }
+        ]
+      },
+      {
+        "stem": "Which complication is the nurse MOST concerned about?",
+        "choices": [
+          {
+            "text": "Laryngospasm",
+            "isCorrect": true,
+            "rationale": "It can obstruct the airway."
+          },
+          {
+            "text": "Constipation",
+            "isCorrect": false,
+            "rationale": "More typical of high calcium."
+          },
+          {
+            "text": "Kidney stones",
+            "isCorrect": false,
+            "rationale": "Associated with high calcium."
+          },
+          {
+            "text": "Drowsiness",
+            "isCorrect": false,
+            "rationale": "More typical of high calcium."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Magnesium in Preeclampsia",
+    "stemTemplate": "A 30-year-old pregnant client from {barangay} with severe preeclampsia receives magnesium sulfate.",
+    "items": [
+      {
+        "stem": "What is the usual therapeutic magnesium level for seizure prevention?",
+        "choices": [
+          {
+            "text": "4–7 mEq/L",
+            "isCorrect": true,
+            "rationale": "Commonly taught therapeutic range."
+          },
+          {
+            "text": "1.5–2.5 mEq/L",
+            "isCorrect": false,
+            "rationale": "This is the normal level, not the therapeutic one."
+          },
+          {
+            "text": "10–12 mEq/L",
+            "isCorrect": false,
+            "rationale": "Risk of respiratory depression."
+          },
+          {
+            "text": "15–20 mEq/L",
+            "isCorrect": false,
+            "rationale": "Risk of cardiac arrest."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding is an EARLY sign of toxicity?",
+        "choices": [
+          {
+            "text": "Loss of deep tendon reflexes",
+            "isCorrect": true,
+            "rationale": "Reflexes disappear before breathing is depressed."
+          },
+          {
+            "text": "Brisk reflexes with clonus",
+            "isCorrect": false,
+            "rationale": "Suggests worsening preeclampsia."
+          },
+          {
+            "text": "Urine output of 60 mL/hour",
+            "isCorrect": false,
+            "rationale": "This is adequate output."
+          },
+          {
+            "text": "Respiratory rate of 18/min",
+            "isCorrect": false,
+            "rationale": "This is normal."
+          }
+        ]
+      },
+      {
+        "stem": "What is the antidote?",
+        "choices": [
+          {
+            "text": "Calcium gluconate",
+            "isCorrect": true,
+            "rationale": "Reverses magnesium toxicity."
+          },
+          {
+            "text": "Vitamin K",
+            "isCorrect": false,
+            "rationale": "Reverses warfarin."
+          },
+          {
+            "text": "Naloxone",
+            "isCorrect": false,
+            "rationale": "Reverses opioids."
+          },
+          {
+            "text": "Flumazenil",
+            "isCorrect": false,
+            "rationale": "Reverses benzodiazepines."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding requires holding the infusion?",
+        "choices": [
+          {
+            "text": "Respirations of 10/min",
+            "isCorrect": true,
+            "rationale": "Signals respiratory depression."
+          },
+          {
+            "text": "Blood pressure of 150/96",
+            "isCorrect": false,
+            "rationale": "Still elevated and expected in preeclampsia."
+          },
+          {
+            "text": "Warm, flushed skin",
+            "isCorrect": false,
+            "rationale": "A common expected effect."
+          },
+          {
+            "text": "Mild thirst",
+            "isCorrect": false,
+            "rationale": "Not a sign of toxicity."
+          }
+        ]
+      },
+      {
+        "stem": "Why is urine output monitored hourly?",
+        "choices": [
+          {
+            "text": "The kidneys excrete magnesium",
+            "isCorrect": true,
+            "rationale": "Low output allows it to accumulate."
+          },
+          {
+            "text": "The liver stores magnesium",
+            "isCorrect": false,
+            "rationale": "The liver is not the main route."
+          },
+          {
+            "text": "The lungs excrete magnesium",
+            "isCorrect": false,
+            "rationale": "It is not exhaled."
+          },
+          {
+            "text": "It measures fetal heart function",
+            "isCorrect": false,
+            "rationale": "Fetal status is monitored separately."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Arterial Blood Gas: Respiratory Acidosis",
+    "stemTemplate": "A {age}-year-old client from {barangay} with COPD is drowsy. ABG: pH 7.28, PaCO2 62 mmHg, HCO3 26 mEq/L.",
+    "items": [
+      {
+        "stem": "What is the normal arterial pH?",
+        "choices": [
+          {
+            "text": "7.35–7.45",
+            "isCorrect": true,
+            "rationale": "Usual range."
+          },
+          {
+            "text": "7.25–7.35",
+            "isCorrect": false,
+            "rationale": "This is acidic."
+          },
+          {
+            "text": "7.45–7.55",
+            "isCorrect": false,
+            "rationale": "This is alkaline."
+          },
+          {
+            "text": "6.80–7.00",
+            "isCorrect": false,
+            "rationale": "Severe acidemia."
+          }
+        ]
+      },
+      {
+        "stem": "Interpret this ABG.",
+        "choices": [
+          {
+            "text": "Respiratory acidosis",
+            "isCorrect": true,
+            "rationale": "Low pH with high PaCO2."
+          },
+          {
+            "text": "Respiratory alkalosis",
+            "isCorrect": false,
+            "rationale": "Would show high pH and low PaCO2."
+          },
+          {
+            "text": "Metabolic acidosis",
+            "isCorrect": false,
+            "rationale": "Would show low HCO3."
+          },
+          {
+            "text": "Metabolic alkalosis",
+            "isCorrect": false,
+            "rationale": "Would show high pH and high HCO3."
+          }
+        ]
+      },
+      {
+        "stem": "What is the normal PaCO2?",
+        "choices": [
+          {
+            "text": "35–45 mmHg",
+            "isCorrect": true,
+            "rationale": "Usual range."
+          },
+          {
+            "text": "22–26 mmHg",
+            "isCorrect": false,
+            "rationale": "This is the HCO3 range in mEq/L."
+          },
+          {
+            "text": "80–100 mmHg",
+            "isCorrect": false,
+            "rationale": "This is the PaO2 range."
+          },
+          {
+            "text": "50–60 mmHg",
+            "isCorrect": false,
+            "rationale": "This indicates CO2 retention."
+          }
+        ]
+      },
+      {
+        "stem": "Which intervention is BEST?",
+        "choices": [
+          {
+            "text": "Improve ventilation and reassess",
+            "isCorrect": true,
+            "rationale": "Removes retained CO2; BiPAP may be ordered."
+          },
+          {
+            "text": "Have the client rebreathe into a bag",
+            "isCorrect": false,
+            "rationale": "Raises CO2 further."
+          },
+          {
+            "text": "Give a sedative for rest",
+            "isCorrect": false,
+            "rationale": "Depresses breathing."
+          },
+          {
+            "text": "Lay the client flat",
+            "isCorrect": false,
+            "rationale": "Makes breathing harder."
+          }
+        ]
+      },
+      {
+        "stem": "Which oxygen approach is appropriate?",
+        "choices": [
+          {
+            "text": "Titrated low flow with monitoring",
+            "isCorrect": true,
+            "rationale": "Targets a safe saturation without worsening CO2 retention."
+          },
+          {
+            "text": "Withhold oxygen completely",
+            "isCorrect": false,
+            "rationale": "Hypoxemia must be treated."
+          },
+          {
+            "text": "High flow without reassessment",
+            "isCorrect": false,
+            "rationale": "May worsen CO2 retention."
+          },
+          {
+            "text": "Oxygen only after sleep",
+            "isCorrect": false,
+            "rationale": "Delays needed treatment."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Arterial Blood Gas: Metabolic Acidosis",
+    "stemTemplate": "A {age}-year-old client from {barangay} with type 1 diabetes has deep rapid breathing. ABG: pH 7.20, PaCO2 28 mmHg, HCO3 12 mEq/L.",
+    "items": [
+      {
+        "stem": "Interpret this ABG.",
+        "choices": [
+          {
+            "text": "Metabolic acidosis, partly compensated",
+            "isCorrect": true,
+            "rationale": "Low HCO3 with low PaCO2 and pH still abnormal."
+          },
+          {
+            "text": "Metabolic alkalosis, uncompensated",
+            "isCorrect": false,
+            "rationale": "HCO3 would be high."
+          },
+          {
+            "text": "Respiratory acidosis, compensated",
+            "isCorrect": false,
+            "rationale": "PaCO2 would be high."
+          },
+          {
+            "text": "Respiratory alkalosis, compensated",
+            "isCorrect": false,
+            "rationale": "pH would be normal or high."
+          }
+        ]
+      },
+      {
+        "stem": "What is the normal HCO3?",
+        "choices": [
+          {
+            "text": "22–26 mEq/L",
+            "isCorrect": true,
+            "rationale": "Usual range."
+          },
+          {
+            "text": "35–45 mEq/L",
+            "isCorrect": false,
+            "rationale": "These numbers match PaCO2."
+          },
+          {
+            "text": "10–14 mEq/L",
+            "isCorrect": false,
+            "rationale": "Indicates metabolic acidosis."
+          },
+          {
+            "text": "30–34 mEq/L",
+            "isCorrect": false,
+            "rationale": "Indicates excess base."
+          }
+        ]
+      },
+      {
+        "stem": "What is the deep rapid breathing called?",
+        "choices": [
+          {
+            "text": "Kussmaul respirations",
+            "isCorrect": true,
+            "rationale": "Compensation that blows off CO2."
+          },
+          {
+            "text": "Cheyne-Stokes respirations",
+            "isCorrect": false,
+            "rationale": "Cycles of deepening breaths and apnea."
+          },
+          {
+            "text": "Biot respirations",
+            "isCorrect": false,
+            "rationale": "Irregular clusters with apnea."
+          },
+          {
+            "text": "Apneustic breathing",
+            "isCorrect": false,
+            "rationale": "Prolonged inspiratory pauses."
+          }
+        ]
+      },
+      {
+        "stem": "Which glucose result fits this condition?",
+        "choices": [
+          {
+            "text": "480 mg/dL",
+            "isCorrect": true,
+            "rationale": "Marked hyperglycemia fits ketoacidosis."
+          },
+          {
+            "text": "85 mg/dL",
+            "isCorrect": false,
+            "rationale": "A normal value."
+          },
+          {
+            "text": "45 mg/dL",
+            "isCorrect": false,
+            "rationale": "Hypoglycemia does not explain this picture."
+          },
+          {
+            "text": "100 mg/dL",
+            "isCorrect": false,
+            "rationale": "Not consistent with typical ketoacidosis."
+          }
+        ]
+      },
+      {
+        "stem": "Which lab must be checked before insulin infusion?",
+        "choices": [
+          {
+            "text": "Serum potassium",
+            "isCorrect": true,
+            "rationale": "Insulin shifts potassium into cells."
+          },
+          {
+            "text": "Serum amylase",
+            "isCorrect": false,
+            "rationale": "Does not guide insulin safety."
+          },
+          {
+            "text": "Total bilirubin",
+            "isCorrect": false,
+            "rationale": "Reflects liver function."
+          },
+          {
+            "text": "Uric acid",
+            "isCorrect": false,
+            "rationale": "Not needed before insulin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Arterial Blood Gas: Alkalosis",
+    "stemTemplate": "A {age}-year-old client from {barangay} has had nasogastric suction for three days. ABG: pH 7.52, PaCO2 44 mmHg, HCO3 34 mEq/L.",
+    "items": [
+      {
+        "stem": "Interpret this ABG.",
+        "choices": [
+          {
+            "text": "Metabolic alkalosis",
+            "isCorrect": true,
+            "rationale": "High pH with high HCO3."
+          },
+          {
+            "text": "Metabolic acidosis",
+            "isCorrect": false,
+            "rationale": "pH would be low."
+          },
+          {
+            "text": "Respiratory alkalosis",
+            "isCorrect": false,
+            "rationale": "PaCO2 would be low."
+          },
+          {
+            "text": "Respiratory acidosis",
+            "isCorrect": false,
+            "rationale": "pH would be low."
+          }
+        ]
+      },
+      {
+        "stem": "What is the MOST likely cause?",
+        "choices": [
+          {
+            "text": "Loss of gastric acid",
+            "isCorrect": true,
+            "rationale": "Suction removes hydrogen and chloride."
+          },
+          {
+            "text": "Retention of carbon dioxide",
+            "isCorrect": false,
+            "rationale": "Causes respiratory acidosis."
+          },
+          {
+            "text": "Loss of bicarbonate in stool",
+            "isCorrect": false,
+            "rationale": "Causes metabolic acidosis."
+          },
+          {
+            "text": "Buildup of ketones",
+            "isCorrect": false,
+            "rationale": "Causes metabolic acidosis."
+          }
+        ]
+      },
+      {
+        "stem": "What is the normal serum chloride?",
+        "choices": [
+          {
+            "text": "98–106 mEq/L",
+            "isCorrect": true,
+            "rationale": "Usual range."
+          },
+          {
+            "text": "135–145 mEq/L",
+            "isCorrect": false,
+            "rationale": "This is sodium."
+          },
+          {
+            "text": "3.5–5.0 mEq/L",
+            "isCorrect": false,
+            "rationale": "This is potassium."
+          },
+          {
+            "text": "70–80 mEq/L",
+            "isCorrect": false,
+            "rationale": "Indicates low chloride."
+          }
+        ]
+      },
+      {
+        "stem": "Which imbalance commonly occurs with this?",
+        "choices": [
+          {
+            "text": "Hypokalemia",
+            "isCorrect": true,
+            "rationale": "Often accompanies gastric losses and alkalosis."
+          },
+          {
+            "text": "Hyperkalemia",
+            "isCorrect": false,
+            "rationale": "More common with acidosis or renal failure."
+          },
+          {
+            "text": "Hyperchloremia",
+            "isCorrect": false,
+            "rationale": "Chloride is usually low."
+          },
+          {
+            "text": "Hypermagnesemia",
+            "isCorrect": false,
+            "rationale": "Unlikely with gastric losses."
+          }
+        ]
+      },
+      {
+        "stem": "A client hyperventilating from panic will MOST likely show which result?",
+        "choices": [
+          {
+            "text": "High pH and low PaCO2",
+            "isCorrect": true,
+            "rationale": "Respiratory alkalosis."
+          },
+          {
+            "text": "Low pH and high PaCO2",
+            "isCorrect": false,
+            "rationale": "Respiratory acidosis."
+          },
+          {
+            "text": "Low pH and low HCO3",
+            "isCorrect": false,
+            "rationale": "Metabolic acidosis."
+          },
+          {
+            "text": "High pH and high HCO3",
+            "isCorrect": false,
+            "rationale": "Metabolic alkalosis."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Hemoglobin and Transfusion",
+    "stemTemplate": "A {age}-year-old female client from {barangay} reports fatigue and heavy menses. Hemoglobin is 6.8 g/dL.",
+    "items": [
+      {
+        "stem": "What is the usual adult female hemoglobin?",
+        "choices": [
+          {
+            "text": "12.0–15.5 g/dL",
+            "isCorrect": true,
+            "rationale": "Commonly used range."
+          },
+          {
+            "text": "6.0–8.0 g/dL",
+            "isCorrect": false,
+            "rationale": "Severe anemia."
+          },
+          {
+            "text": "18–20 g/dL",
+            "isCorrect": false,
+            "rationale": "Above normal."
+          },
+          {
+            "text": "36–44 g/dL",
+            "isCorrect": false,
+            "rationale": "These numbers match hematocrit percent."
+          }
+        ]
+      },
+      {
+        "stem": "Which symptom is expected?",
+        "choices": [
+          {
+            "text": "Dyspnea on exertion",
+            "isCorrect": true,
+            "rationale": "Less oxygen is carried to tissues."
+          },
+          {
+            "text": "Ruddy complexion",
+            "isCorrect": false,
+            "rationale": "Seen with high hemoglobin."
+          },
+          {
+            "text": "Slow heart rate",
+            "isCorrect": false,
+            "rationale": "The heart rate usually rises."
+          },
+          {
+            "text": "Flushed warm face",
+            "isCorrect": false,
+            "rationale": "Pallor is expected."
+          }
+        ]
+      },
+      {
+        "stem": "Which IV solution is compatible with packed RBCs?",
+        "choices": [
+          {
+            "text": "0.9% sodium chloride",
+            "isCorrect": true,
+            "rationale": "The only routine solution used with blood."
+          },
+          {
+            "text": "Lactated Ringer's",
+            "isCorrect": false,
+            "rationale": "Its calcium can cause clotting."
+          },
+          {
+            "text": "5% dextrose in water",
+            "isCorrect": false,
+            "rationale": "Can cause hemolysis."
+          },
+          {
+            "text": "10% dextrose in water",
+            "isCorrect": false,
+            "rationale": "Incompatible with red cells."
+          }
+        ]
+      },
+      {
+        "stem": "Fever and flank pain occur during transfusion. What is FIRST?",
+        "choices": [
+          {
+            "text": "Stop the transfusion",
+            "isCorrect": true,
+            "rationale": "Limits further exposure in a possible hemolytic reaction."
+          },
+          {
+            "text": "Slow the transfusion rate",
+            "isCorrect": false,
+            "rationale": "Still delivers incompatible blood."
+          },
+          {
+            "text": "Give an antipyretic and continue",
+            "isCorrect": false,
+            "rationale": "Masks a dangerous reaction."
+          },
+          {
+            "text": "Document after the bag finishes",
+            "isCorrect": false,
+            "rationale": "Delays life-saving action."
+          }
+        ]
+      },
+      {
+        "stem": "About how much should one unit raise hemoglobin?",
+        "choices": [
+          {
+            "text": "1 g/dL",
+            "isCorrect": true,
+            "rationale": "Typical rise in a stable adult."
+          },
+          {
+            "text": "5 g/dL",
+            "isCorrect": false,
+            "rationale": "Far more than expected."
+          },
+          {
+            "text": "8 g/dL",
+            "isCorrect": false,
+            "rationale": "Not achievable with one unit."
+          },
+          {
+            "text": "0.01 g/dL",
+            "isCorrect": false,
+            "rationale": "Too small to be expected."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Platelets and Bleeding Precautions",
+    "stemTemplate": "A {age}-year-old client from {barangay} on chemotherapy has a platelet count of 18,000/mm³.",
+    "items": [
+      {
+        "stem": "What is the normal platelet count?",
+        "choices": [
+          {
+            "text": "150,000–450,000/mm³",
+            "isCorrect": true,
+            "rationale": "Usual adult range."
+          },
+          {
+            "text": "5,000–10,000/mm³",
+            "isCorrect": false,
+            "rationale": "This is the white cell range."
+          },
+          {
+            "text": "20,000–50,000/mm³",
+            "isCorrect": false,
+            "rationale": "Low platelet count."
+          },
+          {
+            "text": "600,000–900,000/mm³",
+            "isCorrect": false,
+            "rationale": "Elevated platelet count."
+          }
+        ]
+      },
+      {
+        "stem": "What is the PRIORITY risk?",
+        "choices": [
+          {
+            "text": "Spontaneous bleeding",
+            "isCorrect": true,
+            "rationale": "Very low platelets impair clot formation."
+          },
+          {
+            "text": "Deep vein thrombosis",
+            "isCorrect": false,
+            "rationale": "More linked to hypercoagulable states."
+          },
+          {
+            "text": "Fluid overload",
+            "isCorrect": false,
+            "rationale": "Not caused by low platelets."
+          },
+          {
+            "text": "Hyperglycemia",
+            "isCorrect": false,
+            "rationale": "Unrelated to platelets."
+          }
+        ]
+      },
+      {
+        "stem": "Which care item is appropriate?",
+        "choices": [
+          {
+            "text": "Soft toothbrush",
+            "isCorrect": true,
+            "rationale": "Protects the gums."
+          },
+          {
+            "text": "Straight razor",
+            "isCorrect": false,
+            "rationale": "Easily causes cuts."
+          },
+          {
+            "text": "Rectal thermometer",
+            "isCorrect": false,
+            "rationale": "Can injure the mucosa."
+          },
+          {
+            "text": "Dental floss string",
+            "isCorrect": false,
+            "rationale": "Can cause gum bleeding."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication should be questioned?",
+        "choices": [
+          {
+            "text": "Aspirin",
+            "isCorrect": true,
+            "rationale": "Impairs platelet function."
+          },
+          {
+            "text": "Paracetamol",
+            "isCorrect": false,
+            "rationale": "Does not significantly impair platelets."
+          },
+          {
+            "text": "Ondansetron",
+            "isCorrect": false,
+            "rationale": "Treats nausea."
+          },
+          {
+            "text": "Omeprazole",
+            "isCorrect": false,
+            "rationale": "Reduces gastric acid."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding needs immediate reporting?",
+        "choices": [
+          {
+            "text": "Sudden severe headache",
+            "isCorrect": true,
+            "rationale": "May signal intracranial bleeding."
+          },
+          {
+            "text": "Mild hair thinning",
+            "isCorrect": false,
+            "rationale": "An expected chemotherapy effect."
+          },
+          {
+            "text": "Altered food taste",
+            "isCorrect": false,
+            "rationale": "Common and not urgent."
+          },
+          {
+            "text": "Tiredness after bathing",
+            "isCorrect": false,
+            "rationale": "Expected fatigue."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "White Blood Cells and Neutropenia",
+    "stemTemplate": "A {age}-year-old client from {barangay} is on day 10 after chemotherapy. WBC is 1,200/mm³ and ANC is 400/mm³.",
+    "items": [
+      {
+        "stem": "What is the normal WBC count?",
+        "choices": [
+          {
+            "text": "5,000–10,000/mm³",
+            "isCorrect": true,
+            "rationale": "Commonly used range."
+          },
+          {
+            "text": "1,000–2,000/mm³",
+            "isCorrect": false,
+            "rationale": "Leukopenia."
+          },
+          {
+            "text": "15,000–25,000/mm³",
+            "isCorrect": false,
+            "rationale": "Leukocytosis."
+          },
+          {
+            "text": "150,000–450,000/mm³",
+            "isCorrect": false,
+            "rationale": "This is the platelet range."
+          }
+        ]
+      },
+      {
+        "stem": "An ANC of 400/mm³ means what?",
+        "choices": [
+          {
+            "text": "Severe neutropenia",
+            "isCorrect": true,
+            "rationale": "Below 500 is severe."
+          },
+          {
+            "text": "Normal immunity",
+            "isCorrect": false,
+            "rationale": "Normal ANC is well above 1,500."
+          },
+          {
+            "text": "Mild neutropenia",
+            "isCorrect": false,
+            "rationale": "Mild is about 1,000–1,500."
+          },
+          {
+            "text": "Neutrophilia",
+            "isCorrect": false,
+            "rationale": "This means a high count."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding is MOST urgent?",
+        "choices": [
+          {
+            "text": "Temperature of 38.3°C",
+            "isCorrect": true,
+            "rationale": "Fever may be the only sign of serious infection."
+          },
+          {
+            "text": "Dry lips",
+            "isCorrect": false,
+            "rationale": "Needs care but is not urgent."
+          },
+          {
+            "text": "Mild nausea",
+            "isCorrect": false,
+            "rationale": "Common after chemotherapy."
+          },
+          {
+            "text": "Weight loss of 0.2 kg",
+            "isCorrect": false,
+            "rationale": "A minor change."
+          }
+        ]
+      },
+      {
+        "stem": "Which visitor instruction is correct?",
+        "choices": [
+          {
+            "text": "Avoid visiting when sick",
+            "isCorrect": true,
+            "rationale": "Reduces exposure to infection."
+          },
+          {
+            "text": "Bring fresh flowers",
+            "isCorrect": false,
+            "rationale": "Flowers may carry organisms."
+          },
+          {
+            "text": "Share home-cut raw fruit",
+            "isCorrect": false,
+            "rationale": "Raw foods may carry organisms."
+          },
+          {
+            "text": "Skip handwashing if gloved",
+            "isCorrect": false,
+            "rationale": "Hand hygiene is always needed."
+          }
+        ]
+      },
+      {
+        "stem": "What should be done before the first antibiotic dose?",
+        "choices": [
+          {
+            "text": "Collect blood cultures",
+            "isCorrect": true,
+            "rationale": "Identifies the organism without long delay."
+          },
+          {
+            "text": "Wait for a second fever",
+            "isCorrect": false,
+            "rationale": "Delays treatment dangerously."
+          },
+          {
+            "text": "Obtain a chest CT first",
+            "isCorrect": false,
+            "rationale": "Should not delay antibiotics."
+          },
+          {
+            "text": "Give a rectal suppository",
+            "isCorrect": false,
+            "rationale": "Contraindicated in neutropenia."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Heparin and aPTT",
+    "stemTemplate": "A {age}-year-old client from {barangay} with deep vein thrombosis is on a heparin infusion.",
+    "items": [
+      {
+        "stem": "Which test monitors unfractionated heparin?",
+        "choices": [
+          {
+            "text": "aPTT",
+            "isCorrect": true,
+            "rationale": "Reflects heparin effect."
+          },
+          {
+            "text": "INR",
+            "isCorrect": false,
+            "rationale": "Monitors warfarin."
+          },
+          {
+            "text": "Bleeding time",
+            "isCorrect": false,
+            "rationale": "Not used for heparin dosing."
+          },
+          {
+            "text": "D-dimer",
+            "isCorrect": false,
+            "rationale": "Helps assess clot presence."
+          }
+        ]
+      },
+      {
+        "stem": "What is the therapeutic aPTT goal?",
+        "choices": [
+          {
+            "text": "1.5–2.5 times control",
+            "isCorrect": true,
+            "rationale": "Common teaching target."
+          },
+          {
+            "text": "Same as control",
+            "isCorrect": false,
+            "rationale": "No therapeutic anticoagulation."
+          },
+          {
+            "text": "5–6 times control",
+            "isCorrect": false,
+            "rationale": "High bleeding risk."
+          },
+          {
+            "text": "Half of control",
+            "isCorrect": false,
+            "rationale": "Would suggest faster clotting."
+          }
+        ]
+      },
+      {
+        "stem": "The aPTT is 140 seconds. What is expected?",
+        "choices": [
+          {
+            "text": "Hold the infusion and notify",
+            "isCorrect": true,
+            "rationale": "Value is far above target; follow protocol."
+          },
+          {
+            "text": "Increase the infusion rate",
+            "isCorrect": false,
+            "rationale": "Raises bleeding risk."
+          },
+          {
+            "text": "Add oral aspirin",
+            "isCorrect": false,
+            "rationale": "Raises bleeding risk further."
+          },
+          {
+            "text": "Continue and recheck tomorrow",
+            "isCorrect": false,
+            "rationale": "Delays needed action."
+          }
+        ]
+      },
+      {
+        "stem": "What is the antidote for heparin?",
+        "choices": [
+          {
+            "text": "Protamine sulfate",
+            "isCorrect": true,
+            "rationale": "Neutralizes heparin."
+          },
+          {
+            "text": "Vitamin K",
+            "isCorrect": false,
+            "rationale": "Reverses warfarin."
+          },
+          {
+            "text": "Calcium gluconate",
+            "isCorrect": false,
+            "rationale": "Used for magnesium toxicity."
+          },
+          {
+            "text": "Acetylcysteine",
+            "isCorrect": false,
+            "rationale": "Used for paracetamol overdose."
+          }
+        ]
+      },
+      {
+        "stem": "Which platelet finding suggests HIT?",
+        "choices": [
+          {
+            "text": "A fall of 50% or more",
+            "isCorrect": true,
+            "rationale": "Suggests heparin-induced thrombocytopenia."
+          },
+          {
+            "text": "A rise of 10%",
+            "isCorrect": false,
+            "rationale": "Not a feature of HIT."
+          },
+          {
+            "text": "No change in count",
+            "isCorrect": false,
+            "rationale": "Does not suggest HIT."
+          },
+          {
+            "text": "A rise to 500,000/mm³",
+            "isCorrect": false,
+            "rationale": "Thrombocytosis is not HIT."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Warfarin and INR",
+    "stemTemplate": "A {age}-year-old client from {barangay} with atrial fibrillation takes warfarin. INR is 5.8.",
+    "items": [
+      {
+        "stem": "What is the usual target INR for atrial fibrillation?",
+        "choices": [
+          {
+            "text": "2.0–3.0",
+            "isCorrect": true,
+            "rationale": "Standard therapeutic range."
+          },
+          {
+            "text": "0.8–1.1",
+            "isCorrect": false,
+            "rationale": "Normal for a person not anticoagulated."
+          },
+          {
+            "text": "4.0–5.0",
+            "isCorrect": false,
+            "rationale": "Too high."
+          },
+          {
+            "text": "6.0–7.0",
+            "isCorrect": false,
+            "rationale": "Dangerous bleeding risk."
+          }
+        ]
+      },
+      {
+        "stem": "Which action is appropriate?",
+        "choices": [
+          {
+            "text": "Hold warfarin and notify",
+            "isCorrect": true,
+            "rationale": "INR is above target."
+          },
+          {
+            "text": "Double the evening dose",
+            "isCorrect": false,
+            "rationale": "Raises bleeding risk."
+          },
+          {
+            "text": "Start heparin as well",
+            "isCorrect": false,
+            "rationale": "Adds anticoagulation."
+          },
+          {
+            "text": "Continue the same dose",
+            "isCorrect": false,
+            "rationale": "Ignores a high result."
+          }
+        ]
+      },
+      {
+        "stem": "What is the antidote?",
+        "choices": [
+          {
+            "text": "Vitamin K",
+            "isCorrect": true,
+            "rationale": "Restores clotting factor production."
+          },
+          {
+            "text": "Protamine sulfate",
+            "isCorrect": false,
+            "rationale": "Reverses heparin."
+          },
+          {
+            "text": "Naloxone",
+            "isCorrect": false,
+            "rationale": "Reverses opioids."
+          },
+          {
+            "text": "Atropine",
+            "isCorrect": false,
+            "rationale": "Treats bradycardia."
+          }
+        ]
+      },
+      {
+        "stem": "Which teaching about diet is correct?",
+        "choices": [
+          {
+            "text": "Keep vitamin K intake consistent",
+            "isCorrect": true,
+            "rationale": "Stable intake keeps INR predictable."
+          },
+          {
+            "text": "Never eat any green vegetables",
+            "isCorrect": false,
+            "rationale": "Complete avoidance is unnecessary."
+          },
+          {
+            "text": "Eat extra greens before tests",
+            "isCorrect": false,
+            "rationale": "Distorts the result."
+          },
+          {
+            "text": "Take herbal supplements freely",
+            "isCorrect": false,
+            "rationale": "Many interact with warfarin."
+          }
+        ]
+      },
+      {
+        "stem": "Which finding should be reported?",
+        "choices": [
+          {
+            "text": "Black, tarry stools",
+            "isCorrect": true,
+            "rationale": "Suggests gastrointestinal bleeding."
+          },
+          {
+            "text": "Clear yellow urine",
+            "isCorrect": false,
+            "rationale": "Normal."
+          },
+          {
+            "text": "Occasional sneezing",
+            "isCorrect": false,
+            "rationale": "Not related to bleeding."
+          },
+          {
+            "text": "Dry skin",
+            "isCorrect": false,
+            "rationale": "Not related to anticoagulation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Kidney Function",
+    "stemTemplate": "A {age}-year-old client from {barangay} has oliguria. BUN is 58 mg/dL and creatinine is 4.2 mg/dL.",
+    "items": [
+      {
+        "stem": "What is the usual serum creatinine range?",
+        "choices": [
+          {
+            "text": "0.6–1.2 mg/dL",
+            "isCorrect": true,
+            "rationale": "Commonly used adult range."
+          },
+          {
+            "text": "3.0–5.0 mg/dL",
+            "isCorrect": false,
+            "rationale": "Indicates marked impairment."
+          },
+          {
+            "text": "10–20 mg/dL",
+            "isCorrect": false,
+            "rationale": "This is the BUN range."
+          },
+          {
+            "text": "0.01–0.05 mg/dL",
+            "isCorrect": false,
+            "rationale": "Far below usual values."
+          }
+        ]
+      },
+      {
+        "stem": "What is the usual BUN range?",
+        "choices": [
+          {
+            "text": "10–20 mg/dL",
+            "isCorrect": true,
+            "rationale": "Commonly used range."
+          },
+          {
+            "text": "40–60 mg/dL",
+            "isCorrect": false,
+            "rationale": "Elevated."
+          },
+          {
+            "text": "1–3 mg/dL",
+            "isCorrect": false,
+            "rationale": "Unusually low."
+          },
+          {
+            "text": "70–100 mg/dL",
+            "isCorrect": false,
+            "rationale": "This matches fasting glucose."
+          }
+        ]
+      },
+      {
+        "stem": "Which result BEST reflects kidney function?",
+        "choices": [
+          {
+            "text": "Creatinine",
+            "isCorrect": true,
+            "rationale": "Less affected by diet and hydration than BUN."
+          },
+          {
+            "text": "BUN",
+            "isCorrect": false,
+            "rationale": "Also changes with protein intake and bleeding."
+          },
+          {
+            "text": "Urine color",
+            "isCorrect": false,
+            "rationale": "Too imprecise."
+          },
+          {
+            "text": "Serum sodium",
+            "isCorrect": false,
+            "rationale": "Not a direct measure of filtration."
+          }
+        ]
+      },
+      {
+        "stem": "Which urine output should be reported?",
+        "choices": [
+          {
+            "text": "Below 30 mL/hour",
+            "isCorrect": true,
+            "rationale": "Signals poor kidney perfusion or injury."
+          },
+          {
+            "text": "About 60 mL/hour",
+            "isCorrect": false,
+            "rationale": "Adequate."
+          },
+          {
+            "text": "About 80 mL/hour",
+            "isCorrect": false,
+            "rationale": "Adequate."
+          },
+          {
+            "text": "About 50 mL/hour",
+            "isCorrect": false,
+            "rationale": "Adequate."
+          }
+        ]
+      },
+      {
+        "stem": "What is checked before IV contrast?",
+        "choices": [
+          {
+            "text": "Kidney function",
+            "isCorrect": true,
+            "rationale": "Contrast can injure impaired kidneys."
+          },
+          {
+            "text": "Serum amylase",
+            "isCorrect": false,
+            "rationale": "Not needed for contrast safety."
+          },
+          {
+            "text": "Uric acid only",
+            "isCorrect": false,
+            "rationale": "Does not assess filtration adequately."
+          },
+          {
+            "text": "Reticulocyte count",
+            "isCorrect": false,
+            "rationale": "Assesses marrow response."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Glucose and HbA1c",
+    "stemTemplate": "A {age}-year-old client from {barangay} with type 2 diabetes comes for follow-up. HbA1c is 9.4%.",
+    "items": [
+      {
+        "stem": "What does HbA1c reflect?",
+        "choices": [
+          {
+            "text": "Average glucose over 2–3 months",
+            "isCorrect": true,
+            "rationale": "Follows the life span of red cells."
+          },
+          {
+            "text": "Glucose over the past hour",
+            "isCorrect": false,
+            "rationale": "A capillary test does that."
+          },
+          {
+            "text": "Insulin level today",
+            "isCorrect": false,
+            "rationale": "It does not measure insulin."
+          },
+          {
+            "text": "Glucose over two years",
+            "isCorrect": false,
+            "rationale": "Red cells do not live that long."
+          }
+        ]
+      },
+      {
+        "stem": "What is the usual target for many adults with diabetes?",
+        "choices": [
+          {
+            "text": "Below 7%",
+            "isCorrect": true,
+            "rationale": "A common goal, individualized by the provider."
+          },
+          {
+            "text": "Below 4%",
+            "isCorrect": false,
+            "rationale": "Risks hypoglycemia."
+          },
+          {
+            "text": "9–10%",
+            "isCorrect": false,
+            "rationale": "Poor control."
+          },
+          {
+            "text": "Above 12%",
+            "isCorrect": false,
+            "rationale": "Very poor control."
+          }
+        ]
+      },
+      {
+        "stem": "What is a normal fasting blood glucose?",
+        "choices": [
+          {
+            "text": "70–99 mg/dL",
+            "isCorrect": true,
+            "rationale": "Normal fasting range."
+          },
+          {
+            "text": "126–180 mg/dL",
+            "isCorrect": false,
+            "rationale": "Diabetic range."
+          },
+          {
+            "text": "40–60 mg/dL",
+            "isCorrect": false,
+            "rationale": "Hypoglycemia."
+          },
+          {
+            "text": "200–250 mg/dL",
+            "isCorrect": false,
+            "rationale": "Marked hyperglycemia."
+          }
+        ]
+      },
+      {
+        "stem": "The client is sweaty and shaky with glucose 52 mg/dL but can swallow. What is FIRST?",
+        "choices": [
+          {
+            "text": "Give 15 g of fast-acting sugar",
+            "isCorrect": true,
+            "rationale": "Raises glucose quickly; recheck in 15 minutes."
+          },
+          {
+            "text": "Give the scheduled insulin",
+            "isCorrect": false,
+            "rationale": "Lowers glucose further."
+          },
+          {
+            "text": "Offer only water",
+            "isCorrect": false,
+            "rationale": "Does not raise glucose."
+          },
+          {
+            "text": "Have the client exercise",
+            "isCorrect": false,
+            "rationale": "Lowers glucose further."
+          }
+        ]
+      },
+      {
+        "stem": "Which fasting value on repeat testing indicates diabetes?",
+        "choices": [
+          {
+            "text": "126 mg/dL or higher",
+            "isCorrect": true,
+            "rationale": "Diagnostic threshold."
+          },
+          {
+            "text": "80 mg/dL or higher",
+            "isCorrect": false,
+            "rationale": "Within normal."
+          },
+          {
+            "text": "90 mg/dL or higher",
+            "isCorrect": false,
+            "rationale": "Within normal."
+          },
+          {
+            "text": "100 mg/dL only",
+            "isCorrect": false,
+            "rationale": "Falls in the prediabetes range."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Liver Function",
+    "stemTemplate": "A {age}-year-old client from {barangay} with cirrhosis is confused and has flapping hand tremors.",
+    "items": [
+      {
+        "stem": "Which lab is MOST related to these signs?",
+        "choices": [
+          {
+            "text": "Serum ammonia",
+            "isCorrect": true,
+            "rationale": "High ammonia contributes to encephalopathy."
+          },
+          {
+            "text": "Serum amylase",
+            "isCorrect": false,
+            "rationale": "Reflects the pancreas."
+          },
+          {
+            "text": "Troponin",
+            "isCorrect": false,
+            "rationale": "Reflects heart injury."
+          },
+          {
+            "text": "Uric acid",
+            "isCorrect": false,
+            "rationale": "Related to gout."
+          }
+        ]
+      },
+      {
+        "stem": "Which medication lowers ammonia?",
+        "choices": [
+          {
+            "text": "Lactulose",
+            "isCorrect": true,
+            "rationale": "Traps ammonia in the bowel."
+          },
+          {
+            "text": "Lorazepam",
+            "isCorrect": false,
+            "rationale": "Can worsen encephalopathy."
+          },
+          {
+            "text": "Furosemide",
+            "isCorrect": false,
+            "rationale": "Treats fluid overload."
+          },
+          {
+            "text": "Allopurinol",
+            "isCorrect": false,
+            "rationale": "Lowers uric acid."
+          }
+        ]
+      },
+      {
+        "stem": "What is the usual serum albumin range?",
+        "choices": [
+          {
+            "text": "3.5–5.0 g/dL",
+            "isCorrect": true,
+            "rationale": "Commonly used range."
+          },
+          {
+            "text": "1.0–2.0 g/dL",
+            "isCorrect": false,
+            "rationale": "Low."
+          },
+          {
+            "text": "6.0–8.0 g/dL",
+            "isCorrect": false,
+            "rationale": "This matches total protein."
+          },
+          {
+            "text": "10–12 g/dL",
+            "isCorrect": false,
+            "rationale": "Not a usual albumin value."
+          }
+        ]
+      },
+      {
+        "stem": "Low albumin MOST directly causes which finding?",
+        "choices": [
+          {
+            "text": "Edema and ascites",
+            "isCorrect": true,
+            "rationale": "Oncotic pressure falls."
+          },
+          {
+            "text": "Kidney stones",
+            "isCorrect": false,
+            "rationale": "Not caused by low albumin."
+          },
+          {
+            "text": "Bradycardia",
+            "isCorrect": false,
+            "rationale": "Not a direct effect."
+          },
+          {
+            "text": "Polycythemia",
+            "isCorrect": false,
+            "rationale": "Not related."
+          }
+        ]
+      },
+      {
+        "stem": "Which result explains easy bruising?",
+        "choices": [
+          {
+            "text": "Prolonged prothrombin time",
+            "isCorrect": true,
+            "rationale": "The liver makes less clotting factor."
+          },
+          {
+            "text": "Low serum amylase",
+            "isCorrect": false,
+            "rationale": "Does not affect clotting."
+          },
+          {
+            "text": "High HDL cholesterol",
+            "isCorrect": false,
+            "rationale": "Does not cause bruising."
+          },
+          {
+            "text": "Normal platelet count",
+            "isCorrect": false,
+            "rationale": "Would not explain it."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Pancreatitis",
+    "stemTemplate": "A {age}-year-old client from {barangay} has severe epigastric pain radiating to the back.",
+    "items": [
+      {
+        "stem": "Which enzyme is MOST specific for pancreatitis?",
+        "choices": [
+          {
+            "text": "Lipase",
+            "isCorrect": true,
+            "rationale": "More specific and stays high longer."
+          },
+          {
+            "text": "AST",
+            "isCorrect": false,
+            "rationale": "Found in liver and muscle."
+          },
+          {
+            "text": "Creatine kinase",
+            "isCorrect": false,
+            "rationale": "Reflects muscle injury."
+          },
+          {
+            "text": "Alkaline phosphatase",
+            "isCorrect": false,
+            "rationale": "Reflects liver and bone."
+          }
+        ]
+      },
+      {
+        "stem": "Which electrolyte often falls in severe pancreatitis?",
+        "choices": [
+          {
+            "text": "Calcium",
+            "isCorrect": true,
+            "rationale": "It binds to fatty acids in necrotic tissue."
+          },
+          {
+            "text": "Sodium",
+            "isCorrect": false,
+            "rationale": "Not the classic change."
+          },
+          {
+            "text": "Chloride",
+            "isCorrect": false,
+            "rationale": "Not the classic change."
+          },
+          {
+            "text": "Bicarbonate only",
+            "isCorrect": false,
+            "rationale": "Not the classic electrolyte finding."
+          }
+        ]
+      },
+      {
+        "stem": "Which diet order is expected initially in a severe attack with vomiting?",
+        "choices": [
+          {
+            "text": "Nothing by mouth",
+            "isCorrect": true,
+            "rationale": "Rests the gut until symptoms allow feeding."
+          },
+          {
+            "text": "High-fat full diet",
+            "isCorrect": false,
+            "rationale": "Stimulates the pancreas."
+          },
+          {
+            "text": "Fried foods as desired",
+            "isCorrect": false,
+            "rationale": "Worsens pain."
+          },
+          {
+            "text": "Alcohol in small amounts",
+            "isCorrect": false,
+            "rationale": "Alcohol must be avoided."
+          }
+        ]
+      },
+      {
+        "stem": "Which fluid need is the PRIORITY?",
+        "choices": [
+          {
+            "text": "IV isotonic fluids",
+            "isCorrect": true,
+            "rationale": "Replaces third-space losses."
+          },
+          {
+            "text": "Strict fluid restriction",
+            "isCorrect": false,
+            "rationale": "Worsens hypovolemia."
+          },
+          {
+            "text": "Plain water enemas",
+            "isCorrect": false,
+            "rationale": "Do not restore circulation."
+          },
+          {
+            "text": "Hypotonic fluid only",
+            "isCorrect": false,
+            "rationale": "Does not hold volume well."
+          }
+        ]
+      },
+      {
+        "stem": "Which position may ease the pain?",
+        "choices": [
+          {
+            "text": "Sitting and leaning forward",
+            "isCorrect": true,
+            "rationale": "Reduces pressure on the pancreas."
+          },
+          {
+            "text": "Flat on the back",
+            "isCorrect": false,
+            "rationale": "Often worsens pain."
+          },
+          {
+            "text": "Prone with legs raised",
+            "isCorrect": false,
+            "rationale": "Uncomfortable and unhelpful."
+          },
+          {
+            "text": "Head down, feet up",
+            "isCorrect": false,
+            "rationale": "Increases abdominal pressure."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Cardiac Markers",
+    "stemTemplate": "A {age}-year-old client from {barangay} has crushing chest pain for two hours.",
+    "items": [
+      {
+        "stem": "Which marker is MOST specific for myocardial injury?",
+        "choices": [
+          {
+            "text": "Troponin",
+            "isCorrect": true,
+            "rationale": "Highly specific to heart muscle."
+          },
+          {
+            "text": "Myoglobin",
+            "isCorrect": false,
+            "rationale": "Rises early but is not specific."
+          },
+          {
+            "text": "Total creatine kinase",
+            "isCorrect": false,
+            "rationale": "Also rises with muscle injury."
+          },
+          {
+            "text": "Lactate dehydrogenase",
+            "isCorrect": false,
+            "rationale": "Found in many tissues."
+          }
+        ]
+      },
+      {
+        "stem": "Which test should be obtained within 10 minutes?",
+        "choices": [
+          {
+            "text": "12-lead ECG",
+            "isCorrect": true,
+            "rationale": "Identifies STEMI quickly."
+          },
+          {
+            "text": "Lipid profile",
+            "isCorrect": false,
+            "rationale": "Not urgent."
+          },
+          {
+            "text": "Stress test",
+            "isCorrect": false,
+            "rationale": "Unsafe during active chest pain."
+          },
+          {
+            "text": "HbA1c",
+            "isCorrect": false,
+            "rationale": "Not an emergency test."
+          }
+        ]
+      },
+      {
+        "stem": "Which lab MOST supports heart failure?",
+        "choices": [
+          {
+            "text": "Elevated BNP",
+            "isCorrect": true,
+            "rationale": "Released when ventricles stretch."
+          },
+          {
+            "text": "Elevated lipase",
+            "isCorrect": false,
+            "rationale": "Suggests pancreatitis."
+          },
+          {
+            "text": "Elevated ammonia",
+            "isCorrect": false,
+            "rationale": "Suggests liver dysfunction."
+          },
+          {
+            "text": "Elevated uric acid",
+            "isCorrect": false,
+            "rationale": "Suggests gout or high cell turnover."
+          }
+        ]
+      },
+      {
+        "stem": "What is the desirable total cholesterol?",
+        "choices": [
+          {
+            "text": "Below 200 mg/dL",
+            "isCorrect": true,
+            "rationale": "Commonly used desirable level."
+          },
+          {
+            "text": "Above 300 mg/dL",
+            "isCorrect": false,
+            "rationale": "High."
+          },
+          {
+            "text": "240–280 mg/dL",
+            "isCorrect": false,
+            "rationale": "High."
+          },
+          {
+            "text": "Above 400 mg/dL",
+            "isCorrect": false,
+            "rationale": "Very high."
+          }
+        ]
+      },
+      {
+        "stem": "Which value is considered protective when higher?",
+        "choices": [
+          {
+            "text": "HDL",
+            "isCorrect": true,
+            "rationale": "Helps remove cholesterol."
+          },
+          {
+            "text": "LDL",
+            "isCorrect": false,
+            "rationale": "Higher levels raise risk."
+          },
+          {
+            "text": "Triglycerides",
+            "isCorrect": false,
+            "rationale": "Higher levels raise risk."
+          },
+          {
+            "text": "Total cholesterol",
+            "isCorrect": false,
+            "rationale": "Higher levels generally raise risk."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Therapeutic Drug Levels",
+    "stemTemplate": "A nurse in {barangay} reviews drug levels before giving a {age}-year-old client's morning medications.",
+    "items": [
+      {
+        "stem": "What is the usual therapeutic lithium level?",
+        "choices": [
+          {
+            "text": "0.6–1.2 mEq/L",
+            "isCorrect": true,
+            "rationale": "Common maintenance range."
+          },
+          {
+            "text": "2.0–3.0 mEq/L",
+            "isCorrect": false,
+            "rationale": "Toxic."
+          },
+          {
+            "text": "3.5–5.0 mEq/L",
+            "isCorrect": false,
+            "rationale": "This is the potassium range."
+          },
+          {
+            "text": "0.01–0.1 mEq/L",
+            "isCorrect": false,
+            "rationale": "Subtherapeutic."
+          }
+        ]
+      },
+      {
+        "stem": "What is the usual therapeutic phenytoin level?",
+        "choices": [
+          {
+            "text": "10–20 mcg/mL",
+            "isCorrect": true,
+            "rationale": "Commonly taught range."
+          },
+          {
+            "text": "1–3 mcg/mL",
+            "isCorrect": false,
+            "rationale": "Subtherapeutic."
+          },
+          {
+            "text": "30–40 mcg/mL",
+            "isCorrect": false,
+            "rationale": "Toxic."
+          },
+          {
+            "text": "50–60 mcg/mL",
+            "isCorrect": false,
+            "rationale": "Severely toxic."
+          }
+        ]
+      },
+      {
+        "stem": "Which sign suggests phenytoin toxicity?",
+        "choices": [
+          {
+            "text": "Nystagmus and ataxia",
+            "isCorrect": true,
+            "rationale": "Common neurologic signs."
+          },
+          {
+            "text": "Gum overgrowth",
+            "isCorrect": false,
+            "rationale": "A long-term effect, not acute toxicity."
+          },
+          {
+            "text": "Dry cough",
+            "isCorrect": false,
+            "rationale": "Typical of ACE inhibitors."
+          },
+          {
+            "text": "Red-orange urine",
+            "isCorrect": false,
+            "rationale": "Typical of rifampin."
+          }
+        ]
+      },
+      {
+        "stem": "What is the usual theophylline level?",
+        "choices": [
+          {
+            "text": "10–20 mcg/mL",
+            "isCorrect": true,
+            "rationale": "Commonly taught range."
+          },
+          {
+            "text": "1–2 mcg/mL",
+            "isCorrect": false,
+            "rationale": "Subtherapeutic."
+          },
+          {
+            "text": "35–45 mcg/mL",
+            "isCorrect": false,
+            "rationale": "Toxic."
+          },
+          {
+            "text": "60–80 mcg/mL",
+            "isCorrect": false,
+            "rationale": "Severely toxic."
+          }
+        ]
+      },
+      {
+        "stem": "When is a trough level drawn?",
+        "choices": [
+          {
+            "text": "Just before the next dose",
+            "isCorrect": true,
+            "rationale": "Measures the lowest concentration."
+          },
+          {
+            "text": "At the peak of absorption",
+            "isCorrect": false,
+            "rationale": "This measures the peak."
+          },
+          {
+            "text": "Midway through infusion",
+            "isCorrect": false,
+            "rationale": "Gives a misleading value."
+          },
+          {
+            "text": "Right after the dose",
+            "isCorrect": false,
+            "rationale": "Falsely high for a trough."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Fluid Volume Deficit",
+    "stemTemplate": "A {age}-year-old client from {barangay} has had vomiting and diarrhea for three days and feels dizzy on standing.",
+    "items": [
+      {
+        "stem": "What is the usual urine specific gravity range?",
+        "choices": [
+          {
+            "text": "1.005–1.030",
+            "isCorrect": true,
+            "rationale": "Commonly used range."
+          },
+          {
+            "text": "1.050–1.080",
+            "isCorrect": false,
+            "rationale": "Far above usual values."
+          },
+          {
+            "text": "0.950–0.990",
+            "isCorrect": false,
+            "rationale": "Urine is not usually lighter than water."
+          },
+          {
+            "text": "1.100–1.200",
+            "isCorrect": false,
+            "rationale": "Not a usual urine value."
+          }
+        ]
+      },
+      {
+        "stem": "Which urine specific gravity fits dehydration?",
+        "choices": [
+          {
+            "text": "1.035",
+            "isCorrect": true,
+            "rationale": "Concentrated urine."
+          },
+          {
+            "text": "1.001",
+            "isCorrect": false,
+            "rationale": "Very dilute urine."
+          },
+          {
+            "text": "1.008",
+            "isCorrect": false,
+            "rationale": "Fairly dilute urine."
+          },
+          {
+            "text": "1.012",
+            "isCorrect": false,
+            "rationale": "Not notably concentrated."
+          }
+        ]
+      },
+      {
+        "stem": "What happens to hematocrit in fluid volume deficit?",
+        "choices": [
+          {
+            "text": "It rises",
+            "isCorrect": true,
+            "rationale": "Less plasma concentrates the red cells."
+          },
+          {
+            "text": "It falls",
+            "isCorrect": false,
+            "rationale": "Seen with dilution or blood loss after fluid shifts."
+          },
+          {
+            "text": "It becomes zero",
+            "isCorrect": false,
+            "rationale": "Not possible in this situation."
+          },
+          {
+            "text": "It is never affected",
+            "isCorrect": false,
+            "rationale": "Plasma volume changes affect it."
+          }
+        ]
+      },
+      {
+        "stem": "What is the usual serum osmolality range?",
+        "choices": [
+          {
+            "text": "275–295 mOsm/kg",
+            "isCorrect": true,
+            "rationale": "Commonly used range."
+          },
+          {
+            "text": "135–145 mOsm/kg",
+            "isCorrect": false,
+            "rationale": "These numbers match sodium."
+          },
+          {
+            "text": "350–400 mOsm/kg",
+            "isCorrect": false,
+            "rationale": "Markedly high."
+          },
+          {
+            "text": "180–220 mOsm/kg",
+            "isCorrect": false,
+            "rationale": "Markedly low."
+          }
+        ]
+      },
+      {
+        "stem": "Which action is the PRIORITY for safety?",
+        "choices": [
+          {
+            "text": "Assist the client when standing",
+            "isCorrect": true,
+            "rationale": "Orthostatic hypotension raises fall risk."
+          },
+          {
+            "text": "Let the client walk alone",
+            "isCorrect": false,
+            "rationale": "Risks a fall."
+          },
+          {
+            "text": "Restrict all oral fluids",
+            "isCorrect": false,
+            "rationale": "Worsens the deficit unless otherwise indicated."
+          },
+          {
+            "text": "Give a diuretic",
+            "isCorrect": false,
+            "rationale": "Worsens fluid loss."
+          }
+        ]
+      }
+    ]
+  }
+]
