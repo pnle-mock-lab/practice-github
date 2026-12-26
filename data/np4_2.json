@@ -1,7 +1,7 @@
 [
   {
     "topic": "Diabetic Ketoacidosis (DKA) & Cerebral Edema",
-    "stemTemplate": "A {age}-year-old client from {barangay} with Type 1 diabetes presents with Kussmaul respirations, fruity breath, blood glucose 580 mg/dL, pH 7.18, HCO3− 11 mEq/L, and K+ 5.4 mEq/L.",
+    "stemTemplate": "A {age}-year-old client from {barangay} with Type 1 diabetes presents with Kussmaul respirations, fruity breath, blood glucose 580 mg/dL, pH 7.17, HCO3− 11 mEq/L, and K+ 5.4 mEq/L.",
     "items": [
       {
         "stem": "What is the PRIORITY initial intervention in DKA?",
