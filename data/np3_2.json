@@ -1,7 +1,7 @@
 [
   {
     "topic": "Fluid & Electrolytes — Hyponatremia & SIADH",
-    "stemTemplate": "A {age}-year-old client from {barangay} with small-cell lung cancer presents with headache, confusion, nausea, weight gain of 2.2 kg in 48 hours, urine osmolality 820 mOsm/kg, and serum Na+ 118 mEq/L.",
+    "stemTemplate": "A {age}-year-old client from {barangay} with small-cell lung cancer presents with headache, confusion, nausea, weight gain of 2.3 kg in 48 hours, urine osmolality 820 mOsm/kg, and serum Na+ 118 mEq/L.",
     "items": [
       {
         "stem": "Which nursing intervention is PRIORITY for suspected SIADH?",
