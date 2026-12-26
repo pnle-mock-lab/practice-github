@@ -104,6 +104,20 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
       .confetti { display: none; }
     }
+
+    /* ===== Home menu ===== */
+    #menu-view { flex: 1; display: flex; align-items: center; justify-content: center; padding: 48px 16px; }
+    #menu-view.hidden { display: none; }
+    .menu-panel { position: relative; width: 100%; max-width: 400px; background: #FDF6DE; border-radius: 96px; padding: 76px 28px 48px; display: flex; flex-direction: column; align-items: center; gap: 28px; animation: riseIn 0.4s ease backwards; }
+    .menu-title { position: absolute; top: -26px; left: 0; right: 0; margin: 0 auto; width: 160px; text-align: center; padding: 10px 0; border-radius: 999px; background: #5CE1E6; color: #fff; font-size: 2rem; font-weight: 800; animation: floaty 3s ease-in-out infinite; }
+    .menu-btn { width: 100%; max-width: 320px; min-height: 84px; padding: 16px 24px; border: 0; border-radius: 999px; background: #FBEFC0; color: #6E633A; font: 800 1.25rem/1.35 'Inter', sans-serif; cursor: pointer; animation: menuPop 0.45s cubic-bezier(.34,1.56,.64,1) backwards; }
+    .menu-btn:nth-of-type(1) { animation-delay: 0.1s; }
+    .menu-btn:nth-of-type(2) { animation-delay: 0.2s; }
+    .menu-btn:nth-of-type(3) { animation-delay: 0.3s; }
+    .menu-btn:nth-of-type(4) { animation-delay: 0.4s; }
+    .menu-btn:hover { background: #F9E79F; box-shadow: 0 8px 18px rgba(183, 149, 11, 0.22); transform: scale(1.05); }
+    .menu-btn:focus-visible { outline: 3px solid #B7950B; outline-offset: 3px; }
+    @keyframes menuPop { from { opacity: 0; transform: scale(0.75); } to { opacity: 1; transform: scale(1); } }
   </style>
 </head>
 <body class="min-h-screen">
@@ -197,15 +211,28 @@
             <div class="text-xs text-[#566573]">Signed in as <strong id="current-user-label" class="text-[#9A7D0A]"></strong></div>
           </div>
         </div>
+        <div class="flex items-center gap-2 ml-auto">
+        <button id="btn-menu" class="hidden px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#E2D4A6] bg-[#F9E79F] hover:bg-[#F5DA6B] text-[#2C3E50] transition">← Menu</button>
         <button id="btn-logout" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#E2D4A6] bg-[#FAF6E8] hover:bg-[#F3E9C6] text-[#2C3E50] transition">
           Log Out
         </button>
+        </div>
       </div>
 
       <div class="max-w-6xl mx-auto px-4 sm:px-6 overflow-x-auto">
         <nav id="np-tabs" class="flex items-center gap-2 pb-2.5 min-w-max"></nav>
       </div>
     </header>
+
+    <div id="menu-view" class="hidden">
+      <div class="menu-panel">
+        <h1 class="menu-title">MENU</h1>
+        <button type="button" class="menu-btn" data-section="np">NP 1 - NP 5<br>MOCK EXAMS</button>
+        <button type="button" class="menu-btn" data-section="rnpedia">RN PEDIA<br>MOCK EXAMS</button>
+        <button type="button" class="menu-btn" data-section="lab">LAB VALUES</button>
+        <button type="button" class="menu-btn" data-section="signs">TRIADS AND<br>SIGNS</button>
+      </div>
+    </div>
 
     <main id="dashboard-view" class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
       <!-- Dynamic Top Info Banner (different per NP and for RN Pedia) -->
@@ -557,7 +584,7 @@
       document.getElementById('app-screen').classList.remove('hidden');
       document.getElementById('current-user-label').textContent = usersDB[username].displayName;
       clearPattern();
-      showDashboard();
+      showMenu();
       if (typeof window.syncCloudScoresIntoApp === 'function') await window.syncCloudScoresIntoApp(username);
     }
 
@@ -674,29 +701,6 @@
         nav.appendChild(btn);
       });
 
-      const rnBtn = document.createElement('button');
-      rnBtn.className = `px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-extrabold transition whitespace-nowrap ${
-        isRnPediaTab ? 'bg-[#B7950B] text-white' : 'bg-[#F9E79F] text-[#2C3E50] hover:bg-[#F5DA6B]'
-      }`;
-      rnBtn.textContent = 'RN PEDIA';
-      rnBtn.onclick = () => { isRnPediaTab = true; isLabTab = false; isSignsTab = false; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
-      nav.appendChild(rnBtn);
-
-      const labBtn = document.createElement('button');
-      labBtn.className = `px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap border-b-2 ${
-        isLabTab ? 'bg-[#F9E79F]/70 border-[#B7950B] text-[#2C3E50]' : 'border-transparent text-[#6E633A] hover:bg-[#FAF3D7]'
-      }`;
-      labBtn.textContent = '🧪 Lab Values';
-      labBtn.onclick = () => { isSignsTab = false; isLabTab = true; isRnPediaTab = false; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
-      nav.appendChild(labBtn);
-
-      const signsBtn = document.createElement('button');
-      signsBtn.className = `px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap border-b-2 ${
-        isSignsTab ? 'bg-[#F9E79F]/70 border-[#B7950B] text-[#2C3E50]' : 'border-transparent text-[#6E633A] hover:bg-[#FAF3D7]'
-      }`;
-      signsBtn.textContent = '🔺 Triads & Signs';
-      signsBtn.onclick = () => { isSignsTab = true; isLabTab = false; isRnPediaTab = false; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
-      nav.appendChild(signsBtn);
     }
 
     function renderTopBanner() {
@@ -854,6 +858,26 @@
       }).join('')}</div>`;
     }
 
+    function setMenuVisible(onMenu) {
+      document.getElementById('menu-view').classList.toggle('hidden', !onMenu);
+      document.getElementById('btn-menu').classList.toggle('hidden', onMenu);
+      const tabsRow = document.getElementById('np-tabs').parentElement;
+      tabsRow.classList.toggle('hidden', onMenu || isRnPediaTab || isLabTab || isSignsTab);
+    }
+
+    function showMenu() {
+      showDashboard();
+      document.getElementById('dashboard-view').classList.add('hidden');
+      setMenuVisible(true);
+    }
+
+    function openSection(section) {
+      isRnPediaTab = section === 'rnpedia';
+      isLabTab = section === 'lab';
+      isSignsTab = section === 'signs';
+      showDashboard();
+    }
+
     function showDashboard() {
       stopTimer();
       document.getElementById('dashboard-header').classList.remove('hidden');
@@ -861,6 +885,7 @@
       document.getElementById('exam-view').classList.add('hidden');
       document.getElementById('results-view').classList.add('hidden');
       renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory();
+      setMenuVisible(false);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
@@ -1027,6 +1052,11 @@
       document.getElementById('btn-clear-pattern').onclick = clearPattern;
       document.getElementById('auth-submit-btn').onclick = handleAuthSubmit;
       document.getElementById('btn-logout').onclick = () => showModal({ title: 'Log Out', body: 'Return to sign in?', confirmText: 'Log Out', onConfirm: logout });
+      document.getElementById('btn-menu').onclick = () => {
+        const inExam = !document.getElementById('exam-view').classList.contains('hidden') && currentExam && !currentExam.finishedAt;
+        if (!inExam) showMenu();
+      };
+      document.querySelectorAll('.menu-btn').forEach(btn => { btn.onclick = () => openSection(btn.dataset.section); });
       document.getElementById('btn-exit-exam').onclick = () => currentExam && !currentExam.finishedAt ? showModal({ title: 'Leave Exam?', body: 'This attempt will not be recorded.', confirmText: 'Leave Exam', onConfirm: showDashboard }) : showDashboard();
       document.getElementById('btn-timer-toggle').onclick = () => { timerPaused = !timerPaused; document.getElementById('btn-timer-toggle').textContent = timerPaused ? 'Resume' : 'Pause'; };
       document.getElementById('btn-open-nav').onclick = openNavDrawer;
