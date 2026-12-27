@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PNLE Practice Exam Hub — Mint Edition</title>
+  <title>PNLE Practice Exam Hub — Ivory Edition</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-cream: #ECF9F7;
-      --card-cream: #F7FDFC;
-      --accent-butter: #B1E7DC;
-      --accent-gold: #26BB9D;
-      --accent-gold-dark: #20A288;
+      --bg-cream: #F7F5EE;
+      --card-cream: #FCFBF8;
+      --accent-butter: #DED5BA;
+      --accent-gold: #AE5233;
+      --accent-gold-dark: #96462C;
       --text-slate: #2C3E50;
       --text-muted: #566573;
-      --border-warm: #BFE1DA;
+      --border-warm: #E0D8C0;
       --correct-bg: #EAF7EE;
       --correct-border: #27AE60;
       --wrong-bg: #FDECEA;
@@ -37,17 +37,17 @@
     .cream-card {
       background-color: var(--card-cream);
       border: 1px solid var(--border-warm);
-      box-shadow: 0 2px 10px rgba(32,162,136, 0.08);
+      box-shadow: 0 2px 10px rgba(150,70,44, 0.08);
     }
 
     .option-card {
-      background-color: #ECF6F4;
-      border: 1.5px solid #C3DFD9;
+      background-color: #F6F3EC;
+      border: 1.5px solid #E1D9C1;
       transition: all 0.18s ease;
     }
     .option-card:hover:not(.locked) {
-      background-color: #DDF0EC;
-      border-color: #26BB9D;
+      background-color: #EFEBDE;
+      border-color: #AE5233;
       transform: translateY(-1px);
     }
     .option-card.locked { cursor: default; }
@@ -68,9 +68,9 @@
     .dot-ring { transition: r 0.12s ease, fill 0.12s ease, stroke 0.12s ease; }
 
     ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: #DEF3EF; }
-    ::-webkit-scrollbar-thumb { background: #95CEC3; border-radius: 999px; }
-    ::-webkit-scrollbar-thumb:hover { background: #73B7A9; }
+    ::-webkit-scrollbar-track { background: #F0ECE1; }
+    ::-webkit-scrollbar-thumb { background: #DC9C87; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #CF785B; }
 
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(6px); }
@@ -108,27 +108,27 @@
     /* ===== Home menu ===== */
     #menu-view { flex: 1; display: flex; align-items: center; justify-content: center; padding: 48px 16px; }
     #menu-view.hidden { display: none; }
-    .menu-panel { position: relative; width: 100%; max-width: 400px; background: #E4F7F3; border-radius: 96px; padding: 76px 28px 48px; display: flex; flex-direction: column; align-items: center; gap: 28px; animation: riseIn 0.4s ease backwards; }
+    .menu-panel { position: relative; width: 100%; max-width: 400px; background: #F4F1E7; border-radius: 96px; padding: 76px 28px 48px; display: flex; flex-direction: column; align-items: center; gap: 28px; animation: riseIn 0.4s ease backwards; }
     .menu-title { position: absolute; top: -26px; left: 0; right: 0; margin: 0 auto; width: 160px; text-align: center; padding: 10px 0; border-radius: 999px; background: #5CE1E6; color: #fff; font-size: 2rem; font-weight: 800; animation: floaty 3s ease-in-out infinite; }
-    .menu-btn { width: 100%; max-width: 320px; min-height: 84px; padding: 16px 24px; border: 0; border-radius: 999px; background: #CCEFE8; color: #406860; font: 800 1.25rem/1.35 'Inter', sans-serif; cursor: pointer; animation: menuPop 0.45s cubic-bezier(.34,1.56,.64,1) backwards; }
+    .menu-btn { width: 100%; max-width: 320px; min-height: 84px; padding: 16px 24px; border: 0; border-radius: 999px; background: #E9E3D2; color: #823D26; font: 800 1.25rem/1.35 'Inter', sans-serif; cursor: pointer; animation: menuPop 0.45s cubic-bezier(.34,1.56,.64,1) backwards; }
     .menu-btn:nth-of-type(1) { animation-delay: 0.1s; }
     .menu-btn:nth-of-type(2) { animation-delay: 0.2s; }
     .menu-btn:nth-of-type(3) { animation-delay: 0.3s; }
     .menu-btn:nth-of-type(4) { animation-delay: 0.4s; }
-    .menu-btn:hover { background: #B1E7DC; box-shadow: 0 8px 18px rgba(32,162,136, 0.22); transform: scale(1.05); }
-    .menu-btn:focus-visible { outline: 3px solid #20A288; outline-offset: 3px; }
+    .menu-btn:hover { background: #DED5BA; box-shadow: 0 8px 18px rgba(150,70,44, 0.22); transform: scale(1.05); }
+    .menu-btn:focus-visible { outline: 3px solid #96462C; outline-offset: 3px; }
     @keyframes menuPop { from { opacity: 0; transform: scale(0.75); } to { opacity: 1; transform: scale(1); } }
 
     /* ===== Pathog Rush ===== */
     .rush-open { width: 100%; max-width: 320px; min-height: 84px; padding: 16px 24px; border: 0; border-radius: 999px; background: #7FAEFF; color: #fff; font: 800 1.5rem/1.35 'Inter', sans-serif; cursor: pointer; }
     .rush-open:hover { background: #6A9CF5; }
     @media (min-width: 960px) { .rush-open { position: absolute; top: 76px; right: calc(100% + 36px); width: 250px; } }
-    #rush { position: fixed; inset: 0; z-index: 45; overflow-y: auto; background: #ECF9F7; display: none; padding: 20px 16px; }
+    #rush { position: fixed; inset: 0; z-index: 45; overflow-y: auto; background: #F7F5EE; display: none; padding: 20px 16px; }
     #rush.on { display: block; }
     .rush-box { max-width: 520px; margin: 0 auto; text-align: center; }
     .rush-stats { display: flex; justify-content: space-between; font-weight: 800; margin: 16px 0; font-variant-numeric: tabular-nums; }
-    .rush-clue { background: #F7FDFC; border: 2px solid #7FAEFF; border-radius: 24px; padding: 24px; font-size: 1.15rem; font-weight: 700; margin-bottom: 14px; }
-    .rush-btn { display: block; width: 100%; margin-top: 10px; padding: 14px; border-radius: 999px; border: 2px solid #C3DFD9; background: #CCEFE8; font-weight: 700; cursor: pointer; }
+    .rush-clue { background: #FCFBF8; border: 2px solid #7FAEFF; border-radius: 24px; padding: 24px; font-size: 1.15rem; font-weight: 700; margin-bottom: 14px; }
+    .rush-btn { display: block; width: 100%; margin-top: 10px; padding: 14px; border-radius: 999px; border: 2px solid #E1D9C1; background: #E9E3D2; font-weight: 700; cursor: pointer; }
     .rush-btn.ok { background: #EAF7EE; border-color: #27AE60; }
     .rush-btn.no { background: #FDECEA; border-color: #E74C3C; }
 
@@ -151,11 +151,11 @@
     /* ===== Pathog Rush: match the site colors ===== */
     #rush { background: var(--bg-cream); color: var(--text-slate); z-index: 25; }
     .germ { opacity: .18; }
-    .rush-clue { background: var(--card-cream); color: var(--text-slate); border: 2px solid var(--border-warm); box-shadow: 0 2px 10px rgba(32,162,136,.12); }
-    .rush-bar { background: #CFEAE5; }
+    .rush-clue { background: var(--card-cream); color: var(--text-slate); border: 2px solid var(--border-warm); box-shadow: 0 2px 10px rgba(150,70,44,.12); }
+    .rush-bar { background: #E9E3D0; }
     .rush-bar div { background: var(--accent-gold); }
-    .rush-btn { background: #CCEFE8; color: #406860; border-color: #C3DFD9; box-shadow: 0 4px 0 #ADDAD2; }
-    .rush-btn:hover:not(:disabled) { background: #B1E7DC; }
+    .rush-btn { background: #E9E3D2; color: #823D26; border-color: #E1D9C1; box-shadow: 0 4px 0 #D8CEAF; }
+    .rush-btn:hover:not(:disabled) { background: #DED5BA; }
     .rush-btn.ok { background: var(--correct-bg); border-color: var(--correct-border); }
     .rush-btn.no { background: var(--wrong-bg); border-color: var(--wrong-border); }
     .rush-rank { background: var(--card-cream); border: 1px solid var(--border-warm); }
@@ -181,6 +181,10 @@
     #rush-body [data-game]:nth-of-type(4) { background: #7B55C7; }
     #rush-body [data-game]:nth-of-type(5) { background: #B5651D; }
     #games-open { background: linear-gradient(135deg, #3F6FD8, #7B55C7); }
+    /* ===== Ivory and terracotta ===== */
+    :root { --bg-cream: #FAF9F5; --card-cream: #FFFFFF; --border-warm: #E8E6DC; --text-slate: #141413; --accent-gold: #C96442; --accent-gold-dark: #A94F31; }
+    html, body { background-color: #FAF9F5; color: #141413; }
+    h1, h2, h3, .rush-clue { font-family: Georgia, 'Times New Roman', serif; }
   </style>
 </head>
 <body class="min-h-screen">
@@ -192,8 +196,8 @@
       <h3 id="modal-title" class="text-lg font-bold text-[#2C3E50] mb-2">Confirm</h3>
       <p id="modal-body" class="text-sm text-[#566573] mb-6 leading-relaxed"></p>
       <div class="flex justify-end gap-2">
-        <button id="modal-cancel" class="px-4 py-2 rounded-xl text-sm font-semibold border border-[#ADDAD2] bg-[#ECF6F4] hover:bg-[#CFEAE5] transition">Cancel</button>
-        <button id="modal-confirm" class="px-4 py-2 rounded-xl text-sm font-semibold bg-[#20A288] text-white hover:bg-[#1C8872] transition">Confirm</button>
+        <button id="modal-cancel" class="px-4 py-2 rounded-xl text-sm font-semibold border border-[#D8CEAF] bg-[#F6F3EC] hover:bg-[#E9E3D0] transition">Cancel</button>
+        <button id="modal-confirm" class="px-4 py-2 rounded-xl text-sm font-semibold bg-[#96462C] text-white hover:bg-[#7F3B25] transition">Confirm</button>
       </div>
     </div>
   </div>
@@ -201,32 +205,32 @@
   <!-- ==================== 1. AUTH SCREEN ==================== -->
   <div id="auth-screen" class="min-h-screen flex items-center justify-center p-4 sm:p-6">
     <div class="cream-card rounded-3xl max-w-4xl w-full grid grid-cols-1 md:grid-cols-2 overflow-hidden shadow-xl animate-fade">
-      <div class="bg-[#B1E7DC]/50 p-7 sm:p-10 flex flex-col justify-between border-b md:border-b-0 md:border-r border-[#A7DFD4]">
+      <div class="bg-[#DED5BA]/50 p-7 sm:p-10 flex flex-col justify-between border-b md:border-b-0 md:border-r border-[#D8CEAE]">
         <div>
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F7FDFC] border border-[#99DACD] text-xs font-bold text-[#1C8872] mb-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FCFBF8] border border-[#E0A693] text-xs font-bold text-[#7F3B25] mb-5">
             <span>🩺</span> PNLE Mock Board Reviewer
           </div>
           <h1 class="text-2xl sm:text-3xl font-extrabold text-[#2C3E50] leading-tight mb-3">
             Nursing Licensure Practice Hub
           </h1>
           <p class="text-sm text-[#566573] leading-relaxed mb-6">
-            Warm cream interface for <strong>Nursing Practice I–V</strong> drills and <strong>RN Pedia (1–50)</strong> sets with instant clinical rationales and cross-device score sync.
+            Warm ivory interface for <strong>Nursing Practice I–V</strong> drills and <strong>50-item exams</strong> with instant clinical rationales and cross-device score sync.
           </p>
           <ul class="space-y-2.5 text-sm text-[#2C3E50]">
             <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>100 items per NP exam</strong> — 20 clinical situations × 5 consecutive items</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>50 items per RN Pedia set</strong> — Separate NP1–NP5 JSON decks</span></li>
+            <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>Quick 50-item exams</strong> — One for each of NP1–NP5</span></li>
             <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>9-Dot Pattern Lock</strong> — Synced per username</span></li>
           </ul>
         </div>
-        <div class="mt-8 pt-4 border-t border-[#99DACD] text-xs text-[#406860]">
+        <div class="mt-8 pt-4 border-t border-[#E0A693] text-xs text-[#823D26]">
           Accounts and scores sync to Google Sheets with local backup.
         </div>
       </div>
 
       <div class="p-7 sm:p-10 flex flex-col justify-center">
-        <div class="flex rounded-2xl bg-[#D5ECE8] p-1 mb-6">
-          <button id="auth-tab-signin" class="flex-1 py-2.5 text-sm font-bold rounded-xl transition bg-[#F7FDFC] text-[#2C3E50] shadow-sm">Sign In</button>
-          <button id="auth-tab-register" class="flex-1 py-2.5 text-sm font-bold rounded-xl transition text-[#406860] hover:text-[#2C3E50]">Create Account</button>
+        <div class="flex rounded-2xl bg-[#EBE6D6] p-1 mb-6">
+          <button id="auth-tab-signin" class="flex-1 py-2.5 text-sm font-bold rounded-xl transition bg-[#FCFBF8] text-[#2C3E50] shadow-sm">Sign In</button>
+          <button id="auth-tab-register" class="flex-1 py-2.5 text-sm font-bold rounded-xl transition text-[#823D26] hover:text-[#2C3E50]">Create Account</button>
         </div>
 
         <h2 id="auth-heading" class="text-xl font-bold text-[#2C3E50] mb-1">Welcome back, Future RN</h2>
@@ -235,28 +239,28 @@
         <div class="mb-4">
           <label for="auth-username" class="block text-xs font-bold uppercase tracking-wider text-[#566573] mb-1.5">Username</label>
           <input id="auth-username" type="text" autocomplete="off" placeholder="e.g. nurse_maria"
-            class="w-full px-4 py-2.5 rounded-xl border border-[#A8D7CE] bg-[#ECF6F4] text-sm text-[#2C3E50] focus:outline-none focus:ring-2 focus:ring-[#26BB9D] focus:bg-[#F7FDFC] transition" />
+            class="w-full px-4 py-2.5 rounded-xl border border-[#D6CBA9] bg-[#F6F3EC] text-sm text-[#2C3E50] focus:outline-none focus:ring-2 focus:ring-[#AE5233] focus:bg-[#FCFBF8] transition" />
           <p id="username-status" class="text-xs mt-1.5 hidden"></p>
         </div>
 
         <div class="mb-4">
           <div class="flex items-center justify-between mb-1.5">
             <label class="text-xs font-bold uppercase tracking-wider text-[#566573]">9-Dot Pattern Lock</label>
-            <button id="btn-clear-pattern" type="button" class="text-xs font-semibold text-[#1C8872] hover:underline">Clear Pattern</button>
+            <button id="btn-clear-pattern" type="button" class="text-xs font-semibold text-[#7F3B25] hover:underline">Clear Pattern</button>
           </div>
-          <div class="rounded-2xl bg-[#ECF6F4] border border-[#B0DDD4] p-3 flex flex-col items-center">
+          <div class="rounded-2xl bg-[#F6F3EC] border border-[#DAD0B3] p-3 flex flex-col items-center">
             <svg id="pattern-pad" viewBox="0 0 240 240" class="w-56 h-56 sm:w-60 sm:h-60 cursor-crosshair">
               <g id="pattern-lines"></g>
-              <line id="pattern-live-line" x1="0" y1="0" x2="0" y2="0" stroke="#20A288" stroke-width="5" stroke-linecap="round" opacity="0" />
+              <line id="pattern-live-line" x1="0" y1="0" x2="0" y2="0" stroke="#96462C" stroke-width="5" stroke-linecap="round" opacity="0" />
               <g id="pattern-dots"></g>
             </svg>
-            <div id="pattern-hint" class="text-xs text-[#406860] mt-1 font-medium">Drag across at least 4 dots to draw your pattern</div>
+            <div id="pattern-hint" class="text-xs text-[#823D26] mt-1 font-medium">Drag across at least 4 dots to draw your pattern</div>
           </div>
         </div>
 
         <div id="auth-error" class="hidden mb-4 p-3 rounded-xl bg-[#FDECEA] border border-[#F5B7B1] text-xs font-semibold text-[#922B21]"></div>
 
-        <button id="auth-submit-btn" type="button" class="w-full py-3 rounded-xl bg-[#20A288] hover:bg-[#1C8872] text-white font-bold text-sm shadow-md transition active:scale-[0.99]">
+        <button id="auth-submit-btn" type="button" class="w-full py-3 rounded-xl bg-[#96462C] hover:bg-[#7F3B25] text-white font-bold text-sm shadow-md transition active:scale-[0.99]">
           Sign In
         </button>
       </div>
@@ -265,19 +269,19 @@
 
   <!-- ==================== 2. MAIN APP ==================== -->
   <div id="app-screen" class="hidden min-h-screen flex flex-col">
-    <header id="dashboard-header" class="sticky top-0 z-30 bg-[#F7FDFC]/95 backdrop-blur border-b border-[#B1E1D7]">
+    <header id="dashboard-header" class="sticky top-0 z-30 bg-[#FCFBF8]/95 backdrop-blur border-b border-[#DCD2B6]">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
         <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-[#B1E7DC] border border-[#74D2BF] flex items-center justify-center text-xl">🩺</div>
+          <div class="w-10 h-10 rounded-xl bg-[#DED5BA] border border-[#D68A70] flex items-center justify-center text-xl">🩺</div>
           <div>
             <div class="font-extrabold text-base sm:text-lg leading-tight text-[#2C3E50]">PNLE Practice Exam Hub</div>
-            <div class="text-xs text-[#566573]">Signed in as <strong id="current-user-label" class="text-[#1C8872]"></strong></div>
+            <div class="text-xs text-[#566573]">Signed in as <strong id="current-user-label" class="text-[#7F3B25]"></strong></div>
           </div>
         </div>
         <div class="flex items-center gap-2 ml-auto">
-        <button id="btn-menu" class="hidden px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#ADDAD2] bg-[#B1E7DC] hover:bg-[#7CE4CF] text-[#2C3E50] transition">← Menu</button>
-        <button type="button" id="btn-night" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#ADDAD2] bg-[#ECF6F4] text-[#2C3E50]"></button>
-        <button id="btn-logout" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#ADDAD2] bg-[#ECF6F4] hover:bg-[#CFEAE5] text-[#2C3E50] transition">
+        <button id="btn-menu" class="hidden px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#D8CEAF] bg-[#DED5BA] hover:bg-[#DB9A85] text-[#2C3E50] transition">← Menu</button>
+        <button type="button" id="btn-night" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#D8CEAF] bg-[#F6F3EC] text-[#2C3E50]"></button>
+        <button id="btn-logout" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#D8CEAF] bg-[#F6F3EC] hover:bg-[#E9E3D0] text-[#2C3E50] transition">
           Log Out
         </button>
         </div>
@@ -296,17 +300,17 @@
         <button type="button" id="lab-open" class="rush-open">🚨 LAB<br>ALARM</button>
         <button type="button" id="match-open" class="rush-open">🃏 MEMORY<br>MATCH</button>
         <button type="button" class="menu-btn" data-section="np">NP 1 - NP 5<br>MOCK EXAMS</button>
-        <button type="button" class="menu-btn" data-section="rnpedia">RN PEDIA<br>MOCK EXAMS</button>
+        <button type="button" class="menu-btn" data-section="rnpedia">50-ITEM<br>MOCK EXAMS</button>
         <button type="button" class="menu-btn" data-section="lab">LAB VALUES</button>
         <button type="button" class="menu-btn" data-section="signs">TRIADS AND<br>SIGNS</button>
       </div>
     </div>
 
     <main id="dashboard-view" class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
-      <!-- Dynamic Top Info Banner (different per NP and for RN Pedia) -->
+      <!-- Dynamic Top Info Banner (different per NP and for 50-Item) -->
       <section id="tab-info-banner" class="cream-card rounded-3xl p-6 sm:p-7 animate-fade"></section>
 
-      <!-- Active NP Hero OR RN Pedia 5-Set Grid -->
+      <!-- Active NP Hero OR 50-Item 5-Set Grid -->
       <div id="np-hero-card" class="space-y-4 animate-fade"></div>
 
       <!-- Attempt History Section -->
@@ -321,10 +325,10 @@
 
     <!-- ==================== 3. ACTIVE EXAM VIEW ==================== -->
     <div id="exam-view" class="hidden flex-1 flex flex-col">
-      <div class="sticky top-0 z-30 bg-[#F7FDFC]/95 backdrop-blur border-b border-[#B0DDD4] shadow-sm">
+      <div class="sticky top-0 z-30 bg-[#FCFBF8]/95 backdrop-blur border-b border-[#DAD0B3] shadow-sm">
         <div class="max-w-5xl mx-auto px-3 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-2">
           <div class="flex items-center gap-2.5 min-w-0">
-            <button id="btn-exit-exam" class="px-2.5 py-1.5 rounded-lg border border-[#ADDAD2] bg-[#ECF6F4] hover:bg-[#CFEAE5] text-xs font-bold text-[#2C3E50] transition">← Tabs</button>
+            <button id="btn-exit-exam" class="px-2.5 py-1.5 rounded-lg border border-[#D8CEAF] bg-[#F6F3EC] hover:bg-[#E9E3D0] text-xs font-bold text-[#2C3E50] transition">← Tabs</button>
             <div class="min-w-0">
               <div id="exam-bar-title" class="text-sm sm:text-base font-extrabold text-[#2C3E50] truncate">Nursing Practice I</div>
               <div class="text-[11px] text-[#566573] flex items-center gap-2">
@@ -335,29 +339,29 @@
             </div>
           </div>
           <div class="flex items-center gap-2">
-            <div class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-[#ECF6F4] border border-[#ADDAD2]">
+            <div class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-[#F6F3EC] border border-[#D8CEAF]">
               <span class="text-xs">⏱</span>
               <span id="exam-timer" class="text-xs sm:text-sm font-mono font-bold text-[#2C3E50]">02:00:00</span>
-              <button id="btn-timer-toggle" class="ml-1 text-[11px] font-bold text-[#1C8872] hover:underline">Pause</button>
+              <button id="btn-timer-toggle" class="ml-1 text-[11px] font-bold text-[#7F3B25] hover:underline">Pause</button>
             </div>
-            <button id="btn-open-nav" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[#B1E7DC] hover:bg-[#7CE4CF] border border-[#6ECFBC] text-[#2C3E50] transition">Grid</button>
-            <button id="btn-finish-exam" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[#20A288] hover:bg-[#1C8872] text-white transition">Finish</button>
+            <button id="btn-open-nav" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[#DED5BA] hover:bg-[#DB9A85] border border-[#D48469] text-[#2C3E50] transition">Grid</button>
+            <button id="btn-finish-exam" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[#96462C] hover:bg-[#7F3B25] text-white transition">Finish</button>
           </div>
         </div>
-        <div class="h-1.5 w-full bg-[#CFEAE5]">
+        <div class="h-1.5 w-full bg-[#E9E3D0]">
           <div id="exam-progress-bar" class="h-full bg-[#27AE60] transition-all duration-300" style="width: 0%"></div>
         </div>
       </div>
 
-      <div id="review-banner" class="hidden bg-[#B1E7DC]/70 border-b border-[#6ECFBC]">
+      <div id="review-banner" class="hidden bg-[#DED5BA]/70 border-b border-[#D48469]">
         <div class="max-w-5xl mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
           <div class="font-semibold text-[#2C3E50]">📋 <strong>Review Mode:</strong> Viewing completed exam results and rationales.</div>
           <div class="flex items-center gap-2">
             <label class="inline-flex items-center gap-1.5 cursor-pointer font-semibold">
-              <input id="toggle-all-rationales" type="checkbox" class="rounded accent-[#20A288]" checked />
+              <input id="toggle-all-rationales" type="checkbox" class="rounded accent-[#96462C]" checked />
               <span>Show All Rationales</span>
             </label>
-            <button id="btn-back-to-results" class="px-2.5 py-1 rounded-lg bg-[#F7FDFC] border border-[#6ECFBC] font-bold hover:bg-[#ECF6F4]">Summary</button>
+            <button id="btn-back-to-results" class="px-2.5 py-1 rounded-lg bg-[#FCFBF8] border border-[#D48469] font-bold hover:bg-[#F6F3EC]">Summary</button>
           </div>
         </div>
       </div>
@@ -377,19 +381,19 @@
 
   <!-- Navigator Drawer -->
   <div id="nav-drawer-overlay" class="fixed inset-0 z-40 hidden bg-slate-900/35 backdrop-blur-sm">
-    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-[#F7FDFC] border-l border-[#B0DDD4] shadow-2xl flex flex-col">
-      <div class="p-4 border-b border-[#B0DDD4] flex items-center justify-between">
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-[#FCFBF8] border-l border-[#DAD0B3] shadow-2xl flex flex-col">
+      <div class="p-4 border-b border-[#DAD0B3] flex items-center justify-between">
         <div>
           <h3 id="nav-drawer-title" class="font-bold text-base text-[#2C3E50]">Question Navigator</h3>
           <p class="text-[11px] text-[#566573]">Click any item number to jump directly to it.</p>
         </div>
-        <button id="btn-close-nav" class="p-2 rounded-lg hover:bg-[#CFEAE5] font-bold text-[#2C3E50]">✕</button>
+        <button id="btn-close-nav" class="p-2 rounded-lg hover:bg-[#E9E3D0] font-bold text-[#2C3E50]">✕</button>
       </div>
-      <div class="px-4 py-2.5 bg-[#ECF6F4] border-b border-[#B0DDD4] flex flex-wrap gap-3 text-[11px] font-semibold">
+      <div class="px-4 py-2.5 bg-[#F6F3EC] border-b border-[#DAD0B3] flex flex-wrap gap-3 text-[11px] font-semibold">
         <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-[#27AE60] inline-block"></span> Correct</span>
         <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-[#E74C3C] inline-block"></span> Incorrect</span>
-        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-[#2ED7B5] inline-block"></span> Flagged</span>
-        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-[#D1E8E3] border border-[#95CEC3] inline-block"></span> Unanswered</span>
+        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-[#C7603E] inline-block"></span> Flagged</span>
+        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-[#E9E3D0] border border-[#DC9C87] inline-block"></span> Unanswered</span>
       </div>
       <div id="nav-grid" class="flex-1 overflow-y-auto p-4 grid grid-cols-5 sm:grid-cols-10 gap-2 content-start"></div>
     </div>
@@ -430,8 +434,8 @@
         body: 'Situational drills on electrolytes, ABGs, blood counts, coagulation, organ function, and drug levels.' },
       SIGNS: { title: 'Triads & Signs', badge: '50 Items • 30 Minutes',
         body: 'High-yield triads, named signs, and classic findings, with a searchable-by-eye cheat sheet.' },
-      RNPEDIA: { title: 'RN Pedia exams (NP1 – NP5 • 1–50)', badge: '50 Items Each',
-                body: 'Separate 50-item situational quizzes covering RN Pedia’s PNLE practice sets across Nursing Practice I through V.<br><span class="block mt-2 text-xs">Source credit: The RN Pedia sets use practice questions from RNpedia (rnpedia.com). Rights belong to their respective owners. This is a non-commercial study tool for personal use among friends and is not affiliated with or endorsed by RNpedia.' }
+      RNPEDIA: { title: '50-Item Exams (NP1 – NP5)', badge: '50 Items Each',
+                body: 'Shorter 50-item exams for each Nursing Practice, mixing new questions with your NP banks.' }
     };
 
     const EXTERNAL_DECK_MAP = {
@@ -443,11 +447,11 @@
     };
 
     const RNPEDIA_DECK_MAP = {
-      NP1: ['./data/rnpedia_np1.json'],
-      NP2: ['./data/rnpedia_np2.json'],
-      NP3: ['./data/rnpedia_np3.json'],
-      NP4: ['./data/rnpedia_np4.json'],
-      NP5: ['./data/rnpedia_np5.json']
+      NP1: ['./data/np1.json', './data/np1_2.json', './data/rnpedia_np1.json'],
+      NP2: ['./data/np2.json', './data/np2_2.json', './data/rnpedia_np2.json'],
+      NP3: ['./data/np3.json', './data/np3_2.json', './data/rnpedia_np3.json'],
+      NP4: ['./data/np4.json', './data/np4_2.json', './data/rnpedia_np4.json'],
+      NP5: ['./data/np5.json', './data/rnpedia_np5.json']
     };
 
     const LAB_REFERENCE = [["Electrolytes", [["Sodium", "135–145 mEq/L"], ["Potassium", "3.5–5.0 mEq/L"], ["Chloride", "98–106 mEq/L"], ["Calcium (total)", "8.5–10.5 mg/dL"], ["Magnesium", "1.5–2.5 mEq/L"], ["Phosphorus", "2.5–4.5 mg/dL"]]], ["ABG", [["pH", "7.35–7.45"], ["PaCO2", "35–45 mmHg"], ["HCO3", "22–26 mEq/L"], ["PaO2", "80–100 mmHg"], ["SaO2", "95–100%"]]], ["Blood counts", [["Hemoglobin (M)", "13.5–17.5 g/dL"], ["Hemoglobin (F)", "12.0–15.5 g/dL"], ["Hematocrit (M)", "41–50%"], ["Hematocrit (F)", "36–44%"], ["WBC", "5,000–10,000/mm³"], ["Platelets", "150,000–450,000/mm³"]]], ["Coagulation", [["PT", "11–13.5 sec"], ["INR on warfarin (AF)", "2.0–3.0"], ["aPTT", "25–35 sec"], ["aPTT on heparin", "1.5–2.5 × control"]]], ["Kidney, glucose, liver", [["BUN", "10–20 mg/dL"], ["Creatinine", "0.6–1.2 mg/dL"], ["Fasting glucose", "70–99 mg/dL"], ["HbA1c (normal)", "below 5.7%"], ["Albumin", "3.5–5.0 g/dL"]]], ["Drug levels", [["Digoxin", "0.5–2.0 ng/mL"], ["Lithium", "0.6–1.2 mEq/L"], ["Phenytoin", "10–20 mcg/mL"], ["Theophylline", "10–20 mcg/mL"], ["Magnesium (preeclampsia)", "4–7 mEq/L"]]]];
@@ -772,7 +776,7 @@
     function showToast(msg, type = 'info') {
       const container = document.getElementById('toast-container');
       const el = document.createElement('div');
-      const colors = { info: 'bg-[#2C3E50] text-white', success: 'bg-[#1E8449] text-white', error: 'bg-[#922B21] text-white', warning: 'bg-[#20A288] text-white' };
+      const colors = { info: 'bg-[#2C3E50] text-white', success: 'bg-[#1E8449] text-white', error: 'bg-[#922B21] text-white', warning: 'bg-[#96462C] text-white' };
       el.className = `px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold shadow-lg animate-fade ${colors[type] || colors.info}`;
       el.textContent = msg;
       container.appendChild(el);
@@ -809,11 +813,11 @@
         const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
         const outer = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
         outer.setAttribute('cx', d.x); outer.setAttribute('cy', d.y); outer.setAttribute('r', '20');
-        outer.setAttribute('fill', '#F7FDFC'); outer.setAttribute('stroke', '#93CCC0'); outer.setAttribute('stroke-width', '2.5');
+        outer.setAttribute('fill', '#FCFBF8'); outer.setAttribute('stroke', '#DB9A84'); outer.setAttribute('stroke-width', '2.5');
         outer.setAttribute('class', 'dot-ring'); outer.setAttribute('id', `dot-outer-${d.id}`);
         const inner = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
         inner.setAttribute('cx', d.x); inner.setAttribute('cy', d.y); inner.setAttribute('r', '6.5');
-        inner.setAttribute('fill', '#1C8872'); inner.setAttribute('id', `dot-inner-${d.id}`);
+        inner.setAttribute('fill', '#7F3B25'); inner.setAttribute('id', `dot-inner-${d.id}`);
         g.appendChild(outer); g.appendChild(inner); dotsGroup.appendChild(g);
       });
       const svg = document.getElementById('pattern-pad');
@@ -841,20 +845,20 @@
         const a = DOT_COORDS[selectedPattern[i]], b = DOT_COORDS[selectedPattern[i + 1]];
         const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
         line.setAttribute('x1', a.x); line.setAttribute('y1', a.y); line.setAttribute('x2', b.x); line.setAttribute('y2', b.y);
-        line.setAttribute('stroke', '#20A288'); line.setAttribute('stroke-width', '6'); line.setAttribute('stroke-linecap', 'round');
+        line.setAttribute('stroke', '#96462C'); line.setAttribute('stroke-width', '6'); line.setAttribute('stroke-linecap', 'round');
         linesGroup.appendChild(line);
       }
       DOT_COORDS.forEach(d => {
         const active = selectedPattern.includes(d.id);
         const outer = document.getElementById(`dot-outer-${d.id}`), inner = document.getElementById(`dot-inner-${d.id}`);
-        outer.setAttribute('fill', active ? '#B1E7DC' : '#F7FDFC');
-        outer.setAttribute('stroke', active ? '#20A288' : '#93CCC0');
+        outer.setAttribute('fill', active ? '#DED5BA' : '#FCFBF8');
+        outer.setAttribute('stroke', active ? '#96462C' : '#DB9A84');
         outer.setAttribute('r', active ? '22' : '20');
-        inner.setAttribute('fill', active ? '#176E5D' : '#1C8872');
+        inner.setAttribute('fill', active ? '#67301E' : '#7F3B25');
       });
       const hint = document.getElementById('pattern-hint');
-      if (selectedPattern.length === 0) { hint.textContent = 'Drag across at least 4 dots to draw your pattern'; hint.className = 'text-xs text-[#406860] mt-1 font-medium'; }
-      else if (selectedPattern.length < 4) { hint.textContent = `${selectedPattern.length} dot${selectedPattern.length > 1 ? 's' : ''} connected — need at least 4`; hint.className = 'text-xs text-[#20A288] mt-1 font-semibold'; }
+      if (selectedPattern.length === 0) { hint.textContent = 'Drag across at least 4 dots to draw your pattern'; hint.className = 'text-xs text-[#823D26] mt-1 font-medium'; }
+      else if (selectedPattern.length < 4) { hint.textContent = `${selectedPattern.length} dot${selectedPattern.length > 1 ? 's' : ''} connected — need at least 4`; hint.className = 'text-xs text-[#96462C] mt-1 font-semibold'; }
       else { hint.textContent = `Pattern ready (${selectedPattern.length} dots connected)`; hint.className = 'text-xs text-[#1E8449] mt-1 font-semibold'; }
     }
 
@@ -883,8 +887,8 @@
     function setAuthMode(mode) {
       authMode = mode;
       const isIn = mode === 'signin';
-      document.getElementById('auth-tab-signin').className = `flex-1 py-2.5 text-sm font-bold rounded-xl transition ${isIn ? 'bg-[#F7FDFC] text-[#2C3E50] shadow-sm' : 'text-[#406860] hover:text-[#2C3E50]'}`;
-      document.getElementById('auth-tab-register').className = `flex-1 py-2.5 text-sm font-bold rounded-xl transition ${!isIn ? 'bg-[#F7FDFC] text-[#2C3E50] shadow-sm' : 'text-[#406860] hover:text-[#2C3E50]'}`;
+      document.getElementById('auth-tab-signin').className = `flex-1 py-2.5 text-sm font-bold rounded-xl transition ${isIn ? 'bg-[#FCFBF8] text-[#2C3E50] shadow-sm' : 'text-[#823D26] hover:text-[#2C3E50]'}`;
+      document.getElementById('auth-tab-register').className = `flex-1 py-2.5 text-sm font-bold rounded-xl transition ${!isIn ? 'bg-[#FCFBF8] text-[#2C3E50] shadow-sm' : 'text-[#823D26] hover:text-[#2C3E50]'}`;
       document.getElementById('auth-heading').textContent = isIn ? 'Welcome back, Future RN' : 'Create Your Account';
       document.getElementById('auth-subheading').textContent = isIn ? 'Enter your username and draw your 9-dot pattern to continue.' : 'Pick a unique username and draw a 9-dot pattern (min 4 dots).';
       document.getElementById('auth-submit-btn').textContent = isIn ? 'Sign In' : 'Create Account & Start';
@@ -984,12 +988,14 @@
         ? (RNPEDIA_DECK_MAP[npId] || [])
         : ((EXTERNAL_DECK_MAP[npId] && (EXTERNAL_DECK_MAP[npId][bankMode] || EXTERNAL_DECK_MAP[npId].combined)) || []);
 
-      const templates = await loadFiles(files, source === 'rnpedia' ? `RN Pedia ${npId}` : npId);
+      const templates = await loadFiles(files, source === 'rnpedia' ? `50-Item ${npId}` : npId);
       const seenTopicMap = new Map();
       templates.forEach(t => {
         const key = `${t.topic}::${(t.items[0] && t.items[0].stem) || ''}`;
         if (!seenTopicMap.has(key)) seenTopicMap.set(key, t);
       });
+      const fresh = new Set();
+      if (source === 'rnpedia') (await loadFiles(['./data/items50.json', `./data/mock50_${npId.toLowerCase()}.json`], npId)).filter(t => t.topic.startsWith(npId)).forEach(t => { seenTopicMap.set(t.topic, t); if (t.topic.includes('Mock')) fresh.add(t.topic); });
       const uniquePool = shuffleArray(Array.from(seenTopicMap.values()));
 
       const historyKey = source === 'signs' ? 'SIGNS' : source === 'lab' ? 'LAB' : source === 'rnpedia' ? `RNP_${npId}` : npId;
@@ -998,7 +1004,7 @@
       try { seenSet = new Set(JSON.parse(localStorage.getItem(seenKey) || '[]')); } catch (_) {}
 
       const ranked = uniquePool.map(t => ({ t, seen: seenSet.has(t.topic) ? 1 : 0, r: Math.random() }))
-        .sort((a, b) => (a.seen - b.seen) || (a.r - b.r)).map(x => x.t);
+        .sort((a, b) => (a.seen - b.seen) || (fresh.has(b.t.topic) - fresh.has(a.t.topic)) || (a.r - b.r)).map(x => x.t);
 
       const chosenSituations = ranked.slice(0, situationLimit);
       const situations = [], items = [], nextSeen = new Set(seenSet);
@@ -1029,7 +1035,7 @@
         source,
         npId,
         historyKey,
-        npTitle: source === 'signs' ? 'Triads & Signs' : source === 'lab' ? 'Lab Values' : source === 'rnpedia' ? `RN Pedia — ${cat.title}` : cat.title,
+        npTitle: source === 'signs' ? 'Triads & Signs' : source === 'lab' ? 'Lab Values' : source === 'rnpedia' ? `50-Item — ${cat.title}` : cat.title,
         npSubtitle: source === 'signs' ? '50-Item Drill' : source === 'lab' ? '50-Item Drill' : source === 'rnpedia' ? `50-Item Set (${cat.short})` : cat.subtitle,
         startedAt: new Date().toISOString(),
         finishedAt: null,
@@ -1050,7 +1056,7 @@
         const active = !isRnPediaTab && !isLabTab && !isSignsTab && cat.id === activeTabId;
         const btn = document.createElement('button');
         btn.className = `px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap border-b-2 ${
-          active ? 'bg-[#B1E7DC]/70 border-[#20A288] text-[#2C3E50]' : 'border-transparent text-[#406860] hover:bg-[#DEF3EF] hover:text-[#2C3E50]'
+          active ? 'bg-[#DED5BA]/70 border-[#96462C] text-[#2C3E50]' : 'border-transparent text-[#823D26] hover:bg-[#F0ECE1] hover:text-[#2C3E50]'
         }`;
         btn.textContent = `${cat.icon} ${cat.short}`;
         btn.onclick = () => { isRnPediaTab = false; isLabTab = false; isSignsTab = false; activeTabId = cat.id; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
@@ -1067,7 +1073,7 @@
             <h1 class="text-2xl font-extrabold text-[#2C3E50] mb-1.5">${info.title}</h1>
             <p class="text-sm text-[#566573] leading-relaxed max-w-3xl">${info.body}</p>
           </div>
-          <span class="px-3 py-1 rounded-full bg-[#B1E7DC] border border-[#74D2BF] text-xs font-bold text-[#176E5D]">${info.badge}</span>
+          <span class="px-3 py-1 rounded-full bg-[#DED5BA] border border-[#D68A70] text-xs font-bold text-[#67301E]">${info.badge}</span>
         </div>
       `;
     }
@@ -1082,12 +1088,12 @@
         hero.innerHTML = `
           <div class="cream-card rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
             <div class="text-sm text-[#566573]">Best: <strong class="text-[#1E8449]">${best !== null ? best + '/50' : '—'}</strong> • Attempts: <strong>${hist.length}</strong></div>
-            <button id="btn-start-signs" class="py-3 px-5 rounded-2xl bg-[#20A288] hover:bg-[#1C8872] text-white font-bold text-sm">START 50-ITEM SIGNS EXAM</button>
+            <button id="btn-start-signs" class="py-3 px-5 rounded-2xl bg-[#96462C] hover:bg-[#7F3B25] text-white font-bold text-sm">START 50-ITEM SIGNS EXAM</button>
           </div>
           <details class="cream-card rounded-3xl p-6">
             <summary class="cursor-pointer font-bold text-[#2C3E50]">📋 Cheat sheet: 100 triads and signs</summary>${SIGNS_REFERENCE.map(([group, rows]) => `
-            <h4 class="text-sm font-extrabold text-[#176E5D] mt-4 mb-1.5">${group}</h4>${rows.map(([name, value]) => `
-            <div class="text-xs py-1 border-b border-[#C6E3DD]"><strong>${name}:</strong> ${value}</div>`).join('')}`).join('')}
+            <h4 class="text-sm font-extrabold text-[#67301E] mt-4 mb-1.5">${group}</h4>${rows.map(([name, value]) => `
+            <div class="text-xs py-1 border-b border-[#E3DCC6]"><strong>${name}:</strong> ${value}</div>`).join('')}`).join('')}
           </details>`;
         document.getElementById('btn-start-signs').onclick = () => startExam({ source: 'signs', npId: 'NP3', situationLimit: 10 });
         return;
@@ -1099,13 +1105,13 @@
         hero.innerHTML = `
           <div class="cream-card rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
             <div class="text-sm text-[#566573]">Best: <strong class="text-[#1E8449]">${best !== null ? best + '/50' : '—'}</strong> • Attempts: <strong>${hist.length}</strong></div>
-            <button id="btn-start-lab" class="py-3 px-5 rounded-2xl bg-[#20A288] hover:bg-[#1C8872] text-white font-bold text-sm">START 50-ITEM LAB EXAM</button>
+            <button id="btn-start-lab" class="py-3 px-5 rounded-2xl bg-[#96462C] hover:bg-[#7F3B25] text-white font-bold text-sm">START 50-ITEM LAB EXAM</button>
           </div>
           <details class="cream-card rounded-3xl p-6">
             <summary class="cursor-pointer font-bold text-[#2C3E50]">📋 Reference sheet (adult values; ranges vary by laboratory)</summary>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">${LAB_REFERENCE.map(([group, rows]) => `
-              <div><h4 class="text-sm font-extrabold text-[#176E5D] mb-1.5">${group}</h4>${rows.map(([name, value]) => `
-                <div class="flex justify-between gap-3 text-xs py-1 border-b border-[#C6E3DD]"><span>${name}</span><strong class="text-right">${value}</strong></div>`).join('')}
+              <div><h4 class="text-sm font-extrabold text-[#67301E] mb-1.5">${group}</h4>${rows.map(([name, value]) => `
+                <div class="flex justify-between gap-3 text-xs py-1 border-b border-[#E3DCC6]"><span>${name}</span><strong class="text-right">${value}</strong></div>`).join('')}
               </div>`).join('')}
             </div>
           </details>`;
@@ -1122,17 +1128,17 @@
           return `
             <div class="cream-card rounded-3xl p-5 flex flex-col justify-between gap-4">
               <div>
-                <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#B1E7DC]/70 border border-[#99DACD] text-xs font-bold text-[#176E5D] mb-2">
-                  <span>${cat.icon}</span> ${cat.short} • 50 Items (1–50)
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#DED5BA]/70 border border-[#E0A693] text-xs font-bold text-[#67301E] mb-2">
+                  <span>${cat.icon}</span> ${cat.short} • 50 Items
                 </div>
-                <h2 class="text-lg font-extrabold text-[#2C3E50]">RN Pedia — ${cat.title}</h2>
+                <h2 class="text-lg font-extrabold text-[#2C3E50]">50-Item — ${cat.title}</h2>
                 <p class="text-xs text-[#566573] mt-1 leading-relaxed">${cat.description}</p>
               </div>
-              <div class="flex items-center justify-between gap-3 pt-2 border-t border-[#C6E3DD]">
+              <div class="flex items-center justify-between gap-3 pt-2 border-t border-[#E3DCC6]">
                 <div class="text-xs text-[#566573]">Best: <strong class="text-[#1E8449]">${best !== null ? best + '/' + total : '—'}</strong> • Attempts: <strong>${hist.length}</strong></div>
                 <div class="flex gap-2">
-                  <button data-rnp-hist="${histKey}" class="px-3 py-2 rounded-xl bg-[#ECF6F4] border border-[#ADDAD2] text-xs font-bold text-[#2C3E50] hover:bg-[#CFEAE5]">History</button>
-                  <button data-rnp-start="${cat.id}" class="px-3.5 py-2 rounded-xl bg-[#20A288] hover:bg-[#1C8872] text-white text-xs font-bold">Start 50-Item</button>
+                  <button data-rnp-hist="${histKey}" class="px-3 py-2 rounded-xl bg-[#F6F3EC] border border-[#D8CEAF] text-xs font-bold text-[#2C3E50] hover:bg-[#E9E3D0]">History</button>
+                  <button data-rnp-start="${cat.id}" class="px-3.5 py-2 rounded-xl bg-[#96462C] hover:bg-[#7F3B25] text-white text-xs font-bold">Start 50-Item</button>
                 </div>
               </div>
             </div>
@@ -1160,30 +1166,30 @@
         <div class="cream-card rounded-3xl overflow-hidden">
           <div class="p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div class="flex-1">
-              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#B1E7DC]/60 border border-[#99DACD] text-xs font-bold text-[#176E5D] mb-3">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#DED5BA]/60 border border-[#E0A693] text-xs font-bold text-[#67301E] mb-3">
                 <span>${cat.icon}</span> ${cat.short} • 100 Items • 20 Situations
               </div>
               <h2 class="text-2xl sm:text-3xl font-extrabold text-[#2C3E50] mb-1">${cat.title}</h2>
-              <p class="text-sm font-semibold text-[#1C8872] mb-3">${cat.subtitle}</p>
+              <p class="text-sm font-semibold text-[#7F3B25] mb-3">${cat.subtitle}</p>
               <p class="text-sm text-[#566573] leading-relaxed max-w-2xl">${cat.description}</p>
             </div>
             <div class="flex flex-col gap-3 min-w-[230px]">
               <div class="grid grid-cols-2 gap-2">
-                <div class="rounded-2xl bg-[#ECF6F4] border border-[#B0DDD4] p-3 text-center">
-                  <div class="text-[11px] font-bold uppercase text-[#406860]">Best Score</div>
+                <div class="rounded-2xl bg-[#F6F3EC] border border-[#DAD0B3] p-3 text-center">
+                  <div class="text-[11px] font-bold uppercase text-[#823D26]">Best Score</div>
                   <div class="text-xl font-extrabold text-[#1E8449] mt-0.5">${bestScore !== null ? bestScore + '/100' : '—'}</div>
                 </div>
-                <div class="rounded-2xl bg-[#ECF6F4] border border-[#B0DDD4] p-3 text-center">
-                  <div class="text-[11px] font-bold uppercase text-[#406860]">Attempts</div>
+                <div class="rounded-2xl bg-[#F6F3EC] border border-[#DAD0B3] p-3 text-center">
+                  <div class="text-[11px] font-bold uppercase text-[#823D26]">Attempts</div>
                   <div class="text-xl font-extrabold text-[#2C3E50] mt-0.5">${history.length}</div>
                 </div>
               </div>
-              <button id="btn-start-exam" class="w-full py-3.5 px-5 rounded-2xl bg-[#20A288] hover:bg-[#1C8872] text-white font-bold text-sm shadow-md transition active:scale-[0.98]">
+              <button id="btn-start-exam" class="w-full py-3.5 px-5 rounded-2xl bg-[#96462C] hover:bg-[#7F3B25] text-white font-bold text-sm shadow-md transition active:scale-[0.98]">
                 START NEW 100-ITEM EXAM
               </button>
             </div>
           </div>
-          <button id="btn-jump-history" type="button" class="w-full py-2.5 px-6 bg-[#B1E7DC]/85 hover:bg-[#7CE4CF] border-t border-[#99DACD] text-xs sm:text-sm font-extrabold text-[#176E5D] transition">
+          <button id="btn-jump-history" type="button" class="w-full py-2.5 px-6 bg-[#DED5BA]/85 hover:bg-[#DB9A85] border-t border-[#E0A693] text-xs sm:text-sm font-extrabold text-[#67301E] transition">
             View ${cat.short} attempt history scores
           </button>
         </div>
@@ -1194,20 +1200,20 @@
 
     function renderHistory() {
       const key = isSignsTab ? 'SIGNS' : isLabTab ? 'LAB' : isRnPediaTab ? rnPediaHistoryKey : activeTabId;
-      const label = key === 'SIGNS' ? 'Triads & Signs' : key === 'LAB' ? 'Lab Values' : key.startsWith('RNP_') ? `RN Pedia ${key.replace('RNP_', '')}` : key;
+      const label = key === 'SIGNS' ? 'Triads & Signs' : key === 'LAB' ? 'Lab Values' : key.startsWith('RNP_') ? `50-Item ${key.replace('RNP_', '')}` : key;
       const userData = getUserData();
       const history = (userData && userData.history && userData.history[key]) || [];
       document.getElementById('history-subtitle').textContent = `${history.length} recorded attempt${history.length === 1 ? '' : 's'} for ${label}`;
       const list = document.getElementById('history-list');
       if (!history.length) {
-        list.innerHTML = `<div class="rounded-2xl bg-[#ECF6F4] border border-dashed border-[#A8D7CE] p-8 text-center"><div class="text-2xl mb-2">📝</div><div class="text-sm font-bold text-[#2C3E50]">No attempts yet for ${label}</div></div>`;
+        list.innerHTML = `<div class="rounded-2xl bg-[#F6F3EC] border border-dashed border-[#D6CBA9] p-8 text-center"><div class="text-2xl mb-2">📝</div><div class="text-sm font-bold text-[#2C3E50]">No attempts yet for ${label}</div></div>`;
         return;
       }
       list.innerHTML = `<div class="space-y-2.5">${history.slice().reverse().map((h, idx) => {
         const total = h.total || 100;
         const pct = Math.round((h.score / total) * 100);
         const pass = pct >= 75;
-        return `<div class="rounded-2xl bg-[#ECF6F4] border border-[#C3DFD9] p-4 flex flex-wrap items-center justify-between gap-3">
+        return `<div class="rounded-2xl bg-[#F6F3EC] border border-[#E1D9C1] p-4 flex flex-wrap items-center justify-between gap-3">
           <div><div class="text-sm font-bold text-[#2C3E50]">Attempt #${history.length - idx} — ${label}</div><div class="text-xs text-[#566573]">${new Date(h.date).toLocaleString()} • Answered: ${h.answered}/${total}</div></div>
           <span class="px-3 py-1 rounded-full text-xs font-bold ${pass ? 'bg-[#EAF7EE] text-[#196F3D] border border-[#27AE60]' : 'bg-[#FDECEA] text-[#922B21] border border-[#E74C3C]'}">${pass ? 'PASSING' : 'NEEDS REVIEW'} • ${h.score}/${total} (${pct}%)</span>
         </div>`;
@@ -1293,9 +1299,9 @@
         const sitItems = currentExam.items.filter(it => it.situationNumber === sit.number);
         const card = document.createElement('section');
         card.className = 'cream-card rounded-3xl overflow-hidden';
-        card.innerHTML = `<div class="bg-[#B1E7DC]/55 border-b border-[#99DACD] px-5 py-4"><div class="text-xs font-extrabold uppercase tracking-wider text-[#176E5D] mb-1">Situation ${sit.number} (Items ${sit.startItem}–${sit.endItem} — ${sit.topic})</div><p class="text-sm text-[#2C3E50] leading-relaxed font-medium">${sit.stem}</p></div>`;
+        card.innerHTML = `<div class="bg-[#DED5BA]/55 border-b border-[#E0A693] px-5 py-4"><div class="text-xs font-extrabold uppercase tracking-wider text-[#67301E] mb-1">Situation ${sit.number} (Items ${sit.startItem}–${sit.endItem} — ${sit.topic})</div><p class="text-sm text-[#2C3E50] leading-relaxed font-medium">${sit.stem}</p></div>`;
         const body = document.createElement('div');
-        body.className = 'divide-y divide-[#C6E3DD]';
+        body.className = 'divide-y divide-[#E3DCC6]';
         sitItems.forEach(item => {
           const itemEl = document.createElement('div');
           itemEl.className = 'p-5 sm:p-6 scroll-mt-24'; itemEl.id = `item-${item.number}`;
@@ -1319,11 +1325,11 @@
           classes += ' locked';
           if (ch.isCorrect) { classes += ' is-correct'; badgeHTML = `<span class="badge-correct text-[11px] font-bold px-2.5 py-0.5 rounded-full ml-auto whitespace-nowrap">✓ Correct answer</span>`; rationaleHTML = `<div class="mt-2.5 pt-2.5 border-t border-[#27AE60]/30 text-xs sm:text-sm text-[#145A32]">${ch.rationale}</div>`; }
           else if (isSelected) { classes += ' is-wrong'; badgeHTML = `<span class="badge-wrong text-[11px] font-bold px-2.5 py-0.5 rounded-full ml-auto whitespace-nowrap">✗ Incorrect</span>`; rationaleHTML = `<div class="mt-2.5 pt-2.5 border-t border-[#E74C3C]/30 text-xs sm:text-sm text-[#78281F]">${ch.rationale}</div>`; }
-          else if (showAllRat) { rationaleHTML = `<div class="mt-2 pt-2 border-t border-[#A8D7CE] text-xs text-[#566573]">${ch.rationale}</div>`; }
+          else if (showAllRat) { rationaleHTML = `<div class="mt-2 pt-2 border-t border-[#D6CBA9] text-xs text-[#566573]">${ch.rationale}</div>`; }
         }
         return `<button type="button" data-item="${item.number}" data-choice="${ch.letter}" class="${classes}" ${isLocked ? 'disabled' : ''}><div class="flex items-start gap-2.5"><span class="font-extrabold text-sm text-[#2C3E50] mt-0.5">${ch.letter}.</span><span class="text-sm font-medium text-[#2C3E50] leading-snug flex-1">${ch.text}</span>${badgeHTML}</div>${rationaleHTML}</button>`;
       }).join('');
-      return `<div class="flex items-start justify-between gap-3 mb-3.5"><div class="flex items-start gap-2"><span class="inline-flex items-center justify-center min-w-[32px] h-7 px-2 rounded-lg bg-[#B1E7DC] text-[#176E5D] font-extrabold text-xs">${item.number}</span><p class="text-sm sm:text-base font-semibold text-[#2C3E50] leading-snug pt-0.5">${item.stem}</p></div><button type="button" data-flag="${item.number}" class="shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-bold border transition ${isFlagged ? 'bg-[#2ED7B5] border-[#29BDA0] text-white' : 'bg-[#ECF6F4] border-[#A8D7CE] text-[#406860] hover:bg-[#CFEAE5]'}">${isFlagged ? '⚑ Flagged' : '⚐ Flag'}</button></div><div class="space-y-2.5">${optionsHTML}</div>`;
+      return `<div class="flex items-start justify-between gap-3 mb-3.5"><div class="flex items-start gap-2"><span class="inline-flex items-center justify-center min-w-[32px] h-7 px-2 rounded-lg bg-[#DED5BA] text-[#67301E] font-extrabold text-xs">${item.number}</span><p class="text-sm sm:text-base font-semibold text-[#2C3E50] leading-snug pt-0.5">${item.stem}</p></div><button type="button" data-flag="${item.number}" class="shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-bold border transition ${isFlagged ? 'bg-[#C7603E] border-[#B25334] text-white' : 'bg-[#F6F3EC] border-[#D6CBA9] text-[#823D26] hover:bg-[#E9E3D0]'}">${isFlagged ? '⚑ Flagged' : '⚐ Flag'}</button></div><div class="space-y-2.5">${optionsHTML}</div>`;
     }
 
     function bindQuestionEvents() {
@@ -1339,9 +1345,9 @@
       const grid = document.getElementById('nav-grid'); grid.innerHTML = '';
       currentExam.items.forEach(item => {
         const btn = document.createElement('button'); const ans = currentExam.answers[item.number]; const flagged = !!currentExam.flags[item.number];
-        let cls = 'bg-[#D1E8E3] border-[#95CEC3] text-[#2C3E50]';
+        let cls = 'bg-[#E9E3D0] border-[#DC9C87] text-[#2C3E50]';
         if (ans) { const ch = item.choices.find(c => c.letter === ans); cls = ch && ch.isCorrect ? 'bg-[#27AE60] border-[#1E8449] text-white' : 'bg-[#E74C3C] border-[#C0392B] text-white'; }
-        if (flagged) cls += ' ring-2 ring-[#2ED7B5]';
+        if (flagged) cls += ' ring-2 ring-[#C7603E]';
         btn.className = `h-9 rounded-lg border text-xs font-bold transition ${cls}`; btn.textContent = item.number;
         btn.onclick = () => { document.getElementById('nav-drawer-overlay').classList.add('hidden'); document.getElementById(`item-${item.number}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
         grid.appendChild(btn);
@@ -1365,7 +1371,7 @@
     }
 
     function launchConfetti() {
-      const colors = ['#B1E7DC', '#26BB9D', '#27AE60', '#E74C3C', '#5DADE2'];
+      const colors = ['#DED5BA', '#AE5233', '#27AE60', '#E74C3C', '#5DADE2'];
       for (let i = 0; i < 90; i++) {
         const piece = document.createElement('div');
         piece.className = 'confetti';
@@ -1389,9 +1395,9 @@
         <h2 class="text-2xl sm:text-3xl font-extrabold text-[#2C3E50] mb-1">${currentExam.npTitle} Results</h2>
         <p class="text-sm text-[#566573] mb-6">Score: <strong>${correct}/${total} (${pct}%)</strong> • Answered: <strong>${answered}</strong></p>
         <div class="flex flex-wrap justify-center gap-3">
-          <button id="btn-review-rationales" class="px-5 py-2.5 rounded-xl bg-[#20A288] text-white font-bold text-sm">Review All Rationales</button>
-          <button id="btn-retake-new" class="px-5 py-2.5 rounded-xl bg-[#B1E7DC] border border-[#6ECFBC] text-[#2C3E50] font-bold text-sm">Retake (New Set)</button>
-          <button id="btn-results-home" class="px-5 py-2.5 rounded-xl bg-[#ECF6F4] border border-[#ADDAD2] text-[#2C3E50] font-bold text-sm">Back to Exam Tabs</button>
+          <button id="btn-review-rationales" class="px-5 py-2.5 rounded-xl bg-[#96462C] text-white font-bold text-sm">Review All Rationales</button>
+          <button id="btn-retake-new" class="px-5 py-2.5 rounded-xl bg-[#DED5BA] border border-[#D48469] text-[#2C3E50] font-bold text-sm">Retake (New Set)</button>
+          <button id="btn-results-home" class="px-5 py-2.5 rounded-xl bg-[#F6F3EC] border border-[#D8CEAF] text-[#2C3E50] font-bold text-sm">Back to Exam Tabs</button>
         </div>
       </div>`;
       if (pass) launchConfetti();
@@ -1485,7 +1491,7 @@
         db[cleanUser].history = grouped;
         localStorage.setItem("pnle_hub_users_v1", JSON.stringify(db));
         window.reloadUsers();
-        document.querySelector("#np-tabs button[class*='border-[#20A288]']")?.click();
+        document.querySelector("#np-tabs button[class*='border-[#96462C]']")?.click();
       }
     } catch (err) { console.warn("Score sync failed:", err); }
   };
