@@ -1610,15 +1610,12 @@
     const bits = Array.from({ length: 36 }, (_, i) => ({ x: Math.random(), y: Math.random(), v: 0.3 + Math.random() * 0.7, cell: i % 2 }));
     let t = 0;
     const box = (color, x, y, w, h) => { c.fillStyle = color; c.fillRect(Math.round(x), Math.round(y), w, h); };
-    function draw() {
-      const menu = document.getElementById('games-open');
-      const show = menu && menu.offsetParent !== null && !document.getElementById('rush').classList.contains('on');
-      canvas.style.display = show ? 'block' : 'none';
-      if (!show) return;
-      const W = Math.ceil(innerWidth / 4), H = 38;
-      if (canvas.width !== W) { canvas.width = W; canvas.height = H; }
-      c.clearRect(0, 0, W, H);
-      t++;
+    let section = 'np';
+    document.addEventListener('click', e => { const el = e.target.closest('[data-section]'); if (el) section = el.dataset.section; });
+    const visible = id => { const el = document.getElementById(id); return el && el.getClientRects().length > 0; };
+    const page = () => document.getElementById('rush').classList.contains('on') ? 'games'
+      : visible('auth-screen') ? 'login' : visible('menu-view') ? 'menu' : visible('dashboard-view') ? section : null;
+    function menuScene(W, H) {
       // vessel with drifting blood cells
       for (let x = 0; x < W; x += 2) {
         const y = 27 + Math.round(Math.sin(x / 22) * 2);
@@ -1640,6 +1637,56 @@
         const next = [0, -2, 0, 0, 3, -13, 6, 0, 0, -3, -3, 0][(x + 1) % 40] || 0;
         box('#3EE08F', x, 17 + Math.min(beat, next), 1, Math.abs(next - beat) + 1);
       }
+    }
+    const scenes = {
+      menu: menuScene,
+      login(W, H) { // rising plus signs
+        bits.forEach(b => { const x = b.x * W, y = H - ((b.y * H + t * b.v) % H); box('#C96442', x - 2, y, 5, 1); box('#C96442', x, y - 2, 1, 5); });
+      },
+      np(W) { // turning DNA helix
+        for (let x = 0; x < W; x += 4) {
+          const a = x / 14 + t / 8, y1 = 24 + Math.sin(a) * 10, y2 = 24 - Math.sin(a) * 10;
+          if (x % 8 === 0) box('#8A8880', x + 1, Math.min(y1, y2), 1, Math.abs(y1 - y2));
+          box('#C96442', x, y1, 3, 3); box('#6FA8DC', x, y2, 3, 3);
+        }
+      },
+      rnpedia(W, H) { // falling capsules
+        bits.forEach(b => { const x = b.x * W, y = (b.y * H + t * b.v) % (H + 8) - 8; box('#C96442', x, y, 3, 4); box('#E8E6DC', x, y + 4, 3, 4); });
+      },
+      lab(W, H) { // bubbling test tubes
+        for (let x = 12, i = 0; x < W; x += 34, i++) {
+          box('#8A8880', x, 10, 1, 27); box('#8A8880', x + 9, 10, 1, 27); box('#8A8880', x, 37, 10, 1);
+          const color = ['#5DBB8A', '#C96442', '#7FAEFF'][i % 3];
+          box(color, x + 1, 24, 8, 13);
+          for (let k = 0; k < 3; k++) box(color, x + 2 + k * 2, 22 - ((t * 0.5 + k * 7 + i * 3) % 20), 2, 2);
+        }
+      },
+      signs(W, H) { // twinkling nerve network
+        bits.forEach((b, i) => {
+          const x = b.x * W, y = 6 + b.y * (H - 10), n = bits[(i + 1) % bits.length];
+          c.globalAlpha = 0.25; c.strokeStyle = '#A98BE8'; c.beginPath(); c.moveTo(x, y); c.lineTo(n.x * W, 6 + n.y * (H - 10)); if (Math.abs(n.x - b.x) < 0.2) c.stroke();
+          c.globalAlpha = 0.5 + 0.5 * Math.sin(t / 6 + i); box('#C9B3F5', x - 1, y - 1, 3, 3); c.globalAlpha = 1;
+        });
+      },
+      games(W, H) { // bouncing germs
+        bits.slice(0, 12).forEach((b, i) => {
+          const x = (b.x * W + t * b.v * 0.6) % (W + 10) - 5, y = 28 - Math.abs(Math.sin(t * b.v / 9 + i)) * 20;
+          const color = ['#5DBB8A', '#C96442', '#A98BE8'][i % 3];
+          box(color, x, y, 6, 6); box(color, x + 2, y - 2, 2, 10); box(color, x - 2, y + 2, 10, 2); box('#1A1A19', x + 1, y + 2, 1, 1); box('#1A1A19', x + 4, y + 2, 1, 1);
+        });
+      }
+    };
+    function draw() {
+      const name = page(), scene = scenes[name];
+      canvas.style.display = scene ? 'block' : 'none';
+      if (!scene) return;
+      canvas.style.zIndex = name === 'games' || name === 'login' ? 26 : 5;
+      canvas.style.opacity = name === 'menu' ? 1 : 0.6;
+      const W = Math.ceil(innerWidth / 4), H = 38;
+      if (canvas.width !== W) { canvas.width = W; canvas.height = H; }
+      c.clearRect(0, 0, W, H);
+      t++;
+      scene(W, H);
     }
     draw();
     setInterval(() => { if (!document.hidden) { if (still) t = 30; draw(); } }, 70);
