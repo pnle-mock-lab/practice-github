@@ -1,0 +1,1312 @@
+[
+ {
+  "topic": "NP4 • Mock Spinal Injury",
+  "stem": "Kuya Ben, 24, has a T4 spinal cord injury after a fall.",
+  "items": [
+   {
+    "stem": "He is flushed with pounding headache and BP 190/110. What first?",
+    "choices": [
+     {
+      "text": "Sit him upright",
+      "isCorrect": true,
+      "rationale": "Autonomic dysreflexia: raise the head first."
+     },
+     {
+      "text": "Lay him flat",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Autonomic dysreflexia: raise the head first."
+     },
+     {
+      "text": "Give oral fluids",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Autonomic dysreflexia: raise the head first."
+     },
+     {
+      "text": "Recheck BP in an hour",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Autonomic dysreflexia: raise the head first."
+     }
+    ]
+   },
+   {
+    "stem": "What should the nurse check next?",
+    "choices": [
+     {
+      "text": "Bladder for distention",
+      "isCorrect": true,
+      "rationale": "A full bladder is a common trigger."
+     },
+     {
+      "text": "Pupil size",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A full bladder is a common trigger."
+     },
+     {
+      "text": "Calf circumference",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A full bladder is a common trigger."
+     },
+     {
+      "text": "Blood type",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A full bladder is a common trigger."
+     }
+    ]
+   },
+   {
+    "stem": "Why encourage fluids, if allowed?",
+    "choices": [
+     {
+      "text": "To help prevent urinary infection",
+      "isCorrect": true,
+      "rationale": "Flushing the tract lowers stasis."
+     },
+     {
+      "text": "To raise blood pressure",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Flushing the tract lowers stasis."
+     },
+     {
+      "text": "To prevent contractures",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Flushing the tract lowers stasis."
+     },
+     {
+      "text": "To improve sensation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Flushing the tract lowers stasis."
+     }
+    ]
+   },
+   {
+    "stem": "To protect his skin, the nurse should:",
+    "choices": [
+     {
+      "text": "Turn him at least every 2 hours",
+      "isCorrect": true,
+      "rationale": "Regular pressure relief prevents injury."
+     },
+     {
+      "text": "Massage reddened bony areas",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Regular pressure relief prevents injury."
+     },
+     {
+      "text": "Use a donut cushion",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Regular pressure relief prevents injury."
+     },
+     {
+      "text": "Keep the sheets damp",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Regular pressure relief prevents injury."
+     }
+    ]
+   },
+   {
+    "stem": "A week-one finding needing urgent action is:",
+    "choices": [
+     {
+      "text": "Shallow weak breathing",
+      "isCorrect": true,
+      "rationale": "Breathing is the priority."
+     },
+     {
+      "text": "Constipation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Breathing is the priority."
+     },
+     {
+      "text": "Sadness",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Breathing is the priority."
+     },
+     {
+      "text": "Dry skin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Breathing is the priority."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP4 • Mock Amputation",
+  "stem": "Mr. Dy had a right above-knee amputation yesterday.",
+  "items": [
+   {
+    "stem": "To prevent hip flexion contracture, advise him to:",
+    "choices": [
+     {
+      "text": "Lie prone several times a day",
+      "isCorrect": true,
+      "rationale": "Prone lying extends the hip."
+     },
+     {
+      "text": "Sit in a chair most of the day",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Prone lying extends the hip."
+     },
+     {
+      "text": "Keep the stump on two pillows",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Prone lying extends the hip."
+     },
+     {
+      "text": "Cross his legs when resting",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Prone lying extends the hip."
+     }
+    ]
+   },
+   {
+    "stem": "The stump dressing is soaked bright red. First action?",
+    "choices": [
+     {
+      "text": "Apply direct pressure and call the surgeon",
+      "isCorrect": true,
+      "rationale": "Control hemorrhage."
+     },
+     {
+      "text": "Remove all sutures",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Control hemorrhage."
+     },
+     {
+      "text": "Elevate and wait an hour",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Control hemorrhage."
+     },
+     {
+      "text": "Document only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Control hemorrhage."
+     }
+    ]
+   },
+   {
+    "stem": "He says his missing foot hurts. The nurse should:",
+    "choices": [
+     {
+      "text": "Treat it as real pain",
+      "isCorrect": true,
+      "rationale": "Phantom pain is real."
+     },
+     {
+      "text": "Say it is imagined",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Phantom pain is real."
+     },
+     {
+      "text": "Ignore it",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Phantom pain is real."
+     },
+     {
+      "text": "Ask him to stop looking",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Phantom pain is real."
+     }
+    ]
+   },
+   {
+    "stem": "He asks what happened to him. Best reply?",
+    "choices": [
+     {
+      "text": "\"You had a crash and your right leg was amputated.\"",
+      "isCorrect": true,
+      "rationale": "Give truthful, simple information gently."
+     },
+     {
+      "text": "\"Don't think about it now.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Give truthful, simple information gently."
+     },
+     {
+      "text": "\"You will remember later.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Give truthful, simple information gently."
+     },
+     {
+      "text": "\"Ask your family.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Give truthful, simple information gently."
+     }
+    ]
+   },
+   {
+    "stem": "Stump wrapping should be:",
+    "choices": [
+     {
+      "text": "Firmer distally, looser proximally",
+      "isCorrect": true,
+      "rationale": "It shapes the stump without blocking flow."
+     },
+     {
+      "text": "Tightest at the top",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It shapes the stump without blocking flow."
+     },
+     {
+      "text": "In circles only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It shapes the stump without blocking flow."
+     },
+     {
+      "text": "Removed for weeks",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It shapes the stump without blocking flow."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP4 • Mock Eye and Ear",
+  "stem": "Lola Cora, 72, had cataract surgery an hour ago.",
+  "items": [
+   {
+    "stem": "Which should she avoid?",
+    "choices": [
+     {
+      "text": "Bending and straining",
+      "isCorrect": true,
+      "rationale": "These raise eye pressure."
+     },
+     {
+      "text": "Lying on the unoperated side",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These raise eye pressure."
+     },
+     {
+      "text": "Wearing an eye shield",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These raise eye pressure."
+     },
+     {
+      "text": "Using prescribed drops",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These raise eye pressure."
+     }
+    ]
+   },
+   {
+    "stem": "Which needs immediate report?",
+    "choices": [
+     {
+      "text": "Sudden severe eye pain",
+      "isCorrect": true,
+      "rationale": "It may mean raised pressure or bleeding."
+     },
+     {
+      "text": "Mild itching",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It may mean raised pressure or bleeding."
+     },
+     {
+      "text": "Slight tearing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It may mean raised pressure or bleeding."
+     },
+     {
+      "text": "Scratchy feeling",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It may mean raised pressure or bleeding."
+     }
+    ]
+   },
+   {
+    "stem": "A curtain falling over vision suggests:",
+    "choices": [
+     {
+      "text": "Retinal detachment",
+      "isCorrect": true,
+      "rationale": "It is an emergency."
+     },
+     {
+      "text": "Cataract",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is an emergency."
+     },
+     {
+      "text": "Conjunctivitis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is an emergency."
+     },
+     {
+      "text": "Presbyopia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is an emergency."
+     }
+    ]
+   },
+   {
+    "stem": "She has presbycusis. The nurse should:",
+    "choices": [
+     {
+      "text": "Face her and speak in a lower pitch",
+      "isCorrect": true,
+      "rationale": "High tones are lost first."
+     },
+     {
+      "text": "Shout into her ear",
+      "isCorrect": false,
+      "rationale": "Not the best answer. High tones are lost first."
+     },
+     {
+      "text": "Speak with a high voice",
+      "isCorrect": false,
+      "rationale": "Not the best answer. High tones are lost first."
+     },
+     {
+      "text": "Talk from behind",
+      "isCorrect": false,
+      "rationale": "Not the best answer. High tones are lost first."
+     }
+    ]
+   },
+   {
+    "stem": "Acute angle-closure glaucoma presents with:",
+    "choices": [
+     {
+      "text": "Eye pain and halos",
+      "isCorrect": true,
+      "rationale": "Pressure rises suddenly."
+     },
+     {
+      "text": "Painless floaters only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Pressure rises suddenly."
+     },
+     {
+      "text": "Itchy lids",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Pressure rises suddenly."
+     },
+     {
+      "text": "Dry eyes",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Pressure rises suddenly."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP4 • Mock Chest Surgery",
+  "stem": "Mr. Sy has a chest tube after a spontaneous pneumothorax.",
+  "items": [
+   {
+    "stem": "In pneumothorax, air collects in the:",
+    "choices": [
+     {
+      "text": "Pleural space",
+      "isCorrect": true,
+      "rationale": "Air enters between lung and chest wall."
+     },
+     {
+      "text": "Pericardium",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Air enters between lung and chest wall."
+     },
+     {
+      "text": "Alveoli only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Air enters between lung and chest wall."
+     },
+     {
+      "text": "Esophagus",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Air enters between lung and chest wall."
+     }
+    ]
+   },
+   {
+    "stem": "Continuous bubbling in the water seal suggests:",
+    "choices": [
+     {
+      "text": "Air leak",
+      "isCorrect": true,
+      "rationale": "Check the system for leaks."
+     },
+     {
+      "text": "Full lung expansion",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Check the system for leaks."
+     },
+     {
+      "text": "Normal suction",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Check the system for leaks."
+     },
+     {
+      "text": "Blocked tube",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Check the system for leaks."
+     }
+    ]
+   },
+   {
+    "stem": "The drainage bottle should be kept:",
+    "choices": [
+     {
+      "text": "Below chest level",
+      "isCorrect": true,
+      "rationale": "Prevents backflow."
+     },
+     {
+      "text": "Above the bed",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Prevents backflow."
+     },
+     {
+      "text": "On the pillow",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Prevents backflow."
+     },
+     {
+      "text": "At shoulder height",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Prevents backflow."
+     }
+    ]
+   },
+   {
+    "stem": "Trachea shifts and BP falls. Suspect:",
+    "choices": [
+     {
+      "text": "Tension pneumothorax",
+      "isCorrect": true,
+      "rationale": "It is life threatening."
+     },
+     {
+      "text": "Atelectasis only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is life threatening."
+     },
+     {
+      "text": "Pleurisy",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is life threatening."
+     },
+     {
+      "text": "Anxiety",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is life threatening."
+     }
+    ]
+   },
+   {
+    "stem": "Water level stops moving and breath sounds are normal. This suggests:",
+    "choices": [
+     {
+      "text": "Lung re-expansion",
+      "isCorrect": true,
+      "rationale": "Tidaling stops when expanded."
+     },
+     {
+      "text": "Hemorrhage",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Tidaling stops when expanded."
+     },
+     {
+      "text": "Infection",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Tidaling stops when expanded."
+     },
+     {
+      "text": "Air leak",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Tidaling stops when expanded."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP4 • Mock Neurologic",
+  "stem": "Nurse Alma works in the neuro ward.",
+  "items": [
+   {
+    "stem": "An occipital lobe tumor most likely causes:",
+    "choices": [
+     {
+      "text": "Visual disturbance",
+      "isCorrect": true,
+      "rationale": "The occipital lobe processes vision."
+     },
+     {
+      "text": "Expressive aphasia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The occipital lobe processes vision."
+     },
+     {
+      "text": "Personality change",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The occipital lobe processes vision."
+     },
+     {
+      "text": "Loss of smell",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The occipital lobe processes vision."
+     }
+    ]
+   },
+   {
+    "stem": "Levodopa teaching includes:",
+    "choices": [
+     {
+      "text": "Rise slowly from bed",
+      "isCorrect": true,
+      "rationale": "Orthostatic hypotension occurs."
+     },
+     {
+      "text": "Take with a high-protein meal",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Orthostatic hypotension occurs."
+     },
+     {
+      "text": "Stop once tremor eases",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Orthostatic hypotension occurs."
+     },
+     {
+      "text": "Expect instant cure",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Orthostatic hypotension occurs."
+     }
+    ]
+   },
+   {
+    "stem": "Myasthenia gravis weakness is typically worse:",
+    "choices": [
+     {
+      "text": "Later in the day after activity",
+      "isCorrect": true,
+      "rationale": "Fatigue worsens it."
+     },
+     {
+      "text": "Right after rest",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fatigue worsens it."
+     },
+     {
+      "text": "Only during sleep",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fatigue worsens it."
+     },
+     {
+      "text": "Only after meals of fruit",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fatigue worsens it."
+     }
+    ]
+   },
+   {
+    "stem": "In myasthenic crisis, the priority is:",
+    "choices": [
+     {
+      "text": "Respiratory support",
+      "isCorrect": true,
+      "rationale": "Breathing muscles fail."
+     },
+     {
+      "text": "Range of motion",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Breathing muscles fail."
+     },
+     {
+      "text": "Diet teaching",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Breathing muscles fail."
+     },
+     {
+      "text": "Eye patching",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Breathing muscles fail."
+     }
+    ]
+   },
+   {
+    "stem": "Suspected meningitis: which sign supports it?",
+    "choices": [
+     {
+      "text": "Stiff neck with fever",
+      "isCorrect": true,
+      "rationale": "Meningeal irritation."
+     },
+     {
+      "text": "Calf pain",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Meningeal irritation."
+     },
+     {
+      "text": "Ear wax",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Meningeal irritation."
+     },
+     {
+      "text": "Knee swelling",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Meningeal irritation."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP4 • Mock Musculoskeletal",
+  "stem": "Aling Fely, 60, has rheumatoid arthritis and osteoporosis.",
+  "items": [
+   {
+    "stem": "Typical of rheumatoid arthritis:",
+    "choices": [
+     {
+      "text": "Morning stiffness over an hour",
+      "isCorrect": true,
+      "rationale": "It is inflammatory and often symmetric."
+     },
+     {
+      "text": "Pain only in one knee after running",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is inflammatory and often symmetric."
+     },
+     {
+      "text": "No swelling",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is inflammatory and often symmetric."
+     },
+     {
+      "text": "Relief with more swelling",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is inflammatory and often symmetric."
+     }
+    ]
+   },
+   {
+    "stem": "Why inject a steroid into her knee?",
+    "choices": [
+     {
+      "text": "To reduce inflammation",
+      "isCorrect": true,
+      "rationale": "Steroids are anti-inflammatory."
+     },
+     {
+      "text": "To lubricate the joint",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Steroids are anti-inflammatory."
+     },
+     {
+      "text": "To build bone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Steroids are anti-inflammatory."
+     },
+     {
+      "text": "To numb for life",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Steroids are anti-inflammatory."
+     }
+    ]
+   },
+   {
+    "stem": "Hydroxychloroquine: report at once",
+    "choices": [
+     {
+      "text": "Blurred vision",
+      "isCorrect": true,
+      "rationale": "Retinal toxicity."
+     },
+     {
+      "text": "Mild nausea once",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Retinal toxicity."
+     },
+     {
+      "text": "Dry lips",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Retinal toxicity."
+     },
+     {
+      "text": "Sleeping longer",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Retinal toxicity."
+     }
+    ]
+   },
+   {
+    "stem": "Best exercise for her bones:",
+    "choices": [
+     {
+      "text": "Walking",
+      "isCorrect": true,
+      "rationale": "Weight bearing helps density safely."
+     },
+     {
+      "text": "Swimming only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Weight bearing helps density safely."
+     },
+     {
+      "text": "Bed rest",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Weight bearing helps density safely."
+     },
+     {
+      "text": "Jumping from steps",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Weight bearing helps density safely."
+     }
+    ]
+   },
+   {
+    "stem": "Alendronate is taken:",
+    "choices": [
+     {
+      "text": "On waking with water, then stay upright",
+      "isCorrect": true,
+      "rationale": "This protects the esophagus."
+     },
+     {
+      "text": "At bedtime with milk",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This protects the esophagus."
+     },
+     {
+      "text": "With breakfast",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This protects the esophagus."
+     },
+     {
+      "text": "Lying down",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This protects the esophagus."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP4 • Mock Bowel and Cancer",
+  "stem": "Mr. Go, 55, has a new colostomy for colorectal cancer.",
+  "items": [
+   {
+    "stem": "A healthy stoma looks:",
+    "choices": [
+     {
+      "text": "Moist and pink to red",
+      "isCorrect": true,
+      "rationale": "Good perfusion is pink-red."
+     },
+     {
+      "text": "Black and dry",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Good perfusion is pink-red."
+     },
+     {
+      "text": "Pale and cold",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Good perfusion is pink-red."
+     },
+     {
+      "text": "Purple",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Good perfusion is pink-red."
+     }
+    ]
+   },
+   {
+    "stem": "Which needs urgent report?",
+    "choices": [
+     {
+      "text": "Dusky purple stoma",
+      "isCorrect": true,
+      "rationale": "It signals poor blood supply."
+     },
+     {
+      "text": "Slight swelling in week one",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It signals poor blood supply."
+     },
+     {
+      "text": "Passing gas",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It signals poor blood supply."
+     },
+     {
+      "text": "Small spot of blood on cleaning",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It signals poor blood supply."
+     }
+    ]
+   },
+   {
+    "stem": "About sex after surgery, say:",
+    "choices": [
+     {
+      "text": "\"Intimacy is usually possible; let's talk about concerns.\"",
+      "isCorrect": true,
+      "rationale": "Open, honest counseling helps."
+     },
+     {
+      "text": "\"It is no longer allowed.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Open, honest counseling helps."
+     },
+     {
+      "text": "\"Never discuss that here.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Open, honest counseling helps."
+     },
+     {
+      "text": "\"Wait ten years.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Open, honest counseling helps."
+     }
+    ]
+   },
+   {
+    "stem": "During chemotherapy, low white cells are due to:",
+    "choices": [
+     {
+      "text": "Bone marrow suppression",
+      "isCorrect": true,
+      "rationale": "Marrow cells divide fast."
+     },
+     {
+      "text": "Liver failure",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Marrow cells divide fast."
+     },
+     {
+      "text": "Kidney stones",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Marrow cells divide fast."
+     },
+     {
+      "text": "Dehydration alone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Marrow cells divide fast."
+     }
+    ]
+   },
+   {
+    "stem": "With neutropenia, advise:",
+    "choices": [
+     {
+      "text": "Avoid sick people and check temperature",
+      "isCorrect": true,
+      "rationale": "Infection risk is high."
+     },
+     {
+      "text": "Eat raw seafood",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Infection risk is high."
+     },
+     {
+      "text": "Keep fresh flowers",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Infection risk is high."
+     },
+     {
+      "text": "Get live vaccines",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Infection risk is high."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP4 • Mock Cardiac Drugs",
+  "stem": "Mrs. Uy takes several heart medicines.",
+  "items": [
+   {
+    "stem": "Which may raise potassium?",
+    "choices": [
+     {
+      "text": "Spironolactone",
+      "isCorrect": true,
+      "rationale": "It spares potassium."
+     },
+     {
+      "text": "Furosemide",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It spares potassium."
+     },
+     {
+      "text": "Hydrochlorothiazide",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It spares potassium."
+     },
+     {
+      "text": "Metolazone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It spares potassium."
+     }
+    ]
+   },
+   {
+    "stem": "Diltiazem teaching:",
+    "choices": [
+     {
+      "text": "Change position slowly",
+      "isCorrect": true,
+      "rationale": "It can lower BP."
+     },
+     {
+      "text": "Double doses if missed",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It can lower BP."
+     },
+     {
+      "text": "Stop if feeling well",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It can lower BP."
+     },
+     {
+      "text": "Ignore a very slow pulse",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It can lower BP."
+     }
+    ]
+   },
+   {
+    "stem": "Nitroglycerin tablets are stored:",
+    "choices": [
+     {
+      "text": "In the original dark glass bottle",
+      "isCorrect": true,
+      "rationale": "Light and moisture degrade them."
+     },
+     {
+      "text": "In a clear pill box",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Light and moisture degrade them."
+     },
+     {
+      "text": "In the bathroom",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Light and moisture degrade them."
+     },
+     {
+      "text": "In a car",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Light and moisture degrade them."
+     }
+    ]
+   },
+   {
+    "stem": "Warfarin: call the doctor for:",
+    "choices": [
+     {
+      "text": "Blood in urine",
+      "isCorrect": true,
+      "rationale": "It signals bleeding."
+     },
+     {
+      "text": "Mild hunger",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It signals bleeding."
+     },
+     {
+      "text": "Dry skin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It signals bleeding."
+     },
+     {
+      "text": "Sneezing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It signals bleeding."
+     }
+    ]
+   },
+   {
+    "stem": "Simvastatin works if this falls:",
+    "choices": [
+     {
+      "text": "LDL cholesterol",
+      "isCorrect": true,
+      "rationale": "It lowers lipids."
+     },
+     {
+      "text": "INR",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It lowers lipids."
+     },
+     {
+      "text": "Heart rhythm",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It lowers lipids."
+     },
+     {
+      "text": "Potassium",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It lowers lipids."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP4 • Mock Fluids and Electrolytes",
+  "stem": "Nurse Gelo reviews clients on the ward.",
+  "items": [
+   {
+    "stem": "Main intracellular cation:",
+    "choices": [
+     {
+      "text": "Potassium",
+      "isCorrect": true,
+      "rationale": "Potassium is inside cells."
+     },
+     {
+      "text": "Sodium",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Potassium is inside cells."
+     },
+     {
+      "text": "Calcium",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Potassium is inside cells."
+     },
+     {
+      "text": "Chloride",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Potassium is inside cells."
+     }
+    ]
+   },
+   {
+    "stem": "Highest risk of hyperkalemia:",
+    "choices": [
+     {
+      "text": "End-stage kidney disease",
+      "isCorrect": true,
+      "rationale": "Kidneys cannot excrete it."
+     },
+     {
+      "text": "Cushing syndrome",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Kidneys cannot excrete it."
+     },
+     {
+      "text": "Severe diarrhea",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Kidneys cannot excrete it."
+     },
+     {
+      "text": "Loop diuretic use",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Kidneys cannot excrete it."
+     }
+    ]
+   },
+   {
+    "stem": "Best measure of fluid loss:",
+    "choices": [
+     {
+      "text": "Daily weight",
+      "isCorrect": true,
+      "rationale": "Weight is most accurate."
+     },
+     {
+      "text": "Skin dryness",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Weight is most accurate."
+     },
+     {
+      "text": "Appearance",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Weight is most accurate."
+     },
+     {
+      "text": "Thirst",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Weight is most accurate."
+     }
+    ]
+   },
+   {
+    "stem": "IV potassium must be:",
+    "choices": [
+     {
+      "text": "Diluted and given by pump",
+      "isCorrect": true,
+      "rationale": "Push dosing can stop the heart."
+     },
+     {
+      "text": "Given by IV push",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Push dosing can stop the heart."
+     },
+     {
+      "text": "Given IM",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Push dosing can stop the heart."
+     },
+     {
+      "text": "Added without mixing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Push dosing can stop the heart."
+     }
+    ]
+   },
+   {
+    "stem": "Low pH with low bicarbonate is:",
+    "choices": [
+     {
+      "text": "Metabolic acidosis",
+      "isCorrect": true,
+      "rationale": "Both are low."
+     },
+     {
+      "text": "Metabolic alkalosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Both are low."
+     },
+     {
+      "text": "Respiratory acidosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Both are low."
+     },
+     {
+      "text": "Respiratory alkalosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Both are low."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP4 • Mock Steroids and Adrenals",
+  "stem": "Mang Lito has Addison disease and a urinary infection history.",
+  "items": [
+   {
+    "stem": "Low BP in Addison disease relates mainly to lack of:",
+    "choices": [
+     {
+      "text": "Aldosterone",
+      "isCorrect": true,
+      "rationale": "Salt and water are lost."
+     },
+     {
+      "text": "Insulin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Salt and water are lost."
+     },
+     {
+      "text": "Estrogen",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Salt and water are lost."
+     },
+     {
+      "text": "Calcitonin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Salt and water are lost."
+     }
+    ]
+   },
+   {
+    "stem": "During acute illness, his steroid dose usually:",
+    "choices": [
+     {
+      "text": "Needs increasing as ordered",
+      "isCorrect": true,
+      "rationale": "Stress raises requirements."
+     },
+     {
+      "text": "Should be stopped",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stress raises requirements."
+     },
+     {
+      "text": "Is halved",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stress raises requirements."
+     },
+     {
+      "text": "Stays unrelated",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stress raises requirements."
+     }
+    ]
+   },
+   {
+    "stem": "Why taper dexamethasone?",
+    "choices": [
+     {
+      "text": "To let adrenals resume production",
+      "isCorrect": true,
+      "rationale": "Abrupt stop risks crisis."
+     },
+     {
+      "text": "To boost antibodies at once",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Abrupt stop risks crisis."
+     },
+     {
+      "text": "To store protein",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Abrupt stop risks crisis."
+     },
+     {
+      "text": "To cut its taste",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Abrupt stop risks crisis."
+     }
+    ]
+   },
+   {
+    "stem": "Nitrofurantoin teaching:",
+    "choices": [
+     {
+      "text": "Finish the course and drink fluids",
+      "isCorrect": true,
+      "rationale": "Full course prevents recurrence."
+     },
+     {
+      "text": "Stop when urine clears",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Full course prevents recurrence."
+     },
+     {
+      "text": "Skip doses on busy days",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Full course prevents recurrence."
+     },
+     {
+      "text": "Take only for fever",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Full course prevents recurrence."
+     }
+    ]
+   },
+   {
+    "stem": "Signs of adrenal crisis include:",
+    "choices": [
+     {
+      "text": "Severe hypotension and weakness",
+      "isCorrect": true,
+      "rationale": "It is an emergency."
+     },
+     {
+      "text": "High BP and weight gain",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is an emergency."
+     },
+     {
+      "text": "Moon face only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is an emergency."
+     },
+     {
+      "text": "Slow hair growth",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is an emergency."
+     }
+    ]
+   }
+  ]
+ }
+]
