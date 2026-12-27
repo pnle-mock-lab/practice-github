@@ -1,0 +1,1312 @@
+[
+ {
+  "topic": "NP1 • Community Health",
+  "stem": "",
+  "items": [
+   {
+    "stem": "Which activity is an example of secondary prevention?",
+    "choices": [
+     {
+      "text": "Screening adults for high blood pressure",
+      "isCorrect": true,
+      "rationale": "Secondary prevention means early detection."
+     },
+     {
+      "text": "Immunizing infants against measles early",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Secondary prevention means early detection."
+     },
+     {
+      "text": "Teaching teenagers about safe food habits",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Secondary prevention means early detection."
+     },
+     {
+      "text": "Assisting a stroke client with gait training",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Secondary prevention means early detection."
+     }
+    ]
+   },
+   {
+    "stem": "Which vital statistic best reflects a community's general health and living conditions?",
+    "choices": [
+     {
+      "text": "Infant mortality rate",
+      "isCorrect": true,
+      "rationale": "Infant deaths are sensitive to sanitation, nutrition and access to care."
+     },
+     {
+      "text": "Crude birth rate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Infant deaths are sensitive to sanitation, nutrition and access to care."
+     },
+     {
+      "text": "General fertility rate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Infant deaths are sensitive to sanitation, nutrition and access to care."
+     },
+     {
+      "text": "Marriage rate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Infant deaths are sensitive to sanitation, nutrition and access to care."
+     }
+    ]
+   },
+   {
+    "stem": "During a home visit, what should the nurse do first with the bag?",
+    "choices": [
+     {
+      "text": "Place it on a lined surface and wash hands",
+      "isCorrect": true,
+      "rationale": "Bag technique aims to prevent spreading infection."
+     },
+     {
+      "text": "Take out all instruments and arrange them",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Bag technique aims to prevent spreading infection."
+     },
+     {
+      "text": "Check the client's temperature right away",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Bag technique aims to prevent spreading infection."
+     },
+     {
+      "text": "Put on an apron before washing the hands",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Bag technique aims to prevent spreading infection."
+     }
+    ]
+   },
+   {
+    "stem": "A client with cough for 3 weeks visits the health center. Which test is preferred first under the TB program?",
+    "choices": [
+     {
+      "text": "Rapid molecular test such as Xpert MTB/RIF",
+      "isCorrect": true,
+      "rationale": "Rapid molecular testing is the preferred initial diagnostic."
+     },
+     {
+      "text": "Tuberculin skin test read after two days",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rapid molecular testing is the preferred initial diagnostic."
+     },
+     {
+      "text": "Sputum culture reported after several weeks",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rapid molecular testing is the preferred initial diagnostic."
+     },
+     {
+      "text": "Chest CT scan with intravenous contrast dye",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rapid molecular testing is the preferred initial diagnostic."
+     }
+    ]
+   },
+   {
+    "stem": "Which Republic Act is the Philippine Nursing Act of 2002?",
+    "choices": [
+     {
+      "text": "RA 9173",
+      "isCorrect": true,
+      "rationale": "RA 9173 repealed RA 7164."
+     },
+     {
+      "text": "RA 7164",
+      "isCorrect": false,
+      "rationale": "Not the best answer. RA 9173 repealed RA 7164."
+     },
+     {
+      "text": "RA 11223",
+      "isCorrect": false,
+      "rationale": "Not the best answer. RA 9173 repealed RA 7164."
+     },
+     {
+      "text": "RA 7305",
+      "isCorrect": false,
+      "rationale": "Not the best answer. RA 9173 repealed RA 7164."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP1 • Ethics and Research",
+  "stem": "",
+  "items": [
+   {
+    "stem": "A nurse tells a client the truth about a medication error. Which principle is shown?",
+    "choices": [
+     {
+      "text": "Veracity",
+      "isCorrect": true,
+      "rationale": "Veracity is truth telling."
+     },
+     {
+      "text": "Fidelity",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Veracity is truth telling."
+     },
+     {
+      "text": "Justice",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Veracity is truth telling."
+     },
+     {
+      "text": "Autonomy",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Veracity is truth telling."
+     }
+    ]
+   },
+   {
+    "stem": "A nurse returns at the promised time to reassess pain. Which principle is shown?",
+    "choices": [
+     {
+      "text": "Fidelity",
+      "isCorrect": true,
+      "rationale": "Fidelity is keeping promises."
+     },
+     {
+      "text": "Veracity",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fidelity is keeping promises."
+     },
+     {
+      "text": "Justice",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fidelity is keeping promises."
+     },
+     {
+      "text": "Beneficence",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fidelity is keeping promises."
+     }
+    ]
+   },
+   {
+    "stem": "Which level of measurement is used for pain rated as mild, moderate or severe?",
+    "choices": [
+     {
+      "text": "Ordinal",
+      "isCorrect": true,
+      "rationale": "The categories are ranked but the gaps are not equal."
+     },
+     {
+      "text": "Nominal",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The categories are ranked but the gaps are not equal."
+     },
+     {
+      "text": "Interval",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The categories are ranked but the gaps are not equal."
+     },
+     {
+      "text": "Ratio",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The categories are ranked but the gaps are not equal."
+     }
+    ]
+   },
+   {
+    "stem": "Which best protects research participants' anonymity?",
+    "choices": [
+     {
+      "text": "No one can link the answers to a participant",
+      "isCorrect": true,
+      "rationale": "Anonymity means identity cannot be linked, even by the researcher."
+     },
+     {
+      "text": "Only the researcher can link names to answers",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Anonymity means identity cannot be linked, even by the researcher."
+     },
+     {
+      "text": "Participants sign their names on each answer sheet",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Anonymity means identity cannot be linked, even by the researcher."
+     },
+     {
+      "text": "Data are locked in a cabinet with the name list",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Anonymity means identity cannot be linked, even by the researcher."
+     }
+    ]
+   },
+   {
+    "stem": "Which sampling gives each member of the population an equal chance to be chosen?",
+    "choices": [
+     {
+      "text": "Simple random sampling",
+      "isCorrect": true,
+      "rationale": "Random selection gives equal probability."
+     },
+     {
+      "text": "Purposive sampling",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Random selection gives equal probability."
+     },
+     {
+      "text": "Convenience sampling",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Random selection gives equal probability."
+     },
+     {
+      "text": "Snowball sampling",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Random selection gives equal probability."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP2 • Maternal Care",
+  "stem": "",
+  "items": [
+   {
+    "stem": "A client's LMP was March 10. Using Naegele's rule, what is her expected date of delivery?",
+    "choices": [
+     {
+      "text": "December 17",
+      "isCorrect": true,
+      "rationale": "Subtract 3 months and add 7 days."
+     },
+     {
+      "text": "December 3",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Subtract 3 months and add 7 days."
+     },
+     {
+      "text": "January 17",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Subtract 3 months and add 7 days."
+     },
+     {
+      "text": "November 17",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Subtract 3 months and add 7 days."
+     }
+    ]
+   },
+   {
+    "stem": "At 34 weeks, a client has painless bright red bleeding. Which action is avoided?",
+    "choices": [
+     {
+      "text": "Internal vaginal examination",
+      "isCorrect": true,
+      "rationale": "Suspected placenta previa: an internal exam can cause hemorrhage."
+     },
+     {
+      "text": "Fetal heart rate monitoring",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Suspected placenta previa: an internal exam can cause hemorrhage."
+     },
+     {
+      "text": "Perineal pad counting",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Suspected placenta previa: an internal exam can cause hemorrhage."
+     },
+     {
+      "text": "Positioning on the side",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Suspected placenta previa: an internal exam can cause hemorrhage."
+     }
+    ]
+   },
+   {
+    "stem": "A client on magnesium sulfate has a respiratory rate of 10. What should the nurse do first?",
+    "choices": [
+     {
+      "text": "Stop the magnesium infusion",
+      "isCorrect": true,
+      "rationale": "This suggests toxicity; stop it and prepare calcium gluconate."
+     },
+     {
+      "text": "Recheck the rate in an hour",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This suggests toxicity; stop it and prepare calcium gluconate."
+     },
+     {
+      "text": "Raise the infusion rate slowly",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This suggests toxicity; stop it and prepare calcium gluconate."
+     },
+     {
+      "text": "Offer oral fluids and rest",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This suggests toxicity; stop it and prepare calcium gluconate."
+     }
+    ]
+   },
+   {
+    "stem": "The fetal monitor shows late decelerations. What is the first action?",
+    "choices": [
+     {
+      "text": "Turn the client onto her side",
+      "isCorrect": true,
+      "rationale": "Side lying improves uteroplacental perfusion; also stop oxytocin if running."
+     },
+     {
+      "text": "Increase the oxytocin drip rate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Side lying improves uteroplacental perfusion; also stop oxytocin if running."
+     },
+     {
+      "text": "Prepare to rupture the membranes",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Side lying improves uteroplacental perfusion; also stop oxytocin if running."
+     },
+     {
+      "text": "Document it as a normal finding",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Side lying improves uteroplacental perfusion; also stop oxytocin if running."
+     }
+    ]
+   },
+   {
+    "stem": "One hour after birth the fundus is boggy. What should the nurse do first?",
+    "choices": [
+     {
+      "text": "Massage the fundus",
+      "isCorrect": true,
+      "rationale": "Massage stimulates the uterus to contract."
+     },
+     {
+      "text": "Insert a urinary catheter",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Massage stimulates the uterus to contract."
+     },
+     {
+      "text": "Give the prescribed analgesic",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Massage stimulates the uterus to contract."
+     },
+     {
+      "text": "Call for blood typing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Massage stimulates the uterus to contract."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP2 • Newborn and Child",
+  "stem": "",
+  "items": [
+   {
+    "stem": "A newborn has a pink body with blue hands and feet, heart rate 120, a strong cry, active movement and a vigorous cough to nasal suction. What is the APGAR score?",
+    "choices": [
+     {
+      "text": "9",
+      "isCorrect": true,
+      "rationale": "Only color loses a point."
+     },
+     {
+      "text": "10",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Only color loses a point."
+     },
+     {
+      "text": "8",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Only color loses a point."
+     },
+     {
+      "text": "7",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Only color loses a point."
+     }
+    ]
+   },
+   {
+    "stem": "By what age does a typical infant sit without support?",
+    "choices": [
+     {
+      "text": "About 8 months",
+      "isCorrect": true,
+      "rationale": "Most sit steadily by around 8 months."
+     },
+     {
+      "text": "About 3 months",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Most sit steadily by around 8 months."
+     },
+     {
+      "text": "About 4 months",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Most sit steadily by around 8 months."
+     },
+     {
+      "text": "About 15 months",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Most sit steadily by around 8 months."
+     }
+    ]
+   },
+   {
+    "stem": "What is Erikson's developmental task for a toddler?",
+    "choices": [
+     {
+      "text": "Autonomy vs shame and doubt",
+      "isCorrect": true,
+      "rationale": "Toddlers work on independence."
+     },
+     {
+      "text": "Trust vs mistrust",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Toddlers work on independence."
+     },
+     {
+      "text": "Initiative vs guilt",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Toddlers work on independence."
+     },
+     {
+      "text": "Industry vs inferiority",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Toddlers work on independence."
+     }
+    ]
+   },
+   {
+    "stem": "A child with suspected epiglottitis arrives drooling. Which action is avoided?",
+    "choices": [
+     {
+      "text": "Inspecting the throat with a tongue blade",
+      "isCorrect": true,
+      "rationale": "Touching the throat may cause complete obstruction."
+     },
+     {
+      "text": "Letting the child sit upright on the parent",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Touching the throat may cause complete obstruction."
+     },
+     {
+      "text": "Preparing emergency airway equipment nearby",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Touching the throat may cause complete obstruction."
+     },
+     {
+      "text": "Keeping the child calm with minimal handling",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Touching the throat may cause complete obstruction."
+     }
+    ]
+   },
+   {
+    "stem": "Using IMCI, which is a general danger sign in a 2-year-old?",
+    "choices": [
+     {
+      "text": "Unable to drink or breastfeed",
+      "isCorrect": true,
+      "rationale": "Inability to drink needs urgent referral."
+     },
+     {
+      "text": "Runny nose for two days",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Inability to drink needs urgent referral."
+     },
+     {
+      "text": "Temperature of 37.8 °C",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Inability to drink needs urgent referral."
+     },
+     {
+      "text": "Mild cough at night",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Inability to drink needs urgent referral."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP3 • Perioperative and Oxygenation",
+  "stem": "",
+  "items": [
+   {
+    "stem": "Who is responsible for explaining a surgical procedure before consent is signed?",
+    "choices": [
+     {
+      "text": "The surgeon",
+      "isCorrect": true,
+      "rationale": "The person performing it explains; the nurse witnesses."
+     },
+     {
+      "text": "The circulating nurse",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The person performing it explains; the nurse witnesses."
+     },
+     {
+      "text": "The scrub nurse",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The person performing it explains; the nurse witnesses."
+     },
+     {
+      "text": "The ward clerk",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The person performing it explains; the nurse witnesses."
+     }
+    ]
+   },
+   {
+    "stem": "Abdominal contents protrude from a wound after surgery. What should the nurse do?",
+    "choices": [
+     {
+      "text": "Cover with sterile saline-soaked dressings",
+      "isCorrect": true,
+      "rationale": "Keep tissue moist, flex the knees and call the surgeon."
+     },
+     {
+      "text": "Push the organs back with sterile gloves",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Keep tissue moist, flex the knees and call the surgeon."
+     },
+     {
+      "text": "Apply a tight dry abdominal binder",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Keep tissue moist, flex the knees and call the surgeon."
+     },
+     {
+      "text": "Have the client sit fully upright",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Keep tissue moist, flex the knees and call the surgeon."
+     }
+    ]
+   },
+   {
+    "stem": "A chest tube is accidentally pulled out. What is the immediate action?",
+    "choices": [
+     {
+      "text": "Cover the site with an occlusive dressing",
+      "isCorrect": true,
+      "rationale": "Seal the site, taped on three sides, and notify the physician."
+     },
+     {
+      "text": "Reinsert the tube using sterile gloves",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Seal the site, taped on three sides, and notify the physician."
+     },
+     {
+      "text": "Clamp the tube near the drainage bottle",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Seal the site, taped on three sides, and notify the physician."
+     },
+     {
+      "text": "Place the client flat on the abdomen",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Seal the site, taped on three sides, and notify the physician."
+     }
+    ]
+   },
+   {
+    "stem": "Which oxygen device delivers the most precise FiO2 for a client with COPD?",
+    "choices": [
+     {
+      "text": "Venturi mask",
+      "isCorrect": true,
+      "rationale": "Venturi valves give a fixed concentration."
+     },
+     {
+      "text": "Nasal cannula",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Venturi valves give a fixed concentration."
+     },
+     {
+      "text": "Simple face mask",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Venturi valves give a fixed concentration."
+     },
+     {
+      "text": "Non-rebreather mask",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Venturi valves give a fixed concentration."
+     }
+    ]
+   },
+   {
+    "stem": "During a blood transfusion the client has chills and back pain. What is the first action?",
+    "choices": [
+     {
+      "text": "Stop the transfusion",
+      "isCorrect": true,
+      "rationale": "Stop it, then keep the line open with new saline tubing."
+     },
+     {
+      "text": "Slow the transfusion",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stop it, then keep the line open with new saline tubing."
+     },
+     {
+      "text": "Give an antipyretic",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stop it, then keep the line open with new saline tubing."
+     },
+     {
+      "text": "Check the urine output",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stop it, then keep the line open with new saline tubing."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP3 • Fluids and Endocrine",
+  "stem": "",
+  "items": [
+   {
+    "stem": "Which ECG change is expected with hyperkalemia?",
+    "choices": [
+     {
+      "text": "Tall peaked T waves",
+      "isCorrect": true,
+      "rationale": "High potassium peaks the T waves."
+     },
+     {
+      "text": "Prominent U waves",
+      "isCorrect": false,
+      "rationale": "Not the best answer. High potassium peaks the T waves."
+     },
+     {
+      "text": "Flattened T waves",
+      "isCorrect": false,
+      "rationale": "Not the best answer. High potassium peaks the T waves."
+     },
+     {
+      "text": "Short PR interval",
+      "isCorrect": false,
+      "rationale": "Not the best answer. High potassium peaks the T waves."
+     }
+    ]
+   },
+   {
+    "stem": "A diabetic client is sweaty, shaky and awake. What should be given?",
+    "choices": [
+     {
+      "text": "15 g of fast-acting carbohydrate",
+      "isCorrect": true,
+      "rationale": "Use the rule of 15 for a conscious client."
+     },
+     {
+      "text": "Regular insulin subcutaneously",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Use the rule of 15 for a conscious client."
+     },
+     {
+      "text": "A high-protein meal after an hour",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Use the rule of 15 for a conscious client."
+     },
+     {
+      "text": "Long-acting insulin as scheduled",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Use the rule of 15 for a conscious client."
+     }
+    ]
+   },
+   {
+    "stem": "Which insulin may be given intravenously?",
+    "choices": [
+     {
+      "text": "Regular insulin",
+      "isCorrect": true,
+      "rationale": "Regular insulin is used for IV infusion."
+     },
+     {
+      "text": "Insulin glargine",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Regular insulin is used for IV infusion."
+     },
+     {
+      "text": "NPH insulin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Regular insulin is used for IV infusion."
+     },
+     {
+      "text": "Insulin detemir",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Regular insulin is used for IV infusion."
+     }
+    ]
+   },
+   {
+    "stem": "After thyroidectomy, a client has tingling around the mouth. Which drug should be ready?",
+    "choices": [
+     {
+      "text": "Calcium gluconate",
+      "isCorrect": true,
+      "rationale": "This suggests hypocalcemia from parathyroid injury."
+     },
+     {
+      "text": "Potassium chloride",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This suggests hypocalcemia from parathyroid injury."
+     },
+     {
+      "text": "Protamine sulfate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This suggests hypocalcemia from parathyroid injury."
+     },
+     {
+      "text": "Naloxone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This suggests hypocalcemia from parathyroid injury."
+     }
+    ]
+   },
+   {
+    "stem": "Which finding is typical of Addison disease?",
+    "choices": [
+     {
+      "text": "Bronze skin and low blood pressure",
+      "isCorrect": true,
+      "rationale": "Cortisol deficiency causes hyperpigmentation and hypotension."
+     },
+     {
+      "text": "Moon face and truncal obesity",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cortisol deficiency causes hyperpigmentation and hypotension."
+     },
+     {
+      "text": "Exophthalmos and heat intolerance",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cortisol deficiency causes hyperpigmentation and hypotension."
+     },
+     {
+      "text": "Weight gain and high blood sugar",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cortisol deficiency causes hyperpigmentation and hypotension."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP4 • Neuro and Cardio",
+  "stem": "",
+  "items": [
+   {
+    "stem": "Which is the earliest sign of increasing intracranial pressure?",
+    "choices": [
+     {
+      "text": "Change in level of consciousness",
+      "isCorrect": true,
+      "rationale": "LOC changes first; Cushing triad is late."
+     },
+     {
+      "text": "Widening pulse pressure",
+      "isCorrect": false,
+      "rationale": "Not the best answer. LOC changes first; Cushing triad is late."
+     },
+     {
+      "text": "Fixed dilated pupils",
+      "isCorrect": false,
+      "rationale": "Not the best answer. LOC changes first; Cushing triad is late."
+     },
+     {
+      "text": "Irregular breathing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. LOC changes first; Cushing triad is late."
+     }
+    ]
+   },
+   {
+    "stem": "Before giving digoxin, the apical pulse is 52. What should the nurse do?",
+    "choices": [
+     {
+      "text": "Hold the dose and notify the physician",
+      "isCorrect": true,
+      "rationale": "Hold for an adult pulse below 60."
+     },
+     {
+      "text": "Give the dose and recheck in an hour",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Hold for an adult pulse below 60."
+     },
+     {
+      "text": "Give half of the dose with some food",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Hold for an adult pulse below 60."
+     },
+     {
+      "text": "Give it after the client walks a little",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Hold for an adult pulse below 60."
+     }
+    ]
+   },
+   {
+    "stem": "A client with left-sided heart failure is likely to show:",
+    "choices": [
+     {
+      "text": "Crackles and orthopnea",
+      "isCorrect": true,
+      "rationale": "Left failure backs up into the lungs."
+     },
+     {
+      "text": "Ankle edema and ascites",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Left failure backs up into the lungs."
+     },
+     {
+      "text": "Distended neck veins",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Left failure backs up into the lungs."
+     },
+     {
+      "text": "Enlarged tender liver",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Left failure backs up into the lungs."
+     }
+    ]
+   },
+   {
+    "stem": "Which food should a client on warfarin keep consistent in amount?",
+    "choices": [
+     {
+      "text": "Green leafy vegetables",
+      "isCorrect": true,
+      "rationale": "Vitamin K changes warfarin's effect."
+     },
+     {
+      "text": "Plain white rice",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Vitamin K changes warfarin's effect."
+     },
+     {
+      "text": "Skinless chicken breast",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Vitamin K changes warfarin's effect."
+     },
+     {
+      "text": "Ripe bananas",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Vitamin K changes warfarin's effect."
+     }
+    ]
+   },
+   {
+    "stem": "During a tonic-clonic seizure, what should the nurse do?",
+    "choices": [
+     {
+      "text": "Protect the head and turn to the side",
+      "isCorrect": true,
+      "rationale": "Protect from injury and keep the airway clear."
+     },
+     {
+      "text": "Insert a padded tongue depressor",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protect from injury and keep the airway clear."
+     },
+     {
+      "text": "Hold the arms and legs firmly down",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protect from injury and keep the airway clear."
+     },
+     {
+      "text": "Offer sips of water right away",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protect from injury and keep the airway clear."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP4 • Renal and Musculoskeletal",
+  "stem": "",
+  "items": [
+   {
+    "stem": "Which finding in an arteriovenous fistula is expected?",
+    "choices": [
+     {
+      "text": "A palpable thrill and audible bruit",
+      "isCorrect": true,
+      "rationale": "Thrill and bruit show patency."
+     },
+     {
+      "text": "No pulse or sound over the site",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Thrill and bruit show patency."
+     },
+     {
+      "text": "Cool pale fingers below the site",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Thrill and bruit show patency."
+     },
+     {
+      "text": "Redness with warm purulent drainage",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Thrill and bruit show patency."
+     }
+    ]
+   },
+   {
+    "stem": "Cloudy outflow during peritoneal dialysis suggests:",
+    "choices": [
+     {
+      "text": "Peritonitis",
+      "isCorrect": true,
+      "rationale": "Cloudy effluent is an early sign of infection."
+     },
+     {
+      "text": "Normal drainage",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cloudy effluent is an early sign of infection."
+     },
+     {
+      "text": "Fluid overload",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cloudy effluent is an early sign of infection."
+     },
+     {
+      "text": "Low glucose",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cloudy effluent is an early sign of infection."
+     }
+    ]
+   },
+   {
+    "stem": "A client in a cast has pain unrelieved by analgesics and pain on passive stretch. This suggests:",
+    "choices": [
+     {
+      "text": "Compartment syndrome",
+      "isCorrect": true,
+      "rationale": "It is an emergency; notify at once."
+     },
+     {
+      "text": "Expected healing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is an emergency; notify at once."
+     },
+     {
+      "text": "Fat embolism",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is an emergency; notify at once."
+     },
+     {
+      "text": "Skin allergy",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is an emergency; notify at once."
+     }
+    ]
+   },
+   {
+    "stem": "Which position is avoided after posterior hip replacement?",
+    "choices": [
+     {
+      "text": "Flexing the hip past 90 degrees",
+      "isCorrect": true,
+      "rationale": "Deep flexion can dislocate the prosthesis."
+     },
+     {
+      "text": "Keeping a pillow between the legs",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Deep flexion can dislocate the prosthesis."
+     },
+     {
+      "text": "Lying supine with legs apart",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Deep flexion can dislocate the prosthesis."
+     },
+     {
+      "text": "Using a raised toilet seat",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Deep flexion can dislocate the prosthesis."
+     }
+    ]
+   },
+   {
+    "stem": "A client in the oliguric phase of kidney injury should limit:",
+    "choices": [
+     {
+      "text": "Potassium",
+      "isCorrect": true,
+      "rationale": "The kidneys cannot excrete potassium well."
+     },
+     {
+      "text": "Calcium",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The kidneys cannot excrete potassium well."
+     },
+     {
+      "text": "Iron",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The kidneys cannot excrete potassium well."
+     },
+     {
+      "text": "Vitamin C",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The kidneys cannot excrete potassium well."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP5 • Psychiatric Care",
+  "stem": "",
+  "items": [
+   {
+    "stem": "A client says, \"I wish I would not wake up.\" What is the best response?",
+    "choices": [
+     {
+      "text": "\"Are you thinking of ending your life?\"",
+      "isCorrect": true,
+      "rationale": "Ask directly about suicide and keep the client safe."
+     },
+     {
+      "text": "\"Things will surely look better soon.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ask directly about suicide and keep the client safe."
+     },
+     {
+      "text": "\"Why would you say something like that?\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ask directly about suicide and keep the client safe."
+     },
+     {
+      "text": "\"Let us talk about something cheerful.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ask directly about suicide and keep the client safe."
+     }
+    ]
+   },
+   {
+    "stem": "A client hears voices. Which response is best?",
+    "choices": [
+     {
+      "text": "\"I don't hear them. What are they saying?\"",
+      "isCorrect": true,
+      "rationale": "Present reality and assess for command hallucinations."
+     },
+     {
+      "text": "\"Yes, I can hear the voices talking too.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Present reality and assess for command hallucinations."
+     },
+     {
+      "text": "\"Stop thinking about them and they will go.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Present reality and assess for command hallucinations."
+     },
+     {
+      "text": "\"There are no voices, so please ignore that.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Present reality and assess for command hallucinations."
+     }
+    ]
+   },
+   {
+    "stem": "Which food should a client on an MAOI avoid?",
+    "choices": [
+     {
+      "text": "Aged cheese",
+      "isCorrect": true,
+      "rationale": "Tyramine can cause hypertensive crisis."
+     },
+     {
+      "text": "Fresh milk",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Tyramine can cause hypertensive crisis."
+     },
+     {
+      "text": "Boiled rice",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Tyramine can cause hypertensive crisis."
+     },
+     {
+      "text": "Fresh apple",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Tyramine can cause hypertensive crisis."
+     }
+    ]
+   },
+   {
+    "stem": "A client on lithium has coarse tremors, vomiting and confusion. What should the nurse do?",
+    "choices": [
+     {
+      "text": "Withhold the dose and notify the physician",
+      "isCorrect": true,
+      "rationale": "These are signs of toxicity."
+     },
+     {
+      "text": "Give the dose with a full glass of water",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These are signs of toxicity."
+     },
+     {
+      "text": "Restrict salt and fluids for the whole day",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These are signs of toxicity."
+     },
+     {
+      "text": "Reassure that these are expected effects",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These are signs of toxicity."
+     }
+    ]
+   },
+   {
+    "stem": "Which defense mechanism is shown when an angry employee shouts at a child at home?",
+    "choices": [
+     {
+      "text": "Displacement",
+      "isCorrect": true,
+      "rationale": "Feelings are moved to a safer target."
+     },
+     {
+      "text": "Projection",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Feelings are moved to a safer target."
+     },
+     {
+      "text": "Sublimation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Feelings are moved to a safer target."
+     },
+     {
+      "text": "Denial",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Feelings are moved to a safer target."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP5 • Crisis and Disorders",
+  "stem": "",
+  "items": [
+   {
+    "stem": "What is the priority for a client in a panic attack?",
+    "choices": [
+     {
+      "text": "Stay and use short calm sentences",
+      "isCorrect": true,
+      "rationale": "Safety and presence come first."
+     },
+     {
+      "text": "Teach a detailed relaxation plan",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety and presence come first."
+     },
+     {
+      "text": "Leave the client alone to settle",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety and presence come first."
+     },
+     {
+      "text": "Ask the client to explain causes",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety and presence come first."
+     }
+    ]
+   },
+   {
+    "stem": "Which is an early sign of alcohol withdrawal?",
+    "choices": [
+     {
+      "text": "Tremors",
+      "isCorrect": true,
+      "rationale": "Tremors often appear within hours."
+     },
+     {
+      "text": "Seizures",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Tremors often appear within hours."
+     },
+     {
+      "text": "Delirium",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Tremors often appear within hours."
+     },
+     {
+      "text": "Hallucinations of insects",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Tremors often appear within hours."
+     }
+    ]
+   },
+   {
+    "stem": "A client washes hands repeatedly. Early in care, the nurse should:",
+    "choices": [
+     {
+      "text": "Allow time for the ritual and set gradual limits",
+      "isCorrect": true,
+      "rationale": "Abrupt blocking raises anxiety."
+     },
+     {
+      "text": "Lock the bathroom door to stop the washing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Abrupt blocking raises anxiety."
+     },
+     {
+      "text": "Tell the client that the behavior is illogical",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Abrupt blocking raises anxiety."
+     },
+     {
+      "text": "Ignore the skin damage caused by washing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Abrupt blocking raises anxiety."
+     }
+    ]
+   },
+   {
+    "stem": "Which is the priority for a client with mania who will not sit to eat?",
+    "choices": [
+     {
+      "text": "Offer high-calorie finger foods",
+      "isCorrect": true,
+      "rationale": "Food that can be eaten while moving meets energy needs."
+     },
+     {
+      "text": "Insist on eating at the table",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Food that can be eaten while moving meets energy needs."
+     },
+     {
+      "text": "Wait until the mood settles",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Food that can be eaten while moving meets energy needs."
+     },
+     {
+      "text": "Serve one large evening meal",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Food that can be eaten while moving meets energy needs."
+     }
+    ]
+   },
+   {
+    "stem": "Which best describes the orientation phase of the nurse-client relationship?",
+    "choices": [
+     {
+      "text": "Building trust and setting the contract",
+      "isCorrect": true,
+      "rationale": "Trust and agreements come first."
+     },
+     {
+      "text": "Practicing new coping behaviors daily",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Trust and agreements come first."
+     },
+     {
+      "text": "Evaluating goals and saying goodbye",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Trust and agreements come first."
+     },
+     {
+      "text": "Reviewing the chart before meeting",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Trust and agreements come first."
+     }
+    ]
+   }
+  ]
+ }
+]
