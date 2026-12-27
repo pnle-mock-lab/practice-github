@@ -160,9 +160,6 @@
     .rush-btn.no { background: var(--wrong-bg); border-color: var(--wrong-border); }
     .rush-rank { background: var(--card-cream); border: 1px solid var(--border-warm); }
 
-    /* ===== Night mode ===== */
-    html.night { filter: invert(.91) hue-rotate(180deg); }
-
     /* ===== Lab Alarm + Memory Match ===== */
     #lab-open, #match-open { background: #F08A7E; }
     #match-open { background: #5DBB8A; }
@@ -191,6 +188,86 @@
     .menu-btn { background: #F1EFE8; color: #3D3D3A; border-color: #E8E6DC; }
   </style>
   <style>.menu-title { background: #C96442 !important; color: #fff !important; }</style>
+  <style>
+    html.night, html.night body { background: #1A1A19 !important; color: #E8E6DC; color-scheme: dark; }
+    html.night .bg-white { background-color: #262624 !important; }
+    html.night .text-\[\#2C3E50\] { color: #E8E6DC !important; }
+    html.night .text-\[\#566573\] { color: #A3A19A !important; }
+    html.night .border-\[\#D8CEAF\] { border-color: #3A3A38 !important; }
+    html.night .bg-\[\#F6F3EC\] { background-color: #30302E !important; }
+    html.night .hover\:bg-\[\#E9E3D0\]:hover { background-color: #30302E !important; }
+    html.night .bg-\[\#DED5BA\]\/50 { background-color: #30302E !important; }
+    html.night .border-\[\#D8CEAE\] { border-color: #3A3A38 !important; }
+    html.night .bg-\[\#FCFBF8\] { background-color: #262624 !important; }
+    html.night .border-\[\#E0A693\] { border-color: #3A3A38 !important; }
+    html.night .text-\[\#7F3B25\] { color: #E08A6D !important; }
+    html.night .text-\[\#1E8449\] { color: #6FD39A !important; }
+    html.night .text-\[\#823D26\] { color: #E08A6D !important; }
+    html.night .bg-\[\#EBE6D6\] { background-color: #30302E !important; }
+    html.night .hover\:text-\[\#2C3E50\]:hover { color: #E8E6DC !important; }
+    html.night .border-\[\#D6CBA9\] { border-color: #3A3A38 !important; }
+    html.night .border-\[\#DAD0B3\] { border-color: #3A3A38 !important; }
+    html.night .bg-\[\#FDECEA\] { background-color: #43231F !important; }
+    html.night .text-\[\#922B21\] { color: #F08A80 !important; }
+    html.night .bg-\[\#FCFBF8\]\/95 { background-color: #262624 !important; }
+    html.night .border-\[\#DCD2B6\] { border-color: #3A3A38 !important; }
+    html.night .bg-\[\#DED5BA\] { background-color: #30302E !important; }
+    html.night .border-\[\#D68A70\] { border-color: #3A3A38 !important; }
+    html.night .hover\:bg-\[\#DB9A85\]:hover { background-color: #30302E !important; }
+    html.night .border-\[\#D48469\] { border-color: #3A3A38 !important; }
+    html.night .bg-\[\#E9E3D0\] { background-color: #30302E !important; }
+    html.night .bg-\[\#DED5BA\]\/70 { background-color: #30302E !important; }
+    html.night .hover\:bg-\[\#F6F3EC\]:hover { background-color: #30302E !important; }
+    html.night .border-\[\#DC9C87\] { border-color: #3A3A38 !important; }
+    html.night .text-\[\#96462C\] { color: #E08A6D !important; }
+    html.night .hover\:bg-\[\#F0ECE1\]:hover { background-color: #30302E !important; }
+    html.night .text-\[\#67301E\] { color: #E8E6DC !important; }
+    html.night .border-\[\#E3DCC6\] { border-color: #3A3A38 !important; }
+    html.night .bg-\[\#DED5BA\]\/60 { background-color: #30302E !important; }
+    html.night .bg-\[\#DED5BA\]\/85 { background-color: #30302E !important; }
+    html.night .border-\[\#E1D9C1\] { border-color: #3A3A38 !important; }
+    html.night .bg-\[\#EAF7EE\] { background-color: #1F3A2A !important; }
+    html.night .text-\[\#196F3D\] { color: #6FD39A !important; }
+    html.night .bg-\[\#DED5BA\]\/55 { background-color: #30302E !important; }
+    html.night .text-\[\#145A32\] { color: #6FD39A !important; }
+    html.night .text-\[\#78281F\] { color: #F08A80 !important; }
+    html.night .cream-card { background: #262624 !important; border-color: #3A3A38 !important; }
+    html.night .option-card { background: #30302E !important; border-color: #3A3A38 !important; }
+    html.night .option-card:hover:not(.locked) { background: #30302E !important; }
+    html.night .option-card.is-correct { background: #1F3A2A !important; }
+    html.night .option-card.is-wrong { background: #43231F !important; }
+    html.night ::-webkit-scrollbar-track { background: #30302E !important; }
+    html.night ::-webkit-scrollbar-thumb { background: #30302E !important; }
+    html.night .menu-panel { background: #30302E !important; }
+    html.night .menu-btn { background: #30302E !important; color: #E08A6D !important; }
+    html.night .menu-btn:hover { background: #30302E !important; }
+    html.night .rush-open { background: #30302E !important; }
+    html.night .rush-open:hover { background: #30302E !important; }
+    html.night #rush { background: #262624 !important; }
+    html.night .rush-clue { background: #262624 !important; border-color: #3A3A38 !important; }
+    html.night .rush-btn { border-color: #3A3A38 !important; background: #30302E !important; }
+    html.night .rush-btn.ok { background: #1F3A2A !important; }
+    html.night .rush-btn.no { background: #43231F !important; }
+    html.night .rush-clue { background: #262624 !important; color: #E8E6DC !important; border-color: #3A3A38 !important; }
+    html.night .rush-btn { background: #262624 !important; color: #E8E6DC !important; border-color: #3A3A38 !important; }
+    html.night .rush-btn:hover:not(:disabled) { background: #30302E !important; }
+    html.night .rush-btn.ok { background: #1F3A2A !important; }
+    html.night .rush-btn.no { background: #43231F !important; }
+    html.night #rush { background: #262624 !important; color: #E8E6DC !important; }
+    html.night .rush-clue { background: #262624 !important; color: #E8E6DC !important; border-color: #3A3A38 !important; }
+    html.night .rush-bar { background: #30302E !important; }
+    html.night .rush-btn { background: #30302E !important; color: #E08A6D !important; border-color: #3A3A38 !important; }
+    html.night .rush-btn:hover:not(:disabled) { background: #30302E !important; }
+    html.night .rush-btn.ok { background: #1F3A2A !important; }
+    html.night .rush-btn.no { background: #43231F !important; }
+    html.night .rush-rank { background: #262624 !important; border-color: #3A3A38 !important; }
+    html.night #lab-open, html.night #match-open { background: #43231F !important; }
+    html.night .menu-btn { background: #30302E !important; color: #E8E6DC !important; border-color: #3A3A38 !important; }
+    html.night header, html.night #dashboard-header { background: #1F1F1E !important; border-color: #30302E !important; }
+    html.night #games-open, html.night .menu-title { background: #C96442 !important; color: #fff !important; }
+    html.night #rush-body [data-game] { color: #fff !important; }
+    html.night .ecg { background: #101418; }
+  </style>
 </head>
 <body class="min-h-screen">
 
