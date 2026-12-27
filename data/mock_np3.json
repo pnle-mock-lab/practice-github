@@ -1,0 +1,1312 @@
+[
+ {
+  "topic": "NP3 • Mock Chest Pain",
+  "stem": "Mang Rudy, 58, arrives sweating with crushing chest pain and BP 100/70.",
+  "items": [
+   {
+    "stem": "What should the nurse do first?",
+    "choices": [
+     {
+      "text": "Assess airway and vitals and get a 12-lead ECG",
+      "isCorrect": true,
+      "rationale": "Rapid assessment and ECG come first."
+     },
+     {
+      "text": "Take a complete family health history",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rapid assessment and ECG come first."
+     },
+     {
+      "text": "Walk him to the laboratory for tests",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rapid assessment and ECG come first."
+     },
+     {
+      "text": "Offer a light meal before the workup",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rapid assessment and ECG come first."
+     }
+    ]
+   },
+   {
+    "stem": "Which result best shows heart muscle injury?",
+    "choices": [
+     {
+      "text": "Raised troponin",
+      "isCorrect": true,
+      "rationale": "Troponin is specific to cardiac injury."
+     },
+     {
+      "text": "Raised amylase",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Troponin is specific to cardiac injury."
+     },
+     {
+      "text": "Low hemoglobin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Troponin is specific to cardiac injury."
+     },
+     {
+      "text": "Raised uric acid",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Troponin is specific to cardiac injury."
+     }
+    ]
+   },
+   {
+    "stem": "Before giving nitroglycerin, which history matters most?",
+    "choices": [
+     {
+      "text": "Recent sildenafil use",
+      "isCorrect": true,
+      "rationale": "Together they cause severe hypotension."
+     },
+     {
+      "text": "Seafood allergy",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Together they cause severe hypotension."
+     },
+     {
+      "text": "Past appendectomy",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Together they cause severe hypotension."
+     },
+     {
+      "text": "Family asthma",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Together they cause severe hypotension."
+     }
+    ]
+   },
+   {
+    "stem": "Which dysrhythmia is the gravest early threat?",
+    "choices": [
+     {
+      "text": "Ventricular fibrillation",
+      "isCorrect": true,
+      "rationale": "VF causes sudden arrest."
+     },
+     {
+      "text": "Sinus arrhythmia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. VF causes sudden arrest."
+     },
+     {
+      "text": "Sinus tachycardia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. VF causes sudden arrest."
+     },
+     {
+      "text": "First-degree block",
+      "isCorrect": false,
+      "rationale": "Not the best answer. VF causes sudden arrest."
+     }
+    ]
+   },
+   {
+    "stem": "Aspirin is ordered. How should he take it?",
+    "choices": [
+     {
+      "text": "Chewed",
+      "isCorrect": true,
+      "rationale": "Chewing speeds absorption."
+     },
+     {
+      "text": "Enteric coated, swallowed whole",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Chewing speeds absorption."
+     },
+     {
+      "text": "Crushed and applied to the skin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Chewing speeds absorption."
+     },
+     {
+      "text": "At bedtime only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Chewing speeds absorption."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP3 • Mock Heart Failure",
+  "stem": "Aling Nena, 70, is admitted with dyspnea, crackles and SpO2 87%.",
+  "items": [
+   {
+    "stem": "Which position is best?",
+    "choices": [
+     {
+      "text": "High Fowler with legs down",
+      "isCorrect": true,
+      "rationale": "It eases breathing and lowers preload."
+     },
+     {
+      "text": "Flat with legs raised",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It eases breathing and lowers preload."
+     },
+     {
+      "text": "Trendelenburg",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It eases breathing and lowers preload."
+     },
+     {
+      "text": "Prone with a pillow",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It eases breathing and lowers preload."
+     }
+    ]
+   },
+   {
+    "stem": "She takes furosemide. Which value needs report?",
+    "choices": [
+     {
+      "text": "Potassium 2.9 mEq/L",
+      "isCorrect": true,
+      "rationale": "Loop diuretics waste potassium."
+     },
+     {
+      "text": "Sodium 138 mEq/L",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Loop diuretics waste potassium."
+     },
+     {
+      "text": "Potassium 4.2 mEq/L",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Loop diuretics waste potassium."
+     },
+     {
+      "text": "Calcium 9.4 mg/dL",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Loop diuretics waste potassium."
+     }
+    ]
+   },
+   {
+    "stem": "She also takes digoxin. Which suggests toxicity?",
+    "choices": [
+     {
+      "text": "Nausea and yellow-tinged vision",
+      "isCorrect": true,
+      "rationale": "GI and visual changes are classic."
+     },
+     {
+      "text": "Dry cough and flushing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. GI and visual changes are classic."
+     },
+     {
+      "text": "Ankle itching",
+      "isCorrect": false,
+      "rationale": "Not the best answer. GI and visual changes are classic."
+     },
+     {
+      "text": "Increased hunger",
+      "isCorrect": false,
+      "rationale": "Not the best answer. GI and visual changes are classic."
+     }
+    ]
+   },
+   {
+    "stem": "The best daily gauge of fluid status is:",
+    "choices": [
+     {
+      "text": "Weight at the same time",
+      "isCorrect": true,
+      "rationale": "Weight tracks fluid closely."
+     },
+     {
+      "text": "Skin color",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Weight tracks fluid closely."
+     },
+     {
+      "text": "Appetite",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Weight tracks fluid closely."
+     },
+     {
+      "text": "Temperature",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Weight tracks fluid closely."
+     }
+    ]
+   },
+   {
+    "stem": "Which home report needs a call?",
+    "choices": [
+     {
+      "text": "Gain of 1.5 kg in two days",
+      "isCorrect": true,
+      "rationale": "Rapid gain means fluid retention."
+     },
+     {
+      "text": "Voiding after the water pill",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rapid gain means fluid retention."
+     },
+     {
+      "text": "Mild thirst at noon",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rapid gain means fluid retention."
+     },
+     {
+      "text": "Weight down 0.2 kg",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rapid gain means fluid retention."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP3 • Mock Breathing Problems",
+  "stem": "Three clients are in the medical ward under Nurse Liza.",
+  "items": [
+   {
+    "stem": "Mr. A has COPD and SpO2 86%. Oxygen should be:",
+    "choices": [
+     {
+      "text": "Titrated to the ordered target, often 88-92%",
+      "isCorrect": true,
+      "rationale": "Treat hypoxemia with controlled oxygen."
+     },
+     {
+      "text": "Withheld to protect breathing drive",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Treat hypoxemia with controlled oxygen."
+     },
+     {
+      "text": "Given at maximum flow always",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Treat hypoxemia with controlled oxygen."
+     },
+     {
+      "text": "Delayed until ABG results return",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Treat hypoxemia with controlled oxygen."
+     }
+    ]
+   },
+   {
+    "stem": "Ms. B's asthma wheeze disappears but she is exhausted. This means:",
+    "choices": [
+     {
+      "text": "Very little air is moving",
+      "isCorrect": true,
+      "rationale": "A silent chest is an emergency."
+     },
+     {
+      "text": "The attack is over",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A silent chest is an emergency."
+     },
+     {
+      "text": "The drug worked fully",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A silent chest is an emergency."
+     },
+     {
+      "text": "She needs sleep",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A silent chest is an emergency."
+     }
+    ]
+   },
+   {
+    "stem": "Which drug should she get first?",
+    "choices": [
+     {
+      "text": "Inhaled salbutamol",
+      "isCorrect": true,
+      "rationale": "It acts fastest to open airways."
+     },
+     {
+      "text": "Inhaled corticosteroid",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It acts fastest to open airways."
+     },
+     {
+      "text": "Montelukast tablet",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It acts fastest to open airways."
+     },
+     {
+      "text": "Cough suppressant",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It acts fastest to open airways."
+     }
+    ]
+   },
+   {
+    "stem": "Mr. C, after hip surgery, has sudden dyspnea and chest pain. Suspect:",
+    "choices": [
+     {
+      "text": "Pulmonary embolism",
+      "isCorrect": true,
+      "rationale": "Immobility raises clot risk."
+     },
+     {
+      "text": "Heartburn",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Immobility raises clot risk."
+     },
+     {
+      "text": "Atelectasis from age",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Immobility raises clot risk."
+     },
+     {
+      "text": "Anxiety alone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Immobility raises clot risk."
+     }
+    ]
+   },
+   {
+    "stem": "Which client is seen first?",
+    "choices": [
+     {
+      "text": "Ms. B",
+      "isCorrect": true,
+      "rationale": "Her airway is failing."
+     },
+     {
+      "text": "Mr. A",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Her airway is failing."
+     },
+     {
+      "text": "A client for discharge teaching",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Her airway is failing."
+     },
+     {
+      "text": "A client asking for water",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Her airway is failing."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP3 • Mock Acid-Base",
+  "stem": "Nurse Jon reviews blood gas results.",
+  "items": [
+   {
+    "stem": "pH 7.28, PaCO2 58, HCO3 25 means:",
+    "choices": [
+     {
+      "text": "Respiratory acidosis",
+      "isCorrect": true,
+      "rationale": "Low pH with high CO2."
+     },
+     {
+      "text": "Respiratory alkalosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Low pH with high CO2."
+     },
+     {
+      "text": "Metabolic acidosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Low pH with high CO2."
+     },
+     {
+      "text": "Metabolic alkalosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Low pH with high CO2."
+     }
+    ]
+   },
+   {
+    "stem": "pH 7.30, PaCO2 38, HCO3 17 means:",
+    "choices": [
+     {
+      "text": "Metabolic acidosis",
+      "isCorrect": true,
+      "rationale": "Low pH with low bicarbonate."
+     },
+     {
+      "text": "Respiratory acidosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Low pH with low bicarbonate."
+     },
+     {
+      "text": "Metabolic alkalosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Low pH with low bicarbonate."
+     },
+     {
+      "text": "Normal result",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Low pH with low bicarbonate."
+     }
+    ]
+   },
+   {
+    "stem": "Days of vomiting most likely cause:",
+    "choices": [
+     {
+      "text": "Metabolic alkalosis",
+      "isCorrect": true,
+      "rationale": "Stomach acid is lost."
+     },
+     {
+      "text": "Metabolic acidosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stomach acid is lost."
+     },
+     {
+      "text": "Respiratory acidosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stomach acid is lost."
+     },
+     {
+      "text": "Respiratory alkalosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stomach acid is lost."
+     }
+    ]
+   },
+   {
+    "stem": "A panicking client breathing fast will likely show:",
+    "choices": [
+     {
+      "text": "Respiratory alkalosis",
+      "isCorrect": true,
+      "rationale": "CO2 is blown off."
+     },
+     {
+      "text": "Respiratory acidosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. CO2 is blown off."
+     },
+     {
+      "text": "Metabolic alkalosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. CO2 is blown off."
+     },
+     {
+      "text": "Metabolic acidosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. CO2 is blown off."
+     }
+    ]
+   },
+   {
+    "stem": "Deep rapid breathing in DKA is:",
+    "choices": [
+     {
+      "text": "Compensation for acidosis",
+      "isCorrect": true,
+      "rationale": "Kussmaul breathing removes CO2."
+     },
+     {
+      "text": "A sign of fluid overload",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Kussmaul breathing removes CO2."
+     },
+     {
+      "text": "Airway obstruction",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Kussmaul breathing removes CO2."
+     },
+     {
+      "text": "A response to alkalosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Kussmaul breathing removes CO2."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP3 • Mock Abdominal Emergencies",
+  "stem": "Mr. Tan, 45, with peptic ulcer disease, has sudden severe abdominal pain.",
+  "items": [
+   {
+    "stem": "The abdomen is rigid. Suspect:",
+    "choices": [
+     {
+      "text": "Perforation",
+      "isCorrect": true,
+      "rationale": "A board-like abdomen means peritonitis."
+     },
+     {
+      "text": "Gastritis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A board-like abdomen means peritonitis."
+     },
+     {
+      "text": "Constipation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A board-like abdomen means peritonitis."
+     },
+     {
+      "text": "Reflux",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A board-like abdomen means peritonitis."
+     }
+    ]
+   },
+   {
+    "stem": "What should the nurse do first?",
+    "choices": [
+     {
+      "text": "Keep him NPO and notify the surgeon",
+      "isCorrect": true,
+      "rationale": "Prepare for urgent surgery."
+     },
+     {
+      "text": "Give an antacid by mouth",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Prepare for urgent surgery."
+     },
+     {
+      "text": "Apply a warm compress",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Prepare for urgent surgery."
+     },
+     {
+      "text": "Give a cleansing enema",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Prepare for urgent surgery."
+     }
+    ]
+   },
+   {
+    "stem": "Black tarry stools indicate:",
+    "choices": [
+     {
+      "text": "Upper GI bleeding",
+      "isCorrect": true,
+      "rationale": "Digested blood turns stool black."
+     },
+     {
+      "text": "Hemorrhoids",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Digested blood turns stool black."
+     },
+     {
+      "text": "Fat malabsorption",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Digested blood turns stool black."
+     },
+     {
+      "text": "Biliary blockage",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Digested blood turns stool black."
+     }
+    ]
+   },
+   {
+    "stem": "An NG tube is inserted. The most reliable placement check is:",
+    "choices": [
+     {
+      "text": "X-ray",
+      "isCorrect": true,
+      "rationale": "X-ray confirms position."
+     },
+     {
+      "text": "Air auscultation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. X-ray confirms position."
+     },
+     {
+      "text": "Client can speak",
+      "isCorrect": false,
+      "rationale": "Not the best answer. X-ray confirms position."
+     },
+     {
+      "text": "Tube length alone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. X-ray confirms position."
+     }
+    ]
+   },
+   {
+    "stem": "His BP drops and pulse rises. Priority is:",
+    "choices": [
+     {
+      "text": "Restore circulating volume",
+      "isCorrect": true,
+      "rationale": "Signs point to shock."
+     },
+     {
+      "text": "Teach about diet",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Signs point to shock."
+     },
+     {
+      "text": "Ambulate him",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Signs point to shock."
+     },
+     {
+      "text": "Measure height",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Signs point to shock."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP3 • Mock Liver, Gallbladder, Pancreas",
+  "stem": "Nurse Pia cares for clients on the surgical floor.",
+  "items": [
+   {
+    "stem": "A cirrhotic client is newly confused with flapping hands. Suspect:",
+    "choices": [
+     {
+      "text": "Hepatic encephalopathy",
+      "isCorrect": true,
+      "rationale": "Ammonia buildup causes it."
+     },
+     {
+      "text": "Hypoxic stroke",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ammonia buildup causes it."
+     },
+     {
+      "text": "Alcohol craving",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ammonia buildup causes it."
+     },
+     {
+      "text": "Normal aging",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ammonia buildup causes it."
+     }
+    ]
+   },
+   {
+    "stem": "Which drug lowers ammonia?",
+    "choices": [
+     {
+      "text": "Lactulose",
+      "isCorrect": true,
+      "rationale": "It traps ammonia in stool."
+     },
+     {
+      "text": "Loperamide",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It traps ammonia in stool."
+     },
+     {
+      "text": "Omeprazole",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It traps ammonia in stool."
+     },
+     {
+      "text": "Furosemide",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It traps ammonia in stool."
+     }
+    ]
+   },
+   {
+    "stem": "Gallbladder pain is often triggered by:",
+    "choices": [
+     {
+      "text": "Fatty meals",
+      "isCorrect": true,
+      "rationale": "Fat makes the gallbladder contract."
+     },
+     {
+      "text": "Plain rice",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fat makes the gallbladder contract."
+     },
+     {
+      "text": "Clear broth",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fat makes the gallbladder contract."
+     },
+     {
+      "text": "Fresh fruit",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fat makes the gallbladder contract."
+     }
+    ]
+   },
+   {
+    "stem": "In acute pancreatitis, the early order to expect is:",
+    "choices": [
+     {
+      "text": "IV fluids and bowel rest",
+      "isCorrect": true,
+      "rationale": "Rest the pancreas and replace fluids."
+     },
+     {
+      "text": "High-fat feeding",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rest the pancreas and replace fluids."
+     },
+     {
+      "text": "Vigorous exercise",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rest the pancreas and replace fluids."
+     },
+     {
+      "text": "Fluid restriction",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rest the pancreas and replace fluids."
+     }
+    ]
+   },
+   {
+    "stem": "RLQ pain suddenly stops in appendicitis. This suggests:",
+    "choices": [
+     {
+      "text": "Rupture",
+      "isCorrect": true,
+      "rationale": "Relief can follow perforation."
+     },
+     {
+      "text": "Recovery",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Relief can follow perforation."
+     },
+     {
+      "text": "Gas passing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Relief can follow perforation."
+     },
+     {
+      "text": "Drug allergy",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Relief can follow perforation."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP3 • Mock Diabetes",
+  "stem": "Mrs. Lim, 52, has diabetes and uses insulin.",
+  "items": [
+   {
+    "stem": "She is confused with glucose 40 and cannot swallow safely. Give:",
+    "choices": [
+     {
+      "text": "IV dextrose or IM glucagon",
+      "isCorrect": true,
+      "rationale": "Nothing by mouth if swallowing is unsafe."
+     },
+     {
+      "text": "Orange juice by mouth",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Nothing by mouth if swallowing is unsafe."
+     },
+     {
+      "text": "Candy under the tongue",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Nothing by mouth if swallowing is unsafe."
+     },
+     {
+      "text": "Regular insulin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Nothing by mouth if swallowing is unsafe."
+     }
+    ]
+   },
+   {
+    "stem": "Which fits DKA?",
+    "choices": [
+     {
+      "text": "Fruity breath and ketones",
+      "isCorrect": true,
+      "rationale": "Ketosis gives fruity breath."
+     },
+     {
+      "text": "Cold clammy skin and tremor",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ketosis gives fruity breath."
+     },
+     {
+      "text": "Bradycardia and weight gain",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ketosis gives fruity breath."
+     },
+     {
+      "text": "Low glucose and sweating",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ketosis gives fruity breath."
+     }
+    ]
+   },
+   {
+    "stem": "The first DKA treatment is usually:",
+    "choices": [
+     {
+      "text": "Isotonic fluid replacement",
+      "isCorrect": true,
+      "rationale": "Dehydration is severe."
+     },
+     {
+      "text": "Oral hypoglycemic",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Dehydration is severe."
+     },
+     {
+      "text": "Potassium restriction",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Dehydration is severe."
+     },
+     {
+      "text": "Fluid restriction",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Dehydration is severe."
+     }
+    ]
+   },
+   {
+    "stem": "During insulin drip, watch closely for:",
+    "choices": [
+     {
+      "text": "Low potassium",
+      "isCorrect": true,
+      "rationale": "Insulin shifts potassium into cells."
+     },
+     {
+      "text": "High calcium",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Insulin shifts potassium into cells."
+     },
+     {
+      "text": "Low iron",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Insulin shifts potassium into cells."
+     },
+     {
+      "text": "High magnesium",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Insulin shifts potassium into cells."
+     }
+    ]
+   },
+   {
+    "stem": "On sick days she should:",
+    "choices": [
+     {
+      "text": "Keep monitoring glucose and not stop insulin",
+      "isCorrect": true,
+      "rationale": "Illness raises glucose."
+     },
+     {
+      "text": "Skip all insulin when not eating",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Illness raises glucose."
+     },
+     {
+      "text": "Avoid fluids",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Illness raises glucose."
+     },
+     {
+      "text": "Check glucose weekly",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Illness raises glucose."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP3 • Mock Endocrine",
+  "stem": "Nurse Ria handles the endocrine clinic.",
+  "items": [
+   {
+    "stem": "Heat intolerance, weight loss and tremor suggest:",
+    "choices": [
+     {
+      "text": "Hyperthyroidism",
+      "isCorrect": true,
+      "rationale": "Metabolism is sped up."
+     },
+     {
+      "text": "Hypothyroidism",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Metabolism is sped up."
+     },
+     {
+      "text": "Cushing syndrome",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Metabolism is sped up."
+     },
+     {
+      "text": "Addison disease",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Metabolism is sped up."
+     }
+    ]
+   },
+   {
+    "stem": "In SIADH, which order is expected?",
+    "choices": [
+     {
+      "text": "Fluid restriction",
+      "isCorrect": true,
+      "rationale": "Water is retained and sodium diluted."
+     },
+     {
+      "text": "Free water boluses",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Water is retained and sodium diluted."
+     },
+     {
+      "text": "Low-sodium diet",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Water is retained and sodium diluted."
+     },
+     {
+      "text": "Hypotonic IV fluid",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Water is retained and sodium diluted."
+     }
+    ]
+   },
+   {
+    "stem": "Large dilute urine output after head injury suggests:",
+    "choices": [
+     {
+      "text": "Diabetes insipidus",
+      "isCorrect": true,
+      "rationale": "ADH is lacking."
+     },
+     {
+      "text": "SIADH",
+      "isCorrect": false,
+      "rationale": "Not the best answer. ADH is lacking."
+     },
+     {
+      "text": "Urinary infection",
+      "isCorrect": false,
+      "rationale": "Not the best answer. ADH is lacking."
+     },
+     {
+      "text": "Heart failure",
+      "isCorrect": false,
+      "rationale": "Not the best answer. ADH is lacking."
+     }
+    ]
+   },
+   {
+    "stem": "A client on long-term steroids should:",
+    "choices": [
+     {
+      "text": "Never stop them abruptly",
+      "isCorrect": true,
+      "rationale": "Abrupt stopping can cause adrenal crisis."
+     },
+     {
+      "text": "Stop when feeling well",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Abrupt stopping can cause adrenal crisis."
+     },
+     {
+      "text": "Double the dose for headaches",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Abrupt stopping can cause adrenal crisis."
+     },
+     {
+      "text": "Take them only when tired",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Abrupt stopping can cause adrenal crisis."
+     }
+    ]
+   },
+   {
+    "stem": "After thyroidectomy, which needs immediate action?",
+    "choices": [
+     {
+      "text": "Stridor",
+      "isCorrect": true,
+      "rationale": "Stridor means airway obstruction."
+     },
+     {
+      "text": "Sore throat",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stridor means airway obstruction."
+     },
+     {
+      "text": "Hoarse first words",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stridor means airway obstruction."
+     },
+     {
+      "text": "Mild neck pain",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stridor means airway obstruction."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP3 • Mock Safety After Surgery",
+  "stem": "Mr. Cruz returns from abdominal surgery.",
+  "items": [
+   {
+    "stem": "The first priority is:",
+    "choices": [
+     {
+      "text": "Airway patency",
+      "isCorrect": true,
+      "rationale": "Airway comes first."
+     },
+     {
+      "text": "Pain score",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Airway comes first."
+     },
+     {
+      "text": "Wound dressing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Airway comes first."
+     },
+     {
+      "text": "Urine output",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Airway comes first."
+     }
+    ]
+   },
+   {
+    "stem": "To prevent atelectasis, encourage:",
+    "choices": [
+     {
+      "text": "Incentive spirometry",
+      "isCorrect": true,
+      "rationale": "It expands the lungs."
+     },
+     {
+      "text": "Bed rest without turning",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It expands the lungs."
+     },
+     {
+      "text": "Shallow breaths",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It expands the lungs."
+     },
+     {
+      "text": "Fluid restriction",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It expands the lungs."
+     }
+    ]
+   },
+   {
+    "stem": "Which suggests internal bleeding?",
+    "choices": [
+     {
+      "text": "Restlessness and rising pulse",
+      "isCorrect": true,
+      "rationale": "These are early signs of shock."
+     },
+     {
+      "text": "Sleepiness and warm skin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These are early signs of shock."
+     },
+     {
+      "text": "Slow pulse and high BP",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These are early signs of shock."
+     },
+     {
+      "text": "Hunger and thirst only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These are early signs of shock."
+     }
+    ]
+   },
+   {
+    "stem": "Before a blood transfusion, the nurse must:",
+    "choices": [
+     {
+      "text": "Verify with a second qualified person",
+      "isCorrect": true,
+      "rationale": "Double checking prevents wrong blood."
+     },
+     {
+      "text": "Warm the bag in a microwave",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Double checking prevents wrong blood."
+     },
+     {
+      "text": "Add medicine to the bag",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Double checking prevents wrong blood."
+     },
+     {
+      "text": "Start it at the fastest rate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Double checking prevents wrong blood."
+     }
+    ]
+   },
+   {
+    "stem": "Best way to confirm discharge teaching is:",
+    "choices": [
+     {
+      "text": "Teach-back",
+      "isCorrect": true,
+      "rationale": "He explains it in his own words."
+     },
+     {
+      "text": "Asking \"Do you understand?\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. He explains it in his own words."
+     },
+     {
+      "text": "Giving a leaflet",
+      "isCorrect": false,
+      "rationale": "Not the best answer. He explains it in his own words."
+     },
+     {
+      "text": "Having him sign",
+      "isCorrect": false,
+      "rationale": "Not the best answer. He explains it in his own words."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP3 • Mock Kidney and Neuro",
+  "stem": "Mr. Reyes, 63, has chronic kidney disease, is on hemodialysis and has an AV fistula.",
+  "items": [
+   {
+    "stem": "Which care protects the fistula?",
+    "choices": [
+     {
+      "text": "No BP or needlesticks on that arm",
+      "isCorrect": true,
+      "rationale": "Protect blood flow through the access."
+     },
+     {
+      "text": "Take BP on the fistula arm",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protect blood flow through the access."
+     },
+     {
+      "text": "Apply a tight bandage daily",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protect blood flow through the access."
+     },
+     {
+      "text": "Sleep on that arm",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protect blood flow through the access."
+     }
+    ]
+   },
+   {
+    "stem": "His BP drops during dialysis. What is done first?",
+    "choices": [
+     {
+      "text": "Slow fluid removal and assess him",
+      "isCorrect": true,
+      "rationale": "Removing fluid too fast lowers BP."
+     },
+     {
+      "text": "Speed up fluid removal",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Removing fluid too fast lowers BP."
+     },
+     {
+      "text": "Give his antihypertensive",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Removing fluid too fast lowers BP."
+     },
+     {
+      "text": "Sit him upright and walk",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Removing fluid too fast lowers BP."
+     }
+    ]
+   },
+   {
+    "stem": "Which lab is most dangerous if high?",
+    "choices": [
+     {
+      "text": "Potassium",
+      "isCorrect": true,
+      "rationale": "Hyperkalemia causes dysrhythmia."
+     },
+     {
+      "text": "Hemoglobin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Hyperkalemia causes dysrhythmia."
+     },
+     {
+      "text": "Albumin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Hyperkalemia causes dysrhythmia."
+     },
+     {
+      "text": "Bicarbonate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Hyperkalemia causes dysrhythmia."
+     }
+    ]
+   },
+   {
+    "stem": "His face suddenly droops and one arm is weak. What matters most to record?",
+    "choices": [
+     {
+      "text": "Time he was last known well",
+      "isCorrect": true,
+      "rationale": "It decides stroke treatment options."
+     },
+     {
+      "text": "His last meal menu",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It decides stroke treatment options."
+     },
+     {
+      "text": "Usual bedtime",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It decides stroke treatment options."
+     },
+     {
+      "text": "Number of past visits",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It decides stroke treatment options."
+     }
+    ]
+   },
+   {
+    "stem": "Which shows worsening neuro status?",
+    "choices": [
+     {
+      "text": "Harder to wake than before",
+      "isCorrect": true,
+      "rationale": "A falling level of consciousness is key."
+     },
+     {
+      "text": "Asking for the time",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A falling level of consciousness is key."
+     },
+     {
+      "text": "Mild hunger",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A falling level of consciousness is key."
+     },
+     {
+      "text": "Sleeping at night but easy to wake",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A falling level of consciousness is key."
+     }
+    ]
+   }
+  ]
+ }
+]
