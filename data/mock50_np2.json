@@ -1,0 +1,1312 @@
+[
+ {
+  "topic": "NP2 • Mock Antepartum Bleeding",
+  "stem": "Liza, G3P2 at 34 weeks, arrives with sudden bright red vaginal bleeding and no pain. Her uterus is soft.",
+  "items": [
+   {
+    "stem": "What should the nurse do first?",
+    "choices": [
+     {
+      "text": "Check maternal vital signs and fetal heart tones",
+      "isCorrect": true,
+      "rationale": "Assess mother and fetus; suspected previa forbids internal exams."
+     },
+     {
+      "text": "Perform an internal exam to check dilation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Assess mother and fetus; suspected previa forbids internal exams."
+     },
+     {
+      "text": "Start an oxytocin drip to hasten delivery",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Assess mother and fetus; suspected previa forbids internal exams."
+     },
+     {
+      "text": "Let her walk while awaiting the physician",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Assess mother and fetus; suspected previa forbids internal exams."
+     }
+    ]
+   },
+   {
+    "stem": "Which order should the nurse question?",
+    "choices": [
+     {
+      "text": "Vaginal examination for cervical dilation",
+      "isCorrect": true,
+      "rationale": "It can provoke severe hemorrhage."
+     },
+     {
+      "text": "Weighing of all perineal pads",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It can provoke severe hemorrhage."
+     },
+     {
+      "text": "Ultrasound to locate the placenta",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It can provoke severe hemorrhage."
+     },
+     {
+      "text": "Large-bore intravenous access",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It can provoke severe hemorrhage."
+     }
+    ]
+   },
+   {
+    "stem": "Which change would suggest abruptio placentae instead?",
+    "choices": [
+     {
+      "text": "Painful, rigid, board-like uterus",
+      "isCorrect": true,
+      "rationale": "Abruption causes pain and rigidity."
+     },
+     {
+      "text": "Painless bleeding that stops",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Abruption causes pain and rigidity."
+     },
+     {
+      "text": "A soft uterus between checks",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Abruption causes pain and rigidity."
+     },
+     {
+      "text": "Fetal parts that move freely",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Abruption causes pain and rigidity."
+     }
+    ]
+   },
+   {
+    "stem": "Her BP falls to 80/50 with pulse 124. Which position is best?",
+    "choices": [
+     {
+      "text": "Lateral position",
+      "isCorrect": true,
+      "rationale": "Lateral tilt keeps the uterus off the vena cava."
+     },
+     {
+      "text": "Flat on her back",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Lateral tilt keeps the uterus off the vena cava."
+     },
+     {
+      "text": "High Fowler",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Lateral tilt keeps the uterus off the vena cava."
+     },
+     {
+      "text": "Lithotomy",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Lateral tilt keeps the uterus off the vena cava."
+     }
+    ]
+   },
+   {
+    "stem": "She is Rh negative and unsensitized. Which should the nurse anticipate?",
+    "choices": [
+     {
+      "text": "Anti-D immune globulin",
+      "isCorrect": true,
+      "rationale": "Bleeding can expose her to fetal Rh-positive cells."
+     },
+     {
+      "text": "Rubella vaccine now",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Bleeding can expose her to fetal Rh-positive cells."
+     },
+     {
+      "text": "Vitamin K to the mother",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Bleeding can expose her to fetal Rh-positive cells."
+     },
+     {
+      "text": "Magnesium sulfate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Bleeding can expose her to fetal Rh-positive cells."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP2 • Mock Preeclampsia",
+  "stem": "Marites, 36 weeks, has BP 170/112, severe headache and blurred vision.",
+  "items": [
+   {
+    "stem": "Which finding needs the most urgent report?",
+    "choices": [
+     {
+      "text": "Pain in the right upper abdomen",
+      "isCorrect": true,
+      "rationale": "Epigastric or right upper pain can precede seizure or HELLP."
+     },
+     {
+      "text": "Swelling of both ankles",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Epigastric or right upper pain can precede seizure or HELLP."
+     },
+     {
+      "text": "Urinating often at night",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Epigastric or right upper pain can precede seizure or HELLP."
+     },
+     {
+      "text": "Mild lower backache",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Epigastric or right upper pain can precede seizure or HELLP."
+     }
+    ]
+   },
+   {
+    "stem": "A seizure begins. What is the priority?",
+    "choices": [
+     {
+      "text": "Protect from injury and keep the airway open",
+      "isCorrect": true,
+      "rationale": "Safety and airway come first."
+     },
+     {
+      "text": "Force a padded blade between the teeth",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety and airway come first."
+     },
+     {
+      "text": "Hold her limbs firmly against the bed",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety and airway come first."
+     },
+     {
+      "text": "Leave to get the fetal monitor",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety and airway come first."
+     }
+    ]
+   },
+   {
+    "stem": "During magnesium therapy, which finding means stop the drip?",
+    "choices": [
+     {
+      "text": "Absent knee jerk",
+      "isCorrect": true,
+      "rationale": "Loss of reflexes is an early sign of toxicity."
+     },
+     {
+      "text": "Feeling warm and flushed",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Loss of reflexes is an early sign of toxicity."
+     },
+     {
+      "text": "Urine output of 50 mL per hour",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Loss of reflexes is an early sign of toxicity."
+     },
+     {
+      "text": "Respiratory rate of 18",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Loss of reflexes is an early sign of toxicity."
+     }
+    ]
+   },
+   {
+    "stem": "Which drug should be at the bedside?",
+    "choices": [
+     {
+      "text": "Calcium gluconate",
+      "isCorrect": true,
+      "rationale": "It reverses magnesium toxicity."
+     },
+     {
+      "text": "Protamine sulfate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It reverses magnesium toxicity."
+     },
+     {
+      "text": "Naloxone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It reverses magnesium toxicity."
+     },
+     {
+      "text": "Phytomenadione",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It reverses magnesium toxicity."
+     }
+    ]
+   },
+   {
+    "stem": "After birth, which drug should be avoided for bleeding?",
+    "choices": [
+     {
+      "text": "Methylergonovine",
+      "isCorrect": true,
+      "rationale": "Methylergonovine raises blood pressure."
+     },
+     {
+      "text": "Oxytocin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Methylergonovine raises blood pressure."
+     },
+     {
+      "text": "Misoprostol",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Methylergonovine raises blood pressure."
+     },
+     {
+      "text": "Tranexamic acid",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Methylergonovine raises blood pressure."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP2 • Mock Labor and Fetal Monitoring",
+  "stem": "Joy, G1P0 at term, is in active labor. Her membranes suddenly rupture.",
+  "items": [
+   {
+    "stem": "What should the nurse assess first?",
+    "choices": [
+     {
+      "text": "Fetal heart rate",
+      "isCorrect": true,
+      "rationale": "Check for cord compression right after rupture."
+     },
+     {
+      "text": "Maternal temperature",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Check for cord compression right after rupture."
+     },
+     {
+      "text": "Bladder distention",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Check for cord compression right after rupture."
+     },
+     {
+      "text": "Time of last meal",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Check for cord compression right after rupture."
+     }
+    ]
+   },
+   {
+    "stem": "A loop of cord is seen at the vulva. What is the first action?",
+    "choices": [
+     {
+      "text": "Lift the presenting part with a gloved hand",
+      "isCorrect": true,
+      "rationale": "Relieve pressure, call for help and prepare for cesarean."
+     },
+     {
+      "text": "Push the cord gently back inside",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Relieve pressure, call for help and prepare for cesarean."
+     },
+     {
+      "text": "Have her bear down strongly",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Relieve pressure, call for help and prepare for cesarean."
+     },
+     {
+      "text": "Clamp the cord at the vulva",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Relieve pressure, call for help and prepare for cesarean."
+     }
+    ]
+   },
+   {
+    "stem": "The tracing shows variable decelerations. The likely cause is:",
+    "choices": [
+     {
+      "text": "Cord compression",
+      "isCorrect": true,
+      "rationale": "Variables are linked to the cord."
+     },
+     {
+      "text": "Head compression",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Variables are linked to the cord."
+     },
+     {
+      "text": "Poor placental perfusion",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Variables are linked to the cord."
+     },
+     {
+      "text": "Maternal fever",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Variables are linked to the cord."
+     }
+    ]
+   },
+   {
+    "stem": "At 7 cm she wants to push. What should the nurse coach?",
+    "choices": [
+     {
+      "text": "Panting or blowing breaths",
+      "isCorrect": true,
+      "rationale": "Early pushing can swell or tear the cervix."
+     },
+     {
+      "text": "Long breath-holding pushes",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Early pushing can swell or tear the cervix."
+     },
+     {
+      "text": "Pushing with each contraction",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Early pushing can swell or tear the cervix."
+     },
+     {
+      "text": "Squeezing the fundus down",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Early pushing can swell or tear the cervix."
+     }
+    ]
+   },
+   {
+    "stem": "When does the third stage of labor end?",
+    "choices": [
+     {
+      "text": "Delivery of the placenta",
+      "isCorrect": true,
+      "rationale": "The third stage is placental delivery."
+     },
+     {
+      "text": "Full cervical dilation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The third stage is placental delivery."
+     },
+     {
+      "text": "Birth of the baby",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The third stage is placental delivery."
+     },
+     {
+      "text": "One hour after birth",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The third stage is placental delivery."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP2 • Mock Postpartum Hemorrhage",
+  "stem": "Ana delivered a 4.2 kg baby an hour ago. Her pad is soaked within 15 minutes.",
+  "items": [
+   {
+    "stem": "What should the nurse assess first?",
+    "choices": [
+     {
+      "text": "Fundal tone and position",
+      "isCorrect": true,
+      "rationale": "Atony is the most common cause."
+     },
+     {
+      "text": "Breast fullness",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Atony is the most common cause."
+     },
+     {
+      "text": "Perineal hygiene",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Atony is the most common cause."
+     },
+     {
+      "text": "Bowel sounds",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Atony is the most common cause."
+     }
+    ]
+   },
+   {
+    "stem": "The fundus is boggy and displaced to the right. After massage, what next?",
+    "choices": [
+     {
+      "text": "Help her empty her bladder",
+      "isCorrect": true,
+      "rationale": "A full bladder prevents contraction."
+     },
+     {
+      "text": "Apply a warm compress",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A full bladder prevents contraction."
+     },
+     {
+      "text": "Raise the head of the bed high",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A full bladder prevents contraction."
+     },
+     {
+      "text": "Give her a full meal",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A full bladder prevents contraction."
+     }
+    ]
+   },
+   {
+    "stem": "The fundus is firm but bright red blood trickles steadily. Suspect:",
+    "choices": [
+     {
+      "text": "Birth canal laceration",
+      "isCorrect": true,
+      "rationale": "Bleeding with a firm uterus points to trauma."
+     },
+     {
+      "text": "Uterine atony",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Bleeding with a firm uterus points to trauma."
+     },
+     {
+      "text": "Normal lochia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Bleeding with a firm uterus points to trauma."
+     },
+     {
+      "text": "Bladder infection",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Bleeding with a firm uterus points to trauma."
+     }
+    ]
+   },
+   {
+    "stem": "Which is an early sign of hypovolemia?",
+    "choices": [
+     {
+      "text": "Rising pulse rate",
+      "isCorrect": true,
+      "rationale": "Tachycardia appears before hypotension."
+     },
+     {
+      "text": "Falling blood pressure",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Tachycardia appears before hypotension."
+     },
+     {
+      "text": "Loss of consciousness",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Tachycardia appears before hypotension."
+     },
+     {
+      "text": "No urine at all",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Tachycardia appears before hypotension."
+     }
+    ]
+   },
+   {
+    "stem": "Which history most raised her risk?",
+    "choices": [
+     {
+      "text": "Large baby",
+      "isCorrect": true,
+      "rationale": "An overdistended uterus contracts poorly."
+     },
+     {
+      "text": "Term delivery",
+      "isCorrect": false,
+      "rationale": "Not the best answer. An overdistended uterus contracts poorly."
+     },
+     {
+      "text": "Breastfeeding",
+      "isCorrect": false,
+      "rationale": "Not the best answer. An overdistended uterus contracts poorly."
+     },
+     {
+      "text": "Early ambulation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. An overdistended uterus contracts poorly."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP2 • Mock Puerperium",
+  "stem": "Grace is seen at home 8 days after delivery.",
+  "items": [
+   {
+    "stem": "Which finding suggests endometritis?",
+    "choices": [
+     {
+      "text": "Fever with foul-smelling lochia",
+      "isCorrect": true,
+      "rationale": "Fever, tenderness and foul lochia signal infection."
+     },
+     {
+      "text": "Pale pink scanty discharge",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fever, tenderness and foul lochia signal infection."
+     },
+     {
+      "text": "Sweating at night",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fever, tenderness and foul lochia signal infection."
+     },
+     {
+      "text": "Afterpains while nursing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fever, tenderness and foul lochia signal infection."
+     }
+    ]
+   },
+   {
+    "stem": "One breast is red, hot and painful with fever. What advice is correct?",
+    "choices": [
+     {
+      "text": "Keep emptying the breast and see the doctor",
+      "isCorrect": true,
+      "rationale": "Emptying helps mastitis resolve; antibiotics may be needed."
+     },
+     {
+      "text": "Stop breastfeeding for good",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Emptying helps mastitis resolve; antibiotics may be needed."
+     },
+     {
+      "text": "Bind both breasts tightly",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Emptying helps mastitis resolve; antibiotics may be needed."
+     },
+     {
+      "text": "Limit her fluid intake",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Emptying helps mastitis resolve; antibiotics may be needed."
+     }
+    ]
+   },
+   {
+    "stem": "Her left calf is swollen and painful. What should the nurse do?",
+    "choices": [
+     {
+      "text": "Rest the leg and refer at once",
+      "isCorrect": true,
+      "rationale": "Possible clot; massage can dislodge it."
+     },
+     {
+      "text": "Massage the calf firmly",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Possible clot; massage can dislodge it."
+     },
+     {
+      "text": "Encourage brisk walking",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Possible clot; massage can dislodge it."
+     },
+     {
+      "text": "Apply ice and recheck next week",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Possible clot; massage can dislodge it."
+     }
+    ]
+   },
+   {
+    "stem": "She cries easily but sleeps, eats and cares for her baby. This suggests:",
+    "choices": [
+     {
+      "text": "Postpartum blues",
+      "isCorrect": true,
+      "rationale": "Blues are mild and function is kept."
+     },
+     {
+      "text": "Postpartum psychosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Blues are mild and function is kept."
+     },
+     {
+      "text": "Major depression",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Blues are mild and function is kept."
+     },
+     {
+      "text": "Bonding failure",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Blues are mild and function is kept."
+     }
+    ]
+   },
+   {
+    "stem": "She says voices tell her to hurt the baby. What is the priority?",
+    "choices": [
+     {
+      "text": "Keep both safe and refer as an emergency",
+      "isCorrect": true,
+      "rationale": "Psychosis is a psychiatric emergency."
+     },
+     {
+      "text": "Reassure her that this will pass",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Psychosis is a psychiatric emergency."
+     },
+     {
+      "text": "Leave the baby with her to bond",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Psychosis is a psychiatric emergency."
+     },
+     {
+      "text": "Schedule a visit after a month",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Psychosis is a psychiatric emergency."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP2 • Mock Newborn Care",
+  "stem": "Baby boy Cruz is born at term to a mother with diabetes. He weighs 4.3 kg.",
+  "items": [
+   {
+    "stem": "What is the first action at birth?",
+    "choices": [
+     {
+      "text": "Dry him thoroughly and keep him warm",
+      "isCorrect": true,
+      "rationale": "Drying prevents heat loss and stimulates breathing."
+     },
+     {
+      "text": "Bathe him right away",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Drying prevents heat loss and stimulates breathing."
+     },
+     {
+      "text": "Weigh him before drying",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Drying prevents heat loss and stimulates breathing."
+     },
+     {
+      "text": "Give sterile water by mouth",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Drying prevents heat loss and stimulates breathing."
+     }
+    ]
+   },
+   {
+    "stem": "Which problem should the nurse check early?",
+    "choices": [
+     {
+      "text": "Low blood glucose",
+      "isCorrect": true,
+      "rationale": "His insulin stays high after birth."
+     },
+     {
+      "text": "Low bilirubin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. His insulin stays high after birth."
+     },
+     {
+      "text": "High calcium",
+      "isCorrect": false,
+      "rationale": "Not the best answer. His insulin stays high after birth."
+     },
+     {
+      "text": "High temperature",
+      "isCorrect": false,
+      "rationale": "Not the best answer. His insulin stays high after birth."
+     }
+    ]
+   },
+   {
+    "stem": "Jitteriness appears. What should the nurse do first?",
+    "choices": [
+     {
+      "text": "Check blood glucose",
+      "isCorrect": true,
+      "rationale": "Jitteriness suggests hypoglycemia."
+     },
+     {
+      "text": "Swaddle and observe for a day",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Jitteriness suggests hypoglycemia."
+     },
+     {
+      "text": "Give oxygen by mask",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Jitteriness suggests hypoglycemia."
+     },
+     {
+      "text": "Obtain a urine sample",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Jitteriness suggests hypoglycemia."
+     }
+    ]
+   },
+   {
+    "stem": "Which sign shows respiratory distress?",
+    "choices": [
+     {
+      "text": "Grunting and chest retractions",
+      "isCorrect": true,
+      "rationale": "These show increased work of breathing."
+     },
+     {
+      "text": "Irregular breathing at 40 per minute",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These show increased work of breathing."
+     },
+     {
+      "text": "Blue hands and feet",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These show increased work of breathing."
+     },
+     {
+      "text": "Sneezing now and then",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These show increased work of breathing."
+     }
+    ]
+   },
+   {
+    "stem": "Jaundice appears at 12 hours of life. The nurse should:",
+    "choices": [
+     {
+      "text": "Report it at once",
+      "isCorrect": true,
+      "rationale": "Jaundice within 24 hours is pathologic."
+     },
+     {
+      "text": "Call it physiologic",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Jaundice within 24 hours is pathologic."
+     },
+     {
+      "text": "Stop all feeding",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Jaundice within 24 hours is pathologic."
+     },
+     {
+      "text": "Expose him to midday sun",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Jaundice within 24 hours is pathologic."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP2 • Mock Pregnancy Complications",
+  "stem": "Three clients consult the prenatal clinic where Nurse Ben works.",
+  "items": [
+   {
+    "stem": "Carla, 10 weeks, vomits all day and lost 4 kg. The priority concern is:",
+    "choices": [
+     {
+      "text": "Fluid and electrolyte imbalance",
+      "isCorrect": true,
+      "rationale": "Dehydration is the immediate risk."
+     },
+     {
+      "text": "Gestational hypertension",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Dehydration is the immediate risk."
+     },
+     {
+      "text": "Fetal macrosomia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Dehydration is the immediate risk."
+     },
+     {
+      "text": "Constipation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Dehydration is the immediate risk."
+     }
+    ]
+   },
+   {
+    "stem": "Dina, 7 weeks, has one-sided pelvic pain and spotting, then shoulder pain. Suspect:",
+    "choices": [
+     {
+      "text": "Ruptured ectopic pregnancy",
+      "isCorrect": true,
+      "rationale": "Shoulder pain suggests internal bleeding."
+     },
+     {
+      "text": "Hydatidiform mole",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Shoulder pain suggests internal bleeding."
+     },
+     {
+      "text": "Threatened abortion",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Shoulder pain suggests internal bleeding."
+     },
+     {
+      "text": "Urinary infection",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Shoulder pain suggests internal bleeding."
+     }
+    ]
+   },
+   {
+    "stem": "Elsa's uterus is too large for dates, with grape-like vaginal discharge. Suspect:",
+    "choices": [
+     {
+      "text": "Hydatidiform mole",
+      "isCorrect": true,
+      "rationale": "Vesicles are typical of a mole."
+     },
+     {
+      "text": "Placenta previa",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Vesicles are typical of a mole."
+     },
+     {
+      "text": "Twin pregnancy",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Vesicles are typical of a mole."
+     },
+     {
+      "text": "Preterm labor",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Vesicles are typical of a mole."
+     }
+    ]
+   },
+   {
+    "stem": "After mole evacuation, which advice is essential?",
+    "choices": [
+     {
+      "text": "Avoid pregnancy while hCG is monitored",
+      "isCorrect": true,
+      "rationale": "A new pregnancy would hide rising hCG."
+     },
+     {
+      "text": "Try to conceive within a month",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A new pregnancy would hide rising hCG."
+     },
+     {
+      "text": "No follow-up is needed",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A new pregnancy would hide rising hCG."
+     },
+     {
+      "text": "Stop contraception at once",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A new pregnancy would hide rising hCG."
+     }
+    ]
+   },
+   {
+    "stem": "Which client should be seen first?",
+    "choices": [
+     {
+      "text": "Dina",
+      "isCorrect": true,
+      "rationale": "Possible rupture threatens life."
+     },
+     {
+      "text": "Carla",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Possible rupture threatens life."
+     },
+     {
+      "text": "Elsa",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Possible rupture threatens life."
+     },
+     {
+      "text": "The next scheduled client",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Possible rupture threatens life."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP2 • Mock Preterm Labor and PROM",
+  "stem": "Fe, 31 weeks, reports a gush of clear fluid and contractions every 6 minutes.",
+  "items": [
+   {
+    "stem": "Which confirms that the fluid is amniotic?",
+    "choices": [
+     {
+      "text": "Nitrazine paper turns blue",
+      "isCorrect": true,
+      "rationale": "Amniotic fluid is alkaline."
+     },
+     {
+      "text": "Urine dipstick shows glucose",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Amniotic fluid is alkaline."
+     },
+     {
+      "text": "Paper turns red",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Amniotic fluid is alkaline."
+     },
+     {
+      "text": "The fluid smells of ammonia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Amniotic fluid is alkaline."
+     }
+    ]
+   },
+   {
+    "stem": "Which drug helps mature the fetal lungs?",
+    "choices": [
+     {
+      "text": "Betamethasone",
+      "isCorrect": true,
+      "rationale": "Corticosteroids speed surfactant production."
+     },
+     {
+      "text": "Terbutaline",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Corticosteroids speed surfactant production."
+     },
+     {
+      "text": "Oxytocin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Corticosteroids speed surfactant production."
+     },
+     {
+      "text": "Ferrous sulfate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Corticosteroids speed surfactant production."
+     }
+    ]
+   },
+   {
+    "stem": "Which should the nurse monitor for infection?",
+    "choices": [
+     {
+      "text": "Maternal temperature",
+      "isCorrect": true,
+      "rationale": "Ruptured membranes allow ascending infection."
+     },
+     {
+      "text": "Fundic height",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ruptured membranes allow ascending infection."
+     },
+     {
+      "text": "Deep tendon reflexes",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ruptured membranes allow ascending infection."
+     },
+     {
+      "text": "Fetal kick count only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ruptured membranes allow ascending infection."
+     }
+    ]
+   },
+   {
+    "stem": "Nifedipine is ordered. Its purpose is to:",
+    "choices": [
+     {
+      "text": "Relax the uterus",
+      "isCorrect": true,
+      "rationale": "It is used as a tocolytic."
+     },
+     {
+      "text": "Mature the lungs",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is used as a tocolytic."
+     },
+     {
+      "text": "Prevent seizures",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is used as a tocolytic."
+     },
+     {
+      "text": "Induce labor",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is used as a tocolytic."
+     }
+    ]
+   },
+   {
+    "stem": "Which should be avoided?",
+    "choices": [
+     {
+      "text": "Frequent internal examinations",
+      "isCorrect": true,
+      "rationale": "Exams raise infection risk."
+     },
+     {
+      "text": "Side-lying rest",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Exams raise infection risk."
+     },
+     {
+      "text": "Perineal hygiene",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Exams raise infection risk."
+     },
+     {
+      "text": "Fetal monitoring",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Exams raise infection risk."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP2 • Mock Child with Illness",
+  "stem": "Nurse Kim handles the pediatric ward.",
+  "items": [
+   {
+    "stem": "Jun, 1 year, has sunken eyes, drinks eagerly and is irritable. Under IMCI this is:",
+    "choices": [
+     {
+      "text": "Some dehydration",
+      "isCorrect": true,
+      "rationale": "Irritability, sunken eyes and eager drinking fit this class."
+     },
+     {
+      "text": "No dehydration",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Irritability, sunken eyes and eager drinking fit this class."
+     },
+     {
+      "text": "Severe dehydration",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Irritability, sunken eyes and eager drinking fit this class."
+     },
+     {
+      "text": "Persistent diarrhea",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Irritability, sunken eyes and eager drinking fit this class."
+     }
+    ]
+   },
+   {
+    "stem": "Mia, 3, has a barking cough and stridor when crying. Suspect:",
+    "choices": [
+     {
+      "text": "Croup",
+      "isCorrect": true,
+      "rationale": "Barking cough is classic."
+     },
+     {
+      "text": "Bronchiolitis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Barking cough is classic."
+     },
+     {
+      "text": "Pneumonia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Barking cough is classic."
+     },
+     {
+      "text": "Asthma",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Barking cough is classic."
+     }
+    ]
+   },
+   {
+    "stem": "Leo, 5, has high fever and drooling and sits leaning forward. The priority is:",
+    "choices": [
+     {
+      "text": "Prepare for airway support",
+      "isCorrect": true,
+      "rationale": "Signs suggest epiglottitis."
+     },
+     {
+      "text": "Swab the throat",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Signs suggest epiglottitis."
+     },
+     {
+      "text": "Lay him flat",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Signs suggest epiglottitis."
+     },
+     {
+      "text": "Give oral fluids",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Signs suggest epiglottitis."
+     }
+    ]
+   },
+   {
+    "stem": "Nina, 6, has nephrotic syndrome. Which best tracks edema?",
+    "choices": [
+     {
+      "text": "Daily weight",
+      "isCorrect": true,
+      "rationale": "Weight reflects fluid change."
+     },
+     {
+      "text": "Weekly height",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Weight reflects fluid change."
+     },
+     {
+      "text": "Pulse rate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Weight reflects fluid change."
+     },
+     {
+      "text": "Stool count",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Weight reflects fluid change."
+     }
+    ]
+   },
+   {
+    "stem": "Paolo, 4, had a tonsillectomy. Which suggests bleeding?",
+    "choices": [
+     {
+      "text": "Frequent swallowing",
+      "isCorrect": true,
+      "rationale": "Repeated swallowing signals fresh bleeding."
+     },
+     {
+      "text": "Sore throat",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Repeated swallowing signals fresh bleeding."
+     },
+     {
+      "text": "Dark old blood in vomit once",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Repeated swallowing signals fresh bleeding."
+     },
+     {
+      "text": "Refusing solid food",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Repeated swallowing signals fresh bleeding."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP2 • Mock Reproductive Health",
+  "stem": "Nurse Rose counsels women at the health center.",
+  "items": [
+   {
+    "stem": "A breastfeeding mother at 6 weeks wants a pill. Which is suitable?",
+    "choices": [
+     {
+      "text": "Progestin-only pill",
+      "isCorrect": true,
+      "rationale": "Estrogen can reduce milk supply."
+     },
+     {
+      "text": "Combined estrogen pill",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Estrogen can reduce milk supply."
+     },
+     {
+      "text": "No method is possible",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Estrogen can reduce milk supply."
+     },
+     {
+      "text": "Emergency pill daily",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Estrogen can reduce milk supply."
+     }
+    ]
+   },
+   {
+    "stem": "Which also protects against sexually transmitted infections?",
+    "choices": [
+     {
+      "text": "Condom",
+      "isCorrect": true,
+      "rationale": "Condoms give a barrier."
+     },
+     {
+      "text": "Intrauterine device",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Condoms give a barrier."
+     },
+     {
+      "text": "Injectable",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Condoms give a barrier."
+     },
+     {
+      "text": "Pills",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Condoms give a barrier."
+     }
+    ]
+   },
+   {
+    "stem": "A Pap test is used to screen for:",
+    "choices": [
+     {
+      "text": "Cervical cancer",
+      "isCorrect": true,
+      "rationale": "It detects abnormal cervical cells."
+     },
+     {
+      "text": "Ovarian cancer",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It detects abnormal cervical cells."
+     },
+     {
+      "text": "Breast cancer",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It detects abnormal cervical cells."
+     },
+     {
+      "text": "Endometriosis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It detects abnormal cervical cells."
+     }
+    ]
+   },
+   {
+    "stem": "When is breast self-exam best for a menstruating woman?",
+    "choices": [
+     {
+      "text": "About a week after menses starts",
+      "isCorrect": true,
+      "rationale": "Breasts are least tender then."
+     },
+     {
+      "text": "During ovulation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Breasts are least tender then."
+     },
+     {
+      "text": "A day before menses",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Breasts are least tender then."
+     },
+     {
+      "text": "Any time she has pain",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Breasts are least tender then."
+     }
+    ]
+   },
+   {
+    "stem": "LAM is reliable only if the baby is under 6 months, fully breastfed and:",
+    "choices": [
+     {
+      "text": "Menses has not returned",
+      "isCorrect": true,
+      "rationale": "All three conditions are required."
+     },
+     {
+      "text": "The mother is over 35",
+      "isCorrect": false,
+      "rationale": "Not the best answer. All three conditions are required."
+     },
+     {
+      "text": "Feeding is every 8 hours",
+      "isCorrect": false,
+      "rationale": "Not the best answer. All three conditions are required."
+     },
+     {
+      "text": "Solids have started",
+      "isCorrect": false,
+      "rationale": "Not the best answer. All three conditions are required."
+     }
+    ]
+   }
+  ]
+ }
+]
