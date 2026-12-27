@@ -1,0 +1,1312 @@
+[
+ {
+  "topic": "NP1 • Mock Primary Health Care",
+  "stem": "",
+  "items": [
+   {
+    "stem": "Which is a key element of primary health care?",
+    "choices": [
+     {
+      "text": "Community participation",
+      "isCorrect": true,
+      "rationale": "People take part in planning and action."
+     },
+     {
+      "text": "Hospital-centered service",
+      "isCorrect": false,
+      "rationale": "Not the best answer. People take part in planning and action."
+     },
+     {
+      "text": "Specialist-led planning",
+      "isCorrect": false,
+      "rationale": "Not the best answer. People take part in planning and action."
+     },
+     {
+      "text": "Curative care alone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. People take part in planning and action."
+     }
+    ]
+   },
+   {
+    "stem": "Who is the frontline health worker living in the barangay?",
+    "choices": [
+     {
+      "text": "Barangay health worker",
+      "isCorrect": true,
+      "rationale": "BHWs are community-based volunteers."
+     },
+     {
+      "text": "Medical specialist",
+      "isCorrect": false,
+      "rationale": "Not the best answer. BHWs are community-based volunteers."
+     },
+     {
+      "text": "Provincial health officer",
+      "isCorrect": false,
+      "rationale": "Not the best answer. BHWs are community-based volunteers."
+     },
+     {
+      "text": "Hospital administrator",
+      "isCorrect": false,
+      "rationale": "Not the best answer. BHWs are community-based volunteers."
+     }
+    ]
+   },
+   {
+    "stem": "Training residents to manage their own health projects mainly promotes:",
+    "choices": [
+     {
+      "text": "Self-reliance",
+      "isCorrect": true,
+      "rationale": "PHC builds community capacity."
+     },
+     {
+      "text": "Dependency",
+      "isCorrect": false,
+      "rationale": "Not the best answer. PHC builds community capacity."
+     },
+     {
+      "text": "Referral",
+      "isCorrect": false,
+      "rationale": "Not the best answer. PHC builds community capacity."
+     },
+     {
+      "text": "Surveillance",
+      "isCorrect": false,
+      "rationale": "Not the best answer. PHC builds community capacity."
+     }
+    ]
+   },
+   {
+    "stem": "Working with the agriculture office to improve nutrition shows:",
+    "choices": [
+     {
+      "text": "Intersectoral linkage",
+      "isCorrect": true,
+      "rationale": "Health needs other sectors."
+     },
+     {
+      "text": "Tertiary care",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Health needs other sectors."
+     },
+     {
+      "text": "Case finding",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Health needs other sectors."
+     },
+     {
+      "text": "Triage",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Health needs other sectors."
+     }
+    ]
+   },
+   {
+    "stem": "Which law is the Universal Health Care Act?",
+    "choices": [
+     {
+      "text": "RA 11223",
+      "isCorrect": true,
+      "rationale": "RA 11223 was signed in 2019."
+     },
+     {
+      "text": "RA 9173",
+      "isCorrect": false,
+      "rationale": "Not the best answer. RA 11223 was signed in 2019."
+     },
+     {
+      "text": "RA 7160",
+      "isCorrect": false,
+      "rationale": "Not the best answer. RA 11223 was signed in 2019."
+     },
+     {
+      "text": "RA 9262",
+      "isCorrect": false,
+      "rationale": "Not the best answer. RA 11223 was signed in 2019."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP1 • Mock Epidemiology",
+  "stem": "",
+  "items": [
+   {
+    "stem": "Constant presence of a disease in an area is called:",
+    "choices": [
+     {
+      "text": "Endemic",
+      "isCorrect": true,
+      "rationale": "Endemic means habitually present."
+     },
+     {
+      "text": "Epidemic",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Endemic means habitually present."
+     },
+     {
+      "text": "Pandemic",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Endemic means habitually present."
+     },
+     {
+      "text": "Sporadic",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Endemic means habitually present."
+     }
+    ]
+   },
+   {
+    "stem": "New cases over a period measure:",
+    "choices": [
+     {
+      "text": "Incidence",
+      "isCorrect": true,
+      "rationale": "Incidence counts new cases only."
+     },
+     {
+      "text": "Prevalence",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Incidence counts new cases only."
+     },
+     {
+      "text": "Case fatality",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Incidence counts new cases only."
+     },
+     {
+      "text": "Proportional mortality",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Incidence counts new cases only."
+     }
+    ]
+   },
+   {
+    "stem": "In an outbreak, what is usually done first?",
+    "choices": [
+     {
+      "text": "Verify the diagnosis",
+      "isCorrect": true,
+      "rationale": "Confirm that the reported illness is real."
+     },
+     {
+      "text": "Publish the report",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Confirm that the reported illness is real."
+     },
+     {
+      "text": "Evaluate the program",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Confirm that the reported illness is real."
+     },
+     {
+      "text": "Stop surveillance",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Confirm that the reported illness is real."
+     }
+    ]
+   },
+   {
+    "stem": "The link most nurses can break with handwashing is:",
+    "choices": [
+     {
+      "text": "Mode of transmission",
+      "isCorrect": true,
+      "rationale": "Hand hygiene interrupts transfer."
+     },
+     {
+      "text": "Susceptible host",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Hand hygiene interrupts transfer."
+     },
+     {
+      "text": "Causative agent",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Hand hygiene interrupts transfer."
+     },
+     {
+      "text": "Reservoir",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Hand hygiene interrupts transfer."
+     }
+    ]
+   },
+   {
+    "stem": "Case fatality rate reflects a disease's:",
+    "choices": [
+     {
+      "text": "Killing power",
+      "isCorrect": true,
+      "rationale": "It is deaths among those with the disease."
+     },
+     {
+      "text": "Speed of spread",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is deaths among those with the disease."
+     },
+     {
+      "text": "Total burden",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is deaths among those with the disease."
+     },
+     {
+      "text": "Length of incubation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is deaths among those with the disease."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP1 • Mock Immunization",
+  "stem": "",
+  "items": [
+   {
+    "stem": "Which vaccine is ideally given at birth with hepatitis B?",
+    "choices": [
+     {
+      "text": "BCG",
+      "isCorrect": true,
+      "rationale": "BCG and HepB are birth doses."
+     },
+     {
+      "text": "Measles-containing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. BCG and HepB are birth doses."
+     },
+     {
+      "text": "Pneumococcal",
+      "isCorrect": false,
+      "rationale": "Not the best answer. BCG and HepB are birth doses."
+     },
+     {
+      "text": "Tetanus-diphtheria",
+      "isCorrect": false,
+      "rationale": "Not the best answer. BCG and HepB are birth doses."
+     }
+    ]
+   },
+   {
+    "stem": "The pentavalent vaccine does NOT protect against:",
+    "choices": [
+     {
+      "text": "Measles",
+      "isCorrect": true,
+      "rationale": "It covers DPT, HepB and Hib."
+     },
+     {
+      "text": "Pertussis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It covers DPT, HepB and Hib."
+     },
+     {
+      "text": "Hepatitis B",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It covers DPT, HepB and Hib."
+     },
+     {
+      "text": "Tetanus",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It covers DPT, HepB and Hib."
+     }
+    ]
+   },
+   {
+    "stem": "Which route is used for measles-containing vaccine?",
+    "choices": [
+     {
+      "text": "Subcutaneous",
+      "isCorrect": true,
+      "rationale": "It is injected subcutaneously."
+     },
+     {
+      "text": "Intradermal",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is injected subcutaneously."
+     },
+     {
+      "text": "Oral",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is injected subcutaneously."
+     },
+     {
+      "text": "Intravenous",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is injected subcutaneously."
+     }
+    ]
+   },
+   {
+    "stem": "Which is a true contraindication to a next DPT dose?",
+    "choices": [
+     {
+      "text": "Anaphylaxis to a prior dose",
+      "isCorrect": true,
+      "rationale": "Severe allergy rules out another dose."
+     },
+     {
+      "text": "Mild colds",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Severe allergy rules out another dose."
+     },
+     {
+      "text": "Low-grade fever",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Severe allergy rules out another dose."
+     },
+     {
+      "text": "Local soreness",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Severe allergy rules out another dose."
+     }
+    ]
+   },
+   {
+    "stem": "The shake test checks vaccines for damage from:",
+    "choices": [
+     {
+      "text": "Freezing",
+      "isCorrect": true,
+      "rationale": "It is used for freeze-sensitive vaccines."
+     },
+     {
+      "text": "Heat",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is used for freeze-sensitive vaccines."
+     },
+     {
+      "text": "Light",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is used for freeze-sensitive vaccines."
+     },
+     {
+      "text": "Expiry",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is used for freeze-sensitive vaccines."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP1 • Mock Communicable Disease Control",
+  "stem": "",
+  "items": [
+   {
+    "stem": "Dengue's main mosquito vector is:",
+    "choices": [
+     {
+      "text": "Aedes aegypti",
+      "isCorrect": true,
+      "rationale": "Aedes bites mostly in the daytime."
+     },
+     {
+      "text": "Anopheles minimus",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Aedes bites mostly in the daytime."
+     },
+     {
+      "text": "Culex quinquefasciatus",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Aedes bites mostly in the daytime."
+     },
+     {
+      "text": "Mansonia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Aedes bites mostly in the daytime."
+     }
+    ]
+   },
+   {
+    "stem": "Leptospirosis is commonly acquired by:",
+    "choices": [
+     {
+      "text": "Wading in floodwater",
+      "isCorrect": true,
+      "rationale": "Rat urine contaminates water."
+     },
+     {
+      "text": "Eating raw fish",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rat urine contaminates water."
+     },
+     {
+      "text": "Breathing droplets",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rat urine contaminates water."
+     },
+     {
+      "text": "Sharing utensils",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rat urine contaminates water."
+     }
+    ]
+   },
+   {
+    "stem": "The mainstay of early cholera care is:",
+    "choices": [
+     {
+      "text": "Rehydration",
+      "isCorrect": true,
+      "rationale": "Fluid loss is the main danger."
+     },
+     {
+      "text": "Antipyretics",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fluid loss is the main danger."
+     },
+     {
+      "text": "Antidiarrheals",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fluid loss is the main danger."
+     },
+     {
+      "text": "Bed rest alone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fluid loss is the main danger."
+     }
+    ]
+   },
+   {
+    "stem": "Which isolation suits pulmonary TB?",
+    "choices": [
+     {
+      "text": "Airborne",
+      "isCorrect": true,
+      "rationale": "TB spreads by airborne nuclei."
+     },
+     {
+      "text": "Contact only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. TB spreads by airborne nuclei."
+     },
+     {
+      "text": "Droplet only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. TB spreads by airborne nuclei."
+     },
+     {
+      "text": "Protective",
+      "isCorrect": false,
+      "rationale": "Not the best answer. TB spreads by airborne nuclei."
+     }
+    ]
+   },
+   {
+    "stem": "After a dog bite, the first action is to:",
+    "choices": [
+     {
+      "text": "Wash with soap and running water",
+      "isCorrect": true,
+      "rationale": "Washing for 15 minutes lowers rabies risk."
+     },
+     {
+      "text": "Apply a tight bandage",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Washing for 15 minutes lowers rabies risk."
+     },
+     {
+      "text": "Suture it closed",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Washing for 15 minutes lowers rabies risk."
+     },
+     {
+      "text": "Observe for a week first",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Washing for 15 minutes lowers rabies risk."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP1 • Mock Nutrition and Environment",
+  "stem": "",
+  "items": [
+   {
+    "stem": "Night blindness suggests lack of:",
+    "choices": [
+     {
+      "text": "Vitamin A",
+      "isCorrect": true,
+      "rationale": "Vitamin A is needed for night vision."
+     },
+     {
+      "text": "Vitamin K",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Vitamin A is needed for night vision."
+     },
+     {
+      "text": "Vitamin C",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Vitamin A is needed for night vision."
+     },
+     {
+      "text": "Vitamin B12",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Vitamin A is needed for night vision."
+     }
+    ]
+   },
+   {
+    "stem": "Goiter is linked to lack of:",
+    "choices": [
+     {
+      "text": "Iodine",
+      "isCorrect": true,
+      "rationale": "Iodine is needed for thyroid hormone."
+     },
+     {
+      "text": "Iron",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Iodine is needed for thyroid hormone."
+     },
+     {
+      "text": "Zinc",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Iodine is needed for thyroid hormone."
+     },
+     {
+      "text": "Calcium",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Iodine is needed for thyroid hormone."
+     }
+    ]
+   },
+   {
+    "stem": "Which method kills most germs in household water?",
+    "choices": [
+     {
+      "text": "Boiling",
+      "isCorrect": true,
+      "rationale": "Heat destroys pathogens."
+     },
+     {
+      "text": "Settling",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Heat destroys pathogens."
+     },
+     {
+      "text": "Cloth straining",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Heat destroys pathogens."
+     },
+     {
+      "text": "Cooling",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Heat destroys pathogens."
+     }
+    ]
+   },
+   {
+    "stem": "Exclusive breastfeeding is advised for the first:",
+    "choices": [
+     {
+      "text": "6 months",
+      "isCorrect": true,
+      "rationale": "Add complementary food at 6 months."
+     },
+     {
+      "text": "3 months",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Add complementary food at 6 months."
+     },
+     {
+      "text": "9 months",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Add complementary food at 6 months."
+     },
+     {
+      "text": "12 months",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Add complementary food at 6 months."
+     }
+    ]
+   },
+   {
+    "stem": "Sharps at a health center go in a:",
+    "choices": [
+     {
+      "text": "Puncture-proof container",
+      "isCorrect": true,
+      "rationale": "This prevents needlestick injury."
+     },
+     {
+      "text": "Black trash bag",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This prevents needlestick injury."
+     },
+     {
+      "text": "Green trash bag",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This prevents needlestick injury."
+     },
+     {
+      "text": "Paper carton",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This prevents needlestick injury."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP1 • Mock Health Education and Home Visits",
+  "stem": "",
+  "items": [
+   {
+    "stem": "The first step in planning health teaching is:",
+    "choices": [
+     {
+      "text": "Assessing learning needs",
+      "isCorrect": true,
+      "rationale": "Teaching starts from needs."
+     },
+     {
+      "text": "Making visual aids",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Teaching starts from needs."
+     },
+     {
+      "text": "Giving a post-test",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Teaching starts from needs."
+     },
+     {
+      "text": "Booking a venue",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Teaching starts from needs."
+     }
+    ]
+   },
+   {
+    "stem": "Return demonstration best evaluates which domain?",
+    "choices": [
+     {
+      "text": "Psychomotor",
+      "isCorrect": true,
+      "rationale": "It shows skill performance."
+     },
+     {
+      "text": "Cognitive",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It shows skill performance."
+     },
+     {
+      "text": "Affective",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It shows skill performance."
+     },
+     {
+      "text": "Social",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It shows skill performance."
+     }
+    ]
+   },
+   {
+    "stem": "In a day of home visits, whom should the nurse see last?",
+    "choices": [
+     {
+      "text": "A client with active infection",
+      "isCorrect": true,
+      "rationale": "This limits cross-infection."
+     },
+     {
+      "text": "A newborn",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This limits cross-infection."
+     },
+     {
+      "text": "A postpartum mother",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This limits cross-infection."
+     },
+     {
+      "text": "A prenatal client",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This limits cross-infection."
+     }
+    ]
+   },
+   {
+    "stem": "Priority in family care planning depends partly on:",
+    "choices": [
+     {
+      "text": "Modifiability of the problem",
+      "isCorrect": true,
+      "rationale": "It is one of the standard criteria."
+     },
+     {
+      "text": "The nurse's preference",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is one of the standard criteria."
+     },
+     {
+      "text": "The family's income alone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is one of the standard criteria."
+     },
+     {
+      "text": "Distance to the home",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is one of the standard criteria."
+     }
+    ]
+   },
+   {
+    "stem": "An inability to recognize a health problem is a family's:",
+    "choices": [
+     {
+      "text": "Health task failure",
+      "isCorrect": true,
+      "rationale": "Recognizing problems is a family health task."
+     },
+     {
+      "text": "Wellness condition",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Recognizing problems is a family health task."
+     },
+     {
+      "text": "Foreseeable crisis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Recognizing problems is a family health task."
+     },
+     {
+      "text": "Health threat",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Recognizing problems is a family health task."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP1 • Mock Ethics and Law",
+  "stem": "",
+  "items": [
+   {
+    "stem": "Informed consent mainly protects:",
+    "choices": [
+     {
+      "text": "Autonomy",
+      "isCorrect": true,
+      "rationale": "The client decides."
+     },
+     {
+      "text": "Justice",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The client decides."
+     },
+     {
+      "text": "Fidelity",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The client decides."
+     },
+     {
+      "text": "Utility",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The client decides."
+     }
+    ]
+   },
+   {
+    "stem": "\"Do no harm\" is:",
+    "choices": [
+     {
+      "text": "Nonmaleficence",
+      "isCorrect": true,
+      "rationale": "It means avoiding injury."
+     },
+     {
+      "text": "Beneficence",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It means avoiding injury."
+     },
+     {
+      "text": "Veracity",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It means avoiding injury."
+     },
+     {
+      "text": "Justice",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It means avoiding injury."
+     }
+    ]
+   },
+   {
+    "stem": "Sharing a client's diagnosis on social media violates:",
+    "choices": [
+     {
+      "text": "Confidentiality",
+      "isCorrect": true,
+      "rationale": "Private data must be protected."
+     },
+     {
+      "text": "Justice",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Private data must be protected."
+     },
+     {
+      "text": "Fidelity to employer",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Private data must be protected."
+     },
+     {
+      "text": "Paternalism",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Private data must be protected."
+     }
+    ]
+   },
+   {
+    "stem": "Which law is the Data Privacy Act?",
+    "choices": [
+     {
+      "text": "RA 10173",
+      "isCorrect": true,
+      "rationale": "RA 10173 protects personal data."
+     },
+     {
+      "text": "RA 9994",
+      "isCorrect": false,
+      "rationale": "Not the best answer. RA 10173 protects personal data."
+     },
+     {
+      "text": "RA 11036",
+      "isCorrect": false,
+      "rationale": "Not the best answer. RA 10173 protects personal data."
+     },
+     {
+      "text": "RA 8749",
+      "isCorrect": false,
+      "rationale": "Not the best answer. RA 10173 protects personal data."
+     }
+    ]
+   },
+   {
+    "stem": "Failure to raise side rails leading to a fall is:",
+    "choices": [
+     {
+      "text": "Negligence",
+      "isCorrect": true,
+      "rationale": "Expected care was not given."
+     },
+     {
+      "text": "Assault",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Expected care was not given."
+     },
+     {
+      "text": "Slander",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Expected care was not given."
+     },
+     {
+      "text": "Battery",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Expected care was not given."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP1 • Mock Leadership and Management",
+  "stem": "",
+  "items": [
+   {
+    "stem": "Which leader lets the group decide with little direction?",
+    "choices": [
+     {
+      "text": "Laissez-faire",
+      "isCorrect": true,
+      "rationale": "Guidance is minimal."
+     },
+     {
+      "text": "Autocratic",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Guidance is minimal."
+     },
+     {
+      "text": "Democratic",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Guidance is minimal."
+     },
+     {
+      "text": "Bureaucratic",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Guidance is minimal."
+     }
+    ]
+   },
+   {
+    "stem": "Which task may be delegated to nursing aide?",
+    "choices": [
+     {
+      "text": "Bed bath of a stable client",
+      "isCorrect": true,
+      "rationale": "Judgment tasks stay with the nurse."
+     },
+     {
+      "text": "Initial assessment",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Judgment tasks stay with the nurse."
+     },
+     {
+      "text": "Discharge teaching",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Judgment tasks stay with the nurse."
+     },
+     {
+      "text": "Care plan evaluation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Judgment tasks stay with the nurse."
+     }
+    ]
+   },
+   {
+    "stem": "Matching staff to patient needs is part of:",
+    "choices": [
+     {
+      "text": "Staffing",
+      "isCorrect": true,
+      "rationale": "Staffing fills roles."
+     },
+     {
+      "text": "Controlling",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Staffing fills roles."
+     },
+     {
+      "text": "Budgeting",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Staffing fills roles."
+     },
+     {
+      "text": "Directing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Staffing fills roles."
+     }
+    ]
+   },
+   {
+    "stem": "An incident report should contain:",
+    "choices": [
+     {
+      "text": "Objective facts",
+      "isCorrect": true,
+      "rationale": "Record what was seen and done."
+     },
+     {
+      "text": "Opinions on blame",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Record what was seen and done."
+     },
+     {
+      "text": "A guess at the cause",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Record what was seen and done."
+     },
+     {
+      "text": "Staff rumors",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Record what was seen and done."
+     }
+    ]
+   },
+   {
+    "stem": "Comparing performance with standards is:",
+    "choices": [
+     {
+      "text": "Controlling",
+      "isCorrect": true,
+      "rationale": "Controlling checks results."
+     },
+     {
+      "text": "Planning",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Controlling checks results."
+     },
+     {
+      "text": "Organizing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Controlling checks results."
+     },
+     {
+      "text": "Recruiting",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Controlling checks results."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP1 • Mock Research",
+  "stem": "",
+  "items": [
+   {
+    "stem": "The variable the researcher manipulates is:",
+    "choices": [
+     {
+      "text": "Independent",
+      "isCorrect": true,
+      "rationale": "Its effect is observed."
+     },
+     {
+      "text": "Dependent",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Its effect is observed."
+     },
+     {
+      "text": "Extraneous",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Its effect is observed."
+     },
+     {
+      "text": "Attribute",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Its effect is observed."
+     }
+    ]
+   },
+   {
+    "stem": "The most frequent value is the:",
+    "choices": [
+     {
+      "text": "Mode",
+      "isCorrect": true,
+      "rationale": "Mode is the commonest score."
+     },
+     {
+      "text": "Mean",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Mode is the commonest score."
+     },
+     {
+      "text": "Median",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Mode is the commonest score."
+     },
+     {
+      "text": "Range",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Mode is the commonest score."
+     }
+    ]
+   },
+   {
+    "stem": "A study of lived experiences uses which design?",
+    "choices": [
+     {
+      "text": "Phenomenology",
+      "isCorrect": true,
+      "rationale": "It explores experiences."
+     },
+     {
+      "text": "Ethnography",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It explores experiences."
+     },
+     {
+      "text": "Experimental",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It explores experiences."
+     },
+     {
+      "text": "Correlational",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It explores experiences."
+     }
+    ]
+   },
+   {
+    "stem": "A tool that measures what it intends to measure is:",
+    "choices": [
+     {
+      "text": "Valid",
+      "isCorrect": true,
+      "rationale": "That is validity."
+     },
+     {
+      "text": "Reliable",
+      "isCorrect": false,
+      "rationale": "Not the best answer. That is validity."
+     },
+     {
+      "text": "Objective",
+      "isCorrect": false,
+      "rationale": "Not the best answer. That is validity."
+     },
+     {
+      "text": "Practical",
+      "isCorrect": false,
+      "rationale": "Not the best answer. That is validity."
+     }
+    ]
+   },
+   {
+    "stem": "A small trial run of a study is called:",
+    "choices": [
+     {
+      "text": "Pilot study",
+      "isCorrect": true,
+      "rationale": "It tests feasibility."
+     },
+     {
+      "text": "Replication",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It tests feasibility."
+     },
+     {
+      "text": "Meta-analysis",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It tests feasibility."
+     },
+     {
+      "text": "Case series",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It tests feasibility."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP1 • Mock Safety and Basic Care",
+  "stem": "",
+  "items": [
+   {
+    "stem": "The most effective way to prevent infection spread is:",
+    "choices": [
+     {
+      "text": "Hand hygiene",
+      "isCorrect": true,
+      "rationale": "It breaks transmission."
+     },
+     {
+      "text": "Wearing a gown",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It breaks transmission."
+     },
+     {
+      "text": "Room deodorizing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It breaks transmission."
+     },
+     {
+      "text": "Daily antibiotics",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It breaks transmission."
+     }
+    ]
+   },
+   {
+    "stem": "Which pulse is checked in an infant during CPR?",
+    "choices": [
+     {
+      "text": "Brachial",
+      "isCorrect": true,
+      "rationale": "The brachial is easiest to feel."
+     },
+     {
+      "text": "Carotid",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The brachial is easiest to feel."
+     },
+     {
+      "text": "Radial",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The brachial is easiest to feel."
+     },
+     {
+      "text": "Popliteal",
+      "isCorrect": false,
+      "rationale": "Not the best answer. The brachial is easiest to feel."
+     }
+    ]
+   },
+   {
+    "stem": "The best way to identify a client is to use:",
+    "choices": [
+     {
+      "text": "Two identifiers",
+      "isCorrect": true,
+      "rationale": "Use name and birth date."
+     },
+     {
+      "text": "Room number",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Use name and birth date."
+     },
+     {
+      "text": "Bed number",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Use name and birth date."
+     },
+     {
+      "text": "A relative's word",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Use name and birth date."
+     }
+    ]
+   },
+   {
+    "stem": "In a fire, what comes first in RACE?",
+    "choices": [
+     {
+      "text": "Rescue",
+      "isCorrect": true,
+      "rationale": "Move those in danger first."
+     },
+     {
+      "text": "Alarm",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Move those in danger first."
+     },
+     {
+      "text": "Contain",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Move those in danger first."
+     },
+     {
+      "text": "Extinguish",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Move those in danger first."
+     }
+    ]
+   },
+   {
+    "stem": "To prevent back injury when lifting, the nurse should:",
+    "choices": [
+     {
+      "text": "Bend the knees and keep the load close",
+      "isCorrect": true,
+      "rationale": "Use the leg muscles and a wide base."
+     },
+     {
+      "text": "Bend at the waist with legs straight",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Use the leg muscles and a wide base."
+     },
+     {
+      "text": "Twist the trunk while carrying",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Use the leg muscles and a wide base."
+     },
+     {
+      "text": "Keep the feet together",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Use the leg muscles and a wide base."
+     }
+    ]
+   }
+  ]
+ }
+]
