@@ -1,0 +1,1312 @@
+[
+ {
+  "topic": "NP5 • Mock Suicide Risk",
+  "stem": "Ana, 22, is admitted after saying life is pointless.",
+  "items": [
+   {
+    "stem": "The most important question to ask is:",
+    "choices": [
+     {
+      "text": "\"Are you thinking of killing yourself?\"",
+      "isCorrect": true,
+      "rationale": "Ask directly and calmly."
+     },
+     {
+      "text": "\"Why are you so dramatic?\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ask directly and calmly."
+     },
+     {
+      "text": "\"Do you want to watch TV?\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ask directly and calmly."
+     },
+     {
+      "text": "\"Aren't you lucky to be alive?\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ask directly and calmly."
+     }
+    ]
+   },
+   {
+    "stem": "She has a plan and the means. What is first?",
+    "choices": [
+     {
+      "text": "Stay with her on one-to-one watch",
+      "isCorrect": true,
+      "rationale": "Safety comes first."
+     },
+     {
+      "text": "Give her privacy",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety comes first."
+     },
+     {
+      "text": "Promise to keep it secret",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety comes first."
+     },
+     {
+      "text": "Check again next shift",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety comes first."
+     }
+    ]
+   },
+   {
+    "stem": "Which change needs closer watch?",
+    "choices": [
+     {
+      "text": "Sudden calm and giving away belongings",
+      "isCorrect": true,
+      "rationale": "It may mean a decision was made."
+     },
+     {
+      "text": "Asking for breakfast",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It may mean a decision was made."
+     },
+     {
+      "text": "Talking to a relative",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It may mean a decision was made."
+     },
+     {
+      "text": "Complaining about noise",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It may mean a decision was made."
+     }
+    ]
+   },
+   {
+    "stem": "Highest-risk period with antidepressants:",
+    "choices": [
+     {
+      "text": "Early weeks as energy returns",
+      "isCorrect": true,
+      "rationale": "Energy may improve before mood."
+     },
+     {
+      "text": "After years of stability",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Energy may improve before mood."
+     },
+     {
+      "text": "Before the first dose only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Energy may improve before mood."
+     },
+     {
+      "text": "While asleep",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Energy may improve before mood."
+     }
+    ]
+   },
+   {
+    "stem": "Best reply when she cries:",
+    "choices": [
+     {
+      "text": "\"I'm here with you. Tell me what hurts.\"",
+      "isCorrect": true,
+      "rationale": "Offer presence and listen."
+     },
+     {
+      "text": "\"Stop crying now.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Offer presence and listen."
+     },
+     {
+      "text": "\"Others have it worse.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Offer presence and listen."
+     },
+     {
+      "text": "\"Everything is fine.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Offer presence and listen."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP5 • Mock Schizophrenia",
+  "stem": "Rico, 30, hears voices telling him he is being watched.",
+  "items": [
+   {
+    "stem": "Best response:",
+    "choices": [
+     {
+      "text": "\"I don't hear them, but I see you're afraid.\"",
+      "isCorrect": true,
+      "rationale": "Acknowledge feelings and present reality."
+     },
+     {
+      "text": "\"Yes, they are watching.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Acknowledge feelings and present reality."
+     },
+     {
+      "text": "\"That is nonsense.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Acknowledge feelings and present reality."
+     },
+     {
+      "text": "\"Ignore them and sleep.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Acknowledge feelings and present reality."
+     }
+    ]
+   },
+   {
+    "stem": "What must be assessed about the voices?",
+    "choices": [
+     {
+      "text": "What they command him to do",
+      "isCorrect": true,
+      "rationale": "Command voices can be dangerous."
+     },
+     {
+      "text": "Their accent",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Command voices can be dangerous."
+     },
+     {
+      "text": "What time TV starts",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Command voices can be dangerous."
+     },
+     {
+      "text": "His favorite color",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Command voices can be dangerous."
+     }
+    ]
+   },
+   {
+    "stem": "He thinks the food is poisoned. Offer:",
+    "choices": [
+     {
+      "text": "Sealed packaged food",
+      "isCorrect": true,
+      "rationale": "It reduces suspicion."
+     },
+     {
+      "text": "Food mixed with hidden medicine",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It reduces suspicion."
+     },
+     {
+      "text": "A forced feeding",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It reduces suspicion."
+     },
+     {
+      "text": "No food until trust forms",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It reduces suspicion."
+     }
+    ]
+   },
+   {
+    "stem": "On haloperidol he has a stiff twisted neck. Give:",
+    "choices": [
+     {
+      "text": "Ordered anticholinergic at once",
+      "isCorrect": true,
+      "rationale": "Acute dystonia needs prompt treatment."
+     },
+     {
+      "text": "Another haloperidol dose",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Acute dystonia needs prompt treatment."
+     },
+     {
+      "text": "A warm bath only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Acute dystonia needs prompt treatment."
+     },
+     {
+      "text": "Nothing until morning",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Acute dystonia needs prompt treatment."
+     }
+    ]
+   },
+   {
+    "stem": "Fever, rigidity and confusion on antipsychotics suggest:",
+    "choices": [
+     {
+      "text": "Neuroleptic malignant syndrome",
+      "isCorrect": true,
+      "rationale": "Stop the drug; it is an emergency."
+     },
+     {
+      "text": "Tardive dyskinesia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stop the drug; it is an emergency."
+     },
+     {
+      "text": "Akathisia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stop the drug; it is an emergency."
+     },
+     {
+      "text": "Normal effect",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stop the drug; it is an emergency."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP5 • Mock Mania",
+  "stem": "Bea, 27, is pacing, talking fast and has not slept.",
+  "items": [
+   {
+    "stem": "The priority is:",
+    "choices": [
+     {
+      "text": "Safety, rest and nutrition",
+      "isCorrect": true,
+      "rationale": "Physical needs come first."
+     },
+     {
+      "text": "Long group therapy",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Physical needs come first."
+     },
+     {
+      "text": "Competitive games",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Physical needs come first."
+     },
+     {
+      "text": "Detailed insight work",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Physical needs come first."
+     }
+    ]
+   },
+   {
+    "stem": "Best environment:",
+    "choices": [
+     {
+      "text": "Quiet with low stimulation",
+      "isCorrect": true,
+      "rationale": "Stimuli worsen mania."
+     },
+     {
+      "text": "Crowded dayroom",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stimuli worsen mania."
+     },
+     {
+      "text": "Loud music",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stimuli worsen mania."
+     },
+     {
+      "text": "Team contest",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stimuli worsen mania."
+     }
+    ]
+   },
+   {
+    "stem": "Best way to set limits:",
+    "choices": [
+     {
+      "text": "Calm, brief and consistent",
+      "isCorrect": true,
+      "rationale": "Consistency reduces manipulation."
+     },
+     {
+      "text": "Long arguments",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Consistency reduces manipulation."
+     },
+     {
+      "text": "Different rules per staff",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Consistency reduces manipulation."
+     },
+     {
+      "text": "Threats",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Consistency reduces manipulation."
+     }
+    ]
+   },
+   {
+    "stem": "Her lithium level is 2.0 mEq/L. Action:",
+    "choices": [
+     {
+      "text": "Hold the dose and report toxicity",
+      "isCorrect": true,
+      "rationale": "This is toxic."
+     },
+     {
+      "text": "Give the next dose",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This is toxic."
+     },
+     {
+      "text": "Restrict fluids",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This is toxic."
+     },
+     {
+      "text": "Double the dose",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This is toxic."
+     }
+    ]
+   },
+   {
+    "stem": "Lithium teaching includes:",
+    "choices": [
+     {
+      "text": "Keep salt and fluid intake steady",
+      "isCorrect": true,
+      "rationale": "Low sodium raises lithium."
+     },
+     {
+      "text": "Avoid all salt",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Low sodium raises lithium."
+     },
+     {
+      "text": "Stop when calm",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Low sodium raises lithium."
+     },
+     {
+      "text": "Take diuretics freely",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Low sodium raises lithium."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP5 • Mock Anxiety",
+  "stem": "Mark, 35, suddenly has chest tightness and says he is dying.",
+  "items": [
+   {
+    "stem": "After ruling out physical causes, the nurse should:",
+    "choices": [
+     {
+      "text": "Stay and speak in short calm phrases",
+      "isCorrect": true,
+      "rationale": "Panic narrows attention."
+     },
+     {
+      "text": "Leave him to calm down",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Panic narrows attention."
+     },
+     {
+      "text": "Teach a long lesson",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Panic narrows attention."
+     },
+     {
+      "text": "Ask many why questions",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Panic narrows attention."
+     }
+    ]
+   },
+   {
+    "stem": "Helpful breathing is:",
+    "choices": [
+     {
+      "text": "Slow, deep and paced",
+      "isCorrect": true,
+      "rationale": "It counters hyperventilation."
+     },
+     {
+      "text": "Rapid and shallow",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It counters hyperventilation."
+     },
+     {
+      "text": "Held as long as possible",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It counters hyperventilation."
+     },
+     {
+      "text": "Through pursed teeth fast",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It counters hyperventilation."
+     }
+    ]
+   },
+   {
+    "stem": "Teaching works best when anxiety is:",
+    "choices": [
+     {
+      "text": "Mild",
+      "isCorrect": true,
+      "rationale": "Mild anxiety sharpens attention."
+     },
+     {
+      "text": "Severe",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Mild anxiety sharpens attention."
+     },
+     {
+      "text": "Panic level",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Mild anxiety sharpens attention."
+     },
+     {
+      "text": "Absent entirely with sleep",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Mild anxiety sharpens attention."
+     }
+    ]
+   },
+   {
+    "stem": "Lorazepam teaching:",
+    "choices": [
+     {
+      "text": "Avoid alcohol",
+      "isCorrect": true,
+      "rationale": "Both depress the nervous system."
+     },
+     {
+      "text": "Drive right after a dose",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Both depress the nervous system."
+     },
+     {
+      "text": "Raise the dose freely",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Both depress the nervous system."
+     },
+     {
+      "text": "Stop suddenly after months",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Both depress the nervous system."
+     }
+    ]
+   },
+   {
+    "stem": "A phobia is treated well with:",
+    "choices": [
+     {
+      "text": "Gradual exposure",
+      "isCorrect": true,
+      "rationale": "Stepwise exposure lowers fear."
+     },
+     {
+      "text": "Forced sudden contact",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stepwise exposure lowers fear."
+     },
+     {
+      "text": "Avoidance forever",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stepwise exposure lowers fear."
+     },
+     {
+      "text": "Isolation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stepwise exposure lowers fear."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP5 • Mock Substance Use",
+  "stem": "Tonyo, 45, a daily heavy drinker, was admitted 10 hours ago.",
+  "items": [
+   {
+    "stem": "An early sign of withdrawal:",
+    "choices": [
+     {
+      "text": "Hand tremors",
+      "isCorrect": true,
+      "rationale": "Autonomic arousal starts early."
+     },
+     {
+      "text": "Pinpoint pupils",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Autonomic arousal starts early."
+     },
+     {
+      "text": "Very slow pulse",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Autonomic arousal starts early."
+     },
+     {
+      "text": "Deep sleep for days",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Autonomic arousal starts early."
+     }
+    ]
+   },
+   {
+    "stem": "Usual drug for alcohol withdrawal:",
+    "choices": [
+     {
+      "text": "Benzodiazepine",
+      "isCorrect": true,
+      "rationale": "It prevents seizures."
+     },
+     {
+      "text": "Disulfiram",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It prevents seizures."
+     },
+     {
+      "text": "Naloxone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It prevents seizures."
+     },
+     {
+      "text": "Lithium",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It prevents seizures."
+     }
+    ]
+   },
+   {
+    "stem": "Given before glucose:",
+    "choices": [
+     {
+      "text": "Thiamine",
+      "isCorrect": true,
+      "rationale": "It prevents Wernicke encephalopathy."
+     },
+     {
+      "text": "Vitamin K",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It prevents Wernicke encephalopathy."
+     },
+     {
+      "text": "Calcium",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It prevents Wernicke encephalopathy."
+     },
+     {
+      "text": "Folic acid only later",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It prevents Wernicke encephalopathy."
+     }
+    ]
+   },
+   {
+    "stem": "Disulfiram teaching:",
+    "choices": [
+     {
+      "text": "Avoid all alcohol, even in mouthwash",
+      "isCorrect": true,
+      "rationale": "It causes a severe reaction."
+     },
+     {
+      "text": "A little beer is safe",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It causes a severe reaction."
+     },
+     {
+      "text": "Start while intoxicated",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It causes a severe reaction."
+     },
+     {
+      "text": "Stop before parties and drink",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It causes a severe reaction."
+     }
+    ]
+   },
+   {
+    "stem": "\"I can stop anytime\" shows:",
+    "choices": [
+     {
+      "text": "Denial",
+      "isCorrect": true,
+      "rationale": "He does not accept the problem."
+     },
+     {
+      "text": "Sublimation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. He does not accept the problem."
+     },
+     {
+      "text": "Humor",
+      "isCorrect": false,
+      "rationale": "Not the best answer. He does not accept the problem."
+     },
+     {
+      "text": "Identification",
+      "isCorrect": false,
+      "rationale": "Not the best answer. He does not accept the problem."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP5 • Mock Eating and Children",
+  "stem": "Nurse Joy works with young clients.",
+  "items": [
+   {
+    "stem": "For severe anorexia, the first priority is:",
+    "choices": [
+     {
+      "text": "Correct nutrition and electrolytes",
+      "isCorrect": true,
+      "rationale": "Medical stability comes first."
+     },
+     {
+      "text": "Explore body image at length",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Medical stability comes first."
+     },
+     {
+      "text": "Join exercise class",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Medical stability comes first."
+     },
+     {
+      "text": "Plan a fashion talk",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Medical stability comes first."
+     }
+    ]
+   },
+   {
+    "stem": "During refeeding, watch for:",
+    "choices": [
+     {
+      "text": "Low phosphate",
+      "isCorrect": true,
+      "rationale": "Refeeding syndrome."
+     },
+     {
+      "text": "High hair growth",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Refeeding syndrome."
+     },
+     {
+      "text": "Low cholesterol only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Refeeding syndrome."
+     },
+     {
+      "text": "Better sleep",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Refeeding syndrome."
+     }
+    ]
+   },
+   {
+    "stem": "A child with autism does best with:",
+    "choices": [
+     {
+      "text": "A predictable routine",
+      "isCorrect": true,
+      "rationale": "Sameness lowers distress."
+     },
+     {
+      "text": "Frequent surprises",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Sameness lowers distress."
+     },
+     {
+      "text": "Loud groups",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Sameness lowers distress."
+     },
+     {
+      "text": "Changing caregivers",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Sameness lowers distress."
+     }
+    ]
+   },
+   {
+    "stem": "For a child with ADHD, give:",
+    "choices": [
+     {
+      "text": "One short instruction at a time",
+      "isCorrect": true,
+      "rationale": "It matches attention span."
+     },
+     {
+      "text": "A long list at once",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It matches attention span."
+     },
+     {
+      "text": "No limits",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It matches attention span."
+     },
+     {
+      "text": "Punishment in public",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It matches attention span."
+     }
+    ]
+   },
+   {
+    "stem": "Methylphenidate: monitor",
+    "choices": [
+     {
+      "text": "Weight and sleep",
+      "isCorrect": true,
+      "rationale": "It can reduce appetite and disturb sleep."
+     },
+     {
+      "text": "Hair color",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It can reduce appetite and disturb sleep."
+     },
+     {
+      "text": "Shoe size only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It can reduce appetite and disturb sleep."
+     },
+     {
+      "text": "Hearing only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It can reduce appetite and disturb sleep."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP5 • Mock Cognitive Disorders",
+  "stem": "Lola Ising, 80, has dementia and gets agitated at dusk.",
+  "items": [
+   {
+    "stem": "Best approach:",
+    "choices": [
+     {
+      "text": "Calm voice, familiar routine, soft light",
+      "isCorrect": true,
+      "rationale": "It reduces confusion."
+     },
+     {
+      "text": "Argue with her facts",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It reduces confusion."
+     },
+     {
+      "text": "Restrain her early",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It reduces confusion."
+     },
+     {
+      "text": "Keep the room dark",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It reduces confusion."
+     }
+    ]
+   },
+   {
+    "stem": "Sudden confusion over hours suggests:",
+    "choices": [
+     {
+      "text": "Delirium",
+      "isCorrect": true,
+      "rationale": "Look for infection or drugs."
+     },
+     {
+      "text": "Normal aging",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Look for infection or drugs."
+     },
+     {
+      "text": "Long-standing dementia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Look for infection or drugs."
+     },
+     {
+      "text": "Personality disorder",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Look for infection or drugs."
+     }
+    ]
+   },
+   {
+    "stem": "She looks for her late husband. Say:",
+    "choices": [
+     {
+      "text": "\"You miss him. Tell me about him.\"",
+      "isCorrect": true,
+      "rationale": "Validate the feeling."
+     },
+     {
+      "text": "\"He died, stop asking.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Validate the feeling."
+     },
+     {
+      "text": "\"He will be here soon.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Validate the feeling."
+     },
+     {
+      "text": "\"Go to sleep.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Validate the feeling."
+     }
+    ]
+   },
+   {
+    "stem": "To prevent wandering harm:",
+    "choices": [
+     {
+      "text": "Use alarms and an ID band",
+      "isCorrect": true,
+      "rationale": "Safety with dignity."
+     },
+     {
+      "text": "Lock her alone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety with dignity."
+     },
+     {
+      "text": "Tie her to a chair",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety with dignity."
+     },
+     {
+      "text": "Keep doors open",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety with dignity."
+     }
+    ]
+   },
+   {
+    "stem": "Donepezil is used to:",
+    "choices": [
+     {
+      "text": "Slow symptom worsening for a time",
+      "isCorrect": true,
+      "rationale": "It does not cure."
+     },
+     {
+      "text": "Cure dementia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It does not cure."
+     },
+     {
+      "text": "Treat infection",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It does not cure."
+     },
+     {
+      "text": "Sedate at night",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It does not cure."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP5 • Mock Abuse and Crisis",
+  "stem": "Nurse Dan is on duty in the emergency room.",
+  "items": [
+   {
+    "stem": "A child has bruises of different ages and unclear history. The nurse should:",
+    "choices": [
+     {
+      "text": "Document and report per protocol",
+      "isCorrect": true,
+      "rationale": "Protection is mandatory."
+     },
+     {
+      "text": "Confront the parents angrily",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protection is mandatory."
+     },
+     {
+      "text": "Ignore it",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protection is mandatory."
+     },
+     {
+      "text": "Post it online",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protection is mandatory."
+     }
+    ]
+   },
+   {
+    "stem": "A woman says her partner hits her. First:",
+    "choices": [
+     {
+      "text": "Ensure her safety and talk privately",
+      "isCorrect": true,
+      "rationale": "Privacy and safety first."
+     },
+     {
+      "text": "Call the partner in",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Privacy and safety first."
+     },
+     {
+      "text": "Tell her to leave tonight or else",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Privacy and safety first."
+     },
+     {
+      "text": "Doubt her story",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Privacy and safety first."
+     }
+    ]
+   },
+   {
+    "stem": "A crisis is usually:",
+    "choices": [
+     {
+      "text": "Time limited",
+      "isCorrect": true,
+      "rationale": "It often resolves in weeks."
+     },
+     {
+      "text": "Lifelong",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It often resolves in weeks."
+     },
+     {
+      "text": "Always psychotic",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It often resolves in weeks."
+     },
+     {
+      "text": "Harmless",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It often resolves in weeks."
+     }
+    ]
+   },
+   {
+    "stem": "A client is shouting and clenching fists. First:",
+    "choices": [
+     {
+      "text": "Keep distance and use a calm voice",
+      "isCorrect": true,
+      "rationale": "Start with least restrictive measures."
+     },
+     {
+      "text": "Grab his arm",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Start with least restrictive measures."
+     },
+     {
+      "text": "Shout back",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Start with least restrictive measures."
+     },
+     {
+      "text": "Turn your back",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Start with least restrictive measures."
+     }
+    ]
+   },
+   {
+    "stem": "Restraints require:",
+    "choices": [
+     {
+      "text": "An order and frequent checks",
+      "isCorrect": true,
+      "rationale": "They are a last resort."
+     },
+     {
+      "text": "No documentation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. They are a last resort."
+     },
+     {
+      "text": "Use as punishment",
+      "isCorrect": false,
+      "rationale": "Not the best answer. They are a last resort."
+     },
+     {
+      "text": "Staff convenience",
+      "isCorrect": false,
+      "rationale": "Not the best answer. They are a last resort."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP5 • Mock Therapeutic Communication",
+  "stem": "Nurse Lei begins a therapy relationship.",
+  "items": [
+   {
+    "stem": "\"Tell me more about that\" is:",
+    "choices": [
+     {
+      "text": "A broad opening to explore",
+      "isCorrect": true,
+      "rationale": "It invites sharing."
+     },
+     {
+      "text": "False reassurance",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It invites sharing."
+     },
+     {
+      "text": "Advice",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It invites sharing."
+     },
+     {
+      "text": "Judgment",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It invites sharing."
+     }
+    ]
+   },
+   {
+    "stem": "Silence is useful to:",
+    "choices": [
+     {
+      "text": "Give time to think",
+      "isCorrect": true,
+      "rationale": "It supports reflection."
+     },
+     {
+      "text": "Punish",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It supports reflection."
+     },
+     {
+      "text": "End care",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It supports reflection."
+     },
+     {
+      "text": "Show boredom",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It supports reflection."
+     }
+    ]
+   },
+   {
+    "stem": "Nurse's strong dislike tied to her own father is:",
+    "choices": [
+     {
+      "text": "Countertransference",
+      "isCorrect": true,
+      "rationale": "It is the nurse's reaction."
+     },
+     {
+      "text": "Transference",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is the nurse's reaction."
+     },
+     {
+      "text": "Projection by client",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is the nurse's reaction."
+     },
+     {
+      "text": "Empathy",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is the nurse's reaction."
+     }
+    ]
+   },
+   {
+    "stem": "Client asks for the nurse's phone number. Say:",
+    "choices": [
+     {
+      "text": "\"Our relationship is for your care here.\"",
+      "isCorrect": true,
+      "rationale": "Keep boundaries kindly."
+     },
+     {
+      "text": "\"Sure, text me anytime.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Keep boundaries kindly."
+     },
+     {
+      "text": "\"That is rude.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Keep boundaries kindly."
+     },
+     {
+      "text": "\"Only on weekends.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Keep boundaries kindly."
+     }
+    ]
+   },
+   {
+    "stem": "Termination should be discussed:",
+    "choices": [
+     {
+      "text": "From the orientation phase",
+      "isCorrect": true,
+      "rationale": "It prepares the client."
+     },
+     {
+      "text": "On the last minute",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It prepares the client."
+     },
+     {
+      "text": "Never",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It prepares the client."
+     },
+     {
+      "text": "After discharge",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It prepares the client."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "NP5 • Mock Personality and Grief",
+  "stem": "Nurse Mia cares for adults on the psychiatric unit.",
+  "items": [
+   {
+    "stem": "A client calls one nurse \"the best\" and others \"useless.\" This is:",
+    "choices": [
+     {
+      "text": "Splitting",
+      "isCorrect": true,
+      "rationale": "Common in borderline personality."
+     },
+     {
+      "text": "Sublimation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Common in borderline personality."
+     },
+     {
+      "text": "Undoing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Common in borderline personality."
+     },
+     {
+      "text": "Compensation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Common in borderline personality."
+     }
+    ]
+   },
+   {
+    "stem": "The best team response:",
+    "choices": [
+     {
+      "text": "Consistent limits by all staff",
+      "isCorrect": true,
+      "rationale": "It prevents splitting."
+     },
+     {
+      "text": "Each nurse makes own rules",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It prevents splitting."
+     },
+     {
+      "text": "Give extra favors",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It prevents splitting."
+     },
+     {
+      "text": "Avoid the client",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It prevents splitting."
+     }
+    ]
+   },
+   {
+    "stem": "Hand-washing for hours is a:",
+    "choices": [
+     {
+      "text": "Compulsion",
+      "isCorrect": true,
+      "rationale": "It is the repeated act."
+     },
+     {
+      "text": "Obsession",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is the repeated act."
+     },
+     {
+      "text": "Delusion",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is the repeated act."
+     },
+     {
+      "text": "Hallucination",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It is the repeated act."
+     }
+    ]
+   },
+   {
+    "stem": "A widow says \"It can't be true.\" This stage is:",
+    "choices": [
+     {
+      "text": "Denial",
+      "isCorrect": true,
+      "rationale": "Shock and disbelief."
+     },
+     {
+      "text": "Bargaining",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Shock and disbelief."
+     },
+     {
+      "text": "Acceptance",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Shock and disbelief."
+     },
+     {
+      "text": "Depression",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Shock and disbelief."
+     }
+    ]
+   },
+   {
+    "stem": "Electroconvulsive therapy: after it, first",
+    "choices": [
+     {
+      "text": "Check airway and orientation",
+      "isCorrect": true,
+      "rationale": "Protect the airway while waking."
+     },
+     {
+      "text": "Give a heavy meal",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protect the airway while waking."
+     },
+     {
+      "text": "Let him walk alone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protect the airway while waking."
+     },
+     {
+      "text": "Discharge at once",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protect the airway while waking."
+     }
+    ]
+   }
+  ]
+ }
+]
