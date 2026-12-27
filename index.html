@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PNLE Practice Exam Hub — Warm Cream Edition</title>
+  <title>PNLE Practice Exam Hub — Mint Edition</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-cream: #FEF9E7;
-      --card-cream: #FFFDF5;
-      --accent-butter: #F9E79F;
-      --accent-gold: #D4AC0D;
-      --accent-gold-dark: #B7950B;
+      --bg-cream: #ECF9F7;
+      --card-cream: #F7FDFC;
+      --accent-butter: #B1E7DC;
+      --accent-gold: #26BB9D;
+      --accent-gold-dark: #20A288;
       --text-slate: #2C3E50;
       --text-muted: #566573;
-      --border-warm: #EDE0B3;
+      --border-warm: #BFE1DA;
       --correct-bg: #EAF7EE;
       --correct-border: #27AE60;
       --wrong-bg: #FDECEA;
@@ -37,17 +37,17 @@
     .cream-card {
       background-color: var(--card-cream);
       border: 1px solid var(--border-warm);
-      box-shadow: 0 2px 10px rgba(183, 149, 11, 0.08);
+      box-shadow: 0 2px 10px rgba(32,162,136, 0.08);
     }
 
     .option-card {
-      background-color: #FAF6E8;
-      border: 1.5px solid #E8DCBA;
+      background-color: #ECF6F4;
+      border: 1.5px solid #C3DFD9;
       transition: all 0.18s ease;
     }
     .option-card:hover:not(.locked) {
-      background-color: #F7F0D6;
-      border-color: #D4AC0D;
+      background-color: #DDF0EC;
+      border-color: #26BB9D;
       transform: translateY(-1px);
     }
     .option-card.locked { cursor: default; }
@@ -68,9 +68,9 @@
     .dot-ring { transition: r 0.12s ease, fill 0.12s ease, stroke 0.12s ease; }
 
     ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: #FAF3D7; }
-    ::-webkit-scrollbar-thumb { background: #D8C78B; border-radius: 999px; }
-    ::-webkit-scrollbar-thumb:hover { background: #C2AE68; }
+    ::-webkit-scrollbar-track { background: #DEF3EF; }
+    ::-webkit-scrollbar-thumb { background: #95CEC3; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #73B7A9; }
 
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(6px); }
@@ -108,27 +108,27 @@
     /* ===== Home menu ===== */
     #menu-view { flex: 1; display: flex; align-items: center; justify-content: center; padding: 48px 16px; }
     #menu-view.hidden { display: none; }
-    .menu-panel { position: relative; width: 100%; max-width: 400px; background: #FDF6DE; border-radius: 96px; padding: 76px 28px 48px; display: flex; flex-direction: column; align-items: center; gap: 28px; animation: riseIn 0.4s ease backwards; }
+    .menu-panel { position: relative; width: 100%; max-width: 400px; background: #E4F7F3; border-radius: 96px; padding: 76px 28px 48px; display: flex; flex-direction: column; align-items: center; gap: 28px; animation: riseIn 0.4s ease backwards; }
     .menu-title { position: absolute; top: -26px; left: 0; right: 0; margin: 0 auto; width: 160px; text-align: center; padding: 10px 0; border-radius: 999px; background: #5CE1E6; color: #fff; font-size: 2rem; font-weight: 800; animation: floaty 3s ease-in-out infinite; }
-    .menu-btn { width: 100%; max-width: 320px; min-height: 84px; padding: 16px 24px; border: 0; border-radius: 999px; background: #FBEFC0; color: #6E633A; font: 800 1.25rem/1.35 'Inter', sans-serif; cursor: pointer; animation: menuPop 0.45s cubic-bezier(.34,1.56,.64,1) backwards; }
+    .menu-btn { width: 100%; max-width: 320px; min-height: 84px; padding: 16px 24px; border: 0; border-radius: 999px; background: #CCEFE8; color: #406860; font: 800 1.25rem/1.35 'Inter', sans-serif; cursor: pointer; animation: menuPop 0.45s cubic-bezier(.34,1.56,.64,1) backwards; }
     .menu-btn:nth-of-type(1) { animation-delay: 0.1s; }
     .menu-btn:nth-of-type(2) { animation-delay: 0.2s; }
     .menu-btn:nth-of-type(3) { animation-delay: 0.3s; }
     .menu-btn:nth-of-type(4) { animation-delay: 0.4s; }
-    .menu-btn:hover { background: #F9E79F; box-shadow: 0 8px 18px rgba(183, 149, 11, 0.22); transform: scale(1.05); }
-    .menu-btn:focus-visible { outline: 3px solid #B7950B; outline-offset: 3px; }
+    .menu-btn:hover { background: #B1E7DC; box-shadow: 0 8px 18px rgba(32,162,136, 0.22); transform: scale(1.05); }
+    .menu-btn:focus-visible { outline: 3px solid #20A288; outline-offset: 3px; }
     @keyframes menuPop { from { opacity: 0; transform: scale(0.75); } to { opacity: 1; transform: scale(1); } }
 
     /* ===== Pathog Rush ===== */
     .rush-open { width: 100%; max-width: 320px; min-height: 84px; padding: 16px 24px; border: 0; border-radius: 999px; background: #7FAEFF; color: #fff; font: 800 1.5rem/1.35 'Inter', sans-serif; cursor: pointer; }
     .rush-open:hover { background: #6A9CF5; }
     @media (min-width: 960px) { .rush-open { position: absolute; top: 76px; right: calc(100% + 36px); width: 250px; } }
-    #rush { position: fixed; inset: 0; z-index: 45; overflow-y: auto; background: #FEF9E7; display: none; padding: 20px 16px; }
+    #rush { position: fixed; inset: 0; z-index: 45; overflow-y: auto; background: #ECF9F7; display: none; padding: 20px 16px; }
     #rush.on { display: block; }
     .rush-box { max-width: 520px; margin: 0 auto; text-align: center; }
     .rush-stats { display: flex; justify-content: space-between; font-weight: 800; margin: 16px 0; font-variant-numeric: tabular-nums; }
-    .rush-clue { background: #FFFDF5; border: 2px solid #7FAEFF; border-radius: 24px; padding: 24px; font-size: 1.15rem; font-weight: 700; margin-bottom: 14px; }
-    .rush-btn { display: block; width: 100%; margin-top: 10px; padding: 14px; border-radius: 999px; border: 2px solid #E8DCBA; background: #FBEFC0; font-weight: 700; cursor: pointer; }
+    .rush-clue { background: #F7FDFC; border: 2px solid #7FAEFF; border-radius: 24px; padding: 24px; font-size: 1.15rem; font-weight: 700; margin-bottom: 14px; }
+    .rush-btn { display: block; width: 100%; margin-top: 10px; padding: 14px; border-radius: 999px; border: 2px solid #C3DFD9; background: #CCEFE8; font-weight: 700; cursor: pointer; }
     .rush-btn.ok { background: #EAF7EE; border-color: #27AE60; }
     .rush-btn.no { background: #FDECEA; border-color: #E74C3C; }
 
@@ -151,11 +151,11 @@
     /* ===== Pathog Rush: match the site colors ===== */
     #rush { background: var(--bg-cream); color: var(--text-slate); z-index: 25; }
     .germ { opacity: .18; }
-    .rush-clue { background: var(--card-cream); color: var(--text-slate); border: 2px solid var(--border-warm); box-shadow: 0 2px 10px rgba(183,149,11,.12); }
-    .rush-bar { background: #F3E9C6; }
+    .rush-clue { background: var(--card-cream); color: var(--text-slate); border: 2px solid var(--border-warm); box-shadow: 0 2px 10px rgba(32,162,136,.12); }
+    .rush-bar { background: #CFEAE5; }
     .rush-bar div { background: var(--accent-gold); }
-    .rush-btn { background: #FBEFC0; color: #6E633A; border-color: #E8DCBA; box-shadow: 0 4px 0 #E2D4A6; }
-    .rush-btn:hover:not(:disabled) { background: #F9E79F; }
+    .rush-btn { background: #CCEFE8; color: #406860; border-color: #C3DFD9; box-shadow: 0 4px 0 #ADDAD2; }
+    .rush-btn:hover:not(:disabled) { background: #B1E7DC; }
     .rush-btn.ok { background: var(--correct-bg); border-color: var(--correct-border); }
     .rush-btn.no { background: var(--wrong-bg); border-color: var(--wrong-border); }
     .rush-rank { background: var(--card-cream); border: 1px solid var(--border-warm); }
@@ -172,6 +172,15 @@
     /* ===== Games hub + ECG ===== */
     #rush-open, #triage-open, #lab-open, #match-open { display: none; }
     .ecg { width: 100%; height: auto; margin-bottom: 8px; background: #101418; border-radius: 16px; }
+    /* ===== Playful game cards ===== */
+    #rush-body [data-game] { text-align: left; padding: 22px 24px; border: 0; border-radius: 22px; color: #fff; font-size: 1.25rem; font-weight: 800; box-shadow: 0 7px 0 rgba(0,0,0,.18); transition: translate .15s; }
+    #rush-body [data-game]:hover { translate: 0 -3px; }
+    #rush-body [data-game]:nth-of-type(1) { background: #3F6FD8; }
+    #rush-body [data-game]:nth-of-type(2) { background: #D9534F; }
+    #rush-body [data-game]:nth-of-type(3) { background: #23875A; }
+    #rush-body [data-game]:nth-of-type(4) { background: #7B55C7; }
+    #rush-body [data-game]:nth-of-type(5) { background: #B5651D; }
+    #games-open { background: linear-gradient(135deg, #3F6FD8, #7B55C7); }
   </style>
 </head>
 <body class="min-h-screen">
@@ -183,8 +192,8 @@
       <h3 id="modal-title" class="text-lg font-bold text-[#2C3E50] mb-2">Confirm</h3>
       <p id="modal-body" class="text-sm text-[#566573] mb-6 leading-relaxed"></p>
       <div class="flex justify-end gap-2">
-        <button id="modal-cancel" class="px-4 py-2 rounded-xl text-sm font-semibold border border-[#E2D4A6] bg-[#FAF6E8] hover:bg-[#F3E9C6] transition">Cancel</button>
-        <button id="modal-confirm" class="px-4 py-2 rounded-xl text-sm font-semibold bg-[#B7950B] text-white hover:bg-[#9A7D0A] transition">Confirm</button>
+        <button id="modal-cancel" class="px-4 py-2 rounded-xl text-sm font-semibold border border-[#ADDAD2] bg-[#ECF6F4] hover:bg-[#CFEAE5] transition">Cancel</button>
+        <button id="modal-confirm" class="px-4 py-2 rounded-xl text-sm font-semibold bg-[#20A288] text-white hover:bg-[#1C8872] transition">Confirm</button>
       </div>
     </div>
   </div>
@@ -192,9 +201,9 @@
   <!-- ==================== 1. AUTH SCREEN ==================== -->
   <div id="auth-screen" class="min-h-screen flex items-center justify-center p-4 sm:p-6">
     <div class="cream-card rounded-3xl max-w-4xl w-full grid grid-cols-1 md:grid-cols-2 overflow-hidden shadow-xl animate-fade">
-      <div class="bg-[#F9E79F]/50 p-7 sm:p-10 flex flex-col justify-between border-b md:border-b-0 md:border-r border-[#E8D89E]">
+      <div class="bg-[#B1E7DC]/50 p-7 sm:p-10 flex flex-col justify-between border-b md:border-b-0 md:border-r border-[#A7DFD4]">
         <div>
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FFFDF5] border border-[#E5D38E] text-xs font-bold text-[#9A7D0A] mb-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F7FDFC] border border-[#99DACD] text-xs font-bold text-[#1C8872] mb-5">
             <span>🩺</span> PNLE Mock Board Reviewer
           </div>
           <h1 class="text-2xl sm:text-3xl font-extrabold text-[#2C3E50] leading-tight mb-3">
@@ -209,15 +218,15 @@
             <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>9-Dot Pattern Lock</strong> — Synced per username</span></li>
           </ul>
         </div>
-        <div class="mt-8 pt-4 border-t border-[#E5D38E] text-xs text-[#6E633A]">
+        <div class="mt-8 pt-4 border-t border-[#99DACD] text-xs text-[#406860]">
           Accounts and scores sync to Google Sheets with local backup.
         </div>
       </div>
 
       <div class="p-7 sm:p-10 flex flex-col justify-center">
-        <div class="flex rounded-2xl bg-[#F4ECCD] p-1 mb-6">
-          <button id="auth-tab-signin" class="flex-1 py-2.5 text-sm font-bold rounded-xl transition bg-[#FFFDF5] text-[#2C3E50] shadow-sm">Sign In</button>
-          <button id="auth-tab-register" class="flex-1 py-2.5 text-sm font-bold rounded-xl transition text-[#6E633A] hover:text-[#2C3E50]">Create Account</button>
+        <div class="flex rounded-2xl bg-[#D5ECE8] p-1 mb-6">
+          <button id="auth-tab-signin" class="flex-1 py-2.5 text-sm font-bold rounded-xl transition bg-[#F7FDFC] text-[#2C3E50] shadow-sm">Sign In</button>
+          <button id="auth-tab-register" class="flex-1 py-2.5 text-sm font-bold rounded-xl transition text-[#406860] hover:text-[#2C3E50]">Create Account</button>
         </div>
 
         <h2 id="auth-heading" class="text-xl font-bold text-[#2C3E50] mb-1">Welcome back, Future RN</h2>
@@ -226,28 +235,28 @@
         <div class="mb-4">
           <label for="auth-username" class="block text-xs font-bold uppercase tracking-wider text-[#566573] mb-1.5">Username</label>
           <input id="auth-username" type="text" autocomplete="off" placeholder="e.g. nurse_maria"
-            class="w-full px-4 py-2.5 rounded-xl border border-[#DFCFA0] bg-[#FAF6E8] text-sm text-[#2C3E50] focus:outline-none focus:ring-2 focus:ring-[#D4AC0D] focus:bg-[#FFFDF5] transition" />
+            class="w-full px-4 py-2.5 rounded-xl border border-[#A8D7CE] bg-[#ECF6F4] text-sm text-[#2C3E50] focus:outline-none focus:ring-2 focus:ring-[#26BB9D] focus:bg-[#F7FDFC] transition" />
           <p id="username-status" class="text-xs mt-1.5 hidden"></p>
         </div>
 
         <div class="mb-4">
           <div class="flex items-center justify-between mb-1.5">
             <label class="text-xs font-bold uppercase tracking-wider text-[#566573]">9-Dot Pattern Lock</label>
-            <button id="btn-clear-pattern" type="button" class="text-xs font-semibold text-[#9A7D0A] hover:underline">Clear Pattern</button>
+            <button id="btn-clear-pattern" type="button" class="text-xs font-semibold text-[#1C8872] hover:underline">Clear Pattern</button>
           </div>
-          <div class="rounded-2xl bg-[#FAF6E8] border border-[#E5D6A8] p-3 flex flex-col items-center">
+          <div class="rounded-2xl bg-[#ECF6F4] border border-[#B0DDD4] p-3 flex flex-col items-center">
             <svg id="pattern-pad" viewBox="0 0 240 240" class="w-56 h-56 sm:w-60 sm:h-60 cursor-crosshair">
               <g id="pattern-lines"></g>
-              <line id="pattern-live-line" x1="0" y1="0" x2="0" y2="0" stroke="#B7950B" stroke-width="5" stroke-linecap="round" opacity="0" />
+              <line id="pattern-live-line" x1="0" y1="0" x2="0" y2="0" stroke="#20A288" stroke-width="5" stroke-linecap="round" opacity="0" />
               <g id="pattern-dots"></g>
             </svg>
-            <div id="pattern-hint" class="text-xs text-[#6E633A] mt-1 font-medium">Drag across at least 4 dots to draw your pattern</div>
+            <div id="pattern-hint" class="text-xs text-[#406860] mt-1 font-medium">Drag across at least 4 dots to draw your pattern</div>
           </div>
         </div>
 
         <div id="auth-error" class="hidden mb-4 p-3 rounded-xl bg-[#FDECEA] border border-[#F5B7B1] text-xs font-semibold text-[#922B21]"></div>
 
-        <button id="auth-submit-btn" type="button" class="w-full py-3 rounded-xl bg-[#B7950B] hover:bg-[#9A7D0A] text-white font-bold text-sm shadow-md transition active:scale-[0.99]">
+        <button id="auth-submit-btn" type="button" class="w-full py-3 rounded-xl bg-[#20A288] hover:bg-[#1C8872] text-white font-bold text-sm shadow-md transition active:scale-[0.99]">
           Sign In
         </button>
       </div>
@@ -256,19 +265,19 @@
 
   <!-- ==================== 2. MAIN APP ==================== -->
   <div id="app-screen" class="hidden min-h-screen flex flex-col">
-    <header id="dashboard-header" class="sticky top-0 z-30 bg-[#FFFDF5]/95 backdrop-blur border-b border-[#E9DBA9]">
+    <header id="dashboard-header" class="sticky top-0 z-30 bg-[#F7FDFC]/95 backdrop-blur border-b border-[#B1E1D7]">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
         <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-[#F9E79F] border border-[#E2C864] flex items-center justify-center text-xl">🩺</div>
+          <div class="w-10 h-10 rounded-xl bg-[#B1E7DC] border border-[#74D2BF] flex items-center justify-center text-xl">🩺</div>
           <div>
             <div class="font-extrabold text-base sm:text-lg leading-tight text-[#2C3E50]">PNLE Practice Exam Hub</div>
-            <div class="text-xs text-[#566573]">Signed in as <strong id="current-user-label" class="text-[#9A7D0A]"></strong></div>
+            <div class="text-xs text-[#566573]">Signed in as <strong id="current-user-label" class="text-[#1C8872]"></strong></div>
           </div>
         </div>
         <div class="flex items-center gap-2 ml-auto">
-        <button id="btn-menu" class="hidden px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#E2D4A6] bg-[#F9E79F] hover:bg-[#F5DA6B] text-[#2C3E50] transition">← Menu</button>
-        <button type="button" id="btn-night" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#E2D4A6] bg-[#FAF6E8] text-[#2C3E50]"></button>
-        <button id="btn-logout" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#E2D4A6] bg-[#FAF6E8] hover:bg-[#F3E9C6] text-[#2C3E50] transition">
+        <button id="btn-menu" class="hidden px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#ADDAD2] bg-[#B1E7DC] hover:bg-[#7CE4CF] text-[#2C3E50] transition">← Menu</button>
+        <button type="button" id="btn-night" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#ADDAD2] bg-[#ECF6F4] text-[#2C3E50]"></button>
+        <button id="btn-logout" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[#ADDAD2] bg-[#ECF6F4] hover:bg-[#CFEAE5] text-[#2C3E50] transition">
           Log Out
         </button>
         </div>
@@ -312,10 +321,10 @@
 
     <!-- ==================== 3. ACTIVE EXAM VIEW ==================== -->
     <div id="exam-view" class="hidden flex-1 flex flex-col">
-      <div class="sticky top-0 z-30 bg-[#FFFDF5]/95 backdrop-blur border-b border-[#E5D6A8] shadow-sm">
+      <div class="sticky top-0 z-30 bg-[#F7FDFC]/95 backdrop-blur border-b border-[#B0DDD4] shadow-sm">
         <div class="max-w-5xl mx-auto px-3 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-2">
           <div class="flex items-center gap-2.5 min-w-0">
-            <button id="btn-exit-exam" class="px-2.5 py-1.5 rounded-lg border border-[#E2D4A6] bg-[#FAF6E8] hover:bg-[#F3E9C6] text-xs font-bold text-[#2C3E50] transition">← Tabs</button>
+            <button id="btn-exit-exam" class="px-2.5 py-1.5 rounded-lg border border-[#ADDAD2] bg-[#ECF6F4] hover:bg-[#CFEAE5] text-xs font-bold text-[#2C3E50] transition">← Tabs</button>
             <div class="min-w-0">
               <div id="exam-bar-title" class="text-sm sm:text-base font-extrabold text-[#2C3E50] truncate">Nursing Practice I</div>
               <div class="text-[11px] text-[#566573] flex items-center gap-2">
@@ -326,29 +335,29 @@
             </div>
           </div>
           <div class="flex items-center gap-2">
-            <div class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-[#FAF6E8] border border-[#E2D4A6]">
+            <div class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-[#ECF6F4] border border-[#ADDAD2]">
               <span class="text-xs">⏱</span>
               <span id="exam-timer" class="text-xs sm:text-sm font-mono font-bold text-[#2C3E50]">02:00:00</span>
-              <button id="btn-timer-toggle" class="ml-1 text-[11px] font-bold text-[#9A7D0A] hover:underline">Pause</button>
+              <button id="btn-timer-toggle" class="ml-1 text-[11px] font-bold text-[#1C8872] hover:underline">Pause</button>
             </div>
-            <button id="btn-open-nav" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[#F9E79F] hover:bg-[#F5DA6B] border border-[#DFC45E] text-[#2C3E50] transition">Grid</button>
-            <button id="btn-finish-exam" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[#B7950B] hover:bg-[#9A7D0A] text-white transition">Finish</button>
+            <button id="btn-open-nav" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[#B1E7DC] hover:bg-[#7CE4CF] border border-[#6ECFBC] text-[#2C3E50] transition">Grid</button>
+            <button id="btn-finish-exam" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-[#20A288] hover:bg-[#1C8872] text-white transition">Finish</button>
           </div>
         </div>
-        <div class="h-1.5 w-full bg-[#F3E9C6]">
+        <div class="h-1.5 w-full bg-[#CFEAE5]">
           <div id="exam-progress-bar" class="h-full bg-[#27AE60] transition-all duration-300" style="width: 0%"></div>
         </div>
       </div>
 
-      <div id="review-banner" class="hidden bg-[#F9E79F]/70 border-b border-[#DFC45E]">
+      <div id="review-banner" class="hidden bg-[#B1E7DC]/70 border-b border-[#6ECFBC]">
         <div class="max-w-5xl mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
           <div class="font-semibold text-[#2C3E50]">📋 <strong>Review Mode:</strong> Viewing completed exam results and rationales.</div>
           <div class="flex items-center gap-2">
             <label class="inline-flex items-center gap-1.5 cursor-pointer font-semibold">
-              <input id="toggle-all-rationales" type="checkbox" class="rounded accent-[#B7950B]" checked />
+              <input id="toggle-all-rationales" type="checkbox" class="rounded accent-[#20A288]" checked />
               <span>Show All Rationales</span>
             </label>
-            <button id="btn-back-to-results" class="px-2.5 py-1 rounded-lg bg-[#FFFDF5] border border-[#DFC45E] font-bold hover:bg-[#FAF6E8]">Summary</button>
+            <button id="btn-back-to-results" class="px-2.5 py-1 rounded-lg bg-[#F7FDFC] border border-[#6ECFBC] font-bold hover:bg-[#ECF6F4]">Summary</button>
           </div>
         </div>
       </div>
@@ -368,19 +377,19 @@
 
   <!-- Navigator Drawer -->
   <div id="nav-drawer-overlay" class="fixed inset-0 z-40 hidden bg-slate-900/35 backdrop-blur-sm">
-    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-[#FFFDF5] border-l border-[#E5D6A8] shadow-2xl flex flex-col">
-      <div class="p-4 border-b border-[#E5D6A8] flex items-center justify-between">
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-[#F7FDFC] border-l border-[#B0DDD4] shadow-2xl flex flex-col">
+      <div class="p-4 border-b border-[#B0DDD4] flex items-center justify-between">
         <div>
           <h3 id="nav-drawer-title" class="font-bold text-base text-[#2C3E50]">Question Navigator</h3>
           <p class="text-[11px] text-[#566573]">Click any item number to jump directly to it.</p>
         </div>
-        <button id="btn-close-nav" class="p-2 rounded-lg hover:bg-[#F3E9C6] font-bold text-[#2C3E50]">✕</button>
+        <button id="btn-close-nav" class="p-2 rounded-lg hover:bg-[#CFEAE5] font-bold text-[#2C3E50]">✕</button>
       </div>
-      <div class="px-4 py-2.5 bg-[#FAF6E8] border-b border-[#E5D6A8] flex flex-wrap gap-3 text-[11px] font-semibold">
+      <div class="px-4 py-2.5 bg-[#ECF6F4] border-b border-[#B0DDD4] flex flex-wrap gap-3 text-[11px] font-semibold">
         <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-[#27AE60] inline-block"></span> Correct</span>
         <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-[#E74C3C] inline-block"></span> Incorrect</span>
-        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-[#F39C12] inline-block"></span> Flagged</span>
-        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-[#EFE7CA] border border-[#D8C78B] inline-block"></span> Unanswered</span>
+        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-[#2ED7B5] inline-block"></span> Flagged</span>
+        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-[#D1E8E3] border border-[#95CEC3] inline-block"></span> Unanswered</span>
       </div>
       <div id="nav-grid" class="flex-1 overflow-y-auto p-4 grid grid-cols-5 sm:grid-cols-10 gap-2 content-start"></div>
     </div>
@@ -763,7 +772,7 @@
     function showToast(msg, type = 'info') {
       const container = document.getElementById('toast-container');
       const el = document.createElement('div');
-      const colors = { info: 'bg-[#2C3E50] text-white', success: 'bg-[#1E8449] text-white', error: 'bg-[#922B21] text-white', warning: 'bg-[#B7950B] text-white' };
+      const colors = { info: 'bg-[#2C3E50] text-white', success: 'bg-[#1E8449] text-white', error: 'bg-[#922B21] text-white', warning: 'bg-[#20A288] text-white' };
       el.className = `px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold shadow-lg animate-fade ${colors[type] || colors.info}`;
       el.textContent = msg;
       container.appendChild(el);
@@ -800,11 +809,11 @@
         const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
         const outer = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
         outer.setAttribute('cx', d.x); outer.setAttribute('cy', d.y); outer.setAttribute('r', '20');
-        outer.setAttribute('fill', '#FFFDF5'); outer.setAttribute('stroke', '#D5C38A'); outer.setAttribute('stroke-width', '2.5');
+        outer.setAttribute('fill', '#F7FDFC'); outer.setAttribute('stroke', '#93CCC0'); outer.setAttribute('stroke-width', '2.5');
         outer.setAttribute('class', 'dot-ring'); outer.setAttribute('id', `dot-outer-${d.id}`);
         const inner = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
         inner.setAttribute('cx', d.x); inner.setAttribute('cy', d.y); inner.setAttribute('r', '6.5');
-        inner.setAttribute('fill', '#9A7D0A'); inner.setAttribute('id', `dot-inner-${d.id}`);
+        inner.setAttribute('fill', '#1C8872'); inner.setAttribute('id', `dot-inner-${d.id}`);
         g.appendChild(outer); g.appendChild(inner); dotsGroup.appendChild(g);
       });
       const svg = document.getElementById('pattern-pad');
@@ -832,20 +841,20 @@
         const a = DOT_COORDS[selectedPattern[i]], b = DOT_COORDS[selectedPattern[i + 1]];
         const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
         line.setAttribute('x1', a.x); line.setAttribute('y1', a.y); line.setAttribute('x2', b.x); line.setAttribute('y2', b.y);
-        line.setAttribute('stroke', '#B7950B'); line.setAttribute('stroke-width', '6'); line.setAttribute('stroke-linecap', 'round');
+        line.setAttribute('stroke', '#20A288'); line.setAttribute('stroke-width', '6'); line.setAttribute('stroke-linecap', 'round');
         linesGroup.appendChild(line);
       }
       DOT_COORDS.forEach(d => {
         const active = selectedPattern.includes(d.id);
         const outer = document.getElementById(`dot-outer-${d.id}`), inner = document.getElementById(`dot-inner-${d.id}`);
-        outer.setAttribute('fill', active ? '#F9E79F' : '#FFFDF5');
-        outer.setAttribute('stroke', active ? '#B7950B' : '#D5C38A');
+        outer.setAttribute('fill', active ? '#B1E7DC' : '#F7FDFC');
+        outer.setAttribute('stroke', active ? '#20A288' : '#93CCC0');
         outer.setAttribute('r', active ? '22' : '20');
-        inner.setAttribute('fill', active ? '#7D6608' : '#9A7D0A');
+        inner.setAttribute('fill', active ? '#176E5D' : '#1C8872');
       });
       const hint = document.getElementById('pattern-hint');
-      if (selectedPattern.length === 0) { hint.textContent = 'Drag across at least 4 dots to draw your pattern'; hint.className = 'text-xs text-[#6E633A] mt-1 font-medium'; }
-      else if (selectedPattern.length < 4) { hint.textContent = `${selectedPattern.length} dot${selectedPattern.length > 1 ? 's' : ''} connected — need at least 4`; hint.className = 'text-xs text-[#B7950B] mt-1 font-semibold'; }
+      if (selectedPattern.length === 0) { hint.textContent = 'Drag across at least 4 dots to draw your pattern'; hint.className = 'text-xs text-[#406860] mt-1 font-medium'; }
+      else if (selectedPattern.length < 4) { hint.textContent = `${selectedPattern.length} dot${selectedPattern.length > 1 ? 's' : ''} connected — need at least 4`; hint.className = 'text-xs text-[#20A288] mt-1 font-semibold'; }
       else { hint.textContent = `Pattern ready (${selectedPattern.length} dots connected)`; hint.className = 'text-xs text-[#1E8449] mt-1 font-semibold'; }
     }
 
@@ -874,8 +883,8 @@
     function setAuthMode(mode) {
       authMode = mode;
       const isIn = mode === 'signin';
-      document.getElementById('auth-tab-signin').className = `flex-1 py-2.5 text-sm font-bold rounded-xl transition ${isIn ? 'bg-[#FFFDF5] text-[#2C3E50] shadow-sm' : 'text-[#6E633A] hover:text-[#2C3E50]'}`;
-      document.getElementById('auth-tab-register').className = `flex-1 py-2.5 text-sm font-bold rounded-xl transition ${!isIn ? 'bg-[#FFFDF5] text-[#2C3E50] shadow-sm' : 'text-[#6E633A] hover:text-[#2C3E50]'}`;
+      document.getElementById('auth-tab-signin').className = `flex-1 py-2.5 text-sm font-bold rounded-xl transition ${isIn ? 'bg-[#F7FDFC] text-[#2C3E50] shadow-sm' : 'text-[#406860] hover:text-[#2C3E50]'}`;
+      document.getElementById('auth-tab-register').className = `flex-1 py-2.5 text-sm font-bold rounded-xl transition ${!isIn ? 'bg-[#F7FDFC] text-[#2C3E50] shadow-sm' : 'text-[#406860] hover:text-[#2C3E50]'}`;
       document.getElementById('auth-heading').textContent = isIn ? 'Welcome back, Future RN' : 'Create Your Account';
       document.getElementById('auth-subheading').textContent = isIn ? 'Enter your username and draw your 9-dot pattern to continue.' : 'Pick a unique username and draw a 9-dot pattern (min 4 dots).';
       document.getElementById('auth-submit-btn').textContent = isIn ? 'Sign In' : 'Create Account & Start';
@@ -1041,7 +1050,7 @@
         const active = !isRnPediaTab && !isLabTab && !isSignsTab && cat.id === activeTabId;
         const btn = document.createElement('button');
         btn.className = `px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap border-b-2 ${
-          active ? 'bg-[#F9E79F]/70 border-[#B7950B] text-[#2C3E50]' : 'border-transparent text-[#6E633A] hover:bg-[#FAF3D7] hover:text-[#2C3E50]'
+          active ? 'bg-[#B1E7DC]/70 border-[#20A288] text-[#2C3E50]' : 'border-transparent text-[#406860] hover:bg-[#DEF3EF] hover:text-[#2C3E50]'
         }`;
         btn.textContent = `${cat.icon} ${cat.short}`;
         btn.onclick = () => { isRnPediaTab = false; isLabTab = false; isSignsTab = false; activeTabId = cat.id; renderTabs(); renderTopBanner(); renderDashboardHero(); renderHistory(); };
@@ -1058,7 +1067,7 @@
             <h1 class="text-2xl font-extrabold text-[#2C3E50] mb-1.5">${info.title}</h1>
             <p class="text-sm text-[#566573] leading-relaxed max-w-3xl">${info.body}</p>
           </div>
-          <span class="px-3 py-1 rounded-full bg-[#F9E79F] border border-[#E2C864] text-xs font-bold text-[#7D6608]">${info.badge}</span>
+          <span class="px-3 py-1 rounded-full bg-[#B1E7DC] border border-[#74D2BF] text-xs font-bold text-[#176E5D]">${info.badge}</span>
         </div>
       `;
     }
@@ -1073,12 +1082,12 @@
         hero.innerHTML = `
           <div class="cream-card rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
             <div class="text-sm text-[#566573]">Best: <strong class="text-[#1E8449]">${best !== null ? best + '/50' : '—'}</strong> • Attempts: <strong>${hist.length}</strong></div>
-            <button id="btn-start-signs" class="py-3 px-5 rounded-2xl bg-[#B7950B] hover:bg-[#9A7D0A] text-white font-bold text-sm">START 50-ITEM SIGNS EXAM</button>
+            <button id="btn-start-signs" class="py-3 px-5 rounded-2xl bg-[#20A288] hover:bg-[#1C8872] text-white font-bold text-sm">START 50-ITEM SIGNS EXAM</button>
           </div>
           <details class="cream-card rounded-3xl p-6">
             <summary class="cursor-pointer font-bold text-[#2C3E50]">📋 Cheat sheet: 100 triads and signs</summary>${SIGNS_REFERENCE.map(([group, rows]) => `
-            <h4 class="text-sm font-extrabold text-[#7D6608] mt-4 mb-1.5">${group}</h4>${rows.map(([name, value]) => `
-            <div class="text-xs py-1 border-b border-[#EDE2BC]"><strong>${name}:</strong> ${value}</div>`).join('')}`).join('')}
+            <h4 class="text-sm font-extrabold text-[#176E5D] mt-4 mb-1.5">${group}</h4>${rows.map(([name, value]) => `
+            <div class="text-xs py-1 border-b border-[#C6E3DD]"><strong>${name}:</strong> ${value}</div>`).join('')}`).join('')}
           </details>`;
         document.getElementById('btn-start-signs').onclick = () => startExam({ source: 'signs', npId: 'NP3', situationLimit: 10 });
         return;
@@ -1090,13 +1099,13 @@
         hero.innerHTML = `
           <div class="cream-card rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
             <div class="text-sm text-[#566573]">Best: <strong class="text-[#1E8449]">${best !== null ? best + '/50' : '—'}</strong> • Attempts: <strong>${hist.length}</strong></div>
-            <button id="btn-start-lab" class="py-3 px-5 rounded-2xl bg-[#B7950B] hover:bg-[#9A7D0A] text-white font-bold text-sm">START 50-ITEM LAB EXAM</button>
+            <button id="btn-start-lab" class="py-3 px-5 rounded-2xl bg-[#20A288] hover:bg-[#1C8872] text-white font-bold text-sm">START 50-ITEM LAB EXAM</button>
           </div>
           <details class="cream-card rounded-3xl p-6">
             <summary class="cursor-pointer font-bold text-[#2C3E50]">📋 Reference sheet (adult values; ranges vary by laboratory)</summary>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">${LAB_REFERENCE.map(([group, rows]) => `
-              <div><h4 class="text-sm font-extrabold text-[#7D6608] mb-1.5">${group}</h4>${rows.map(([name, value]) => `
-                <div class="flex justify-between gap-3 text-xs py-1 border-b border-[#EDE2BC]"><span>${name}</span><strong class="text-right">${value}</strong></div>`).join('')}
+              <div><h4 class="text-sm font-extrabold text-[#176E5D] mb-1.5">${group}</h4>${rows.map(([name, value]) => `
+                <div class="flex justify-between gap-3 text-xs py-1 border-b border-[#C6E3DD]"><span>${name}</span><strong class="text-right">${value}</strong></div>`).join('')}
               </div>`).join('')}
             </div>
           </details>`;
@@ -1113,17 +1122,17 @@
           return `
             <div class="cream-card rounded-3xl p-5 flex flex-col justify-between gap-4">
               <div>
-                <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#F9E79F]/70 border border-[#E5D38E] text-xs font-bold text-[#7D6608] mb-2">
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#B1E7DC]/70 border border-[#99DACD] text-xs font-bold text-[#176E5D] mb-2">
                   <span>${cat.icon}</span> ${cat.short} • 50 Items (1–50)
                 </div>
                 <h2 class="text-lg font-extrabold text-[#2C3E50]">RN Pedia — ${cat.title}</h2>
                 <p class="text-xs text-[#566573] mt-1 leading-relaxed">${cat.description}</p>
               </div>
-              <div class="flex items-center justify-between gap-3 pt-2 border-t border-[#EDE2BC]">
+              <div class="flex items-center justify-between gap-3 pt-2 border-t border-[#C6E3DD]">
                 <div class="text-xs text-[#566573]">Best: <strong class="text-[#1E8449]">${best !== null ? best + '/' + total : '—'}</strong> • Attempts: <strong>${hist.length}</strong></div>
                 <div class="flex gap-2">
-                  <button data-rnp-hist="${histKey}" class="px-3 py-2 rounded-xl bg-[#FAF6E8] border border-[#E2D4A6] text-xs font-bold text-[#2C3E50] hover:bg-[#F3E9C6]">History</button>
-                  <button data-rnp-start="${cat.id}" class="px-3.5 py-2 rounded-xl bg-[#B7950B] hover:bg-[#9A7D0A] text-white text-xs font-bold">Start 50-Item</button>
+                  <button data-rnp-hist="${histKey}" class="px-3 py-2 rounded-xl bg-[#ECF6F4] border border-[#ADDAD2] text-xs font-bold text-[#2C3E50] hover:bg-[#CFEAE5]">History</button>
+                  <button data-rnp-start="${cat.id}" class="px-3.5 py-2 rounded-xl bg-[#20A288] hover:bg-[#1C8872] text-white text-xs font-bold">Start 50-Item</button>
                 </div>
               </div>
             </div>
@@ -1151,30 +1160,30 @@
         <div class="cream-card rounded-3xl overflow-hidden">
           <div class="p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div class="flex-1">
-              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F9E79F]/60 border border-[#E5D38E] text-xs font-bold text-[#7D6608] mb-3">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#B1E7DC]/60 border border-[#99DACD] text-xs font-bold text-[#176E5D] mb-3">
                 <span>${cat.icon}</span> ${cat.short} • 100 Items • 20 Situations
               </div>
               <h2 class="text-2xl sm:text-3xl font-extrabold text-[#2C3E50] mb-1">${cat.title}</h2>
-              <p class="text-sm font-semibold text-[#9A7D0A] mb-3">${cat.subtitle}</p>
+              <p class="text-sm font-semibold text-[#1C8872] mb-3">${cat.subtitle}</p>
               <p class="text-sm text-[#566573] leading-relaxed max-w-2xl">${cat.description}</p>
             </div>
             <div class="flex flex-col gap-3 min-w-[230px]">
               <div class="grid grid-cols-2 gap-2">
-                <div class="rounded-2xl bg-[#FAF6E8] border border-[#E5D6A8] p-3 text-center">
-                  <div class="text-[11px] font-bold uppercase text-[#6E633A]">Best Score</div>
+                <div class="rounded-2xl bg-[#ECF6F4] border border-[#B0DDD4] p-3 text-center">
+                  <div class="text-[11px] font-bold uppercase text-[#406860]">Best Score</div>
                   <div class="text-xl font-extrabold text-[#1E8449] mt-0.5">${bestScore !== null ? bestScore + '/100' : '—'}</div>
                 </div>
-                <div class="rounded-2xl bg-[#FAF6E8] border border-[#E5D6A8] p-3 text-center">
-                  <div class="text-[11px] font-bold uppercase text-[#6E633A]">Attempts</div>
+                <div class="rounded-2xl bg-[#ECF6F4] border border-[#B0DDD4] p-3 text-center">
+                  <div class="text-[11px] font-bold uppercase text-[#406860]">Attempts</div>
                   <div class="text-xl font-extrabold text-[#2C3E50] mt-0.5">${history.length}</div>
                 </div>
               </div>
-              <button id="btn-start-exam" class="w-full py-3.5 px-5 rounded-2xl bg-[#B7950B] hover:bg-[#9A7D0A] text-white font-bold text-sm shadow-md transition active:scale-[0.98]">
+              <button id="btn-start-exam" class="w-full py-3.5 px-5 rounded-2xl bg-[#20A288] hover:bg-[#1C8872] text-white font-bold text-sm shadow-md transition active:scale-[0.98]">
                 START NEW 100-ITEM EXAM
               </button>
             </div>
           </div>
-          <button id="btn-jump-history" type="button" class="w-full py-2.5 px-6 bg-[#F9E79F]/85 hover:bg-[#F5DA6B] border-t border-[#E5D38E] text-xs sm:text-sm font-extrabold text-[#7D6608] transition">
+          <button id="btn-jump-history" type="button" class="w-full py-2.5 px-6 bg-[#B1E7DC]/85 hover:bg-[#7CE4CF] border-t border-[#99DACD] text-xs sm:text-sm font-extrabold text-[#176E5D] transition">
             View ${cat.short} attempt history scores
           </button>
         </div>
@@ -1191,14 +1200,14 @@
       document.getElementById('history-subtitle').textContent = `${history.length} recorded attempt${history.length === 1 ? '' : 's'} for ${label}`;
       const list = document.getElementById('history-list');
       if (!history.length) {
-        list.innerHTML = `<div class="rounded-2xl bg-[#FAF6E8] border border-dashed border-[#DFCFA0] p-8 text-center"><div class="text-2xl mb-2">📝</div><div class="text-sm font-bold text-[#2C3E50]">No attempts yet for ${label}</div></div>`;
+        list.innerHTML = `<div class="rounded-2xl bg-[#ECF6F4] border border-dashed border-[#A8D7CE] p-8 text-center"><div class="text-2xl mb-2">📝</div><div class="text-sm font-bold text-[#2C3E50]">No attempts yet for ${label}</div></div>`;
         return;
       }
       list.innerHTML = `<div class="space-y-2.5">${history.slice().reverse().map((h, idx) => {
         const total = h.total || 100;
         const pct = Math.round((h.score / total) * 100);
         const pass = pct >= 75;
-        return `<div class="rounded-2xl bg-[#FAF6E8] border border-[#E8DCBA] p-4 flex flex-wrap items-center justify-between gap-3">
+        return `<div class="rounded-2xl bg-[#ECF6F4] border border-[#C3DFD9] p-4 flex flex-wrap items-center justify-between gap-3">
           <div><div class="text-sm font-bold text-[#2C3E50]">Attempt #${history.length - idx} — ${label}</div><div class="text-xs text-[#566573]">${new Date(h.date).toLocaleString()} • Answered: ${h.answered}/${total}</div></div>
           <span class="px-3 py-1 rounded-full text-xs font-bold ${pass ? 'bg-[#EAF7EE] text-[#196F3D] border border-[#27AE60]' : 'bg-[#FDECEA] text-[#922B21] border border-[#E74C3C]'}">${pass ? 'PASSING' : 'NEEDS REVIEW'} • ${h.score}/${total} (${pct}%)</span>
         </div>`;
@@ -1284,9 +1293,9 @@
         const sitItems = currentExam.items.filter(it => it.situationNumber === sit.number);
         const card = document.createElement('section');
         card.className = 'cream-card rounded-3xl overflow-hidden';
-        card.innerHTML = `<div class="bg-[#F9E79F]/55 border-b border-[#E5D38E] px-5 py-4"><div class="text-xs font-extrabold uppercase tracking-wider text-[#7D6608] mb-1">Situation ${sit.number} (Items ${sit.startItem}–${sit.endItem} — ${sit.topic})</div><p class="text-sm text-[#2C3E50] leading-relaxed font-medium">${sit.stem}</p></div>`;
+        card.innerHTML = `<div class="bg-[#B1E7DC]/55 border-b border-[#99DACD] px-5 py-4"><div class="text-xs font-extrabold uppercase tracking-wider text-[#176E5D] mb-1">Situation ${sit.number} (Items ${sit.startItem}–${sit.endItem} — ${sit.topic})</div><p class="text-sm text-[#2C3E50] leading-relaxed font-medium">${sit.stem}</p></div>`;
         const body = document.createElement('div');
-        body.className = 'divide-y divide-[#EDE2BC]';
+        body.className = 'divide-y divide-[#C6E3DD]';
         sitItems.forEach(item => {
           const itemEl = document.createElement('div');
           itemEl.className = 'p-5 sm:p-6 scroll-mt-24'; itemEl.id = `item-${item.number}`;
@@ -1310,11 +1319,11 @@
           classes += ' locked';
           if (ch.isCorrect) { classes += ' is-correct'; badgeHTML = `<span class="badge-correct text-[11px] font-bold px-2.5 py-0.5 rounded-full ml-auto whitespace-nowrap">✓ Correct answer</span>`; rationaleHTML = `<div class="mt-2.5 pt-2.5 border-t border-[#27AE60]/30 text-xs sm:text-sm text-[#145A32]">${ch.rationale}</div>`; }
           else if (isSelected) { classes += ' is-wrong'; badgeHTML = `<span class="badge-wrong text-[11px] font-bold px-2.5 py-0.5 rounded-full ml-auto whitespace-nowrap">✗ Incorrect</span>`; rationaleHTML = `<div class="mt-2.5 pt-2.5 border-t border-[#E74C3C]/30 text-xs sm:text-sm text-[#78281F]">${ch.rationale}</div>`; }
-          else if (showAllRat) { rationaleHTML = `<div class="mt-2 pt-2 border-t border-[#DFCFA0] text-xs text-[#566573]">${ch.rationale}</div>`; }
+          else if (showAllRat) { rationaleHTML = `<div class="mt-2 pt-2 border-t border-[#A8D7CE] text-xs text-[#566573]">${ch.rationale}</div>`; }
         }
         return `<button type="button" data-item="${item.number}" data-choice="${ch.letter}" class="${classes}" ${isLocked ? 'disabled' : ''}><div class="flex items-start gap-2.5"><span class="font-extrabold text-sm text-[#2C3E50] mt-0.5">${ch.letter}.</span><span class="text-sm font-medium text-[#2C3E50] leading-snug flex-1">${ch.text}</span>${badgeHTML}</div>${rationaleHTML}</button>`;
       }).join('');
-      return `<div class="flex items-start justify-between gap-3 mb-3.5"><div class="flex items-start gap-2"><span class="inline-flex items-center justify-center min-w-[32px] h-7 px-2 rounded-lg bg-[#F9E79F] text-[#7D6608] font-extrabold text-xs">${item.number}</span><p class="text-sm sm:text-base font-semibold text-[#2C3E50] leading-snug pt-0.5">${item.stem}</p></div><button type="button" data-flag="${item.number}" class="shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-bold border transition ${isFlagged ? 'bg-[#F39C12] border-[#D68910] text-white' : 'bg-[#FAF6E8] border-[#DFCFA0] text-[#6E633A] hover:bg-[#F3E9C6]'}">${isFlagged ? '⚑ Flagged' : '⚐ Flag'}</button></div><div class="space-y-2.5">${optionsHTML}</div>`;
+      return `<div class="flex items-start justify-between gap-3 mb-3.5"><div class="flex items-start gap-2"><span class="inline-flex items-center justify-center min-w-[32px] h-7 px-2 rounded-lg bg-[#B1E7DC] text-[#176E5D] font-extrabold text-xs">${item.number}</span><p class="text-sm sm:text-base font-semibold text-[#2C3E50] leading-snug pt-0.5">${item.stem}</p></div><button type="button" data-flag="${item.number}" class="shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-bold border transition ${isFlagged ? 'bg-[#2ED7B5] border-[#29BDA0] text-white' : 'bg-[#ECF6F4] border-[#A8D7CE] text-[#406860] hover:bg-[#CFEAE5]'}">${isFlagged ? '⚑ Flagged' : '⚐ Flag'}</button></div><div class="space-y-2.5">${optionsHTML}</div>`;
     }
 
     function bindQuestionEvents() {
@@ -1330,9 +1339,9 @@
       const grid = document.getElementById('nav-grid'); grid.innerHTML = '';
       currentExam.items.forEach(item => {
         const btn = document.createElement('button'); const ans = currentExam.answers[item.number]; const flagged = !!currentExam.flags[item.number];
-        let cls = 'bg-[#EFE7CA] border-[#D8C78B] text-[#2C3E50]';
+        let cls = 'bg-[#D1E8E3] border-[#95CEC3] text-[#2C3E50]';
         if (ans) { const ch = item.choices.find(c => c.letter === ans); cls = ch && ch.isCorrect ? 'bg-[#27AE60] border-[#1E8449] text-white' : 'bg-[#E74C3C] border-[#C0392B] text-white'; }
-        if (flagged) cls += ' ring-2 ring-[#F39C12]';
+        if (flagged) cls += ' ring-2 ring-[#2ED7B5]';
         btn.className = `h-9 rounded-lg border text-xs font-bold transition ${cls}`; btn.textContent = item.number;
         btn.onclick = () => { document.getElementById('nav-drawer-overlay').classList.add('hidden'); document.getElementById(`item-${item.number}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
         grid.appendChild(btn);
@@ -1356,7 +1365,7 @@
     }
 
     function launchConfetti() {
-      const colors = ['#F9E79F', '#D4AC0D', '#27AE60', '#E74C3C', '#5DADE2'];
+      const colors = ['#B1E7DC', '#26BB9D', '#27AE60', '#E74C3C', '#5DADE2'];
       for (let i = 0; i < 90; i++) {
         const piece = document.createElement('div');
         piece.className = 'confetti';
@@ -1380,9 +1389,9 @@
         <h2 class="text-2xl sm:text-3xl font-extrabold text-[#2C3E50] mb-1">${currentExam.npTitle} Results</h2>
         <p class="text-sm text-[#566573] mb-6">Score: <strong>${correct}/${total} (${pct}%)</strong> • Answered: <strong>${answered}</strong></p>
         <div class="flex flex-wrap justify-center gap-3">
-          <button id="btn-review-rationales" class="px-5 py-2.5 rounded-xl bg-[#B7950B] text-white font-bold text-sm">Review All Rationales</button>
-          <button id="btn-retake-new" class="px-5 py-2.5 rounded-xl bg-[#F9E79F] border border-[#DFC45E] text-[#2C3E50] font-bold text-sm">Retake (New Set)</button>
-          <button id="btn-results-home" class="px-5 py-2.5 rounded-xl bg-[#FAF6E8] border border-[#E2D4A6] text-[#2C3E50] font-bold text-sm">Back to Exam Tabs</button>
+          <button id="btn-review-rationales" class="px-5 py-2.5 rounded-xl bg-[#20A288] text-white font-bold text-sm">Review All Rationales</button>
+          <button id="btn-retake-new" class="px-5 py-2.5 rounded-xl bg-[#B1E7DC] border border-[#6ECFBC] text-[#2C3E50] font-bold text-sm">Retake (New Set)</button>
+          <button id="btn-results-home" class="px-5 py-2.5 rounded-xl bg-[#ECF6F4] border border-[#ADDAD2] text-[#2C3E50] font-bold text-sm">Back to Exam Tabs</button>
         </div>
       </div>`;
       if (pass) launchConfetti();
@@ -1476,7 +1485,7 @@
         db[cleanUser].history = grouped;
         localStorage.setItem("pnle_hub_users_v1", JSON.stringify(db));
         window.reloadUsers();
-        document.querySelector("#np-tabs button[class*='border-[#B7950B]']")?.click();
+        document.querySelector("#np-tabs button[class*='border-[#20A288]']")?.click();
       }
     } catch (err) { console.warn("Score sync failed:", err); }
   };
