@@ -169,6 +169,9 @@
     @media (min-width: 960px) { #lab-open, #match-open { right: auto; left: calc(100% + 36px); } #match-open { top: 190px; } }
     .match-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
     .match-grid .rush-btn { margin: 0; padding: 4px; min-height: 92px; border-radius: 14px; font-size: .72rem; line-height: 1.25; overflow-wrap: anywhere; }
+    /* ===== Games hub + ECG ===== */
+    #rush-open, #triage-open, #lab-open, #match-open { display: none; }
+    .ecg { width: 100%; height: auto; margin-bottom: 8px; background: #101418; border-radius: 16px; }
   </style>
 </head>
 <body class="min-h-screen">
@@ -279,6 +282,7 @@
     <div id="menu-view" class="hidden">
       <div class="menu-panel">
         <h1 class="menu-title">MENU</h1>
+        <button type="button" id="games-open" class="rush-open">🎮 GAMES</button>
         <button type="button" id="rush-open" class="rush-open">🦠 PATHOG<br>RUSH</button>
         <button type="button" id="lab-open" class="rush-open">🚨 LAB<br>ALARM</button>
         <button type="button" id="match-open" class="rush-open">🃏 MEMORY<br>MATCH</button>
@@ -454,7 +458,7 @@
           <p>60 seconds. Match each clue to its answer. A wrong tap costs 3 seconds.</p>
           <button type="button" class="rush-btn" id="rush-start">Start</button>
           <button type="button" class="rush-btn" id="rush-board">See leaderboards</button>`;
-        $('rush-board').onclick = board;
+        $('rush-board').onclick = () => board();
         $('rush-start').onclick = start;
       }
       function start() {
@@ -502,9 +506,9 @@
         stats();
         wait = setTimeout(() => { if (ms <= 0) return end(); next(); run(); }, right ? 350 : 1600);
       }
-      async function board() {
-        $('rush-body').innerHTML = `<div class="rush-clue" style="margin-top:20px">🏆 Top 10</div><div id="rush-list">Loading…</div><button type="button" class="rush-btn" id="rush-back">Back</button>`;
-        $('rush-back').onclick = () => intro('Pathog Rush');
+      async function board(subject = 'RUSH', title = 'Pathog Rush', back = () => intro('Pathog Rush')) {
+        $('rush-body').innerHTML = `<div class="rush-clue" style="margin-top:20px">🏆 ${title}</div><div id="rush-list">Loading…</div><button type="button" class="rush-btn" id="rush-back">Back</button>`;
+        $('rush-back').onclick = back;
         const list = $('rush-list');
         try {
           const res = await cloudGetScores('');
@@ -512,7 +516,7 @@
           if (!Array.isArray(rows)) throw new Error('No score list');
           const top = {};
           rows.forEach(r => {
-            if (String(r.subject || r.Subject).toUpperCase() !== 'RUSH') return;
+            if (String(r.subject || r.Subject).toUpperCase() !== subject) return;
             const name = String(r.username || r.Username || '?').toLowerCase();
             top[name] = Math.max(top[name] || 0, Number(r.score ?? r.Score) || 0);
           });
@@ -552,9 +556,86 @@
         $('game-go').onclick = go;
       }
 
+      /* Games hub */
+      $('games-open').onclick = () => open(() => {
+        const list = [['rush-open', '🦠 Pathog Rush'], ['lab-open', '🚨 Lab Alarm'], ['match-open', '🃏 Memory Match'], ['triage-open', '🚑 Triage Shift'], ['ecg', '💓 ECG Challenge']]
+          .filter(([id]) => id === 'ecg' || $(id));
+        $('rush-body').innerHTML = '<div class="rush-clue" style="margin-top:20px">🎮 Pick a game</div>' +
+          list.map(([id, label]) => `<button type="button" class="rush-btn" data-game="${id}">${label}</button>`).join('');
+        $('rush-body').querySelectorAll('[data-game]').forEach(b => b.onclick = () => b.dataset.game === 'ecg' ? ecgIntro() : $(b.dataset.game).click());
+      });
+
+      /* ECG Challenge */
+      const RHYTHMS = [
+        ['Normal sinus rhythm', 'Awake, stable, pulse present', 'Continue monitoring'],
+        ['Sinus bradycardia', 'Dizzy, BP 80/50, pulse present', 'Give atropine'],
+        ['Sinus tachycardia', 'Fever 39 °C, stable BP', 'Treat the underlying cause'],
+        ['SVT', 'Palpitations, stable BP, pulse present', 'Vagal maneuvers, then adenosine'],
+        ['Atrial fibrillation', 'Stable BP, pulse present', 'Rate control and check need for anticoagulant'],
+        ['Atrial flutter', 'Confused, BP 78/50, pulse present', 'Synchronized cardioversion'],
+        ['Ventricular tachycardia', 'Unresponsive, NO pulse', 'Start CPR and defibrillate'],
+        ['Ventricular fibrillation', 'Unresponsive, NO pulse', 'Start CPR and defibrillate'],
+        ['Asystole', 'Unresponsive, NO pulse', 'CPR and epinephrine, no shock']
+      ];
+      function strip(name) {
+        const g = (t, at, width, height) => height * Math.exp(-(((t - at) / width) ** 2));
+        const rate = { 'Normal sinus rhythm': 75, 'Sinus bradycardia': 40, 'Sinus tachycardia': 125, 'SVT': 190, 'Atrial flutter': 75 }[name];
+        const beats = [];
+        for (let t = 0.3; t < 6.5; t += name === 'Atrial fibrillation' ? 0.4 + Math.random() * 0.6 : 60 / (rate || 75)) beats.push(t);
+        const volts = t => {
+          if (name === 'Asystole') return 0.02 * Math.sin(t * 3);
+          if (name === 'Ventricular tachycardia') return 0.9 * Math.sin(t * Math.PI * 6) + 0.2 * Math.sin(t * Math.PI * 12);
+          if (name === 'Ventricular fibrillation') return (0.45 + 0.25 * Math.sin(t * 2.3)) * Math.sin(t * 31 + 2 * Math.sin(t * 7)) + 0.2 * Math.sin(t * 47);
+          let y = 0;
+          if (name === 'Atrial flutter') y = 0.3 * (((t * 5) % 1) - 0.5);
+          if (name === 'Atrial fibrillation') y = 0.05 * Math.sin(t * 43) + 0.04 * Math.sin(t * 29);
+          beats.forEach(b => {
+            y += g(t, b, 0.018, 1) - g(t, b + 0.035, 0.015, 0.25) + g(t, b + (name === 'SVT' ? 0.16 : 0.25), 0.05, 0.25);
+            if (name.startsWith('Sinus') || name.startsWith('Normal')) y += g(t, b - 0.16, 0.03, 0.15);
+          });
+          return y;
+        };
+        const points = Array.from({ length: 601 }, (_, x) => `${x},${(100 - volts(x / 100) * 70).toFixed(1)}`).join(' ');
+        return `<svg class="ecg" viewBox="0 0 600 180" role="img" aria-label="ECG strip"><polyline points="${points}" fill="none" stroke="#3EE08F" stroke-width="2.5"/></svg><small>6-second strip</small>`;
+      }
+      function ecgIntro(heading = '💓 ECG Challenge') {
+        card(`${heading}<br><small>Best: ${read('ecg_best')}</small>`, 'Name the rhythm, then choose what to do. For practice only; follow your local protocol.', ecgStart);
+      }
+      function ecgStart() {
+        const deck = shuffleArray(RHYTHMS);
+        let number = 0, points = 0;
+        function ask(step) {
+          const [name, patient, action] = deck[number];
+          const answer = step ? action : name;
+          const pool = [...new Set(RHYTHMS.map(r => r[step ? 2 : 0]))].filter(x => x !== answer);
+          const heading = step ? `${name}. What do you do?` : 'Name this rhythm';
+          $('rush-body').innerHTML = `<div class="rush-clue">${heading}<br><small>${patient}</small></div>${strip(name)}`;
+          const buttons = shuffleArray([answer, ...shuffleArray(pool).slice(0, 3)]).map(text => {
+            const b = document.createElement('button');
+            b.type = 'button'; b.className = 'rush-btn'; b.textContent = text;
+            $('rush-body').appendChild(b);
+            return b;
+          });
+          buttons.forEach(b => b.onclick = () => {
+            const right = b.textContent === answer;
+            if (right) points++; else b.classList.add('no');
+            buttons.forEach(x => { x.disabled = true; if (x.textContent === answer) x.classList.add('ok'); });
+            wait = setTimeout(() => {
+              if (!step) return ask(1);
+              if (++number < deck.length) return ask(0);
+              if (points > read('ecg_best')) save('ecg_best', points);
+              ecgIntro(`Done! ${points}/${deck.length * 2}`);
+            }, right ? 700 : 1800);
+          });
+        }
+        ask(0);
+      }
+
       /* Lab Alarm */
       function labIntro(heading = '🚨 Lab Alarm') {
         card(`${heading}<br><small>Best: ${read('lab_best')}</small>`, '60 seconds. Is the adult value low, in range, or high? A wrong tap costs 3 seconds.', labStart);
+        $('rush-body').insertAdjacentHTML('beforeend', '<button type="button" class="rush-btn" id="lab-board">See leaderboards</button>');
+        $('lab-board').onclick = () => board('LABGAME', 'Lab Alarm', () => labIntro());
       }
       function labStart() {
         const tests = LAB_REFERENCE.flatMap(([, rows]) => rows).map(([name, range]) => {
@@ -599,6 +680,7 @@
           if (left <= 0) {
             stop();
             if (points > read('lab_best')) save('lab_best', points);
+            if (currentUser && points > 0) cloudSaveScore({ username: currentUser, subject: 'LABGAME', score: points, total: points }).catch(() => {});
             labIntro(`Time’s up! Score ${points}`);
           }
         }, 100);
@@ -1372,7 +1454,7 @@
       if (!db[cleanUser]) db[cleanUser] = { displayName: username, patternHash: "", createdAt: new Date().toISOString(), history: {} };
       const grouped = { NP1: [], NP2: [], NP3: [], NP4: [], NP5: [], RNP_NP1: [], RNP_NP2: [], RNP_NP3: [], RNP_NP4: [], RNP_NP5: [], LAB: [], SIGNS: [] };
       rows.forEach((r) => {
-        if (String(r.subject || r.Subject || '').toUpperCase() === 'RUSH') return;
+        if (String(r.subject || r.Subject || '').toUpperCase() === 'RUSH' || String(r.subject || r.Subject || '').toUpperCase() === 'LABGAME') return;
         const rowUser = String(r.username || r.Username || "").trim().toLowerCase();
         if (rowUser && rowUser !== cleanUser) return;
         const rawSubj = String(r.subject || r.Subject || r.npId || r.NP || "NP1").toUpperCase();
