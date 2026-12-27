@@ -161,7 +161,7 @@
     .rush-rank { background: var(--card-cream); border: 1px solid var(--border-warm); }
 
     /* ===== Night mode ===== */
-    html.night { filter: invert(.88) hue-rotate(180deg); }
+    html.night { filter: invert(.91) hue-rotate(180deg); }
 
     /* ===== Lab Alarm + Memory Match ===== */
     #lab-open, #match-open { background: #F08A7E; }
@@ -186,6 +186,11 @@
     html, body { background-color: #FAF9F5; color: #141413; }
     h1, h2, h3, .rush-clue { font-family: Georgia, 'Times New Roman', serif; }
   </style>
+  <style>
+    #games-open { background: #C96442; }
+    .menu-btn { background: #F1EFE8; color: #3D3D3A; border-color: #E8E6DC; }
+  </style>
+  <style>.menu-title { background: #C96442 !important; color: #fff !important; }</style>
 </head>
 <body class="min-h-screen">
 
@@ -1503,8 +1508,8 @@
       document.documentElement.classList.toggle('night', on);
       button.textContent = on ? '☀️ Day' : '🌙 Night';
     };
-    let saved = false;
-    try { saved = localStorage.getItem('pnle_night') === '1'; } catch (_) {}
+    let saved = true;
+    try { saved = localStorage.getItem('pnle_night') !== '0'; } catch (_) {}
     apply(saved);
     button.onclick = () => {
       const on = !document.documentElement.classList.contains('night');
