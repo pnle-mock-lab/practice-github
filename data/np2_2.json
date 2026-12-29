@@ -1,2622 +1,2622 @@
 [
-  {
-    "topic": "Hyperemesis Gravidarum & Electrolyte Management",
-    "stemTemplate": "A {age}-year-old G1P0 at 10 weeks AOG in {barangay} presents with intractable vomiting, 6% weight loss, ketonuria, and sunken eyes.",
-    "items": [
-      {
-        "stem": "In Hyperemesis Gravidarum & Electrolyte Management, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Mildly elevated hemoglobin alone without hemoconcentration",
-            "isCorrect": false,
-            "rationale": "Less specific than ketonuria and electrolyte shifts."
-          },
-          {
-            "text": "Normal blood glucose with bradycardia",
-            "isCorrect": false,
-            "rationale": "Hypoglycemia or tachycardia is more typical in severe depletion."
-          },
-          {
-            "text": "Isolated trace proteinuria without weight loss",
-            "isCorrect": false,
-            "rationale": "Does not establish severity of hyperemesis."
-          },
-          {
-            "text": "Ketonuria with elevated urine specific gravity and serum electrolyte imbalances",
-            "isCorrect": true,
-            "rationale": "Reflects fat breakdown from starvation and volume depletion."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Hyperemesis Gravidarum & Electrolyte Management?",
-        "choices": [
-          {
-            "text": "Normal blood glucose with bradycardia",
-            "isCorrect": false,
-            "rationale": "Hypoglycemia or tachycardia is more typical in severe depletion."
-          },
-          {
-            "text": "Isolated trace proteinuria without weight loss",
-            "isCorrect": false,
-            "rationale": "Does not establish severity of hyperemesis."
-          },
-          {
-            "text": "Mildly elevated hemoglobin alone without hemoconcentration",
-            "isCorrect": true,
-            "rationale": "Less specific than ketonuria and electrolyte shifts."
-          },
-          {
-            "text": "Ketonuria with elevated urine specific gravity and serum electrolyte imbalances",
-            "isCorrect": false,
-            "rationale": "Reflects fat breakdown from starvation and volume depletion."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Hyperemesis Gravidarum & Electrolyte Management, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Isolated trace proteinuria without weight loss",
-            "isCorrect": false,
-            "rationale": "Does not establish severity of hyperemesis."
-          },
-          {
-            "text": "Normal blood glucose with bradycardia",
-            "isCorrect": true,
-            "rationale": "Hypoglycemia or tachycardia is more typical in severe depletion."
-          },
-          {
-            "text": "Ketonuria with elevated urine specific gravity and serum electrolyte imbalances",
-            "isCorrect": false,
-            "rationale": "Reflects fat breakdown from starvation and volume depletion."
-          },
-          {
-            "text": "Mildly elevated hemoglobin alone without hemoconcentration",
-            "isCorrect": false,
-            "rationale": "Less specific than ketonuria and electrolyte shifts."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Hyperemesis Gravidarum & Electrolyte Management management?",
-        "choices": [
-          {
-            "text": "Isolated trace proteinuria without weight loss",
-            "isCorrect": true,
-            "rationale": "Does not establish severity of hyperemesis."
-          },
-          {
-            "text": "Ketonuria with elevated urine specific gravity and serum electrolyte imbalances",
-            "isCorrect": false,
-            "rationale": "Reflects fat breakdown from starvation and volume depletion."
-          },
-          {
-            "text": "Mildly elevated hemoglobin alone without hemoconcentration",
-            "isCorrect": false,
-            "rationale": "Less specific than ketonuria and electrolyte shifts."
-          },
-          {
-            "text": "Normal blood glucose with bradycardia",
-            "isCorrect": false,
-            "rationale": "Hypoglycemia or tachycardia is more typical in severe depletion."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Hyperemesis Gravidarum & Electrolyte Management necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Normal blood glucose with bradycardia",
-            "isCorrect": false,
-            "rationale": "Hypoglycemia or tachycardia is more typical in severe depletion."
-          },
-          {
-            "text": "Isolated trace proteinuria without weight loss",
-            "isCorrect": false,
-            "rationale": "Does not establish severity of hyperemesis."
-          },
-          {
-            "text": "Mildly elevated hemoglobin alone without hemoconcentration",
-            "isCorrect": false,
-            "rationale": "Less specific than ketonuria and electrolyte shifts."
-          },
-          {
-            "text": "Ketonuria with elevated urine specific gravity and serum electrolyte imbalances",
-            "isCorrect": true,
-            "rationale": "Reflects fat breakdown from starvation and volume depletion."
-          }
-        ]
-      }
+ {
+  "topic": "Hyperemesis Gravidarum & Electrolyte Management",
+  "stemTemplate": "A {age}-year-old G1P0 at 10 weeks AOG in {barangay} presents with intractable vomiting, 6% weight loss, ketonuria, and sunken eyes.",
+  "items": [
+   {
+    "stem": "In Hyperemesis Gravidarum & Electrolyte Management, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Mildly elevated hemoglobin alone without hemoconcentration",
+      "isCorrect": false,
+      "rationale": "Less specific than ketonuria and electrolyte shifts."
+     },
+     {
+      "text": "Normal blood glucose with bradycardia",
+      "isCorrect": false,
+      "rationale": "Hypoglycemia or tachycardia is more typical in severe depletion."
+     },
+     {
+      "text": "Isolated trace proteinuria without weight loss",
+      "isCorrect": false,
+      "rationale": "Does not establish severity of hyperemesis."
+     },
+     {
+      "text": "Ketonuria with elevated urine specific gravity and serum electrolyte imbalances",
+      "isCorrect": true,
+      "rationale": "Reflects fat breakdown from starvation and volume depletion."
+     }
     ]
-  },
-  {
-    "topic": "Ectopic Pregnancy & Tubal Rupture Triage",
-    "stemTemplate": "A {age}-year-old G2P1 at 7 weeks AOG in {barangay} arrives with sudden unilateral lower abdominal pain, spotting, shoulder-tip pain, and BP 86/54 mmHg.",
-    "items": [
-      {
-        "stem": "In Ectopic Pregnancy & Tubal Rupture Triage, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Perform a repeated bimanual pelvic exam to confirm tenderness",
-            "isCorrect": false,
-            "rationale": "Can worsen intraperitoneal bleeding and rupture."
-          },
-          {
-            "text": "Place in high Fowler position and offer oral fluids",
-            "isCorrect": false,
-            "rationale": "Impairs cerebral perfusion and risks aspiration prior to surgery."
-          },
-          {
-            "text": "Schedule an outpatient ultrasound next week",
-            "isCorrect": false,
-            "rationale": "Life-threatening delay."
-          },
-          {
-            "text": "Establish two large-bore IV lines, administer oxygen, type and crossmatch, and prepare for emergency surgery",
-            "isCorrect": true,
-            "rationale": "Addresses hypovolemic shock from suspected ruptured ectopic pregnancy."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Ectopic Pregnancy & Tubal Rupture Triage?",
-        "choices": [
-          {
-            "text": "Place in high Fowler position and offer oral fluids",
-            "isCorrect": false,
-            "rationale": "Impairs cerebral perfusion and risks aspiration prior to surgery."
-          },
-          {
-            "text": "Schedule an outpatient ultrasound next week",
-            "isCorrect": false,
-            "rationale": "Life-threatening delay."
-          },
-          {
-            "text": "Perform a repeated bimanual pelvic exam to confirm tenderness",
-            "isCorrect": true,
-            "rationale": "Can worsen intraperitoneal bleeding and rupture."
-          },
-          {
-            "text": "Establish two large-bore IV lines, administer oxygen, type and crossmatch, and prepare for emergency surgery",
-            "isCorrect": false,
-            "rationale": "Addresses hypovolemic shock from suspected ruptured ectopic pregnancy."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Ectopic Pregnancy & Tubal Rupture Triage, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Schedule an outpatient ultrasound next week",
-            "isCorrect": false,
-            "rationale": "Life-threatening delay."
-          },
-          {
-            "text": "Place in high Fowler position and offer oral fluids",
-            "isCorrect": true,
-            "rationale": "Impairs cerebral perfusion and risks aspiration prior to surgery."
-          },
-          {
-            "text": "Establish two large-bore IV lines, administer oxygen, type and crossmatch, and prepare for emergency surgery",
-            "isCorrect": false,
-            "rationale": "Addresses hypovolemic shock from suspected ruptured ectopic pregnancy."
-          },
-          {
-            "text": "Perform a repeated bimanual pelvic exam to confirm tenderness",
-            "isCorrect": false,
-            "rationale": "Can worsen intraperitoneal bleeding and rupture."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Ectopic Pregnancy & Tubal Rupture Triage management?",
-        "choices": [
-          {
-            "text": "Schedule an outpatient ultrasound next week",
-            "isCorrect": true,
-            "rationale": "Life-threatening delay."
-          },
-          {
-            "text": "Establish two large-bore IV lines, administer oxygen, type and crossmatch, and prepare for emergency surgery",
-            "isCorrect": false,
-            "rationale": "Addresses hypovolemic shock from suspected ruptured ectopic pregnancy."
-          },
-          {
-            "text": "Perform a repeated bimanual pelvic exam to confirm tenderness",
-            "isCorrect": false,
-            "rationale": "Can worsen intraperitoneal bleeding and rupture."
-          },
-          {
-            "text": "Place in high Fowler position and offer oral fluids",
-            "isCorrect": false,
-            "rationale": "Impairs cerebral perfusion and risks aspiration prior to surgery."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Ectopic Pregnancy & Tubal Rupture Triage necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Place in high Fowler position and offer oral fluids",
-            "isCorrect": false,
-            "rationale": "Impairs cerebral perfusion and risks aspiration prior to surgery."
-          },
-          {
-            "text": "Schedule an outpatient ultrasound next week",
-            "isCorrect": false,
-            "rationale": "Life-threatening delay."
-          },
-          {
-            "text": "Perform a repeated bimanual pelvic exam to confirm tenderness",
-            "isCorrect": false,
-            "rationale": "Can worsen intraperitoneal bleeding and rupture."
-          },
-          {
-            "text": "Establish two large-bore IV lines, administer oxygen, type and crossmatch, and prepare for emergency surgery",
-            "isCorrect": true,
-            "rationale": "Addresses hypovolemic shock from suspected ruptured ectopic pregnancy."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which is given before glucose-containing IV fluids?",
+    "choices": [
+     {
+      "text": "Thiamine",
+      "isCorrect": true,
+      "rationale": "Thiamine before glucose helps prevent Wernicke encephalopathy."
+     },
+     {
+      "text": "Ferrous sulfate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Thiamine before glucose helps prevent Wernicke encephalopathy."
+     },
+     {
+      "text": "Vitamin K",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Thiamine before glucose helps prevent Wernicke encephalopathy."
+     },
+     {
+      "text": "Calcium gluconate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Thiamine before glucose helps prevent Wernicke encephalopathy."
+     }
     ]
-  },
-  {
-    "topic": "Preterm Labor & Tocolytic Safety",
-    "stemTemplate": "A {age}-year-old G2P1 at 30 weeks AOG in {barangay} presents with regular contractions every 4 minutes and cervical change to 3 cm.",
-    "items": [
-      {
-        "stem": "In Preterm Labor & Tocolytic Safety, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Pupillary reactivity and Babinski sign",
-            "isCorrect": false,
-            "rationale": "Not primary toxicity monitors for magnesium."
-          },
-          {
-            "text": "Daily fasting lipid panel",
-            "isCorrect": false,
-            "rationale": "Unrelated to tocolytic safety."
-          },
-          {
-            "text": "Fetal foot length measurement",
-            "isCorrect": false,
-            "rationale": "Not an immediate safety check."
-          },
-          {
-            "text": "Deep tendon reflexes, respiratory rate, and hourly urine output",
-            "isCorrect": true,
-            "rationale": "Detects magnesium toxicity early (loss of patellar reflex, RR <12, UOP <30 mL/hr)."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Preterm Labor & Tocolytic Safety?",
-        "choices": [
-          {
-            "text": "Daily fasting lipid panel",
-            "isCorrect": false,
-            "rationale": "Unrelated to tocolytic safety."
-          },
-          {
-            "text": "Fetal foot length measurement",
-            "isCorrect": false,
-            "rationale": "Not an immediate safety check."
-          },
-          {
-            "text": "Pupillary reactivity and Babinski sign",
-            "isCorrect": true,
-            "rationale": "Not primary toxicity monitors for magnesium."
-          },
-          {
-            "text": "Deep tendon reflexes, respiratory rate, and hourly urine output",
-            "isCorrect": false,
-            "rationale": "Detects magnesium toxicity early (loss of patellar reflex, RR <12, UOP <30 mL/hr)."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Preterm Labor & Tocolytic Safety, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Fetal foot length measurement",
-            "isCorrect": false,
-            "rationale": "Not an immediate safety check."
-          },
-          {
-            "text": "Daily fasting lipid panel",
-            "isCorrect": true,
-            "rationale": "Unrelated to tocolytic safety."
-          },
-          {
-            "text": "Deep tendon reflexes, respiratory rate, and hourly urine output",
-            "isCorrect": false,
-            "rationale": "Detects magnesium toxicity early (loss of patellar reflex, RR <12, UOP <30 mL/hr)."
-          },
-          {
-            "text": "Pupillary reactivity and Babinski sign",
-            "isCorrect": false,
-            "rationale": "Not primary toxicity monitors for magnesium."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Preterm Labor & Tocolytic Safety management?",
-        "choices": [
-          {
-            "text": "Fetal foot length measurement",
-            "isCorrect": true,
-            "rationale": "Not an immediate safety check."
-          },
-          {
-            "text": "Deep tendon reflexes, respiratory rate, and hourly urine output",
-            "isCorrect": false,
-            "rationale": "Detects magnesium toxicity early (loss of patellar reflex, RR <12, UOP <30 mL/hr)."
-          },
-          {
-            "text": "Pupillary reactivity and Babinski sign",
-            "isCorrect": false,
-            "rationale": "Not primary toxicity monitors for magnesium."
-          },
-          {
-            "text": "Daily fasting lipid panel",
-            "isCorrect": false,
-            "rationale": "Unrelated to tocolytic safety."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Preterm Labor & Tocolytic Safety necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Daily fasting lipid panel",
-            "isCorrect": false,
-            "rationale": "Unrelated to tocolytic safety."
-          },
-          {
-            "text": "Fetal foot length measurement",
-            "isCorrect": false,
-            "rationale": "Not an immediate safety check."
-          },
-          {
-            "text": "Pupillary reactivity and Babinski sign",
-            "isCorrect": false,
-            "rationale": "Not primary toxicity monitors for magnesium."
-          },
-          {
-            "text": "Deep tendon reflexes, respiratory rate, and hourly urine output",
-            "isCorrect": true,
-            "rationale": "Detects magnesium toxicity early (loss of patellar reflex, RR <12, UOP <30 mL/hr)."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which diet advice suits her once oral intake resumes?",
+    "choices": [
+     {
+      "text": "Small, frequent, dry, bland meals",
+      "isCorrect": true,
+      "rationale": "Small bland feedings are better tolerated."
+     },
+     {
+      "text": "Three large fatty meals",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Small bland feedings are better tolerated."
+     },
+     {
+      "text": "Lying flat right after eating",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Small bland feedings are better tolerated."
+     },
+     {
+      "text": "Spicy foods on an empty stomach",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Small bland feedings are better tolerated."
+     }
     ]
-  },
-  {
-    "topic": "Prelabor Rupture of Membranes (PROM / PPROM)",
-    "stemTemplate": "A {age}-year-old G1P0 at 35 weeks AOG in {barangay} reports a gush of clear fluid 6 hours ago without regular contractions.",
-    "items": [
-      {
-        "stem": "In Prelabor Rupture of Membranes (PROM / PPROM), which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Perform frequent digital cervical exams every 15 minutes",
-            "isCorrect": false,
-            "rationale": "Increases ascending chorioamnionitis risk."
-          },
-          {
-            "text": "Insert an indwelling Foley catheter for routine bedrest",
-            "isCorrect": false,
-            "rationale": "Unnecessary without specific indication; adds UTI risk."
-          },
-          {
-            "text": "Administer oral oxytocin without provider orders",
-            "isCorrect": false,
-            "rationale": "Outside independent nursing scope."
-          },
-          {
-            "text": "Assess fetal heart rate baseline and variability to rule out umbilical cord prolapse",
-            "isCorrect": true,
-            "rationale": "Cord prolapse is an acute hypoxia risk after membrane rupture."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Prelabor Rupture of Membranes (PROM / PPROM)?",
-        "choices": [
-          {
-            "text": "Insert an indwelling Foley catheter for routine bedrest",
-            "isCorrect": false,
-            "rationale": "Unnecessary without specific indication; adds UTI risk."
-          },
-          {
-            "text": "Administer oral oxytocin without provider orders",
-            "isCorrect": false,
-            "rationale": "Outside independent nursing scope."
-          },
-          {
-            "text": "Perform frequent digital cervical exams every 15 minutes",
-            "isCorrect": true,
-            "rationale": "Increases ascending chorioamnionitis risk."
-          },
-          {
-            "text": "Assess fetal heart rate baseline and variability to rule out umbilical cord prolapse",
-            "isCorrect": false,
-            "rationale": "Cord prolapse is an acute hypoxia risk after membrane rupture."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Prelabor Rupture of Membranes (PROM / PPROM), which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Administer oral oxytocin without provider orders",
-            "isCorrect": false,
-            "rationale": "Outside independent nursing scope."
-          },
-          {
-            "text": "Insert an indwelling Foley catheter for routine bedrest",
-            "isCorrect": true,
-            "rationale": "Unnecessary without specific indication; adds UTI risk."
-          },
-          {
-            "text": "Assess fetal heart rate baseline and variability to rule out umbilical cord prolapse",
-            "isCorrect": false,
-            "rationale": "Cord prolapse is an acute hypoxia risk after membrane rupture."
-          },
-          {
-            "text": "Perform frequent digital cervical exams every 15 minutes",
-            "isCorrect": false,
-            "rationale": "Increases ascending chorioamnionitis risk."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Prelabor Rupture of Membranes (PROM / PPROM) management?",
-        "choices": [
-          {
-            "text": "Administer oral oxytocin without provider orders",
-            "isCorrect": true,
-            "rationale": "Outside independent nursing scope."
-          },
-          {
-            "text": "Assess fetal heart rate baseline and variability to rule out umbilical cord prolapse",
-            "isCorrect": false,
-            "rationale": "Cord prolapse is an acute hypoxia risk after membrane rupture."
-          },
-          {
-            "text": "Perform frequent digital cervical exams every 15 minutes",
-            "isCorrect": false,
-            "rationale": "Increases ascending chorioamnionitis risk."
-          },
-          {
-            "text": "Insert an indwelling Foley catheter for routine bedrest",
-            "isCorrect": false,
-            "rationale": "Unnecessary without specific indication; adds UTI risk."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Prelabor Rupture of Membranes (PROM / PPROM) necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Insert an indwelling Foley catheter for routine bedrest",
-            "isCorrect": false,
-            "rationale": "Unnecessary without specific indication; adds UTI risk."
-          },
-          {
-            "text": "Administer oral oxytocin without provider orders",
-            "isCorrect": false,
-            "rationale": "Outside independent nursing scope."
-          },
-          {
-            "text": "Perform frequent digital cervical exams every 15 minutes",
-            "isCorrect": false,
-            "rationale": "Increases ascending chorioamnionitis risk."
-          },
-          {
-            "text": "Assess fetal heart rate baseline and variability to rule out umbilical cord prolapse",
-            "isCorrect": true,
-            "rationale": "Cord prolapse is an acute hypoxia risk after membrane rupture."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which finding best shows that treatment is working?",
+    "choices": [
+     {
+      "text": "Ketones clear and weight stabilizes",
+      "isCorrect": true,
+      "rationale": "Cleared ketones and stable weight show improved nutrition and hydration."
+     },
+     {
+      "text": "Urine becomes darker",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cleared ketones and stable weight show improved nutrition and hydration."
+     },
+     {
+      "text": "Pulse rises steadily",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cleared ketones and stable weight show improved nutrition and hydration."
+     },
+     {
+      "text": "Vomiting continues but she sleeps",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cleared ketones and stable weight show improved nutrition and hydration."
+     }
     ]
-  },
-  {
-    "topic": "Oxytocin Augmentation & Uterine Tachysystole",
-    "stemTemplate": "A {age}-year-old G2P1 in {barangay} is receiving IV oxytocin augmentation; contractions now occur every 90 seconds lasting 95 seconds.",
-    "items": [
-      {
-        "stem": "In Oxytocin Augmentation & Uterine Tachysystole, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Increase the oxytocin rate to hasten delivery",
-            "isCorrect": false,
-            "rationale": "Worsens tachysystole and fetal acidemia."
-          },
-          {
-            "text": "Ambulate the patient around the hallway",
-            "isCorrect": false,
-            "rationale": "Unsafe during tachysystole."
-          },
-          {
-            "text": "Administer an opioid analgesic bolus",
-            "isCorrect": false,
-            "rationale": "Does not resolve uterine hyperstimulation."
-          },
-          {
-            "text": "Discontinue/stop the IV oxytocin infusion immediately",
-            "isCorrect": true,
-            "rationale": "Stops excessive uterine stimulation and restores placental perfusion."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Oxytocin Augmentation & Uterine Tachysystole?",
-        "choices": [
-          {
-            "text": "Ambulate the patient around the hallway",
-            "isCorrect": false,
-            "rationale": "Unsafe during tachysystole."
-          },
-          {
-            "text": "Administer an opioid analgesic bolus",
-            "isCorrect": false,
-            "rationale": "Does not resolve uterine hyperstimulation."
-          },
-          {
-            "text": "Increase the oxytocin rate to hasten delivery",
-            "isCorrect": true,
-            "rationale": "Worsens tachysystole and fetal acidemia."
-          },
-          {
-            "text": "Discontinue/stop the IV oxytocin infusion immediately",
-            "isCorrect": false,
-            "rationale": "Stops excessive uterine stimulation and restores placental perfusion."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Oxytocin Augmentation & Uterine Tachysystole, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Administer an opioid analgesic bolus",
-            "isCorrect": false,
-            "rationale": "Does not resolve uterine hyperstimulation."
-          },
-          {
-            "text": "Ambulate the patient around the hallway",
-            "isCorrect": true,
-            "rationale": "Unsafe during tachysystole."
-          },
-          {
-            "text": "Discontinue/stop the IV oxytocin infusion immediately",
-            "isCorrect": false,
-            "rationale": "Stops excessive uterine stimulation and restores placental perfusion."
-          },
-          {
-            "text": "Increase the oxytocin rate to hasten delivery",
-            "isCorrect": false,
-            "rationale": "Worsens tachysystole and fetal acidemia."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Oxytocin Augmentation & Uterine Tachysystole management?",
-        "choices": [
-          {
-            "text": "Administer an opioid analgesic bolus",
-            "isCorrect": true,
-            "rationale": "Does not resolve uterine hyperstimulation."
-          },
-          {
-            "text": "Discontinue/stop the IV oxytocin infusion immediately",
-            "isCorrect": false,
-            "rationale": "Stops excessive uterine stimulation and restores placental perfusion."
-          },
-          {
-            "text": "Increase the oxytocin rate to hasten delivery",
-            "isCorrect": false,
-            "rationale": "Worsens tachysystole and fetal acidemia."
-          },
-          {
-            "text": "Ambulate the patient around the hallway",
-            "isCorrect": false,
-            "rationale": "Unsafe during tachysystole."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Oxytocin Augmentation & Uterine Tachysystole necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Ambulate the patient around the hallway",
-            "isCorrect": false,
-            "rationale": "Unsafe during tachysystole."
-          },
-          {
-            "text": "Administer an opioid analgesic bolus",
-            "isCorrect": false,
-            "rationale": "Does not resolve uterine hyperstimulation."
-          },
-          {
-            "text": "Increase the oxytocin rate to hasten delivery",
-            "isCorrect": false,
-            "rationale": "Worsens tachysystole and fetal acidemia."
-          },
-          {
-            "text": "Discontinue/stop the IV oxytocin infusion immediately",
-            "isCorrect": true,
-            "rationale": "Stops excessive uterine stimulation and restores placental perfusion."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which complication cue in Hyperemesis Gravidarum & Electrolyte Management necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Normal blood glucose with bradycardia",
+      "isCorrect": false,
+      "rationale": "Hypoglycemia or tachycardia is more typical in severe depletion."
+     },
+     {
+      "text": "Isolated trace proteinuria without weight loss",
+      "isCorrect": false,
+      "rationale": "Does not establish severity of hyperemesis."
+     },
+     {
+      "text": "Mildly elevated hemoglobin alone without hemoconcentration",
+      "isCorrect": false,
+      "rationale": "Less specific than ketonuria and electrolyte shifts."
+     },
+     {
+      "text": "Ketonuria with elevated urine specific gravity and serum electrolyte imbalances",
+      "isCorrect": true,
+      "rationale": "Reflects fat breakdown from starvation and volume depletion."
+     }
     ]
-  },
-  {
-    "topic": "Epidural Analgesia & Intrapartum Care",
-    "stemTemplate": "A {age}-year-old primigravida in {barangay} receives lumbar epidural analgesia for active labor pain.",
-    "items": [
-      {
-        "stem": "In Epidural Analgesia & Intrapartum Care, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Severe postpartum hemorrhage",
-            "isCorrect": false,
-            "rationale": "Not an immediate block effect."
-          },
-          {
-            "text": "Hyperthermia above 40°C from local anesthetic",
-            "isCorrect": false,
-            "rationale": "Infection/epidural fever is evaluated separately."
-          },
-          {
-            "text": "Acute laryngeal stridor",
-            "isCorrect": false,
-            "rationale": "Unrelated to lumbar epidural."
-          },
-          {
-            "text": "Maternal hypotension from sympathetic blockade",
-            "isCorrect": true,
-            "rationale": "Requires lateral positioning, IV fluid bolus, and BP monitoring."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Epidural Analgesia & Intrapartum Care?",
-        "choices": [
-          {
-            "text": "Hyperthermia above 40°C from local anesthetic",
-            "isCorrect": false,
-            "rationale": "Infection/epidural fever is evaluated separately."
-          },
-          {
-            "text": "Acute laryngeal stridor",
-            "isCorrect": false,
-            "rationale": "Unrelated to lumbar epidural."
-          },
-          {
-            "text": "Severe postpartum hemorrhage",
-            "isCorrect": true,
-            "rationale": "Not an immediate block effect."
-          },
-          {
-            "text": "Maternal hypotension from sympathetic blockade",
-            "isCorrect": false,
-            "rationale": "Requires lateral positioning, IV fluid bolus, and BP monitoring."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Epidural Analgesia & Intrapartum Care, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Acute laryngeal stridor",
-            "isCorrect": false,
-            "rationale": "Unrelated to lumbar epidural."
-          },
-          {
-            "text": "Hyperthermia above 40°C from local anesthetic",
-            "isCorrect": true,
-            "rationale": "Infection/epidural fever is evaluated separately."
-          },
-          {
-            "text": "Maternal hypotension from sympathetic blockade",
-            "isCorrect": false,
-            "rationale": "Requires lateral positioning, IV fluid bolus, and BP monitoring."
-          },
-          {
-            "text": "Severe postpartum hemorrhage",
-            "isCorrect": false,
-            "rationale": "Not an immediate block effect."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Epidural Analgesia & Intrapartum Care management?",
-        "choices": [
-          {
-            "text": "Acute laryngeal stridor",
-            "isCorrect": true,
-            "rationale": "Unrelated to lumbar epidural."
-          },
-          {
-            "text": "Maternal hypotension from sympathetic blockade",
-            "isCorrect": false,
-            "rationale": "Requires lateral positioning, IV fluid bolus, and BP monitoring."
-          },
-          {
-            "text": "Severe postpartum hemorrhage",
-            "isCorrect": false,
-            "rationale": "Not an immediate block effect."
-          },
-          {
-            "text": "Hyperthermia above 40°C from local anesthetic",
-            "isCorrect": false,
-            "rationale": "Infection/epidural fever is evaluated separately."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Epidural Analgesia & Intrapartum Care necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Hyperthermia above 40°C from local anesthetic",
-            "isCorrect": false,
-            "rationale": "Infection/epidural fever is evaluated separately."
-          },
-          {
-            "text": "Acute laryngeal stridor",
-            "isCorrect": false,
-            "rationale": "Unrelated to lumbar epidural."
-          },
-          {
-            "text": "Severe postpartum hemorrhage",
-            "isCorrect": false,
-            "rationale": "Not an immediate block effect."
-          },
-          {
-            "text": "Maternal hypotension from sympathetic blockade",
-            "isCorrect": true,
-            "rationale": "Requires lateral positioning, IV fluid bolus, and BP monitoring."
-          }
-        ]
-      }
+   }
+  ]
+ },
+ {
+  "topic": "Ectopic Pregnancy & Tubal Rupture Triage",
+  "stemTemplate": "A {age}-year-old G2P1 at 7 weeks AOG in {barangay} arrives with sudden unilateral lower abdominal pain, spotting, shoulder-tip pain, and BP 86/54 mmHg.",
+  "items": [
+   {
+    "stem": "In Ectopic Pregnancy & Tubal Rupture Triage, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Perform a repeated bimanual pelvic exam to confirm tenderness",
+      "isCorrect": false,
+      "rationale": "Can worsen intraperitoneal bleeding and rupture."
+     },
+     {
+      "text": "Place in high Fowler position and offer oral fluids",
+      "isCorrect": false,
+      "rationale": "Impairs cerebral perfusion and risks aspiration prior to surgery."
+     },
+     {
+      "text": "Schedule an outpatient ultrasound next week",
+      "isCorrect": false,
+      "rationale": "Life-threatening delay."
+     },
+     {
+      "text": "Establish two large-bore IV lines, administer oxygen, type and crossmatch, and prepare for emergency surgery",
+      "isCorrect": true,
+      "rationale": "Addresses hypovolemic shock from suspected ruptured ectopic pregnancy."
+     }
     ]
-  },
-  {
-    "topic": "Shoulder Dystocia & Obstetric Maneuvers",
-    "stemTemplate": "During a delivery in {barangay} for a {age}-year-old G3P2, the fetal head delivers but retracts against the perineum (turtle sign).",
-    "items": [
-      {
-        "stem": "In Shoulder Dystocia & Obstetric Maneuvers, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Fundal pressure applied firmly from above",
-            "isCorrect": false,
-            "rationale": "Impacts the shoulder further and risks uterine rupture."
-          },
-          {
-            "text": "Gentle traction on the fetal head and neck",
-            "isCorrect": false,
-            "rationale": "Risks brachial plexus (Erb-Duchenne) injury."
-          },
-          {
-            "text": "Immediate maternal ambulation",
-            "isCorrect": false,
-            "rationale": "Impossible and unsafe."
-          },
-          {
-            "text": "McRoberts maneuver (hyperflexing maternal legs) with suprapubic pressure",
-            "isCorrect": true,
-            "rationale": "Widens pelvic outlet and frees the anterior shoulder."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Shoulder Dystocia & Obstetric Maneuvers?",
-        "choices": [
-          {
-            "text": "Gentle traction on the fetal head and neck",
-            "isCorrect": false,
-            "rationale": "Risks brachial plexus (Erb-Duchenne) injury."
-          },
-          {
-            "text": "Immediate maternal ambulation",
-            "isCorrect": false,
-            "rationale": "Impossible and unsafe."
-          },
-          {
-            "text": "Fundal pressure applied firmly from above",
-            "isCorrect": true,
-            "rationale": "Impacts the shoulder further and risks uterine rupture."
-          },
-          {
-            "text": "McRoberts maneuver (hyperflexing maternal legs) with suprapubic pressure",
-            "isCorrect": false,
-            "rationale": "Widens pelvic outlet and frees the anterior shoulder."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Shoulder Dystocia & Obstetric Maneuvers, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Immediate maternal ambulation",
-            "isCorrect": false,
-            "rationale": "Impossible and unsafe."
-          },
-          {
-            "text": "Gentle traction on the fetal head and neck",
-            "isCorrect": true,
-            "rationale": "Risks brachial plexus (Erb-Duchenne) injury."
-          },
-          {
-            "text": "McRoberts maneuver (hyperflexing maternal legs) with suprapubic pressure",
-            "isCorrect": false,
-            "rationale": "Widens pelvic outlet and frees the anterior shoulder."
-          },
-          {
-            "text": "Fundal pressure applied firmly from above",
-            "isCorrect": false,
-            "rationale": "Impacts the shoulder further and risks uterine rupture."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Shoulder Dystocia & Obstetric Maneuvers management?",
-        "choices": [
-          {
-            "text": "Immediate maternal ambulation",
-            "isCorrect": true,
-            "rationale": "Impossible and unsafe."
-          },
-          {
-            "text": "McRoberts maneuver (hyperflexing maternal legs) with suprapubic pressure",
-            "isCorrect": false,
-            "rationale": "Widens pelvic outlet and frees the anterior shoulder."
-          },
-          {
-            "text": "Fundal pressure applied firmly from above",
-            "isCorrect": false,
-            "rationale": "Impacts the shoulder further and risks uterine rupture."
-          },
-          {
-            "text": "Gentle traction on the fetal head and neck",
-            "isCorrect": false,
-            "rationale": "Risks brachial plexus (Erb-Duchenne) injury."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Shoulder Dystocia & Obstetric Maneuvers necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Gentle traction on the fetal head and neck",
-            "isCorrect": false,
-            "rationale": "Risks brachial plexus (Erb-Duchenne) injury."
-          },
-          {
-            "text": "Immediate maternal ambulation",
-            "isCorrect": false,
-            "rationale": "Impossible and unsafe."
-          },
-          {
-            "text": "Fundal pressure applied firmly from above",
-            "isCorrect": false,
-            "rationale": "Impacts the shoulder further and risks uterine rupture."
-          },
-          {
-            "text": "McRoberts maneuver (hyperflexing maternal legs) with suprapubic pressure",
-            "isCorrect": true,
-            "rationale": "Widens pelvic outlet and frees the anterior shoulder."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which action should be avoided while rupture is suspected?",
+    "choices": [
+     {
+      "text": "Repeated bimanual pelvic examination",
+      "isCorrect": true,
+      "rationale": "Manipulation can worsen rupture and bleeding."
+     },
+     {
+      "text": "Establishing IV access",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Manipulation can worsen rupture and bleeding."
+     },
+     {
+      "text": "Monitoring vital signs often",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Manipulation can worsen rupture and bleeding."
+     },
+     {
+      "text": "Keeping her NPO",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Manipulation can worsen rupture and bleeding."
+     }
     ]
-  },
-  {
-    "topic": "Cesarean Birth Pre-Op & Post-Op Care",
-    "stemTemplate": "A {age}-year-old G1P0 in {barangay} is scheduled for a cesarean birth due to arrest of dilation.",
-    "items": [
-      {
-        "stem": "In Cesarean Birth Pre-Op & Post-Op Care, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Encourage a heavy meal 1 hour pre-op",
-            "isCorrect": false,
-            "rationale": "Increases aspiration risk."
-          },
-          {
-            "text": "Skip Foley catheterization",
-            "isCorrect": false,
-            "rationale": "Bladder distension impairs surgical exposure and uterine tone."
-          },
-          {
-            "text": "Withhold preoperative antibiotics",
-            "isCorrect": false,
-            "rationale": "Increases surgical site infection risk."
-          },
-          {
-            "text": "Adhere to NPO guidelines and administer ordered non-particulate antacid/prophylaxis",
-            "isCorrect": true,
-            "rationale": "Protects airway during regional or general anesthesia."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Cesarean Birth Pre-Op & Post-Op Care?",
-        "choices": [
-          {
-            "text": "Skip Foley catheterization",
-            "isCorrect": false,
-            "rationale": "Bladder distension impairs surgical exposure and uterine tone."
-          },
-          {
-            "text": "Withhold preoperative antibiotics",
-            "isCorrect": false,
-            "rationale": "Increases surgical site infection risk."
-          },
-          {
-            "text": "Encourage a heavy meal 1 hour pre-op",
-            "isCorrect": true,
-            "rationale": "Increases aspiration risk."
-          },
-          {
-            "text": "Adhere to NPO guidelines and administer ordered non-particulate antacid/prophylaxis",
-            "isCorrect": false,
-            "rationale": "Protects airway during regional or general anesthesia."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Cesarean Birth Pre-Op & Post-Op Care, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Withhold preoperative antibiotics",
-            "isCorrect": false,
-            "rationale": "Increases surgical site infection risk."
-          },
-          {
-            "text": "Skip Foley catheterization",
-            "isCorrect": true,
-            "rationale": "Bladder distension impairs surgical exposure and uterine tone."
-          },
-          {
-            "text": "Adhere to NPO guidelines and administer ordered non-particulate antacid/prophylaxis",
-            "isCorrect": false,
-            "rationale": "Protects airway during regional or general anesthesia."
-          },
-          {
-            "text": "Encourage a heavy meal 1 hour pre-op",
-            "isCorrect": false,
-            "rationale": "Increases aspiration risk."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Cesarean Birth Pre-Op & Post-Op Care management?",
-        "choices": [
-          {
-            "text": "Withhold preoperative antibiotics",
-            "isCorrect": true,
-            "rationale": "Increases surgical site infection risk."
-          },
-          {
-            "text": "Adhere to NPO guidelines and administer ordered non-particulate antacid/prophylaxis",
-            "isCorrect": false,
-            "rationale": "Protects airway during regional or general anesthesia."
-          },
-          {
-            "text": "Encourage a heavy meal 1 hour pre-op",
-            "isCorrect": false,
-            "rationale": "Increases aspiration risk."
-          },
-          {
-            "text": "Skip Foley catheterization",
-            "isCorrect": false,
-            "rationale": "Bladder distension impairs surgical exposure and uterine tone."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Cesarean Birth Pre-Op & Post-Op Care necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Skip Foley catheterization",
-            "isCorrect": false,
-            "rationale": "Bladder distension impairs surgical exposure and uterine tone."
-          },
-          {
-            "text": "Withhold preoperative antibiotics",
-            "isCorrect": false,
-            "rationale": "Increases surgical site infection risk."
-          },
-          {
-            "text": "Encourage a heavy meal 1 hour pre-op",
-            "isCorrect": false,
-            "rationale": "Increases aspiration risk."
-          },
-          {
-            "text": "Adhere to NPO guidelines and administer ordered non-particulate antacid/prophylaxis",
-            "isCorrect": true,
-            "rationale": "Protects airway during regional or general anesthesia."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which finding best suggests worsening internal bleeding?",
+    "choices": [
+     {
+      "text": "Rising pulse with falling blood pressure",
+      "isCorrect": true,
+      "rationale": "These are signs of hypovolemic shock."
+     },
+     {
+      "text": "Mild breast tenderness",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These are signs of hypovolemic shock."
+     },
+     {
+      "text": "Frequent urination",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These are signs of hypovolemic shock."
+     },
+     {
+      "text": "Warm dry skin with a steady pulse",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These are signs of hypovolemic shock."
+     }
     ]
-  },
-  {
-    "topic": "Postpartum Depression & Maternity Blues",
-    "stemTemplate": "At a {barangay} postnatal visit, a {age}-year-old mother 5 weeks postpartum reports insomnia, tearfulness, guilt, and difficulty bonding.",
-    "items": [
-      {
-        "stem": "In Postpartum Depression & Maternity Blues, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Brief tearfulness on day 3 that resolves by day 7",
-            "isCorrect": false,
-            "rationale": "Classic maternity blues."
-          },
-          {
-            "text": "Visual hallucinations with command voices",
-            "isCorrect": false,
-            "rationale": "Indicates postpartum psychosis—a psychiatric emergency."
-          },
-          {
-            "text": "Normal lochia rubra tapering to serosa",
-            "isCorrect": false,
-            "rationale": "Expected physiologic involution."
-          },
-          {
-            "text": "Symptoms lasting >2 weeks with persistent insomnia, guilt, and impaired functioning",
-            "isCorrect": true,
-            "rationale": "Maternity blues peak around days 3–5 and resolve within 2 weeks."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Postpartum Depression & Maternity Blues?",
-        "choices": [
-          {
-            "text": "Visual hallucinations with command voices",
-            "isCorrect": false,
-            "rationale": "Indicates postpartum psychosis—a psychiatric emergency."
-          },
-          {
-            "text": "Normal lochia rubra tapering to serosa",
-            "isCorrect": false,
-            "rationale": "Expected physiologic involution."
-          },
-          {
-            "text": "Brief tearfulness on day 3 that resolves by day 7",
-            "isCorrect": true,
-            "rationale": "Classic maternity blues."
-          },
-          {
-            "text": "Symptoms lasting >2 weeks with persistent insomnia, guilt, and impaired functioning",
-            "isCorrect": false,
-            "rationale": "Maternity blues peak around days 3–5 and resolve within 2 weeks."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Postpartum Depression & Maternity Blues, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Normal lochia rubra tapering to serosa",
-            "isCorrect": false,
-            "rationale": "Expected physiologic involution."
-          },
-          {
-            "text": "Visual hallucinations with command voices",
-            "isCorrect": true,
-            "rationale": "Indicates postpartum psychosis—a psychiatric emergency."
-          },
-          {
-            "text": "Symptoms lasting >2 weeks with persistent insomnia, guilt, and impaired functioning",
-            "isCorrect": false,
-            "rationale": "Maternity blues peak around days 3–5 and resolve within 2 weeks."
-          },
-          {
-            "text": "Brief tearfulness on day 3 that resolves by day 7",
-            "isCorrect": false,
-            "rationale": "Classic maternity blues."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Postpartum Depression & Maternity Blues management?",
-        "choices": [
-          {
-            "text": "Normal lochia rubra tapering to serosa",
-            "isCorrect": true,
-            "rationale": "Expected physiologic involution."
-          },
-          {
-            "text": "Symptoms lasting >2 weeks with persistent insomnia, guilt, and impaired functioning",
-            "isCorrect": false,
-            "rationale": "Maternity blues peak around days 3–5 and resolve within 2 weeks."
-          },
-          {
-            "text": "Brief tearfulness on day 3 that resolves by day 7",
-            "isCorrect": false,
-            "rationale": "Classic maternity blues."
-          },
-          {
-            "text": "Visual hallucinations with command voices",
-            "isCorrect": false,
-            "rationale": "Indicates postpartum psychosis—a psychiatric emergency."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Postpartum Depression & Maternity Blues necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Visual hallucinations with command voices",
-            "isCorrect": false,
-            "rationale": "Indicates postpartum psychosis—a psychiatric emergency."
-          },
-          {
-            "text": "Normal lochia rubra tapering to serosa",
-            "isCorrect": false,
-            "rationale": "Expected physiologic involution."
-          },
-          {
-            "text": "Brief tearfulness on day 3 that resolves by day 7",
-            "isCorrect": false,
-            "rationale": "Classic maternity blues."
-          },
-          {
-            "text": "Symptoms lasting >2 weeks with persistent insomnia, guilt, and impaired functioning",
-            "isCorrect": true,
-            "rationale": "Maternity blues peak around days 3–5 and resolve within 2 weeks."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "She receives methotrexate for an unruptured ectopic pregnancy later on. Which statement shows understanding?",
+    "choices": [
+     {
+      "text": "\"I will return for repeat hCG tests.\"",
+      "isCorrect": true,
+      "rationale": "hCG must be followed until it is undetectable."
+     },
+     {
+      "text": "\"I will keep taking folic acid daily.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. hCG must be followed until it is undetectable."
+     },
+     {
+      "text": "\"Severe pain is expected, so I will wait.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. hCG must be followed until it is undetectable."
+     },
+     {
+      "text": "\"I can try to conceive next week.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. hCG must be followed until it is undetectable."
+     }
     ]
-  },
-  {
-    "topic": "Neonatal Thermoregulation & Cold Stress",
-    "stemTemplate": "In {barangay}, a {age}-hour-old low-birth-weight newborn has cool extremities, lethargy, and tachypnea.",
-    "items": [
-      {
-        "stem": "In Neonatal Thermoregulation & Cold Stress, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Decreased respiratory rate below 20/min",
-            "isCorrect": false,
-            "rationale": "Tachypnea occurs initially to meet oxygen demand."
-          },
-          {
-            "text": "Hyperglycemia above 200 mg/dL",
-            "isCorrect": false,
-            "rationale": "Hypoglycemia is characteristic."
-          },
-          {
-            "text": "Immediate cessation of brown fat metabolism",
-            "isCorrect": false,
-            "rationale": "Brown fat is activated first."
-          },
-          {
-            "text": "Increased oxygen consumption and metabolic acidosis/hypoglycemia",
-            "isCorrect": true,
-            "rationale": "Non-shivering thermogenesis rapidly drains glucose and oxygen."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Neonatal Thermoregulation & Cold Stress?",
-        "choices": [
-          {
-            "text": "Hyperglycemia above 200 mg/dL",
-            "isCorrect": false,
-            "rationale": "Hypoglycemia is characteristic."
-          },
-          {
-            "text": "Immediate cessation of brown fat metabolism",
-            "isCorrect": false,
-            "rationale": "Brown fat is activated first."
-          },
-          {
-            "text": "Decreased respiratory rate below 20/min",
-            "isCorrect": true,
-            "rationale": "Tachypnea occurs initially to meet oxygen demand."
-          },
-          {
-            "text": "Increased oxygen consumption and metabolic acidosis/hypoglycemia",
-            "isCorrect": false,
-            "rationale": "Non-shivering thermogenesis rapidly drains glucose and oxygen."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Neonatal Thermoregulation & Cold Stress, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Immediate cessation of brown fat metabolism",
-            "isCorrect": false,
-            "rationale": "Brown fat is activated first."
-          },
-          {
-            "text": "Hyperglycemia above 200 mg/dL",
-            "isCorrect": true,
-            "rationale": "Hypoglycemia is characteristic."
-          },
-          {
-            "text": "Increased oxygen consumption and metabolic acidosis/hypoglycemia",
-            "isCorrect": false,
-            "rationale": "Non-shivering thermogenesis rapidly drains glucose and oxygen."
-          },
-          {
-            "text": "Decreased respiratory rate below 20/min",
-            "isCorrect": false,
-            "rationale": "Tachypnea occurs initially to meet oxygen demand."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Neonatal Thermoregulation & Cold Stress management?",
-        "choices": [
-          {
-            "text": "Immediate cessation of brown fat metabolism",
-            "isCorrect": true,
-            "rationale": "Brown fat is activated first."
-          },
-          {
-            "text": "Increased oxygen consumption and metabolic acidosis/hypoglycemia",
-            "isCorrect": false,
-            "rationale": "Non-shivering thermogenesis rapidly drains glucose and oxygen."
-          },
-          {
-            "text": "Decreased respiratory rate below 20/min",
-            "isCorrect": false,
-            "rationale": "Tachypnea occurs initially to meet oxygen demand."
-          },
-          {
-            "text": "Hyperglycemia above 200 mg/dL",
-            "isCorrect": false,
-            "rationale": "Hypoglycemia is characteristic."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Neonatal Thermoregulation & Cold Stress necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Hyperglycemia above 200 mg/dL",
-            "isCorrect": false,
-            "rationale": "Hypoglycemia is characteristic."
-          },
-          {
-            "text": "Immediate cessation of brown fat metabolism",
-            "isCorrect": false,
-            "rationale": "Brown fat is activated first."
-          },
-          {
-            "text": "Decreased respiratory rate below 20/min",
-            "isCorrect": false,
-            "rationale": "Tachypnea occurs initially to meet oxygen demand."
-          },
-          {
-            "text": "Increased oxygen consumption and metabolic acidosis/hypoglycemia",
-            "isCorrect": true,
-            "rationale": "Non-shivering thermogenesis rapidly drains glucose and oxygen."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which complication cue in Ectopic Pregnancy & Tubal Rupture Triage necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Place in high Fowler position and offer oral fluids",
+      "isCorrect": false,
+      "rationale": "Impairs cerebral perfusion and risks aspiration prior to surgery."
+     },
+     {
+      "text": "Schedule an outpatient ultrasound next week",
+      "isCorrect": false,
+      "rationale": "Life-threatening delay."
+     },
+     {
+      "text": "Perform a repeated bimanual pelvic exam to confirm tenderness",
+      "isCorrect": false,
+      "rationale": "Can worsen intraperitoneal bleeding and rupture."
+     },
+     {
+      "text": "Establish two large-bore IV lines, administer oxygen, type and crossmatch, and prepare for emergency surgery",
+      "isCorrect": true,
+      "rationale": "Addresses hypovolemic shock from suspected ruptured ectopic pregnancy."
+     }
     ]
-  },
-  {
-    "topic": "Neonatal Sepsis & Infection Surveillance",
-    "stemTemplate": "A {age}-day-old infant in {barangay} presents with temperature instability (35.8°C), poor feeding, irritability, and mottled skin.",
-    "items": [
-      {
-        "stem": "In Neonatal Sepsis & Infection Surveillance, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Delay antibiotics for 24 hours to observe fever trend",
-            "isCorrect": false,
-            "rationale": "Dangerous delay in neonates."
-          },
-          {
-            "text": "Place infant under a cooling fan",
-            "isCorrect": false,
-            "rationale": "Worsens thermal instability."
-          },
-          {
-            "text": "Feed full-volume formula immediately despite lethargy",
-            "isCorrect": false,
-            "rationale": "Aspiration and necrotizing enterocolitis risk."
-          },
-          {
-            "text": "Obtain blood/appropriate cultures as ordered and initiate prompt IV empiric antibiotics after notifying provider",
-            "isCorrect": true,
-            "rationale": "Early antimicrobials reduce mortality in neonatal sepsis."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Neonatal Sepsis & Infection Surveillance?",
-        "choices": [
-          {
-            "text": "Place infant under a cooling fan",
-            "isCorrect": false,
-            "rationale": "Worsens thermal instability."
-          },
-          {
-            "text": "Feed full-volume formula immediately despite lethargy",
-            "isCorrect": false,
-            "rationale": "Aspiration and necrotizing enterocolitis risk."
-          },
-          {
-            "text": "Delay antibiotics for 24 hours to observe fever trend",
-            "isCorrect": true,
-            "rationale": "Dangerous delay in neonates."
-          },
-          {
-            "text": "Obtain blood/appropriate cultures as ordered and initiate prompt IV empiric antibiotics after notifying provider",
-            "isCorrect": false,
-            "rationale": "Early antimicrobials reduce mortality in neonatal sepsis."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Neonatal Sepsis & Infection Surveillance, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Feed full-volume formula immediately despite lethargy",
-            "isCorrect": false,
-            "rationale": "Aspiration and necrotizing enterocolitis risk."
-          },
-          {
-            "text": "Place infant under a cooling fan",
-            "isCorrect": true,
-            "rationale": "Worsens thermal instability."
-          },
-          {
-            "text": "Obtain blood/appropriate cultures as ordered and initiate prompt IV empiric antibiotics after notifying provider",
-            "isCorrect": false,
-            "rationale": "Early antimicrobials reduce mortality in neonatal sepsis."
-          },
-          {
-            "text": "Delay antibiotics for 24 hours to observe fever trend",
-            "isCorrect": false,
-            "rationale": "Dangerous delay in neonates."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Neonatal Sepsis & Infection Surveillance management?",
-        "choices": [
-          {
-            "text": "Feed full-volume formula immediately despite lethargy",
-            "isCorrect": true,
-            "rationale": "Aspiration and necrotizing enterocolitis risk."
-          },
-          {
-            "text": "Obtain blood/appropriate cultures as ordered and initiate prompt IV empiric antibiotics after notifying provider",
-            "isCorrect": false,
-            "rationale": "Early antimicrobials reduce mortality in neonatal sepsis."
-          },
-          {
-            "text": "Delay antibiotics for 24 hours to observe fever trend",
-            "isCorrect": false,
-            "rationale": "Dangerous delay in neonates."
-          },
-          {
-            "text": "Place infant under a cooling fan",
-            "isCorrect": false,
-            "rationale": "Worsens thermal instability."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Neonatal Sepsis & Infection Surveillance necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Place infant under a cooling fan",
-            "isCorrect": false,
-            "rationale": "Worsens thermal instability."
-          },
-          {
-            "text": "Feed full-volume formula immediately despite lethargy",
-            "isCorrect": false,
-            "rationale": "Aspiration and necrotizing enterocolitis risk."
-          },
-          {
-            "text": "Delay antibiotics for 24 hours to observe fever trend",
-            "isCorrect": false,
-            "rationale": "Dangerous delay in neonates."
-          },
-          {
-            "text": "Obtain blood/appropriate cultures as ordered and initiate prompt IV empiric antibiotics after notifying provider",
-            "isCorrect": true,
-            "rationale": "Early antimicrobials reduce mortality in neonatal sepsis."
-          }
-        ]
-      }
+   }
+  ]
+ },
+ {
+  "topic": "Preterm Labor & Tocolytic Safety",
+  "stemTemplate": "A {age}-year-old G2P1 at 30 weeks AOG in {barangay} presents with regular contractions every 4 minutes and cervical change to 3 cm.",
+  "items": [
+   {
+    "stem": "In Preterm Labor & Tocolytic Safety, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Pupillary reactivity and Babinski sign",
+      "isCorrect": false,
+      "rationale": "Not primary toxicity monitors for magnesium."
+     },
+     {
+      "text": "Daily fasting lipid panel",
+      "isCorrect": false,
+      "rationale": "Unrelated to tocolytic safety."
+     },
+     {
+      "text": "Fetal foot length measurement",
+      "isCorrect": false,
+      "rationale": "Not an immediate safety check."
+     },
+     {
+      "text": "Deep tendon reflexes, respiratory rate, and hourly urine output",
+      "isCorrect": true,
+      "rationale": "Detects magnesium toxicity early (loss of patellar reflex, RR <12, UOP <30 mL/hr)."
+     }
     ]
-  },
-  {
-    "topic": "Bronchiolitis & RSV Care in Infants",
-    "stemTemplate": "A {age}-month-old infant in {barangay} presents with nasal congestion, wheezing, tachypnea, and poor oral intake during winter/rainy season.",
-    "items": [
-      {
-        "stem": "In Bronchiolitis & RSV Care in Infants, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Routine chest percussion physiotherapy",
-            "isCorrect": false,
-            "rationale": "Not recommended and can distress the infant."
-          },
-          {
-            "text": "Antibiotics on admission for all cases",
-            "isCorrect": false,
-            "rationale": "RSV is viral; antibiotics are only for secondary bacterial infection."
-          },
-          {
-            "text": "Supine flat positioning after feeds",
-            "isCorrect": false,
-            "rationale": "Increases reflux/aspiration risk."
-          },
-          {
-            "text": "Gentle nasal saline drops with bulb/suction clearance before feeds and rest",
-            "isCorrect": true,
-            "rationale": "Infants are obligate nose breathers; clearing secretions aids breathing and feeding."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Bronchiolitis & RSV Care in Infants?",
-        "choices": [
-          {
-            "text": "Antibiotics on admission for all cases",
-            "isCorrect": false,
-            "rationale": "RSV is viral; antibiotics are only for secondary bacterial infection."
-          },
-          {
-            "text": "Supine flat positioning after feeds",
-            "isCorrect": false,
-            "rationale": "Increases reflux/aspiration risk."
-          },
-          {
-            "text": "Routine chest percussion physiotherapy",
-            "isCorrect": true,
-            "rationale": "Not recommended and can distress the infant."
-          },
-          {
-            "text": "Gentle nasal saline drops with bulb/suction clearance before feeds and rest",
-            "isCorrect": false,
-            "rationale": "Infants are obligate nose breathers; clearing secretions aids breathing and feeding."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Bronchiolitis & RSV Care in Infants, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Supine flat positioning after feeds",
-            "isCorrect": false,
-            "rationale": "Increases reflux/aspiration risk."
-          },
-          {
-            "text": "Antibiotics on admission for all cases",
-            "isCorrect": true,
-            "rationale": "RSV is viral; antibiotics are only for secondary bacterial infection."
-          },
-          {
-            "text": "Gentle nasal saline drops with bulb/suction clearance before feeds and rest",
-            "isCorrect": false,
-            "rationale": "Infants are obligate nose breathers; clearing secretions aids breathing and feeding."
-          },
-          {
-            "text": "Routine chest percussion physiotherapy",
-            "isCorrect": false,
-            "rationale": "Not recommended and can distress the infant."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Bronchiolitis & RSV Care in Infants management?",
-        "choices": [
-          {
-            "text": "Supine flat positioning after feeds",
-            "isCorrect": true,
-            "rationale": "Increases reflux/aspiration risk."
-          },
-          {
-            "text": "Gentle nasal saline drops with bulb/suction clearance before feeds and rest",
-            "isCorrect": false,
-            "rationale": "Infants are obligate nose breathers; clearing secretions aids breathing and feeding."
-          },
-          {
-            "text": "Routine chest percussion physiotherapy",
-            "isCorrect": false,
-            "rationale": "Not recommended and can distress the infant."
-          },
-          {
-            "text": "Antibiotics on admission for all cases",
-            "isCorrect": false,
-            "rationale": "RSV is viral; antibiotics are only for secondary bacterial infection."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Bronchiolitis & RSV Care in Infants necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Antibiotics on admission for all cases",
-            "isCorrect": false,
-            "rationale": "RSV is viral; antibiotics are only for secondary bacterial infection."
-          },
-          {
-            "text": "Supine flat positioning after feeds",
-            "isCorrect": false,
-            "rationale": "Increases reflux/aspiration risk."
-          },
-          {
-            "text": "Routine chest percussion physiotherapy",
-            "isCorrect": false,
-            "rationale": "Not recommended and can distress the infant."
-          },
-          {
-            "text": "Gentle nasal saline drops with bulb/suction clearance before feeds and rest",
-            "isCorrect": true,
-            "rationale": "Infants are obligate nose breathers; clearing secretions aids breathing and feeding."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which medicine is given to help mature the fetal lungs?",
+    "choices": [
+     {
+      "text": "Betamethasone",
+      "isCorrect": true,
+      "rationale": "Antenatal corticosteroids support fetal lung maturity."
+     },
+     {
+      "text": "Oxytocin",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Antenatal corticosteroids support fetal lung maturity."
+     },
+     {
+      "text": "Methylergonovine",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Antenatal corticosteroids support fetal lung maturity."
+     },
+     {
+      "text": "Ferrous sulfate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Antenatal corticosteroids support fetal lung maturity."
+     }
     ]
-  },
-  {
-    "topic": "Pediatric Asthma Action Plan & Inhaler Technique",
-    "stemTemplate": "A {age}-year-old child in {barangay} with persistent asthma is seen for follow-up with a spacer and metered-dose inhaler.",
-    "items": [
-      {
-        "stem": "In Pediatric Asthma Action Plan & Inhaler Technique, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Use the inhaled corticosteroid as a rescue inhaler during acute wheezing",
-            "isCorrect": false,
-            "rationale": "Short-acting beta-agonists are for acute relief."
-          },
-          {
-            "text": "Exhale into the spacer before actuating",
-            "isCorrect": false,
-            "rationale": "Incorrect technique."
-          },
-          {
-            "text": "Share the spacer with siblings to save cost",
-            "isCorrect": false,
-            "rationale": "Infection control hazard."
-          },
-          {
-            "text": "Rinse mouth and spit after each dose to prevent oral candidiasis",
-            "isCorrect": true,
-            "rationale": "Prevents local fungal overgrowth (thrush)."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Pediatric Asthma Action Plan & Inhaler Technique?",
-        "choices": [
-          {
-            "text": "Exhale into the spacer before actuating",
-            "isCorrect": false,
-            "rationale": "Incorrect technique."
-          },
-          {
-            "text": "Share the spacer with siblings to save cost",
-            "isCorrect": false,
-            "rationale": "Infection control hazard."
-          },
-          {
-            "text": "Use the inhaled corticosteroid as a rescue inhaler during acute wheezing",
-            "isCorrect": true,
-            "rationale": "Short-acting beta-agonists are for acute relief."
-          },
-          {
-            "text": "Rinse mouth and spit after each dose to prevent oral candidiasis",
-            "isCorrect": false,
-            "rationale": "Prevents local fungal overgrowth (thrush)."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Pediatric Asthma Action Plan & Inhaler Technique, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Share the spacer with siblings to save cost",
-            "isCorrect": false,
-            "rationale": "Infection control hazard."
-          },
-          {
-            "text": "Exhale into the spacer before actuating",
-            "isCorrect": true,
-            "rationale": "Incorrect technique."
-          },
-          {
-            "text": "Rinse mouth and spit after each dose to prevent oral candidiasis",
-            "isCorrect": false,
-            "rationale": "Prevents local fungal overgrowth (thrush)."
-          },
-          {
-            "text": "Use the inhaled corticosteroid as a rescue inhaler during acute wheezing",
-            "isCorrect": false,
-            "rationale": "Short-acting beta-agonists are for acute relief."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Pediatric Asthma Action Plan & Inhaler Technique management?",
-        "choices": [
-          {
-            "text": "Share the spacer with siblings to save cost",
-            "isCorrect": true,
-            "rationale": "Infection control hazard."
-          },
-          {
-            "text": "Rinse mouth and spit after each dose to prevent oral candidiasis",
-            "isCorrect": false,
-            "rationale": "Prevents local fungal overgrowth (thrush)."
-          },
-          {
-            "text": "Use the inhaled corticosteroid as a rescue inhaler during acute wheezing",
-            "isCorrect": false,
-            "rationale": "Short-acting beta-agonists are for acute relief."
-          },
-          {
-            "text": "Exhale into the spacer before actuating",
-            "isCorrect": false,
-            "rationale": "Incorrect technique."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Pediatric Asthma Action Plan & Inhaler Technique necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Exhale into the spacer before actuating",
-            "isCorrect": false,
-            "rationale": "Incorrect technique."
-          },
-          {
-            "text": "Share the spacer with siblings to save cost",
-            "isCorrect": false,
-            "rationale": "Infection control hazard."
-          },
-          {
-            "text": "Use the inhaled corticosteroid as a rescue inhaler during acute wheezing",
-            "isCorrect": false,
-            "rationale": "Short-acting beta-agonists are for acute relief."
-          },
-          {
-            "text": "Rinse mouth and spit after each dose to prevent oral candidiasis",
-            "isCorrect": true,
-            "rationale": "Prevents local fungal overgrowth (thrush)."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "During magnesium sulfate therapy, which finding requires stopping the infusion and calling the provider?",
+    "choices": [
+     {
+      "text": "Respiratory rate of 10 per minute",
+      "isCorrect": true,
+      "rationale": "Respiratory depression signals toxicity."
+     },
+     {
+      "text": "Feeling warm",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Respiratory depression signals toxicity."
+     },
+     {
+      "text": "Urine output of 60 mL per hour",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Respiratory depression signals toxicity."
+     },
+     {
+      "text": "Present knee reflexes",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Respiratory depression signals toxicity."
+     }
     ]
-  },
-  {
-    "topic": "Pediatric Febrile Seizures & Parent Education",
-    "stemTemplate": "A {age}-month-old child in {barangay} has a brief generalized tonic-clonic seizure lasting 2 minutes during a rapid fever spike.",
-    "items": [
-      {
-        "stem": "In Pediatric Febrile Seizures & Parent Education, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Restrain the child's limbs firmly",
-            "isCorrect": false,
-            "rationale": "Can cause fractures or joint injury."
-          },
-          {
-            "text": "Insert a spoon or finger into the mouth",
-            "isCorrect": false,
-            "rationale": "Risk of dental trauma or bite injury."
-          },
-          {
-            "text": "Immerse immediately in an ice-water bath",
-            "isCorrect": false,
-            "rationale": "Triggers shivering and vasoconstriction."
-          },
-          {
-            "text": "Place child on side (recovery position), loosen tight clothing, clear hazards, and time the seizure",
-            "isCorrect": true,
-            "rationale": "Maintains airway patency and prevents aspiration/injury."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Pediatric Febrile Seizures & Parent Education?",
-        "choices": [
-          {
-            "text": "Insert a spoon or finger into the mouth",
-            "isCorrect": false,
-            "rationale": "Risk of dental trauma or bite injury."
-          },
-          {
-            "text": "Immerse immediately in an ice-water bath",
-            "isCorrect": false,
-            "rationale": "Triggers shivering and vasoconstriction."
-          },
-          {
-            "text": "Restrain the child's limbs firmly",
-            "isCorrect": true,
-            "rationale": "Can cause fractures or joint injury."
-          },
-          {
-            "text": "Place child on side (recovery position), loosen tight clothing, clear hazards, and time the seizure",
-            "isCorrect": false,
-            "rationale": "Maintains airway patency and prevents aspiration/injury."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Pediatric Febrile Seizures & Parent Education, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Immerse immediately in an ice-water bath",
-            "isCorrect": false,
-            "rationale": "Triggers shivering and vasoconstriction."
-          },
-          {
-            "text": "Insert a spoon or finger into the mouth",
-            "isCorrect": true,
-            "rationale": "Risk of dental trauma or bite injury."
-          },
-          {
-            "text": "Place child on side (recovery position), loosen tight clothing, clear hazards, and time the seizure",
-            "isCorrect": false,
-            "rationale": "Maintains airway patency and prevents aspiration/injury."
-          },
-          {
-            "text": "Restrain the child's limbs firmly",
-            "isCorrect": false,
-            "rationale": "Can cause fractures or joint injury."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Pediatric Febrile Seizures & Parent Education management?",
-        "choices": [
-          {
-            "text": "Immerse immediately in an ice-water bath",
-            "isCorrect": true,
-            "rationale": "Triggers shivering and vasoconstriction."
-          },
-          {
-            "text": "Place child on side (recovery position), loosen tight clothing, clear hazards, and time the seizure",
-            "isCorrect": false,
-            "rationale": "Maintains airway patency and prevents aspiration/injury."
-          },
-          {
-            "text": "Restrain the child's limbs firmly",
-            "isCorrect": false,
-            "rationale": "Can cause fractures or joint injury."
-          },
-          {
-            "text": "Insert a spoon or finger into the mouth",
-            "isCorrect": false,
-            "rationale": "Risk of dental trauma or bite injury."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Pediatric Febrile Seizures & Parent Education necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Insert a spoon or finger into the mouth",
-            "isCorrect": false,
-            "rationale": "Risk of dental trauma or bite injury."
-          },
-          {
-            "text": "Immerse immediately in an ice-water bath",
-            "isCorrect": false,
-            "rationale": "Triggers shivering and vasoconstriction."
-          },
-          {
-            "text": "Restrain the child's limbs firmly",
-            "isCorrect": false,
-            "rationale": "Can cause fractures or joint injury."
-          },
-          {
-            "text": "Place child on side (recovery position), loosen tight clothing, clear hazards, and time the seizure",
-            "isCorrect": true,
-            "rationale": "Maintains airway patency and prevents aspiration/injury."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which statement shows she understands when to return?",
+    "choices": [
+     {
+      "text": "\"I will report regular contractions or leaking fluid.\"",
+      "isCorrect": true,
+      "rationale": "Early reporting allows timely treatment."
+     },
+     {
+      "text": "\"Pelvic pressure is never important.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Early reporting allows timely treatment."
+     },
+     {
+      "text": "\"I will wait until the pain is unbearable.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Early reporting allows timely treatment."
+     },
+     {
+      "text": "\"Bleeding is normal at 30 weeks.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Early reporting allows timely treatment."
+     }
     ]
-  },
-  {
-    "topic": "Pediatric UTI & Pyelonephritis",
-    "stemTemplate": "A {age}-year-old child in {barangay} presents with dysuria, frequency, fever 38.9°C, and flank tenderness.",
-    "items": [
-      {
-        "stem": "In Pediatric UTI & Pyelonephritis, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Discontinue antibiotics once fever resolves after 24 hours",
-            "isCorrect": false,
-            "rationale": "Risks relapse and resistance."
-          },
-          {
-            "text": "Restrict all fluids to reduce voiding",
-            "isCorrect": false,
-            "rationale": "Worsens stasis and dehydration."
-          },
-          {
-            "text": "Use unsterile diaper bag collection for culture",
-            "isCorrect": false,
-            "rationale": "High contamination rate."
-          },
-          {
-            "text": "Collect sterile urine specimen before antibiotics, ensure hydration, and complete full antibiotic course",
-            "isCorrect": true,
-            "rationale": "Prevents renal scarring and urosepsis."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Pediatric UTI & Pyelonephritis?",
-        "choices": [
-          {
-            "text": "Restrict all fluids to reduce voiding",
-            "isCorrect": false,
-            "rationale": "Worsens stasis and dehydration."
-          },
-          {
-            "text": "Use unsterile diaper bag collection for culture",
-            "isCorrect": false,
-            "rationale": "High contamination rate."
-          },
-          {
-            "text": "Discontinue antibiotics once fever resolves after 24 hours",
-            "isCorrect": true,
-            "rationale": "Risks relapse and resistance."
-          },
-          {
-            "text": "Collect sterile urine specimen before antibiotics, ensure hydration, and complete full antibiotic course",
-            "isCorrect": false,
-            "rationale": "Prevents renal scarring and urosepsis."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Pediatric UTI & Pyelonephritis, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Use unsterile diaper bag collection for culture",
-            "isCorrect": false,
-            "rationale": "High contamination rate."
-          },
-          {
-            "text": "Restrict all fluids to reduce voiding",
-            "isCorrect": true,
-            "rationale": "Worsens stasis and dehydration."
-          },
-          {
-            "text": "Collect sterile urine specimen before antibiotics, ensure hydration, and complete full antibiotic course",
-            "isCorrect": false,
-            "rationale": "Prevents renal scarring and urosepsis."
-          },
-          {
-            "text": "Discontinue antibiotics once fever resolves after 24 hours",
-            "isCorrect": false,
-            "rationale": "Risks relapse and resistance."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Pediatric UTI & Pyelonephritis management?",
-        "choices": [
-          {
-            "text": "Use unsterile diaper bag collection for culture",
-            "isCorrect": true,
-            "rationale": "High contamination rate."
-          },
-          {
-            "text": "Collect sterile urine specimen before antibiotics, ensure hydration, and complete full antibiotic course",
-            "isCorrect": false,
-            "rationale": "Prevents renal scarring and urosepsis."
-          },
-          {
-            "text": "Discontinue antibiotics once fever resolves after 24 hours",
-            "isCorrect": false,
-            "rationale": "Risks relapse and resistance."
-          },
-          {
-            "text": "Restrict all fluids to reduce voiding",
-            "isCorrect": false,
-            "rationale": "Worsens stasis and dehydration."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Pediatric UTI & Pyelonephritis necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Restrict all fluids to reduce voiding",
-            "isCorrect": false,
-            "rationale": "Worsens stasis and dehydration."
-          },
-          {
-            "text": "Use unsterile diaper bag collection for culture",
-            "isCorrect": false,
-            "rationale": "High contamination rate."
-          },
-          {
-            "text": "Discontinue antibiotics once fever resolves after 24 hours",
-            "isCorrect": false,
-            "rationale": "Risks relapse and resistance."
-          },
-          {
-            "text": "Collect sterile urine specimen before antibiotics, ensure hydration, and complete full antibiotic course",
-            "isCorrect": true,
-            "rationale": "Prevents renal scarring and urosepsis."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which complication cue in Preterm Labor & Tocolytic Safety necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Daily fasting lipid panel",
+      "isCorrect": false,
+      "rationale": "Unrelated to tocolytic safety."
+     },
+     {
+      "text": "Fetal foot length measurement",
+      "isCorrect": false,
+      "rationale": "Not an immediate safety check."
+     },
+     {
+      "text": "Pupillary reactivity and Babinski sign",
+      "isCorrect": false,
+      "rationale": "Not primary toxicity monitors for magnesium."
+     },
+     {
+      "text": "Deep tendon reflexes, respiratory rate, and hourly urine output",
+      "isCorrect": true,
+      "rationale": "Detects magnesium toxicity early (loss of patellar reflex, RR <12, UOP <30 mL/hr)."
+     }
     ]
-  },
-  {
-    "topic": "Iron-Deficiency Anemia in Children",
-    "stemTemplate": "At {barangay} clinic, a {age}-month-old child has pallor, fatigue, hemoglobin 8.4 g/dL, and low ferritin.",
-    "items": [
-      {
-        "stem": "In Iron-Deficiency Anemia in Children, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Administer with whole cow's milk",
-            "isCorrect": false,
-            "rationale": "Calcium inhibits iron absorption."
-          },
-          {
-            "text": "Stop immediately if stools turn dark green/black",
-            "isCorrect": false,
-            "rationale": "Normal finding, not GI bleed by itself."
-          },
-          {
-            "text": "Leave liquid iron uncapped within reach",
-            "isCorrect": false,
-            "rationale": "Iron toxicity is a leading pediatric poisoning risk."
-          },
-          {
-            "text": "Give with vitamin C/juice (if age-appropriate), use a straw/dropper at back of mouth, and expect dark stools",
-            "isCorrect": true,
-            "rationale": "Enhances absorption and protects teeth; dark stools are expected."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Iron-Deficiency Anemia in Children?",
-        "choices": [
-          {
-            "text": "Stop immediately if stools turn dark green/black",
-            "isCorrect": false,
-            "rationale": "Normal finding, not GI bleed by itself."
-          },
-          {
-            "text": "Leave liquid iron uncapped within reach",
-            "isCorrect": false,
-            "rationale": "Iron toxicity is a leading pediatric poisoning risk."
-          },
-          {
-            "text": "Administer with whole cow's milk",
-            "isCorrect": true,
-            "rationale": "Calcium inhibits iron absorption."
-          },
-          {
-            "text": "Give with vitamin C/juice (if age-appropriate), use a straw/dropper at back of mouth, and expect dark stools",
-            "isCorrect": false,
-            "rationale": "Enhances absorption and protects teeth; dark stools are expected."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Iron-Deficiency Anemia in Children, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Leave liquid iron uncapped within reach",
-            "isCorrect": false,
-            "rationale": "Iron toxicity is a leading pediatric poisoning risk."
-          },
-          {
-            "text": "Stop immediately if stools turn dark green/black",
-            "isCorrect": true,
-            "rationale": "Normal finding, not GI bleed by itself."
-          },
-          {
-            "text": "Give with vitamin C/juice (if age-appropriate), use a straw/dropper at back of mouth, and expect dark stools",
-            "isCorrect": false,
-            "rationale": "Enhances absorption and protects teeth; dark stools are expected."
-          },
-          {
-            "text": "Administer with whole cow's milk",
-            "isCorrect": false,
-            "rationale": "Calcium inhibits iron absorption."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Iron-Deficiency Anemia in Children management?",
-        "choices": [
-          {
-            "text": "Leave liquid iron uncapped within reach",
-            "isCorrect": true,
-            "rationale": "Iron toxicity is a leading pediatric poisoning risk."
-          },
-          {
-            "text": "Give with vitamin C/juice (if age-appropriate), use a straw/dropper at back of mouth, and expect dark stools",
-            "isCorrect": false,
-            "rationale": "Enhances absorption and protects teeth; dark stools are expected."
-          },
-          {
-            "text": "Administer with whole cow's milk",
-            "isCorrect": false,
-            "rationale": "Calcium inhibits iron absorption."
-          },
-          {
-            "text": "Stop immediately if stools turn dark green/black",
-            "isCorrect": false,
-            "rationale": "Normal finding, not GI bleed by itself."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Iron-Deficiency Anemia in Children necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Stop immediately if stools turn dark green/black",
-            "isCorrect": false,
-            "rationale": "Normal finding, not GI bleed by itself."
-          },
-          {
-            "text": "Leave liquid iron uncapped within reach",
-            "isCorrect": false,
-            "rationale": "Iron toxicity is a leading pediatric poisoning risk."
-          },
-          {
-            "text": "Administer with whole cow's milk",
-            "isCorrect": false,
-            "rationale": "Calcium inhibits iron absorption."
-          },
-          {
-            "text": "Give with vitamin C/juice (if age-appropriate), use a straw/dropper at back of mouth, and expect dark stools",
-            "isCorrect": true,
-            "rationale": "Enhances absorption and protects teeth; dark stools are expected."
-          }
-        ]
-      }
+   }
+  ]
+ },
+ {
+  "topic": "Prelabor Rupture of Membranes (PROM / PPROM)",
+  "stemTemplate": "A {age}-year-old G1P0 at 35 weeks AOG in {barangay} reports a gush of clear fluid 6 hours ago without regular contractions.",
+  "items": [
+   {
+    "stem": "In Prelabor Rupture of Membranes (PROM / PPROM), which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Perform frequent digital cervical exams every 15 minutes",
+      "isCorrect": false,
+      "rationale": "Increases ascending chorioamnionitis risk."
+     },
+     {
+      "text": "Insert an indwelling Foley catheter for routine bedrest",
+      "isCorrect": false,
+      "rationale": "Unnecessary without specific indication; adds UTI risk."
+     },
+     {
+      "text": "Administer oral oxytocin without provider orders",
+      "isCorrect": false,
+      "rationale": "Outside independent nursing scope."
+     },
+     {
+      "text": "Assess fetal heart rate baseline and variability to rule out umbilical cord prolapse",
+      "isCorrect": true,
+      "rationale": "Cord prolapse is an acute hypoxia risk after membrane rupture."
+     }
     ]
-  },
-  {
-    "topic": "Hospitalized Child & Separation Anxiety",
-    "stemTemplate": "A {age}-month-old toddler in {barangay} is admitted for observation and cries inconsolably whenever parents leave.",
-    "items": [
-      {
-        "stem": "In Hospitalized Child & Separation Anxiety, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Tell parents to sneak out while the child sleeps",
-            "isCorrect": false,
-            "rationale": "Worsens distrust and anxiety."
-          },
-          {
-            "text": "Discourage comfort objects from home",
-            "isCorrect": false,
-            "rationale": "Transitional objects soothe toddlers."
-          },
-          {
-            "text": "Use medical jargon to distract the toddler",
-            "isCorrect": false,
-            "rationale": "Increases fear."
-          },
-          {
-            "text": "Encourage rooming-in/parental presence, maintain routines, and explain departures honestly without sneaking out",
-            "isCorrect": true,
-            "rationale": "Builds trust and reduces protest/despair behaviors."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Hospitalized Child & Separation Anxiety?",
-        "choices": [
-          {
-            "text": "Discourage comfort objects from home",
-            "isCorrect": false,
-            "rationale": "Transitional objects soothe toddlers."
-          },
-          {
-            "text": "Use medical jargon to distract the toddler",
-            "isCorrect": false,
-            "rationale": "Increases fear."
-          },
-          {
-            "text": "Tell parents to sneak out while the child sleeps",
-            "isCorrect": true,
-            "rationale": "Worsens distrust and anxiety."
-          },
-          {
-            "text": "Encourage rooming-in/parental presence, maintain routines, and explain departures honestly without sneaking out",
-            "isCorrect": false,
-            "rationale": "Builds trust and reduces protest/despair behaviors."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Hospitalized Child & Separation Anxiety, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Use medical jargon to distract the toddler",
-            "isCorrect": false,
-            "rationale": "Increases fear."
-          },
-          {
-            "text": "Discourage comfort objects from home",
-            "isCorrect": true,
-            "rationale": "Transitional objects soothe toddlers."
-          },
-          {
-            "text": "Encourage rooming-in/parental presence, maintain routines, and explain departures honestly without sneaking out",
-            "isCorrect": false,
-            "rationale": "Builds trust and reduces protest/despair behaviors."
-          },
-          {
-            "text": "Tell parents to sneak out while the child sleeps",
-            "isCorrect": false,
-            "rationale": "Worsens distrust and anxiety."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Hospitalized Child & Separation Anxiety management?",
-        "choices": [
-          {
-            "text": "Use medical jargon to distract the toddler",
-            "isCorrect": true,
-            "rationale": "Increases fear."
-          },
-          {
-            "text": "Encourage rooming-in/parental presence, maintain routines, and explain departures honestly without sneaking out",
-            "isCorrect": false,
-            "rationale": "Builds trust and reduces protest/despair behaviors."
-          },
-          {
-            "text": "Tell parents to sneak out while the child sleeps",
-            "isCorrect": false,
-            "rationale": "Worsens distrust and anxiety."
-          },
-          {
-            "text": "Discourage comfort objects from home",
-            "isCorrect": false,
-            "rationale": "Transitional objects soothe toddlers."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Hospitalized Child & Separation Anxiety necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Discourage comfort objects from home",
-            "isCorrect": false,
-            "rationale": "Transitional objects soothe toddlers."
-          },
-          {
-            "text": "Use medical jargon to distract the toddler",
-            "isCorrect": false,
-            "rationale": "Increases fear."
-          },
-          {
-            "text": "Tell parents to sneak out while the child sleeps",
-            "isCorrect": false,
-            "rationale": "Worsens distrust and anxiety."
-          },
-          {
-            "text": "Encourage rooming-in/parental presence, maintain routines, and explain departures honestly without sneaking out",
-            "isCorrect": true,
-            "rationale": "Builds trust and reduces protest/despair behaviors."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which action helps lower the risk of ascending infection?",
+    "choices": [
+     {
+      "text": "Limit digital cervical examinations",
+      "isCorrect": true,
+      "rationale": "Each examination can introduce organisms."
+     },
+     {
+      "text": "Examine the cervix every hour",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Each examination can introduce organisms."
+     },
+     {
+      "text": "Encourage tampon use",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Each examination can introduce organisms."
+     },
+     {
+      "text": "Delay temperature checks",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Each examination can introduce organisms."
+     }
     ]
-  },
-  {
-    "topic": "Adolescent Health & Confidentiality",
-    "stemTemplate": "A {age}-year-old adolescent in {barangay} visits the clinic alone asking about nutrition, sleep, and mood.",
-    "items": [
-      {
-        "stem": "In Adolescent Health & Confidentiality, which assessment finding requires the nurse's immediate priority attention?",
-        "choices": [
-          {
-            "text": "Share all disclosed concerns with parents automatically",
-            "isCorrect": false,
-            "rationale": "Erodes trust unless safety requires disclosure."
-          },
-          {
-            "text": "Promise absolute secrecy even if suicidal",
-            "isCorrect": false,
-            "rationale": "Unsafe and legally/ethically incorrect."
-          },
-          {
-            "text": "Conduct the entire history strictly through the parent",
-            "isCorrect": false,
-            "rationale": "Limits adolescent autonomy."
-          },
-          {
-            "text": "Explain confidentiality limits clearly (safety/abuse/self-harm) and interview part of the visit privately",
-            "isCorrect": true,
-            "rationale": "Promotes honest disclosure while upholding ethical/legal duties."
-          }
-        ]
-      },
-      {
-        "stem": "Which nursing intervention is MOST appropriate first for a client with Adolescent Health & Confidentiality?",
-        "choices": [
-          {
-            "text": "Promise absolute secrecy even if suicidal",
-            "isCorrect": false,
-            "rationale": "Unsafe and legally/ethically incorrect."
-          },
-          {
-            "text": "Conduct the entire history strictly through the parent",
-            "isCorrect": false,
-            "rationale": "Limits adolescent autonomy."
-          },
-          {
-            "text": "Share all disclosed concerns with parents automatically",
-            "isCorrect": true,
-            "rationale": "Erodes trust unless safety requires disclosure."
-          },
-          {
-            "text": "Explain confidentiality limits clearly (safety/abuse/self-harm) and interview part of the visit privately",
-            "isCorrect": false,
-            "rationale": "Promotes honest disclosure while upholding ethical/legal duties."
-          }
-        ]
-      },
-      {
-        "stem": "During ongoing care for Adolescent Health & Confidentiality, which safety precaution should the nurse verify?",
-        "choices": [
-          {
-            "text": "Conduct the entire history strictly through the parent",
-            "isCorrect": false,
-            "rationale": "Limits adolescent autonomy."
-          },
-          {
-            "text": "Promise absolute secrecy even if suicidal",
-            "isCorrect": true,
-            "rationale": "Unsafe and legally/ethically incorrect."
-          },
-          {
-            "text": "Explain confidentiality limits clearly (safety/abuse/self-harm) and interview part of the visit privately",
-            "isCorrect": false,
-            "rationale": "Promotes honest disclosure while upholding ethical/legal duties."
-          },
-          {
-            "text": "Share all disclosed concerns with parents automatically",
-            "isCorrect": false,
-            "rationale": "Erodes trust unless safety requires disclosure."
-          }
-        ]
-      },
-      {
-        "stem": "Which client/caregiver statement indicates effective understanding of Adolescent Health & Confidentiality management?",
-        "choices": [
-          {
-            "text": "Conduct the entire history strictly through the parent",
-            "isCorrect": true,
-            "rationale": "Limits adolescent autonomy."
-          },
-          {
-            "text": "Explain confidentiality limits clearly (safety/abuse/self-harm) and interview part of the visit privately",
-            "isCorrect": false,
-            "rationale": "Promotes honest disclosure while upholding ethical/legal duties."
-          },
-          {
-            "text": "Share all disclosed concerns with parents automatically",
-            "isCorrect": false,
-            "rationale": "Erodes trust unless safety requires disclosure."
-          },
-          {
-            "text": "Promise absolute secrecy even if suicidal",
-            "isCorrect": false,
-            "rationale": "Unsafe and legally/ethically incorrect."
-          }
-        ]
-      },
-      {
-        "stem": "Which complication cue in Adolescent Health & Confidentiality necessitates urgent escalation to the provider?",
-        "choices": [
-          {
-            "text": "Promise absolute secrecy even if suicidal",
-            "isCorrect": false,
-            "rationale": "Unsafe and legally/ethically incorrect."
-          },
-          {
-            "text": "Conduct the entire history strictly through the parent",
-            "isCorrect": false,
-            "rationale": "Limits adolescent autonomy."
-          },
-          {
-            "text": "Share all disclosed concerns with parents automatically",
-            "isCorrect": false,
-            "rationale": "Erodes trust unless safety requires disclosure."
-          },
-          {
-            "text": "Explain confidentiality limits clearly (safety/abuse/self-harm) and interview part of the visit privately",
-            "isCorrect": true,
-            "rationale": "Promotes honest disclosure while upholding ethical/legal duties."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which finding most suggests intraamniotic infection?",
+    "choices": [
+     {
+      "text": "Maternal fever with fetal tachycardia",
+      "isCorrect": true,
+      "rationale": "Fever and fetal tachycardia point to infection."
+     },
+     {
+      "text": "Clear odorless fluid",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fever and fetal tachycardia point to infection."
+     },
+     {
+      "text": "Normal maternal pulse",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fever and fetal tachycardia point to infection."
+     },
+     {
+      "text": "Fetal heart rate of 140",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fever and fetal tachycardia point to infection."
+     }
     ]
-  },
-  {
-    "topic": "Twin Gestation & Multiple Birth Surveillance",
-    "stemTemplate": "A {age}-year-old G2P1 at 31 weeks AOG in {barangay} carrying dichorionic diamniotic twins presents with shortness of breath and fundal height of 38 cm.",
-    "items": [
-      {
-        "stem": "Which antenatal complication is MORE common in multifetal gestation than singleton pregnancy?",
-        "choices": [
-          {
-            "text": "Preterm labor, gestational hypertension/preeclampsia, and anemia",
-            "isCorrect": true,
-            "rationale": "Increased uterine distension and placental mass elevate these risks."
-          },
-          {
-            "text": "Post-term gestation beyond 43 weeks",
-            "isCorrect": false,
-            "rationale": "Twins typically deliver earlier than term."
-          },
-          {
-            "text": "Complete absence of iron needs",
-            "isCorrect": false,
-            "rationale": "Iron requirements are higher."
-          },
-          {
-            "text": "Lower risk of postpartum hemorrhage",
-            "isCorrect": false,
-            "rationale": "Overdistension raises PPH risk."
-          }
-        ]
-      },
-      {
-        "stem": "During intrapartum monitoring of twins, what is a key nursing priority?",
-        "choices": [
-          {
-            "text": "Monitor both fetal heart rates simultaneously using separate transducers/channels",
-            "isCorrect": true,
-            "rationale": "Ensures each twin's baseline and decelerations are distinguished."
-          },
-          {
-            "text": "Use a single sensor for both fetuses",
-            "isCorrect": false,
-            "rationale": "Cannot reliably separate Twin A and Twin B."
-          },
-          {
-            "text": "Skip continuous monitoring in active labor",
-            "isCorrect": false,
-            "rationale": "Unsafe."
-          },
-          {
-            "text": "Delay IV access until after delivery",
-            "isCorrect": false,
-            "rationale": "Establish early for PPH/anesthesia readiness."
-          }
-        ]
-      },
-      {
-        "stem": "After Twin A delivers vaginally, what happens to the fundal height and next step?",
-        "choices": [
-          {
-            "text": "Fundus drops and palpation/ultrasound confirms Twin B's lie and presentation before continuing",
-            "isCorrect": true,
-            "rationale": "Malpresentation or cord prolapse can occur after Twin A's birth."
-          },
-          {
-            "text": "Discharge mother immediately",
-            "isCorrect": false,
-            "rationale": "Twin B still requires delivery."
-          },
-          {
-            "text": "Apply heavy fundal pressure before checking lie",
-            "isCorrect": false,
-            "rationale": "Unsafe."
-          },
-          {
-            "text": "Withhold uterotonics until both placentas are out",
-            "isCorrect": false,
-            "rationale": "Follow active management protocol."
-          }
-        ]
-      },
-      {
-        "stem": "Why is postpartum hemorrhage risk especially high after twin delivery?",
-        "choices": [
-          {
-            "text": "Uterine overdistension impairs post-delivery contraction (atony)",
-            "isCorrect": true,
-            "rationale": "Requires close fundal checks and uterotonic readiness."
-          },
-          {
-            "text": "Lower blood volume during pregnancy",
-            "isCorrect": false,
-            "rationale": "Plasma volume expansion is greater."
-          },
-          {
-            "text": "Absence of placental site",
-            "isCorrect": false,
-            "rationale": "Larger placental bed."
-          },
-          {
-            "text": "Faster involution",
-            "isCorrect": false,
-            "rationale": "Incorrect."
-          }
-        ]
-      },
-      {
-        "stem": "Which feeding support helps mothers nursing twins?",
-        "choices": [
-          {
-            "text": "Tandem feeding positions (e.g., double football hold), hydration, and realistic support",
-            "isCorrect": true,
-            "rationale": "Saves time and stimulates milk supply efficiently."
-          },
-          {
-            "text": "Telling her twins cannot be exclusively breastfed",
-            "isCorrect": false,
-            "rationale": "Many mothers successfully breastfeed multiples."
-          },
-          {
-            "text": "Strict fluid restriction",
-            "isCorrect": false,
-            "rationale": "Impairs maternal comfort."
-          },
-          {
-            "text": "Avoiding skin-to-skin",
-            "isCorrect": false,
-            "rationale": "Beneficial for both infants."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which statement shows correct understanding?",
+    "choices": [
+     {
+      "text": "\"I will report fever or foul-smelling fluid.\"",
+      "isCorrect": true,
+      "rationale": "These signs need prompt evaluation; nothing should enter the vagina."
+     },
+     {
+      "text": "\"I can have intercourse as usual.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These signs need prompt evaluation; nothing should enter the vagina."
+     },
+     {
+      "text": "\"I will use tampons for the leaking.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These signs need prompt evaluation; nothing should enter the vagina."
+     },
+     {
+      "text": "\"Green fluid is expected.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These signs need prompt evaluation; nothing should enter the vagina."
+     }
     ]
-  },
-  {
-    "topic": "Pediatric Foreign Body Aspiration & Airway Emergencies",
-    "stemTemplate": "In {barangay}, a {age}-month-old toddler suddenly chokes while eating peanuts, then develops persistent coughing and unilateral wheezing.",
-    "items": [
-      {
-        "stem": "Which immediate action is indicated for a conscious toddler with severe airway obstruction (ineffective cough/inability to speak)?",
-        "choices": [
-          {
-            "text": "Perform age-appropriate back blows and chest thrusts (or abdominal thrusts if >1 year per BLS)",
-            "isCorrect": true,
-            "rationale": "Relieves complete foreign-body obstruction."
-          },
-          {
-            "text": "Blind finger sweep into the throat",
-            "isCorrect": false,
-            "rationale": "Can push the object deeper into the larynx."
-          },
-          {
-            "text": "Offer water to wash it down",
-            "isCorrect": false,
-            "rationale": "Aspiration risk."
-          },
-          {
-            "text": "Wait 30 minutes to see if it passes",
-            "isCorrect": false,
-            "rationale": "Fatal delay."
-          }
-        ]
-      },
-      {
-        "stem": "Why can a retained bronchial foreign body cause unilateral wheezing or air trapping?",
-        "choices": [
-          {
-            "text": "Partial ball-valve obstruction traps air distal to the object",
-            "isCorrect": true,
-            "rationale": "Produces asymmetric breath sounds or hyperinflation on chest X-ray."
-          },
-          {
-            "text": "Complete bilateral lung collapse only",
-            "isCorrect": false,
-            "rationale": "Less typical initially."
-          },
-          {
-            "text": "Normal symmetric aeration",
-            "isCorrect": false,
-            "rationale": "Unlikely."
-          },
-          {
-            "text": "Isolated skin rash",
-            "isCorrect": false,
-            "rationale": "Unrelated."
-          }
-        ]
-      },
-      {
-        "stem": "Which definitive procedure removes a confirmed lower-airway foreign body?",
-        "choices": [
-          {
-            "text": "Rigid bronchoscopy under general anesthesia",
-            "isCorrect": true,
-            "rationale": "Allows controlled extraction and airway protection."
-          },
-          {
-            "text": "Routine oral antibiotics alone",
-            "isCorrect": false,
-            "rationale": "Does not remove mechanical obstruction."
-          },
-          {
-            "text": "Laxative therapy",
-            "isCorrect": false,
-            "rationale": "Ineffective."
-          },
-          {
-            "text": "Chest physiotherapy at home without evaluation",
-            "isCorrect": false,
-            "rationale": "Can dislodge into central airway."
-          }
-        ]
-      },
-      {
-        "stem": "Which food/item safety rule prevents aspiration in children under 4 years?",
-        "choices": [
-          {
-            "text": "Avoid whole nuts, hard candies, popcorn, and small coins; supervise meals seated",
-            "isCorrect": true,
-            "rationale": "Reduces choking hazards."
-          },
-          {
-            "text": "Allow running while eating grapes",
-            "isCorrect": false,
-            "rationale": "High choking risk."
-          },
-          {
-            "text": "Give balloons as infant toys",
-            "isCorrect": false,
-            "rationale": "Suffocation hazard."
-          },
-          {
-            "text": "Serve uncut whole hot dogs",
-            "isCorrect": false,
-            "rationale": "Classic airway plug."
-          }
-        ]
-      },
-      {
-        "stem": "After successful removal, which post-procedure assessment is essential?",
-        "choices": [
-          {
-            "text": "Airway patency, breath sounds, SpO2, stridor/edema signs, and gag reflex before feeds",
-            "isCorrect": true,
-            "rationale": "Monitors for post-instrumentation airway swelling."
-          },
-          {
-            "text": "Immediate discharge without vitals",
-            "isCorrect": false,
-            "rationale": "Unsafe."
-          },
-          {
-            "text": "Skip oxygen monitoring",
-            "isCorrect": false,
-            "rationale": "Required."
-          },
-          {
-            "text": "Ignore hoarseness",
-            "isCorrect": false,
-            "rationale": "Can signal laryngeal edema."
-          }
-        ]
-      }
+   },
+   {
+    "stem": "Which complication cue in Prelabor Rupture of Membranes (PROM / PPROM) necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Insert an indwelling Foley catheter for routine bedrest",
+      "isCorrect": false,
+      "rationale": "Unnecessary without specific indication; adds UTI risk."
+     },
+     {
+      "text": "Administer oral oxytocin without provider orders",
+      "isCorrect": false,
+      "rationale": "Outside independent nursing scope."
+     },
+     {
+      "text": "Perform frequent digital cervical exams every 15 minutes",
+      "isCorrect": false,
+      "rationale": "Increases ascending chorioamnionitis risk."
+     },
+     {
+      "text": "Assess fetal heart rate baseline and variability to rule out umbilical cord prolapse",
+      "isCorrect": true,
+      "rationale": "Cord prolapse is an acute hypoxia risk after membrane rupture."
+     }
     ]
-  }
+   }
+  ]
+ },
+ {
+  "topic": "Oxytocin Augmentation & Uterine Tachysystole",
+  "stemTemplate": "A {age}-year-old G2P1 in {barangay} is receiving IV oxytocin augmentation; contractions now occur every 90 seconds lasting 95 seconds.",
+  "items": [
+   {
+    "stem": "In Oxytocin Augmentation & Uterine Tachysystole, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Increase the oxytocin rate to hasten delivery",
+      "isCorrect": false,
+      "rationale": "Worsens tachysystole and fetal acidemia."
+     },
+     {
+      "text": "Ambulate the patient around the hallway",
+      "isCorrect": false,
+      "rationale": "Unsafe during tachysystole."
+     },
+     {
+      "text": "Administer an opioid analgesic bolus",
+      "isCorrect": false,
+      "rationale": "Does not resolve uterine hyperstimulation."
+     },
+     {
+      "text": "Discontinue/stop the IV oxytocin infusion immediately",
+      "isCorrect": true,
+      "rationale": "Stops excessive uterine stimulation and restores placental perfusion."
+     }
+    ]
+   },
+   {
+    "stem": "After stopping oxytocin, which action supports fetal oxygenation?",
+    "choices": [
+     {
+      "text": "Turn her to a lateral position",
+      "isCorrect": true,
+      "rationale": "Side lying improves uteroplacental blood flow."
+     },
+     {
+      "text": "Place her flat on her back",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Side lying improves uteroplacental blood flow."
+     },
+     {
+      "text": "Encourage continuous pushing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Side lying improves uteroplacental blood flow."
+     },
+     {
+      "text": "Restart the drip at a higher rate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Side lying improves uteroplacental blood flow."
+     }
+    ]
+   },
+   {
+    "stem": "Which contraction pattern defines tachysystole?",
+    "choices": [
+     {
+      "text": "More than 5 contractions in 10 minutes, averaged over 30 minutes",
+      "isCorrect": true,
+      "rationale": "This is the standard definition."
+     },
+     {
+      "text": "2 contractions in 10 minutes",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This is the standard definition."
+     },
+     {
+      "text": "3 contractions in 10 minutes",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This is the standard definition."
+     },
+     {
+      "text": "1 contraction every 5 minutes",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This is the standard definition."
+     }
+    ]
+   },
+   {
+    "stem": "Which drug may be ordered if tachysystole persists with an abnormal fetal tracing?",
+    "choices": [
+     {
+      "text": "Terbutaline",
+      "isCorrect": true,
+      "rationale": "Terbutaline relaxes the uterus; the others stimulate it."
+     },
+     {
+      "text": "Methylergonovine",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Terbutaline relaxes the uterus; the others stimulate it."
+     },
+     {
+      "text": "Carboprost",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Terbutaline relaxes the uterus; the others stimulate it."
+     },
+     {
+      "text": "Misoprostol",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Terbutaline relaxes the uterus; the others stimulate it."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Oxytocin Augmentation & Uterine Tachysystole necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Ambulate the patient around the hallway",
+      "isCorrect": false,
+      "rationale": "Unsafe during tachysystole."
+     },
+     {
+      "text": "Administer an opioid analgesic bolus",
+      "isCorrect": false,
+      "rationale": "Does not resolve uterine hyperstimulation."
+     },
+     {
+      "text": "Increase the oxytocin rate to hasten delivery",
+      "isCorrect": false,
+      "rationale": "Worsens tachysystole and fetal acidemia."
+     },
+     {
+      "text": "Discontinue/stop the IV oxytocin infusion immediately",
+      "isCorrect": true,
+      "rationale": "Stops excessive uterine stimulation and restores placental perfusion."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Epidural Analgesia & Intrapartum Care",
+  "stemTemplate": "A {age}-year-old primigravida in {barangay} receives lumbar epidural analgesia for active labor pain.",
+  "items": [
+   {
+    "stem": "In Epidural Analgesia & Intrapartum Care, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Severe postpartum hemorrhage",
+      "isCorrect": false,
+      "rationale": "Not an immediate block effect."
+     },
+     {
+      "text": "Hyperthermia above 40°C from local anesthetic",
+      "isCorrect": false,
+      "rationale": "Infection/epidural fever is evaluated separately."
+     },
+     {
+      "text": "Acute laryngeal stridor",
+      "isCorrect": false,
+      "rationale": "Unrelated to lumbar epidural."
+     },
+     {
+      "text": "Maternal hypotension from sympathetic blockade",
+      "isCorrect": true,
+      "rationale": "Requires lateral positioning, IV fluid bolus, and BP monitoring."
+     }
+    ]
+   },
+   {
+    "stem": "What should be done before and after the epidural to reduce hypotension?",
+    "choices": [
+     {
+      "text": "Monitor BP often and give IV fluids as ordered",
+      "isCorrect": true,
+      "rationale": "Sympathetic block can drop blood pressure."
+     },
+     {
+      "text": "Restrict all IV fluids",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Sympathetic block can drop blood pressure."
+     },
+     {
+      "text": "Keep her flat on her back",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Sympathetic block can drop blood pressure."
+     },
+     {
+      "text": "Check BP only after birth",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Sympathetic block can drop blood pressure."
+     }
+    ]
+   },
+   {
+    "stem": "Which need should the nurse check regularly during epidural analgesia?",
+    "choices": [
+     {
+      "text": "Bladder distention",
+      "isCorrect": true,
+      "rationale": "Reduced sensation can cause urinary retention."
+     },
+     {
+      "text": "Hearing acuity",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Reduced sensation can cause urinary retention."
+     },
+     {
+      "text": "Visual fields",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Reduced sensation can cause urinary retention."
+     },
+     {
+      "text": "Skin turgor of the scalp",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Reduced sensation can cause urinary retention."
+     }
+    ]
+   },
+   {
+    "stem": "Which report from her needs immediate action?",
+    "choices": [
+     {
+      "text": "\"I feel dizzy and my lips and tongue are numb.\"",
+      "isCorrect": true,
+      "rationale": "These can signal hypotension or anesthetic toxicity."
+     },
+     {
+      "text": "\"My legs feel warm and heavy.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These can signal hypotension or anesthetic toxicity."
+     },
+     {
+      "text": "\"The pain is much less.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These can signal hypotension or anesthetic toxicity."
+     },
+     {
+      "text": "\"I feel some pressure.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These can signal hypotension or anesthetic toxicity."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Epidural Analgesia & Intrapartum Care necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Hyperthermia above 40°C from local anesthetic",
+      "isCorrect": false,
+      "rationale": "Infection/epidural fever is evaluated separately."
+     },
+     {
+      "text": "Acute laryngeal stridor",
+      "isCorrect": false,
+      "rationale": "Unrelated to lumbar epidural."
+     },
+     {
+      "text": "Severe postpartum hemorrhage",
+      "isCorrect": false,
+      "rationale": "Not an immediate block effect."
+     },
+     {
+      "text": "Maternal hypotension from sympathetic blockade",
+      "isCorrect": true,
+      "rationale": "Requires lateral positioning, IV fluid bolus, and BP monitoring."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Shoulder Dystocia & Obstetric Maneuvers",
+  "stemTemplate": "During a delivery in {barangay} for a {age}-year-old G3P2, the fetal head delivers but retracts against the perineum (turtle sign).",
+  "items": [
+   {
+    "stem": "In Shoulder Dystocia & Obstetric Maneuvers, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Fundal pressure applied firmly from above",
+      "isCorrect": false,
+      "rationale": "Impacts the shoulder further and risks uterine rupture."
+     },
+     {
+      "text": "Gentle traction on the fetal head and neck",
+      "isCorrect": false,
+      "rationale": "Risks brachial plexus (Erb-Duchenne) injury."
+     },
+     {
+      "text": "Immediate maternal ambulation",
+      "isCorrect": false,
+      "rationale": "Impossible and unsafe."
+     },
+     {
+      "text": "McRoberts maneuver (hyperflexing maternal legs) with suprapubic pressure",
+      "isCorrect": true,
+      "rationale": "Widens pelvic outlet and frees the anterior shoulder."
+     }
+    ]
+   },
+   {
+    "stem": "Which action is contraindicated during shoulder dystocia?",
+    "choices": [
+     {
+      "text": "Fundal pressure",
+      "isCorrect": true,
+      "rationale": "Fundal pressure wedges the shoulder further and can injure."
+     },
+     {
+      "text": "McRoberts maneuver",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fundal pressure wedges the shoulder further and can injure."
+     },
+     {
+      "text": "Suprapubic pressure",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fundal pressure wedges the shoulder further and can injure."
+     },
+     {
+      "text": "Calling for more help",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Fundal pressure wedges the shoulder further and can injure."
+     }
+    ]
+   },
+   {
+    "stem": "What should the nurse record carefully?",
+    "choices": [
+     {
+      "text": "Time of head delivery and each maneuver used",
+      "isCorrect": true,
+      "rationale": "Accurate timing guides care and documentation."
+     },
+     {
+      "text": "Only the baby's sex",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Accurate timing guides care and documentation."
+     },
+     {
+      "text": "The visitor list",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Accurate timing guides care and documentation."
+     },
+     {
+      "text": "The mother's last meal only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Accurate timing guides care and documentation."
+     }
+    ]
+   },
+   {
+    "stem": "Which newborn injury should be checked for afterward?",
+    "choices": [
+     {
+      "text": "Brachial plexus injury or clavicle fracture",
+      "isCorrect": true,
+      "rationale": "These are known complications."
+     },
+     {
+      "text": "Hip dysplasia from birth order",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These are known complications."
+     },
+     {
+      "text": "Cleft palate",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These are known complications."
+     },
+     {
+      "text": "Umbilical hernia",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These are known complications."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Shoulder Dystocia & Obstetric Maneuvers necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Gentle traction on the fetal head and neck",
+      "isCorrect": false,
+      "rationale": "Risks brachial plexus (Erb-Duchenne) injury."
+     },
+     {
+      "text": "Immediate maternal ambulation",
+      "isCorrect": false,
+      "rationale": "Impossible and unsafe."
+     },
+     {
+      "text": "Fundal pressure applied firmly from above",
+      "isCorrect": false,
+      "rationale": "Impacts the shoulder further and risks uterine rupture."
+     },
+     {
+      "text": "McRoberts maneuver (hyperflexing maternal legs) with suprapubic pressure",
+      "isCorrect": true,
+      "rationale": "Widens pelvic outlet and frees the anterior shoulder."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Cesarean Birth Pre-Op & Post-Op Care",
+  "stemTemplate": "A {age}-year-old G1P0 in {barangay} is scheduled for a cesarean birth due to arrest of dilation.",
+  "items": [
+   {
+    "stem": "In Cesarean Birth Pre-Op & Post-Op Care, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Encourage a heavy meal 1 hour pre-op",
+      "isCorrect": false,
+      "rationale": "Increases aspiration risk."
+     },
+     {
+      "text": "Skip Foley catheterization",
+      "isCorrect": false,
+      "rationale": "Bladder distension impairs surgical exposure and uterine tone."
+     },
+     {
+      "text": "Withhold preoperative antibiotics",
+      "isCorrect": false,
+      "rationale": "Increases surgical site infection risk."
+     },
+     {
+      "text": "Adhere to NPO guidelines and administer ordered non-particulate antacid/prophylaxis",
+      "isCorrect": true,
+      "rationale": "Protects airway during regional or general anesthesia."
+     }
+    ]
+   },
+   {
+    "stem": "Which is appropriate just before the cesarean?",
+    "choices": [
+     {
+      "text": "Give the ordered prophylactic antibiotic",
+      "isCorrect": true,
+      "rationale": "Antibiotics before incision lower infection risk."
+     },
+     {
+      "text": "Offer a full meal",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Antibiotics before incision lower infection risk."
+     },
+     {
+      "text": "Remove the IV line",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Antibiotics before incision lower infection risk."
+     },
+     {
+      "text": "Skip the consent check",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Antibiotics before incision lower infection risk."
+     }
+    ]
+   },
+   {
+    "stem": "Which position or action prevents supine hypotension on the table?",
+    "choices": [
+     {
+      "text": "Left uterine displacement with a wedge",
+      "isCorrect": true,
+      "rationale": "Displacing the uterus relieves vena cava pressure."
+     },
+     {
+      "text": "Lying completely flat",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Displacing the uterus relieves vena cava pressure."
+     },
+     {
+      "text": "Trendelenburg with legs crossed",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Displacing the uterus relieves vena cava pressure."
+     },
+     {
+      "text": "Sitting with legs dangling throughout",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Displacing the uterus relieves vena cava pressure."
+     }
+    ]
+   },
+   {
+    "stem": "Which postoperative statement shows understanding?",
+    "choices": [
+     {
+      "text": "\"I will support my incision when I cough and walk early.\"",
+      "isCorrect": true,
+      "rationale": "Splinting and early ambulation prevent complications."
+     },
+     {
+      "text": "\"I will stay in bed for a week.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Splinting and early ambulation prevent complications."
+     },
+     {
+      "text": "\"I will avoid deep breathing.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Splinting and early ambulation prevent complications."
+     },
+     {
+      "text": "\"A swollen painful calf is expected.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Splinting and early ambulation prevent complications."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Cesarean Birth Pre-Op & Post-Op Care necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Skip Foley catheterization",
+      "isCorrect": false,
+      "rationale": "Bladder distension impairs surgical exposure and uterine tone."
+     },
+     {
+      "text": "Withhold preoperative antibiotics",
+      "isCorrect": false,
+      "rationale": "Increases surgical site infection risk."
+     },
+     {
+      "text": "Encourage a heavy meal 1 hour pre-op",
+      "isCorrect": false,
+      "rationale": "Increases aspiration risk."
+     },
+     {
+      "text": "Adhere to NPO guidelines and administer ordered non-particulate antacid/prophylaxis",
+      "isCorrect": true,
+      "rationale": "Protects airway during regional or general anesthesia."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Postpartum Depression & Maternity Blues",
+  "stemTemplate": "At a {barangay} postnatal visit, a {age}-year-old mother 5 weeks postpartum reports insomnia, tearfulness, guilt, and difficulty bonding.",
+  "items": [
+   {
+    "stem": "In Postpartum Depression & Maternity Blues, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Brief tearfulness on day 3 that resolves by day 7",
+      "isCorrect": false,
+      "rationale": "Classic maternity blues."
+     },
+     {
+      "text": "Visual hallucinations with command voices",
+      "isCorrect": false,
+      "rationale": "Indicates postpartum psychosis—a psychiatric emergency."
+     },
+     {
+      "text": "Normal lochia rubra tapering to serosa",
+      "isCorrect": false,
+      "rationale": "Expected physiologic involution."
+     },
+     {
+      "text": "Symptoms lasting >2 weeks with persistent insomnia, guilt, and impaired functioning",
+      "isCorrect": true,
+      "rationale": "Maternity blues peak around days 3–5 and resolve within 2 weeks."
+     }
+    ]
+   },
+   {
+    "stem": "Which finding most needs emergency action?",
+    "choices": [
+     {
+      "text": "Thoughts of harming herself or the baby",
+      "isCorrect": true,
+      "rationale": "Risk of harm is a psychiatric emergency."
+     },
+     {
+      "text": "Tiredness after night feeding",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Risk of harm is a psychiatric emergency."
+     },
+     {
+      "text": "Brief crying on day 3",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Risk of harm is a psychiatric emergency."
+     },
+     {
+      "text": "Worry about household chores",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Risk of harm is a psychiatric emergency."
+     }
+    ]
+   },
+   {
+    "stem": "Which question is most appropriate for the nurse to ask?",
+    "choices": [
+     {
+      "text": "\"Have you had thoughts of hurting yourself or your baby?\"",
+      "isCorrect": true,
+      "rationale": "Ask directly and without judgment."
+     },
+     {
+      "text": "\"Why aren't you happy with your baby?\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ask directly and without judgment."
+     },
+     {
+      "text": "\"You're fine, aren't you?\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ask directly and without judgment."
+     },
+     {
+      "text": "\"Can't you just sleep it off?\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Ask directly and without judgment."
+     }
+    ]
+   },
+   {
+    "stem": "Which statement shows understanding?",
+    "choices": [
+     {
+      "text": "\"This is treatable, and I will keep my follow-up.\"",
+      "isCorrect": true,
+      "rationale": "Treatment and follow-up are effective."
+     },
+     {
+      "text": "\"It means I am a bad mother.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Treatment and follow-up are effective."
+     },
+     {
+      "text": "\"It will surely vanish if I ignore it.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Treatment and follow-up are effective."
+     },
+     {
+      "text": "\"I should hide how I feel.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Treatment and follow-up are effective."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Postpartum Depression & Maternity Blues necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Visual hallucinations with command voices",
+      "isCorrect": false,
+      "rationale": "Indicates postpartum psychosis—a psychiatric emergency."
+     },
+     {
+      "text": "Normal lochia rubra tapering to serosa",
+      "isCorrect": false,
+      "rationale": "Expected physiologic involution."
+     },
+     {
+      "text": "Brief tearfulness on day 3 that resolves by day 7",
+      "isCorrect": false,
+      "rationale": "Classic maternity blues."
+     },
+     {
+      "text": "Symptoms lasting >2 weeks with persistent insomnia, guilt, and impaired functioning",
+      "isCorrect": true,
+      "rationale": "Maternity blues peak around days 3–5 and resolve within 2 weeks."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Neonatal Thermoregulation & Cold Stress",
+  "stemTemplate": "In {barangay}, a {age}-hour-old low-birth-weight newborn has cool extremities, lethargy, and tachypnea.",
+  "items": [
+   {
+    "stem": "In Neonatal Thermoregulation & Cold Stress, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Decreased respiratory rate below 20/min",
+      "isCorrect": false,
+      "rationale": "Tachypnea occurs initially to meet oxygen demand."
+     },
+     {
+      "text": "Hyperglycemia above 200 mg/dL",
+      "isCorrect": false,
+      "rationale": "Hypoglycemia is characteristic."
+     },
+     {
+      "text": "Immediate cessation of brown fat metabolism",
+      "isCorrect": false,
+      "rationale": "Brown fat is activated first."
+     },
+     {
+      "text": "Increased oxygen consumption and metabolic acidosis/hypoglycemia",
+      "isCorrect": true,
+      "rationale": "Non-shivering thermogenesis rapidly drains glucose and oxygen."
+     }
+    ]
+   },
+   {
+    "stem": "Which action should the nurse do first to warm the newborn?",
+    "choices": [
+     {
+      "text": "Dry and place skin-to-skin or under a radiant warmer",
+      "isCorrect": true,
+      "rationale": "Reducing heat loss comes first."
+     },
+     {
+      "text": "Give a cool bath",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Reducing heat loss comes first."
+     },
+     {
+      "text": "Leave uncovered for observation",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Reducing heat loss comes first."
+     },
+     {
+      "text": "Place near an open window",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Reducing heat loss comes first."
+     }
+    ]
+   },
+   {
+    "stem": "Which laboratory value should be checked promptly?",
+    "choices": [
+     {
+      "text": "Blood glucose",
+      "isCorrect": true,
+      "rationale": "Cold stress uses up glucose."
+     },
+     {
+      "text": "Serum cholesterol",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cold stress uses up glucose."
+     },
+     {
+      "text": "Prothrombin time only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cold stress uses up glucose."
+     },
+     {
+      "text": "Uric acid",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cold stress uses up glucose."
+     }
+    ]
+   },
+   {
+    "stem": "Which statement by a parent shows understanding?",
+    "choices": [
+     {
+      "text": "\"I will keep the head covered and the baby dry.\"",
+      "isCorrect": true,
+      "rationale": "These steps reduce heat loss."
+     },
+     {
+      "text": "\"I will bathe the baby in cool water.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These steps reduce heat loss."
+     },
+     {
+      "text": "\"I will remove layers when the feet feel cold.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These steps reduce heat loss."
+     },
+     {
+      "text": "\"I will let the baby sleep by the fan.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These steps reduce heat loss."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Neonatal Thermoregulation & Cold Stress necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Hyperglycemia above 200 mg/dL",
+      "isCorrect": false,
+      "rationale": "Hypoglycemia is characteristic."
+     },
+     {
+      "text": "Immediate cessation of brown fat metabolism",
+      "isCorrect": false,
+      "rationale": "Brown fat is activated first."
+     },
+     {
+      "text": "Decreased respiratory rate below 20/min",
+      "isCorrect": false,
+      "rationale": "Tachypnea occurs initially to meet oxygen demand."
+     },
+     {
+      "text": "Increased oxygen consumption and metabolic acidosis/hypoglycemia",
+      "isCorrect": true,
+      "rationale": "Non-shivering thermogenesis rapidly drains glucose and oxygen."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Neonatal Sepsis & Infection Surveillance",
+  "stemTemplate": "A {age}-day-old infant in {barangay} presents with temperature instability (35.8°C), poor feeding, irritability, and mottled skin.",
+  "items": [
+   {
+    "stem": "In Neonatal Sepsis & Infection Surveillance, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Delay antibiotics for 24 hours to observe fever trend",
+      "isCorrect": false,
+      "rationale": "Dangerous delay in neonates."
+     },
+     {
+      "text": "Place infant under a cooling fan",
+      "isCorrect": false,
+      "rationale": "Worsens thermal instability."
+     },
+     {
+      "text": "Feed full-volume formula immediately despite lethargy",
+      "isCorrect": false,
+      "rationale": "Aspiration and necrotizing enterocolitis risk."
+     },
+     {
+      "text": "Obtain blood/appropriate cultures as ordered and initiate prompt IV empiric antibiotics after notifying provider",
+      "isCorrect": true,
+      "rationale": "Early antimicrobials reduce mortality in neonatal sepsis."
+     }
+    ]
+   },
+   {
+    "stem": "Which should be done before the first antibiotic dose, without causing delay?",
+    "choices": [
+     {
+      "text": "Obtain blood cultures",
+      "isCorrect": true,
+      "rationale": "Cultures first improves identification of the organism."
+     },
+     {
+      "text": "Wait for culture results",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cultures first improves identification of the organism."
+     },
+     {
+      "text": "Give a full formula feed",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cultures first improves identification of the organism."
+     },
+     {
+      "text": "Bathe the infant",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Cultures first improves identification of the organism."
+     }
+    ]
+   },
+   {
+    "stem": "Which finding suggests the infant is deteriorating?",
+    "choices": [
+     {
+      "text": "Apnea with mottled cool skin",
+      "isCorrect": true,
+      "rationale": "Apnea and poor perfusion are danger signs."
+     },
+     {
+      "text": "Strong sucking reflex",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Apnea and poor perfusion are danger signs."
+     },
+     {
+      "text": "Pink warm extremities",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Apnea and poor perfusion are danger signs."
+     },
+     {
+      "text": "Steady temperature of 36.9 °C",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Apnea and poor perfusion are danger signs."
+     }
+    ]
+   },
+   {
+    "stem": "Which statement by a parent shows understanding?",
+    "choices": [
+     {
+      "text": "\"Poor feeding or unusual sleepiness needs urgent care.\"",
+      "isCorrect": true,
+      "rationale": "Signs in newborns are subtle and progress fast."
+     },
+     {
+      "text": "\"Newborns with infection always have high fever.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Signs in newborns are subtle and progress fast."
+     },
+     {
+      "text": "\"We can stop antibiotics once he feeds well.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Signs in newborns are subtle and progress fast."
+     },
+     {
+      "text": "\"We will wait a week before returning.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Signs in newborns are subtle and progress fast."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Neonatal Sepsis & Infection Surveillance necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Place infant under a cooling fan",
+      "isCorrect": false,
+      "rationale": "Worsens thermal instability."
+     },
+     {
+      "text": "Feed full-volume formula immediately despite lethargy",
+      "isCorrect": false,
+      "rationale": "Aspiration and necrotizing enterocolitis risk."
+     },
+     {
+      "text": "Delay antibiotics for 24 hours to observe fever trend",
+      "isCorrect": false,
+      "rationale": "Dangerous delay in neonates."
+     },
+     {
+      "text": "Obtain blood/appropriate cultures as ordered and initiate prompt IV empiric antibiotics after notifying provider",
+      "isCorrect": true,
+      "rationale": "Early antimicrobials reduce mortality in neonatal sepsis."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Bronchiolitis & RSV Care in Infants",
+  "stemTemplate": "A {age}-month-old infant in {barangay} presents with nasal congestion, wheezing, tachypnea, and poor oral intake during winter/rainy season.",
+  "items": [
+   {
+    "stem": "In Bronchiolitis & RSV Care in Infants, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Routine chest percussion physiotherapy",
+      "isCorrect": false,
+      "rationale": "Not recommended and can distress the infant."
+     },
+     {
+      "text": "Antibiotics on admission for all cases",
+      "isCorrect": false,
+      "rationale": "RSV is viral; antibiotics are only for secondary bacterial infection."
+     },
+     {
+      "text": "Supine flat positioning after feeds",
+      "isCorrect": false,
+      "rationale": "Increases reflux/aspiration risk."
+     },
+     {
+      "text": "Gentle nasal saline drops with bulb/suction clearance before feeds and rest",
+      "isCorrect": true,
+      "rationale": "Infants are obligate nose breathers; clearing secretions aids breathing and feeding."
+     }
+    ]
+   },
+   {
+    "stem": "What should be done before feeds for a congested infant?",
+    "choices": [
+     {
+      "text": "Saline drops and gentle nasal suction",
+      "isCorrect": true,
+      "rationale": "Clear nasal passages improve feeding."
+     },
+     {
+      "text": "Chest percussion",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Clear nasal passages improve feeding."
+     },
+     {
+      "text": "Lay the infant flat",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Clear nasal passages improve feeding."
+     },
+     {
+      "text": "Give a cough syrup",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Clear nasal passages improve feeding."
+     }
+    ]
+   },
+   {
+    "stem": "Which precaution limits spread of RSV?",
+    "choices": [
+     {
+      "text": "Hand hygiene with contact precautions",
+      "isCorrect": true,
+      "rationale": "RSV spreads by contact and droplets."
+     },
+     {
+      "text": "No precautions are needed",
+      "isCorrect": false,
+      "rationale": "Not the best answer. RSV spreads by contact and droplets."
+     },
+     {
+      "text": "Sharing toys between cribs",
+      "isCorrect": false,
+      "rationale": "Not the best answer. RSV spreads by contact and droplets."
+     },
+     {
+      "text": "Airborne isolation only for visitors",
+      "isCorrect": false,
+      "rationale": "Not the best answer. RSV spreads by contact and droplets."
+     }
+    ]
+   },
+   {
+    "stem": "Which statement shows the parent understands when to return?",
+    "choices": [
+     {
+      "text": "\"I will return if breathing is hard or wet diapers drop.\"",
+      "isCorrect": true,
+      "rationale": "Distress and dehydration need urgent care."
+     },
+     {
+      "text": "\"Pauses in breathing are normal.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Distress and dehydration need urgent care."
+     },
+     {
+      "text": "\"I will give honey for the cough.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Distress and dehydration need urgent care."
+     },
+     {
+      "text": "\"Antibiotics always cure this.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Distress and dehydration need urgent care."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Bronchiolitis & RSV Care in Infants necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Antibiotics on admission for all cases",
+      "isCorrect": false,
+      "rationale": "RSV is viral; antibiotics are only for secondary bacterial infection."
+     },
+     {
+      "text": "Supine flat positioning after feeds",
+      "isCorrect": false,
+      "rationale": "Increases reflux/aspiration risk."
+     },
+     {
+      "text": "Routine chest percussion physiotherapy",
+      "isCorrect": false,
+      "rationale": "Not recommended and can distress the infant."
+     },
+     {
+      "text": "Gentle nasal saline drops with bulb/suction clearance before feeds and rest",
+      "isCorrect": true,
+      "rationale": "Infants are obligate nose breathers; clearing secretions aids breathing and feeding."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pediatric Asthma Action Plan & Inhaler Technique",
+  "stemTemplate": "A {age}-year-old child in {barangay} with persistent asthma is seen for follow-up with a spacer and metered-dose inhaler.",
+  "items": [
+   {
+    "stem": "In Pediatric Asthma Action Plan & Inhaler Technique, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Use the inhaled corticosteroid as a rescue inhaler during acute wheezing",
+      "isCorrect": false,
+      "rationale": "Short-acting beta-agonists are for acute relief."
+     },
+     {
+      "text": "Exhale into the spacer before actuating",
+      "isCorrect": false,
+      "rationale": "Incorrect technique."
+     },
+     {
+      "text": "Share the spacer with siblings to save cost",
+      "isCorrect": false,
+      "rationale": "Infection control hazard."
+     },
+     {
+      "text": "Rinse mouth and spit after each dose to prevent oral candidiasis",
+      "isCorrect": true,
+      "rationale": "Prevents local fungal overgrowth (thrush)."
+     }
+    ]
+   },
+   {
+    "stem": "Which medicine is used for quick relief of acute wheezing?",
+    "choices": [
+     {
+      "text": "Short-acting beta-agonist such as salbutamol",
+      "isCorrect": true,
+      "rationale": "It opens the airways quickly."
+     },
+     {
+      "text": "Inhaled corticosteroid alone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It opens the airways quickly."
+     },
+     {
+      "text": "Oral antihistamine",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It opens the airways quickly."
+     },
+     {
+      "text": "Cough suppressant",
+      "isCorrect": false,
+      "rationale": "Not the best answer. It opens the airways quickly."
+     }
+    ]
+   },
+   {
+    "stem": "Which is correct metered-dose inhaler technique with a spacer?",
+    "choices": [
+     {
+      "text": "One puff into the spacer, then slow deep breaths",
+      "isCorrect": true,
+      "rationale": "One puff at a time improves delivery."
+     },
+     {
+      "text": "Several puffs at once before breathing",
+      "isCorrect": false,
+      "rationale": "Not the best answer. One puff at a time improves delivery."
+     },
+     {
+      "text": "Exhaling into the spacer before the puff",
+      "isCorrect": false,
+      "rationale": "Not the best answer. One puff at a time improves delivery."
+     },
+     {
+      "text": "Breathing through the nose only",
+      "isCorrect": false,
+      "rationale": "Not the best answer. One puff at a time improves delivery."
+     }
+    ]
+   },
+   {
+    "stem": "Which statement shows understanding?",
+    "choices": [
+     {
+      "text": "\"I will rinse and spit after the steroid inhaler.\"",
+      "isCorrect": true,
+      "rationale": "Rinsing helps prevent oral thrush."
+     },
+     {
+      "text": "\"I will stop the controller when he feels well.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rinsing helps prevent oral thrush."
+     },
+     {
+      "text": "\"His siblings can share the spacer.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rinsing helps prevent oral thrush."
+     },
+     {
+      "text": "\"Blue lips can wait until morning.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Rinsing helps prevent oral thrush."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Pediatric Asthma Action Plan & Inhaler Technique necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Exhale into the spacer before actuating",
+      "isCorrect": false,
+      "rationale": "Incorrect technique."
+     },
+     {
+      "text": "Share the spacer with siblings to save cost",
+      "isCorrect": false,
+      "rationale": "Infection control hazard."
+     },
+     {
+      "text": "Use the inhaled corticosteroid as a rescue inhaler during acute wheezing",
+      "isCorrect": false,
+      "rationale": "Short-acting beta-agonists are for acute relief."
+     },
+     {
+      "text": "Rinse mouth and spit after each dose to prevent oral candidiasis",
+      "isCorrect": true,
+      "rationale": "Prevents local fungal overgrowth (thrush)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pediatric Febrile Seizures & Parent Education",
+  "stemTemplate": "A {age}-month-old child in {barangay} has a brief generalized tonic-clonic seizure lasting 2 minutes during a rapid fever spike.",
+  "items": [
+   {
+    "stem": "In Pediatric Febrile Seizures & Parent Education, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Restrain the child's limbs firmly",
+      "isCorrect": false,
+      "rationale": "Can cause fractures or joint injury."
+     },
+     {
+      "text": "Insert a spoon or finger into the mouth",
+      "isCorrect": false,
+      "rationale": "Risk of dental trauma or bite injury."
+     },
+     {
+      "text": "Immerse immediately in an ice-water bath",
+      "isCorrect": false,
+      "rationale": "Triggers shivering and vasoconstriction."
+     },
+     {
+      "text": "Place child on side (recovery position), loosen tight clothing, clear hazards, and time the seizure",
+      "isCorrect": true,
+      "rationale": "Maintains airway patency and prevents aspiration/injury."
+     }
+    ]
+   },
+   {
+    "stem": "What should the nurse do during a seizure?",
+    "choices": [
+     {
+      "text": "Time it and protect the child from injury",
+      "isCorrect": true,
+      "rationale": "Safety and timing come first."
+     },
+     {
+      "text": "Restrain the arms and legs",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety and timing come first."
+     },
+     {
+      "text": "Put a spoon in the mouth",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety and timing come first."
+     },
+     {
+      "text": "Give water to drink",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety and timing come first."
+     }
+    ]
+   },
+   {
+    "stem": "When should emergency help be sought?",
+    "choices": [
+     {
+      "text": "Seizure lasting more than 5 minutes",
+      "isCorrect": true,
+      "rationale": "A prolonged seizure needs urgent treatment."
+     },
+     {
+      "text": "Child sleepy for a few minutes after",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A prolonged seizure needs urgent treatment."
+     },
+     {
+      "text": "Fever of 37.6 °C",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A prolonged seizure needs urgent treatment."
+     },
+     {
+      "text": "A runny nose",
+      "isCorrect": false,
+      "rationale": "Not the best answer. A prolonged seizure needs urgent treatment."
+     }
+    ]
+   },
+   {
+    "stem": "Which statement by a parent shows understanding?",
+    "choices": [
+     {
+      "text": "\"I will turn him on his side and put nothing in his mouth.\"",
+      "isCorrect": true,
+      "rationale": "This protects the airway."
+     },
+     {
+      "text": "\"I will put him in ice water.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This protects the airway."
+     },
+     {
+      "text": "\"I will hold him tightly to stop it.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This protects the airway."
+     },
+     {
+      "text": "\"I will force medicine while he is seizing.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This protects the airway."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Pediatric Febrile Seizures & Parent Education necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Insert a spoon or finger into the mouth",
+      "isCorrect": false,
+      "rationale": "Risk of dental trauma or bite injury."
+     },
+     {
+      "text": "Immerse immediately in an ice-water bath",
+      "isCorrect": false,
+      "rationale": "Triggers shivering and vasoconstriction."
+     },
+     {
+      "text": "Restrain the child's limbs firmly",
+      "isCorrect": false,
+      "rationale": "Can cause fractures or joint injury."
+     },
+     {
+      "text": "Place child on side (recovery position), loosen tight clothing, clear hazards, and time the seizure",
+      "isCorrect": true,
+      "rationale": "Maintains airway patency and prevents aspiration/injury."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pediatric UTI & Pyelonephritis",
+  "stemTemplate": "A {age}-year-old child in {barangay} presents with dysuria, frequency, fever 38.9°C, and flank tenderness.",
+  "items": [
+   {
+    "stem": "In Pediatric UTI & Pyelonephritis, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Discontinue antibiotics once fever resolves after 24 hours",
+      "isCorrect": false,
+      "rationale": "Risks relapse and resistance."
+     },
+     {
+      "text": "Restrict all fluids to reduce voiding",
+      "isCorrect": false,
+      "rationale": "Worsens stasis and dehydration."
+     },
+     {
+      "text": "Use unsterile diaper bag collection for culture",
+      "isCorrect": false,
+      "rationale": "High contamination rate."
+     },
+     {
+      "text": "Collect sterile urine specimen before antibiotics, ensure hydration, and complete full antibiotic course",
+      "isCorrect": true,
+      "rationale": "Prevents renal scarring and urosepsis."
+     }
+    ]
+   },
+   {
+    "stem": "When is the urine specimen collected?",
+    "choices": [
+     {
+      "text": "Before the first antibiotic dose",
+      "isCorrect": true,
+      "rationale": "Antibiotics can cause a false-negative culture."
+     },
+     {
+      "text": "After three days of antibiotics",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Antibiotics can cause a false-negative culture."
+     },
+     {
+      "text": "Only after the fever resolves",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Antibiotics can cause a false-negative culture."
+     },
+     {
+      "text": "From a used diaper",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Antibiotics can cause a false-negative culture."
+     }
+    ]
+   },
+   {
+    "stem": "Which advice helps prevent recurrence?",
+    "choices": [
+     {
+      "text": "Wipe front to back and void regularly",
+      "isCorrect": true,
+      "rationale": "These reduce bacterial entry and stasis."
+     },
+     {
+      "text": "Hold urine as long as possible",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These reduce bacterial entry and stasis."
+     },
+     {
+      "text": "Limit fluids every day",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These reduce bacterial entry and stasis."
+     },
+     {
+      "text": "Use bubble baths often",
+      "isCorrect": false,
+      "rationale": "Not the best answer. These reduce bacterial entry and stasis."
+     }
+    ]
+   },
+   {
+    "stem": "Which statement shows understanding?",
+    "choices": [
+     {
+      "text": "\"We will finish the whole antibiotic course.\"",
+      "isCorrect": true,
+      "rationale": "Stopping early risks relapse."
+     },
+     {
+      "text": "\"We will stop when the fever is gone.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stopping early risks relapse."
+     },
+     {
+      "text": "\"We will save doses for next time.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stopping early risks relapse."
+     },
+     {
+      "text": "\"We will give less water.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Stopping early risks relapse."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Pediatric UTI & Pyelonephritis necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Restrict all fluids to reduce voiding",
+      "isCorrect": false,
+      "rationale": "Worsens stasis and dehydration."
+     },
+     {
+      "text": "Use unsterile diaper bag collection for culture",
+      "isCorrect": false,
+      "rationale": "High contamination rate."
+     },
+     {
+      "text": "Discontinue antibiotics once fever resolves after 24 hours",
+      "isCorrect": false,
+      "rationale": "Risks relapse and resistance."
+     },
+     {
+      "text": "Collect sterile urine specimen before antibiotics, ensure hydration, and complete full antibiotic course",
+      "isCorrect": true,
+      "rationale": "Prevents renal scarring and urosepsis."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Iron-Deficiency Anemia in Children",
+  "stemTemplate": "At {barangay} clinic, a {age}-month-old child has pallor, fatigue, hemoglobin 8.4 g/dL, and low ferritin.",
+  "items": [
+   {
+    "stem": "In Iron-Deficiency Anemia in Children, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Administer with whole cow's milk",
+      "isCorrect": false,
+      "rationale": "Calcium inhibits iron absorption."
+     },
+     {
+      "text": "Stop immediately if stools turn dark green/black",
+      "isCorrect": false,
+      "rationale": "Normal finding, not GI bleed by itself."
+     },
+     {
+      "text": "Leave liquid iron uncapped within reach",
+      "isCorrect": false,
+      "rationale": "Iron toxicity is a leading pediatric poisoning risk."
+     },
+     {
+      "text": "Give with vitamin C/juice (if age-appropriate), use a straw/dropper at back of mouth, and expect dark stools",
+      "isCorrect": true,
+      "rationale": "Enhances absorption and protects teeth; dark stools are expected."
+     }
+    ]
+   },
+   {
+    "stem": "Which drink improves iron absorption when given with the supplement?",
+    "choices": [
+     {
+      "text": "Citrus juice",
+      "isCorrect": true,
+      "rationale": "Vitamin C helps iron absorption."
+     },
+     {
+      "text": "Cow's milk",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Vitamin C helps iron absorption."
+     },
+     {
+      "text": "Tea",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Vitamin C helps iron absorption."
+     },
+     {
+      "text": "Cocoa drink",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Vitamin C helps iron absorption."
+     }
+    ]
+   },
+   {
+    "stem": "Which effect of oral iron should parents expect?",
+    "choices": [
+     {
+      "text": "Dark or black stools",
+      "isCorrect": true,
+      "rationale": "This is a harmless, common effect."
+     },
+     {
+      "text": "Yellow eyes",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This is a harmless, common effect."
+     },
+     {
+      "text": "Red urine",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This is a harmless, common effect."
+     },
+     {
+      "text": "Hair loss",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This is a harmless, common effect."
+     }
+    ]
+   },
+   {
+    "stem": "Which statement shows safe understanding?",
+    "choices": [
+     {
+      "text": "\"I will lock the iron away from children.\"",
+      "isCorrect": true,
+      "rationale": "Iron overdose is dangerous."
+     },
+     {
+      "text": "\"I will leave the bottle on the table.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Iron overdose is dangerous."
+     },
+     {
+      "text": "\"More drops will work faster.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Iron overdose is dangerous."
+     },
+     {
+      "text": "\"I will mix it into a full bottle of milk.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Iron overdose is dangerous."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Iron-Deficiency Anemia in Children necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Stop immediately if stools turn dark green/black",
+      "isCorrect": false,
+      "rationale": "Normal finding, not GI bleed by itself."
+     },
+     {
+      "text": "Leave liquid iron uncapped within reach",
+      "isCorrect": false,
+      "rationale": "Iron toxicity is a leading pediatric poisoning risk."
+     },
+     {
+      "text": "Administer with whole cow's milk",
+      "isCorrect": false,
+      "rationale": "Calcium inhibits iron absorption."
+     },
+     {
+      "text": "Give with vitamin C/juice (if age-appropriate), use a straw/dropper at back of mouth, and expect dark stools",
+      "isCorrect": true,
+      "rationale": "Enhances absorption and protects teeth; dark stools are expected."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Hospitalized Child & Separation Anxiety",
+  "stemTemplate": "A {age}-month-old toddler in {barangay} is admitted for observation and cries inconsolably whenever parents leave.",
+  "items": [
+   {
+    "stem": "In Hospitalized Child & Separation Anxiety, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Tell parents to sneak out while the child sleeps",
+      "isCorrect": false,
+      "rationale": "Worsens distrust and anxiety."
+     },
+     {
+      "text": "Discourage comfort objects from home",
+      "isCorrect": false,
+      "rationale": "Transitional objects soothe toddlers."
+     },
+     {
+      "text": "Use medical jargon to distract the toddler",
+      "isCorrect": false,
+      "rationale": "Increases fear."
+     },
+     {
+      "text": "Encourage rooming-in/parental presence, maintain routines, and explain departures honestly without sneaking out",
+      "isCorrect": true,
+      "rationale": "Builds trust and reduces protest/despair behaviors."
+     }
+    ]
+   },
+   {
+    "stem": "Which action best reduces the toddler's distress?",
+    "choices": [
+     {
+      "text": "Encourage a parent to room in",
+      "isCorrect": true,
+      "rationale": "Parental presence gives security."
+     },
+     {
+      "text": "Ask parents to leave quietly",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Parental presence gives security."
+     },
+     {
+      "text": "Change caregivers often",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Parental presence gives security."
+     },
+     {
+      "text": "Remove familiar toys",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Parental presence gives security."
+     }
+    ]
+   },
+   {
+    "stem": "Which behavior is expected in the protest stage?",
+    "choices": [
+     {
+      "text": "Loud crying and searching for the parent",
+      "isCorrect": true,
+      "rationale": "Protest is the first stage."
+     },
+     {
+      "text": "Calm interest in strangers",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protest is the first stage."
+     },
+     {
+      "text": "Deep detachment",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protest is the first stage."
+     },
+     {
+      "text": "Cheerful play with anyone",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Protest is the first stage."
+     }
+    ]
+   },
+   {
+    "stem": "Which statement by a parent shows understanding?",
+    "choices": [
+     {
+      "text": "\"I will tell him when I leave and when I will return.\"",
+      "isCorrect": true,
+      "rationale": "Honesty builds trust."
+     },
+     {
+      "text": "\"I will slip out while he sleeps.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Honesty builds trust."
+     },
+     {
+      "text": "\"I will leave his blanket at home.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Honesty builds trust."
+     },
+     {
+      "text": "\"I will promise not to leave, then go.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Honesty builds trust."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Hospitalized Child & Separation Anxiety necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Discourage comfort objects from home",
+      "isCorrect": false,
+      "rationale": "Transitional objects soothe toddlers."
+     },
+     {
+      "text": "Use medical jargon to distract the toddler",
+      "isCorrect": false,
+      "rationale": "Increases fear."
+     },
+     {
+      "text": "Tell parents to sneak out while the child sleeps",
+      "isCorrect": false,
+      "rationale": "Worsens distrust and anxiety."
+     },
+     {
+      "text": "Encourage rooming-in/parental presence, maintain routines, and explain departures honestly without sneaking out",
+      "isCorrect": true,
+      "rationale": "Builds trust and reduces protest/despair behaviors."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Adolescent Health & Confidentiality",
+  "stemTemplate": "A {age}-year-old adolescent in {barangay} visits the clinic alone asking about nutrition, sleep, and mood.",
+  "items": [
+   {
+    "stem": "In Adolescent Health & Confidentiality, which assessment finding requires the nurse's immediate priority attention?",
+    "choices": [
+     {
+      "text": "Share all disclosed concerns with parents automatically",
+      "isCorrect": false,
+      "rationale": "Erodes trust unless safety requires disclosure."
+     },
+     {
+      "text": "Promise absolute secrecy even if suicidal",
+      "isCorrect": false,
+      "rationale": "Unsafe and legally/ethically incorrect."
+     },
+     {
+      "text": "Conduct the entire history strictly through the parent",
+      "isCorrect": false,
+      "rationale": "Limits adolescent autonomy."
+     },
+     {
+      "text": "Explain confidentiality limits clearly (safety/abuse/self-harm) and interview part of the visit privately",
+      "isCorrect": true,
+      "rationale": "Promotes honest disclosure while upholding ethical/legal duties."
+     }
+    ]
+   },
+   {
+    "stem": "How should the nurse begin the interview?",
+    "choices": [
+     {
+      "text": "Explain confidentiality and its limits",
+      "isCorrect": true,
+      "rationale": "Trust needs honesty from the start."
+     },
+     {
+      "text": "Promise to keep every secret",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Trust needs honesty from the start."
+     },
+     {
+      "text": "Question only the parent",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Trust needs honesty from the start."
+     },
+     {
+      "text": "Start with a lecture",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Trust needs honesty from the start."
+     }
+    ]
+   },
+   {
+    "stem": "Which disclosure requires breaking confidentiality?",
+    "choices": [
+     {
+      "text": "A plan to end their life",
+      "isCorrect": true,
+      "rationale": "Safety overrides confidentiality."
+     },
+     {
+      "text": "A wish to change diet",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety overrides confidentiality."
+     },
+     {
+      "text": "Worry about grades",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety overrides confidentiality."
+     },
+     {
+      "text": "Dislike of a teacher",
+      "isCorrect": false,
+      "rationale": "Not the best answer. Safety overrides confidentiality."
+     }
+    ]
+   },
+   {
+    "stem": "Which statement shows the adolescent understands?",
+    "choices": [
+     {
+      "text": "\"You may need to tell others if I am in danger.\"",
+      "isCorrect": true,
+      "rationale": "This reflects the limits of confidentiality."
+     },
+     {
+      "text": "\"Nothing I say can ever be shared.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This reflects the limits of confidentiality."
+     },
+     {
+      "text": "\"My parents must hear everything.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This reflects the limits of confidentiality."
+     },
+     {
+      "text": "\"I should not ask questions.\"",
+      "isCorrect": false,
+      "rationale": "Not the best answer. This reflects the limits of confidentiality."
+     }
+    ]
+   },
+   {
+    "stem": "Which complication cue in Adolescent Health & Confidentiality necessitates urgent escalation to the provider?",
+    "choices": [
+     {
+      "text": "Promise absolute secrecy even if suicidal",
+      "isCorrect": false,
+      "rationale": "Unsafe and legally/ethically incorrect."
+     },
+     {
+      "text": "Conduct the entire history strictly through the parent",
+      "isCorrect": false,
+      "rationale": "Limits adolescent autonomy."
+     },
+     {
+      "text": "Share all disclosed concerns with parents automatically",
+      "isCorrect": false,
+      "rationale": "Erodes trust unless safety requires disclosure."
+     },
+     {
+      "text": "Explain confidentiality limits clearly (safety/abuse/self-harm) and interview part of the visit privately",
+      "isCorrect": true,
+      "rationale": "Promotes honest disclosure while upholding ethical/legal duties."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Twin Gestation & Multiple Birth Surveillance",
+  "stemTemplate": "A {age}-year-old G2P1 at 31 weeks AOG in {barangay} carrying dichorionic diamniotic twins presents with shortness of breath and fundal height of 38 cm.",
+  "items": [
+   {
+    "stem": "Which antenatal complication is MORE common in multifetal gestation than singleton pregnancy?",
+    "choices": [
+     {
+      "text": "Preterm labor, gestational hypertension/preeclampsia, and anemia",
+      "isCorrect": true,
+      "rationale": "Increased uterine distension and placental mass elevate these risks."
+     },
+     {
+      "text": "Post-term gestation beyond 43 weeks",
+      "isCorrect": false,
+      "rationale": "Twins typically deliver earlier than term."
+     },
+     {
+      "text": "Complete absence of iron needs",
+      "isCorrect": false,
+      "rationale": "Iron requirements are higher."
+     },
+     {
+      "text": "Lower risk of postpartum hemorrhage",
+      "isCorrect": false,
+      "rationale": "Overdistension raises PPH risk."
+     }
+    ]
+   },
+   {
+    "stem": "During intrapartum monitoring of twins, what is a key nursing priority?",
+    "choices": [
+     {
+      "text": "Monitor both fetal heart rates simultaneously using separate transducers/channels",
+      "isCorrect": true,
+      "rationale": "Ensures each twin's baseline and decelerations are distinguished."
+     },
+     {
+      "text": "Use a single sensor for both fetuses",
+      "isCorrect": false,
+      "rationale": "Cannot reliably separate Twin A and Twin B."
+     },
+     {
+      "text": "Skip continuous monitoring in active labor",
+      "isCorrect": false,
+      "rationale": "Unsafe."
+     },
+     {
+      "text": "Delay IV access until after delivery",
+      "isCorrect": false,
+      "rationale": "Establish early for PPH/anesthesia readiness."
+     }
+    ]
+   },
+   {
+    "stem": "After Twin A delivers vaginally, what happens to the fundal height and next step?",
+    "choices": [
+     {
+      "text": "Fundus drops and palpation/ultrasound confirms Twin B's lie and presentation before continuing",
+      "isCorrect": true,
+      "rationale": "Malpresentation or cord prolapse can occur after Twin A's birth."
+     },
+     {
+      "text": "Discharge mother immediately",
+      "isCorrect": false,
+      "rationale": "Twin B still requires delivery."
+     },
+     {
+      "text": "Apply heavy fundal pressure before checking lie",
+      "isCorrect": false,
+      "rationale": "Unsafe."
+     },
+     {
+      "text": "Withhold uterotonics until both placentas are out",
+      "isCorrect": false,
+      "rationale": "Follow active management protocol."
+     }
+    ]
+   },
+   {
+    "stem": "Why is postpartum hemorrhage risk especially high after twin delivery?",
+    "choices": [
+     {
+      "text": "Uterine overdistension impairs post-delivery contraction (atony)",
+      "isCorrect": true,
+      "rationale": "Requires close fundal checks and uterotonic readiness."
+     },
+     {
+      "text": "Lower blood volume during pregnancy",
+      "isCorrect": false,
+      "rationale": "Plasma volume expansion is greater."
+     },
+     {
+      "text": "Absence of placental site",
+      "isCorrect": false,
+      "rationale": "Larger placental bed."
+     },
+     {
+      "text": "Faster involution",
+      "isCorrect": false,
+      "rationale": "Incorrect."
+     }
+    ]
+   },
+   {
+    "stem": "Which feeding support helps mothers nursing twins?",
+    "choices": [
+     {
+      "text": "Tandem feeding positions (e.g., double football hold), hydration, and realistic support",
+      "isCorrect": true,
+      "rationale": "Saves time and stimulates milk supply efficiently."
+     },
+     {
+      "text": "Telling her twins cannot be exclusively breastfed",
+      "isCorrect": false,
+      "rationale": "Many mothers successfully breastfeed multiples."
+     },
+     {
+      "text": "Strict fluid restriction",
+      "isCorrect": false,
+      "rationale": "Impairs maternal comfort."
+     },
+     {
+      "text": "Avoiding skin-to-skin",
+      "isCorrect": false,
+      "rationale": "Beneficial for both infants."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "topic": "Pediatric Foreign Body Aspiration & Airway Emergencies",
+  "stemTemplate": "In {barangay}, a {age}-month-old toddler suddenly chokes while eating peanuts, then develops persistent coughing and unilateral wheezing.",
+  "items": [
+   {
+    "stem": "Which immediate action is indicated for a conscious toddler with severe airway obstruction (ineffective cough/inability to speak)?",
+    "choices": [
+     {
+      "text": "Perform age-appropriate back blows and chest thrusts (or abdominal thrusts if >1 year per BLS)",
+      "isCorrect": true,
+      "rationale": "Relieves complete foreign-body obstruction."
+     },
+     {
+      "text": "Blind finger sweep into the throat",
+      "isCorrect": false,
+      "rationale": "Can push the object deeper into the larynx."
+     },
+     {
+      "text": "Offer water to wash it down",
+      "isCorrect": false,
+      "rationale": "Aspiration risk."
+     },
+     {
+      "text": "Wait 30 minutes to see if it passes",
+      "isCorrect": false,
+      "rationale": "Fatal delay."
+     }
+    ]
+   },
+   {
+    "stem": "Why can a retained bronchial foreign body cause unilateral wheezing or air trapping?",
+    "choices": [
+     {
+      "text": "Partial ball-valve obstruction traps air distal to the object",
+      "isCorrect": true,
+      "rationale": "Produces asymmetric breath sounds or hyperinflation on chest X-ray."
+     },
+     {
+      "text": "Complete bilateral lung collapse only",
+      "isCorrect": false,
+      "rationale": "Less typical initially."
+     },
+     {
+      "text": "Normal symmetric aeration",
+      "isCorrect": false,
+      "rationale": "Unlikely."
+     },
+     {
+      "text": "Isolated skin rash",
+      "isCorrect": false,
+      "rationale": "Unrelated."
+     }
+    ]
+   },
+   {
+    "stem": "Which definitive procedure removes a confirmed lower-airway foreign body?",
+    "choices": [
+     {
+      "text": "Rigid bronchoscopy under general anesthesia",
+      "isCorrect": true,
+      "rationale": "Allows controlled extraction and airway protection."
+     },
+     {
+      "text": "Routine oral antibiotics alone",
+      "isCorrect": false,
+      "rationale": "Does not remove mechanical obstruction."
+     },
+     {
+      "text": "Laxative therapy",
+      "isCorrect": false,
+      "rationale": "Ineffective."
+     },
+     {
+      "text": "Chest physiotherapy at home without evaluation",
+      "isCorrect": false,
+      "rationale": "Can dislodge into central airway."
+     }
+    ]
+   },
+   {
+    "stem": "Which food/item safety rule prevents aspiration in children under 4 years?",
+    "choices": [
+     {
+      "text": "Avoid whole nuts, hard candies, popcorn, and small coins; supervise meals seated",
+      "isCorrect": true,
+      "rationale": "Reduces choking hazards."
+     },
+     {
+      "text": "Allow running while eating grapes",
+      "isCorrect": false,
+      "rationale": "High choking risk."
+     },
+     {
+      "text": "Give balloons as infant toys",
+      "isCorrect": false,
+      "rationale": "Suffocation hazard."
+     },
+     {
+      "text": "Serve uncut whole hot dogs",
+      "isCorrect": false,
+      "rationale": "Classic airway plug."
+     }
+    ]
+   },
+   {
+    "stem": "After successful removal, which post-procedure assessment is essential?",
+    "choices": [
+     {
+      "text": "Airway patency, breath sounds, SpO2, stridor/edema signs, and gag reflex before feeds",
+      "isCorrect": true,
+      "rationale": "Monitors for post-instrumentation airway swelling."
+     },
+     {
+      "text": "Immediate discharge without vitals",
+      "isCorrect": false,
+      "rationale": "Unsafe."
+     },
+     {
+      "text": "Skip oxygen monitoring",
+      "isCorrect": false,
+      "rationale": "Required."
+     },
+     {
+      "text": "Ignore hoarseness",
+      "isCorrect": false,
+      "rationale": "Can signal laryngeal edema."
+     }
+    ]
+   }
+  ]
+ }
 ]
