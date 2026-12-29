@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PNLE Practice Exam Hub — Ivory Edition</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23C96442'/%3E%3Cpath d='M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z' fill='%23fff'/%3E%3C/svg%3E">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -268,18 +269,23 @@
     html.night #rush-body [data-game] { color: #fff !important; }
     html.night .ecg { background: #101418; }
   </style>
-  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
   <style>
     .menu-title, .menu-btn, #games-open { font-family: 'Pixelify Sans', monospace; letter-spacing: 1px; }
     .menu-btn, #games-open { transition: translate .15s; }
     .menu-btn:hover, #games-open:hover { translate: 0 -4px; }
-    #pixel-scene { position: fixed; left: 0; bottom: 0; width: 100%; height: 150px; pointer-events: none; image-rendering: pixelated; display: none; z-index: 5; }
   </style>
   <style>
     body, html.night body { background: transparent !important; }
-    body::before { content: ''; position: fixed; inset: 0; z-index: -2; pointer-events: none; opacity: .09; background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27240%27%20height%3D%27240%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20x%3D%2724%27%20y%3D%2716%27%20width%3D%278%27%20height%3D%2724%27%20fill%3D%27%23C96442%27/%3E%3Crect%20x%3D%2716%27%20y%3D%2724%27%20width%3D%2724%27%20height%3D%278%27%20fill%3D%27%23C96442%27/%3E%3Crect%20x%3D%27104%27%20y%3D%2736%27%20width%3D%2716%27%20height%3D%2712%27%20fill%3D%27%23C96442%27/%3E%3Crect%20x%3D%27108%27%20y%3D%2732%27%20width%3D%278%27%20height%3D%2720%27%20fill%3D%27%23C96442%27/%3E%3Crect%20x%3D%27120%27%20y%3D%2736%27%20width%3D%2716%27%20height%3D%2712%27%20fill%3D%27%238A8880%27/%3E%3Crect%20x%3D%27124%27%20y%3D%2732%27%20width%3D%278%27%20height%3D%2720%27%20fill%3D%27%238A8880%27/%3E%3Crect%20x%3D%27192%27%20y%3D%2784%27%20width%3D%278%27%20height%3D%274%27%20fill%3D%27%23D9534F%27/%3E%3Crect%20x%3D%27208%27%20y%3D%2784%27%20width%3D%278%27%20height%3D%274%27%20fill%3D%27%23D9534F%27/%3E%3Crect%20x%3D%27188%27%20y%3D%2788%27%20width%3D%2732%27%20height%3D%278%27%20fill%3D%27%23D9534F%27/%3E%3Crect%20x%3D%27192%27%20y%3D%2796%27%20width%3D%2724%27%20height%3D%274%27%20fill%3D%27%23D9534F%27/%3E%3Crect%20x%3D%27196%27%20y%3D%27100%27%20width%3D%2716%27%20height%3D%274%27%20fill%3D%27%23D9534F%27/%3E%3Crect%20x%3D%27200%27%20y%3D%27104%27%20width%3D%278%27%20height%3D%274%27%20fill%3D%27%23D9534F%27/%3E%3Crect%20x%3D%2724%27%20y%3D%27124%27%20width%3D%274%27%20height%3D%2712%27%20fill%3D%27%236FA8DC%27/%3E%3Crect%20x%3D%2728%27%20y%3D%27128%27%20width%3D%274%27%20height%3D%274%27%20fill%3D%27%236FA8DC%27/%3E%3Crect%20x%3D%2732%27%20y%3D%27120%27%20width%3D%2728%27%20height%3D%2720%27%20fill%3D%27%236FA8DC%27/%3E%3Crect%20x%3D%2760%27%20y%3D%27128%27%20width%3D%2712%27%20height%3D%274%27%20fill%3D%27%236FA8DC%27/%3E%3Crect%20x%3D%27128%27%20y%3D%27140%27%20width%3D%2716%27%20height%3D%274%27%20fill%3D%27%235DBB8A%27/%3E%3Crect%20x%3D%27132%27%20y%3D%27144%27%20width%3D%278%27%20height%3D%2728%27%20fill%3D%27%235DBB8A%27/%3E%3Crect%20x%3D%27132%27%20y%3D%27172%27%20width%3D%278%27%20height%3D%274%27%20fill%3D%27%235DBB8A%27/%3E%3Crect%20x%3D%2764%27%20y%3D%27200%27%20width%3D%2740%27%20height%3D%2712%27%20fill%3D%27%23A98BE8%27/%3E%3Crect%20x%3D%2776%27%20y%3D%27196%27%20width%3D%2716%27%20height%3D%2720%27%20fill%3D%27%23A98BE8%27/%3E%3Crect%20x%3D%27200%27%20y%3D%27184%27%20width%3D%278%27%20height%3D%2724%27%20fill%3D%27%23C96442%27/%3E%3Crect%20x%3D%27192%27%20y%3D%27192%27%20width%3D%2724%27%20height%3D%278%27%20fill%3D%27%23C96442%27/%3E%3C/svg%3E"); }
-    #rush::before { content: ''; position: fixed; inset: 0; z-index: -2; pointer-events: none; opacity: .09; background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27240%27%20height%3D%27240%27%20shape-rendering%3D%27crispEdges%27%3E%3Crect%20x%3D%2724%27%20y%3D%2716%27%20width%3D%278%27%20height%3D%2724%27%20fill%3D%27%23C96442%27/%3E%3Crect%20x%3D%2716%27%20y%3D%2724%27%20width%3D%2724%27%20height%3D%278%27%20fill%3D%27%23C96442%27/%3E%3Crect%20x%3D%27104%27%20y%3D%2736%27%20width%3D%2716%27%20height%3D%2712%27%20fill%3D%27%23C96442%27/%3E%3Crect%20x%3D%27108%27%20y%3D%2732%27%20width%3D%278%27%20height%3D%2720%27%20fill%3D%27%23C96442%27/%3E%3Crect%20x%3D%27120%27%20y%3D%2736%27%20width%3D%2716%27%20height%3D%2712%27%20fill%3D%27%238A8880%27/%3E%3Crect%20x%3D%27124%27%20y%3D%2732%27%20width%3D%278%27%20height%3D%2720%27%20fill%3D%27%238A8880%27/%3E%3Crect%20x%3D%27192%27%20y%3D%2784%27%20width%3D%278%27%20height%3D%274%27%20fill%3D%27%23D9534F%27/%3E%3Crect%20x%3D%27208%27%20y%3D%2784%27%20width%3D%278%27%20height%3D%274%27%20fill%3D%27%23D9534F%27/%3E%3Crect%20x%3D%27188%27%20y%3D%2788%27%20width%3D%2732%27%20height%3D%278%27%20fill%3D%27%23D9534F%27/%3E%3Crect%20x%3D%27192%27%20y%3D%2796%27%20width%3D%2724%27%20height%3D%274%27%20fill%3D%27%23D9534F%27/%3E%3Crect%20x%3D%27196%27%20y%3D%27100%27%20width%3D%2716%27%20height%3D%274%27%20fill%3D%27%23D9534F%27/%3E%3Crect%20x%3D%27200%27%20y%3D%27104%27%20width%3D%278%27%20height%3D%274%27%20fill%3D%27%23D9534F%27/%3E%3Crect%20x%3D%2724%27%20y%3D%27124%27%20width%3D%274%27%20height%3D%2712%27%20fill%3D%27%236FA8DC%27/%3E%3Crect%20x%3D%2728%27%20y%3D%27128%27%20width%3D%274%27%20height%3D%274%27%20fill%3D%27%236FA8DC%27/%3E%3Crect%20x%3D%2732%27%20y%3D%27120%27%20width%3D%2728%27%20height%3D%2720%27%20fill%3D%27%236FA8DC%27/%3E%3Crect%20x%3D%2760%27%20y%3D%27128%27%20width%3D%2712%27%20height%3D%274%27%20fill%3D%27%236FA8DC%27/%3E%3Crect%20x%3D%27128%27%20y%3D%27140%27%20width%3D%2716%27%20height%3D%274%27%20fill%3D%27%235DBB8A%27/%3E%3Crect%20x%3D%27132%27%20y%3D%27144%27%20width%3D%278%27%20height%3D%2728%27%20fill%3D%27%235DBB8A%27/%3E%3Crect%20x%3D%27132%27%20y%3D%27172%27%20width%3D%278%27%20height%3D%274%27%20fill%3D%27%235DBB8A%27/%3E%3Crect%20x%3D%2764%27%20y%3D%27200%27%20width%3D%2740%27%20height%3D%2712%27%20fill%3D%27%23A98BE8%27/%3E%3Crect%20x%3D%2776%27%20y%3D%27196%27%20width%3D%2716%27%20height%3D%2720%27%20fill%3D%27%23A98BE8%27/%3E%3Crect%20x%3D%27200%27%20y%3D%27184%27%20width%3D%278%27%20height%3D%2724%27%20fill%3D%27%23C96442%27/%3E%3Crect%20x%3D%27192%27%20y%3D%27192%27%20width%3D%2724%27%20height%3D%278%27%20fill%3D%27%23C96442%27/%3E%3C/svg%3E"); }
-    #pixel-scene { z-index: -1 !important; }
+  </style>
+  <style>
+    body, button, input { font-family: 'Atkinson Hyperlegible', system-ui, sans-serif !important; }
+    h1, h2, h3, .menu-title, .menu-btn, #games-open, .rush-clue { font-family: 'Atkinson Hyperlegible', system-ui, sans-serif !important; letter-spacing: 0; }
+    .cream-card, .rush-clue, .menu-panel { border-radius: 10px !important; box-shadow: none !important; }
+    button, .menu-btn, #games-open, .rush-btn { border-radius: 8px !important; box-shadow: none !important; animation: none !important; }
+    .menu-btn:hover, #games-open:hover { translate: none; }
+    .menu-btn { border: 1px solid #8A888055 !important; text-align: left; padding-left: 20px; }
+    .menu-title { background: none !important; color: inherit !important; text-align: left; }
   </style>
 </head>
 <body class="min-h-screen">
@@ -390,10 +396,10 @@
     <div id="menu-view" class="hidden">
       <div class="menu-panel">
         <h1 class="menu-title">MENU</h1>
-        <button type="button" id="games-open" class="rush-open">🎮 GAMES</button>
-        <button type="button" id="rush-open" class="rush-open">🦠 PATHOG<br>RUSH</button>
-        <button type="button" id="lab-open" class="rush-open">🚨 LAB<br>ALARM</button>
-        <button type="button" id="match-open" class="rush-open">🃏 MEMORY<br>MATCH</button>
+        <button type="button" id="games-open" class="rush-open">GAMES</button>
+        <button type="button" id="rush-open" class="rush-open">PATHOG<br>RUSH</button>
+        <button type="button" id="lab-open" class="rush-open">LAB<br>ALARM</button>
+        <button type="button" id="match-open" class="rush-open">MEMORY<br>MATCH</button>
         <button type="button" class="menu-btn" data-section="np">NP 1 - NP 5<br>MOCK EXAMS</button>
         <button type="button" class="menu-btn" data-section="rnpedia">50-ITEM<br>MOCK EXAMS</button>
         <button type="button" class="menu-btn" data-section="lab">LAB VALUES</button>
@@ -469,7 +475,7 @@
   </div>
 
 <div id="rush" role="dialog" aria-label="Pathog Rush">
-  <span class="germ" style="left:8%;top:18%">🦠</span><span class="germ" style="right:10%;top:30%;animation-delay:-3s">🧫</span><span class="germ" style="left:14%;bottom:12%;animation-delay:-5s">💉</span><span class="germ" style="right:16%;bottom:16%;animation-delay:-2s">🦠</span>
+  <span hidden class="germ" style="left:8%;top:18%">🦠</span><span hidden class="germ" style="right:10%;top:30%;animation-delay:-3s">🧫</span><span hidden class="germ" style="left:14%;bottom:12%;animation-delay:-5s">💉</span><span hidden class="germ" style="right:16%;bottom:16%;animation-delay:-2s">🦠</span>
   <div class="rush-box">
     <div id="rush-body"></div>
   </div></div>
@@ -615,7 +621,7 @@
         wait = setTimeout(() => { if (ms <= 0) return end(); next(); run(); }, right ? 350 : 1600);
       }
       async function board(subject = 'RUSH', title = 'Pathog Rush', back = () => intro('Pathog Rush')) {
-        $('rush-body').innerHTML = `<div class="rush-clue" style="margin-top:20px">🏆 ${title}</div><div id="rush-list">Loading…</div><button type="button" class="rush-btn" id="rush-back">Back</button>`;
+        $('rush-body').innerHTML = `<div class="rush-clue" style="margin-top:20px">${title}</div><div id="rush-list">Loading…</div><button type="button" class="rush-btn" id="rush-back">Back</button>`;
         $('rush-back').onclick = back;
         const list = $('rush-list');
         try {
@@ -666,9 +672,9 @@
 
       /* Games hub */
       $('games-open').onclick = () => open(() => {
-        const list = [['rush-open', '🦠 Pathog Rush'], ['lab-open', '🚨 Lab Alarm'], ['match-open', '🃏 Memory Match'], ['triage-open', '🚑 Triage Shift'], ['ecg', '💓 ECG Challenge']]
+        const list = [['rush-open', 'Pathog Rush'], ['lab-open', 'Lab Alarm'], ['match-open', 'Memory Match'], ['triage-open', 'Triage Shift'], ['ecg', 'ECG Challenge']]
           .filter(([id]) => id === 'ecg' || $(id));
-        $('rush-body').innerHTML = '<div class="rush-clue" style="margin-top:20px">🎮 Pick a game</div>' +
+        $('rush-body').innerHTML = '<div class="rush-clue" style="margin-top:20px">Pick a game</div>' +
           list.map(([id, label]) => `<button type="button" class="rush-btn" data-game="${id}">${label}</button>`).join('');
         $('rush-body').querySelectorAll('[data-game]').forEach(b => b.onclick = () => b.dataset.game === 'ecg' ? ecgIntro() : $(b.dataset.game).click());
       });
@@ -706,7 +712,7 @@
         const points = Array.from({ length: 601 }, (_, x) => `${x},${(100 - volts(x / 100) * 70).toFixed(1)}`).join(' ');
         return `<svg class="ecg" viewBox="0 0 600 180" role="img" aria-label="ECG strip"><polyline points="${points}" fill="none" stroke="#3EE08F" stroke-width="2.5"/></svg><small>6-second strip</small>`;
       }
-      function ecgIntro(heading = '💓 ECG Challenge') {
+      function ecgIntro(heading = 'ECG Challenge') {
         card(`${heading}<br><small>Best: ${read('ecg_best')}</small>`, 'Name the rhythm, then choose what to do. For practice only; follow your local protocol.', ecgStart);
       }
       function ecgStart() {
@@ -740,7 +746,7 @@
       }
 
       /* Lab Alarm */
-      function labIntro(heading = '🚨 Lab Alarm') {
+      function labIntro(heading = 'Lab Alarm') {
         card(`${heading}<br><small>Best: ${read('lab_best')}</small>`, '60 seconds. Is the adult value low, in range, or high? A wrong tap costs 3 seconds.', labStart);
         $('rush-body').insertAdjacentHTML('beforeend', '<button type="button" class="rush-btn" id="lab-board">See leaderboards</button>');
         $('lab-board').onclick = () => board('LABGAME', 'Lab Alarm', () => labIntro());
@@ -796,7 +802,7 @@
       }
 
       /* Memory Match */
-      function matchIntro(heading = '🃏 Memory Match') {
+      function matchIntro(heading = 'Memory Match') {
         card(`${heading}<br><small>Fewest moves: ${read('match_best') || '—'}</small>`, 'Pair each sign with its condition. 8 pairs.', matchStart);
       }
       function matchStart() {
@@ -1606,97 +1612,6 @@
       apply(on);
       try { localStorage.setItem('pnle_night', on ? '1' : '0'); } catch (_) {}
     };
-  })();
-  </script>
-  <canvas id="pixel-scene" aria-hidden="true"></canvas>
-  <script>
-  (() => {
-    const canvas = document.getElementById('pixel-scene'), c = canvas.getContext('2d');
-    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const bits = Array.from({ length: 36 }, (_, i) => ({ x: Math.random(), y: Math.random(), v: 0.3 + Math.random() * 0.7, cell: i % 2 }));
-    let t = 0;
-    const box = (color, x, y, w, h) => { c.fillStyle = color; c.fillRect(Math.round(x), Math.round(y), w, h); };
-    let section = 'np';
-    document.addEventListener('click', e => { const el = e.target.closest('[data-section]'); if (el) section = el.dataset.section; });
-    const visible = id => { const el = document.getElementById(id); return el && el.getClientRects().length > 0; };
-    const page = () => document.getElementById('rush').classList.contains('on') ? 'games'
-      : visible('auth-screen') ? 'login' : visible('menu-view') ? 'menu' : visible('dashboard-view') ? section : null;
-    function menuScene(W, H) {
-      // vessel with drifting blood cells
-      for (let x = 0; x < W; x += 2) {
-        const y = 27 + Math.round(Math.sin(x / 22) * 2);
-        box('#8E2F2A', x, y, 2, 10); box('#B9443A', x, y + 2, 2, 6);
-      }
-      bits.forEach(b => {
-        if (b.cell) {
-          const x = (b.x * W + t * b.v) % (W + 6) - 3, y = 29 + Math.round(Math.sin(x / 22) * 2) + Math.floor(b.y * 3);
-          box('#F08A7E', x, y + 1, 5, 2); box('#F08A7E', x + 1, y, 3, 4); box('#8E2F2A', x + 2, y + 1, 1, 2);
-        } else {
-          const x = b.x * W, y = (b.y * H + t * b.v * 0.25) % H;
-          box('#C96442', x, y, 1, 1);
-        }
-      });
-      // heartbeat line sweeping across
-      const head = (t * 2) % (W + 50);
-      for (let x = Math.max(0, head - 50); x < Math.min(W, head); x++) {
-        const beat = [0, -2, 0, 0, 3, -13, 6, 0, 0, -3, -3, 0][x % 40] || 0;
-        const next = [0, -2, 0, 0, 3, -13, 6, 0, 0, -3, -3, 0][(x + 1) % 40] || 0;
-        box('#3EE08F', x, 17 + Math.min(beat, next), 1, Math.abs(next - beat) + 1);
-      }
-    }
-    const scenes = {
-      menu: menuScene,
-      login(W, H) { // rising plus signs
-        bits.forEach(b => { const x = b.x * W, y = H - ((b.y * H + t * b.v) % H); box('#C96442', x - 2, y, 5, 1); box('#C96442', x, y - 2, 1, 5); });
-      },
-      np(W) { // turning DNA helix
-        for (let x = 0; x < W; x += 4) {
-          const a = x / 14 + t / 8, y1 = 24 + Math.sin(a) * 10, y2 = 24 - Math.sin(a) * 10;
-          if (x % 8 === 0) box('#8A8880', x + 1, Math.min(y1, y2), 1, Math.abs(y1 - y2));
-          box('#C96442', x, y1, 3, 3); box('#6FA8DC', x, y2, 3, 3);
-        }
-      },
-      rnpedia(W, H) { // falling capsules
-        bits.forEach(b => { const x = b.x * W, y = (b.y * H + t * b.v) % (H + 8) - 8; box('#C96442', x, y, 3, 4); box('#E8E6DC', x, y + 4, 3, 4); });
-      },
-      lab(W, H) { // bubbling test tubes
-        for (let x = 12, i = 0; x < W; x += 34, i++) {
-          box('#8A8880', x, 10, 1, 27); box('#8A8880', x + 9, 10, 1, 27); box('#8A8880', x, 37, 10, 1);
-          const color = ['#5DBB8A', '#C96442', '#7FAEFF'][i % 3];
-          box(color, x + 1, 24, 8, 13);
-          for (let k = 0; k < 3; k++) box(color, x + 2 + k * 2, 22 - ((t * 0.5 + k * 7 + i * 3) % 20), 2, 2);
-        }
-      },
-      signs(W, H) { // twinkling nerve network
-        bits.forEach((b, i) => {
-          const x = b.x * W, y = 6 + b.y * (H - 10), n = bits[(i + 1) % bits.length];
-          c.globalAlpha = 0.25; c.strokeStyle = '#A98BE8'; c.beginPath(); c.moveTo(x, y); c.lineTo(n.x * W, 6 + n.y * (H - 10)); if (Math.abs(n.x - b.x) < 0.2) c.stroke();
-          c.globalAlpha = 0.5 + 0.5 * Math.sin(t / 6 + i); box('#C9B3F5', x - 1, y - 1, 3, 3); c.globalAlpha = 1;
-        });
-      },
-      games(W, H) { // bouncing germs
-        bits.slice(0, 12).forEach((b, i) => {
-          const x = (b.x * W + t * b.v * 0.6) % (W + 10) - 5, y = 28 - Math.abs(Math.sin(t * b.v / 9 + i)) * 20;
-          const color = ['#5DBB8A', '#C96442', '#A98BE8'][i % 3];
-          box(color, x, y, 6, 6); box(color, x + 2, y - 2, 2, 10); box(color, x - 2, y + 2, 10, 2); box('#1A1A19', x + 1, y + 2, 1, 1); box('#1A1A19', x + 4, y + 2, 1, 1);
-        });
-      }
-    };
-    function draw() {
-      const name = page(), scene = scenes[name];
-      canvas.style.display = scene ? 'block' : 'none';
-      if (!scene) return;
-      const host = name === 'games' ? document.getElementById('rush') : document.body;
-      if (canvas.parentElement !== host) host.appendChild(canvas);
-      canvas.style.opacity = name === 'menu' ? 0.6 : 0.3;
-      const W = Math.ceil(innerWidth / 4), H = 38;
-      if (canvas.width !== W) { canvas.width = W; canvas.height = H; }
-      c.clearRect(0, 0, W, H);
-      t++;
-      scene(W, H);
-    }
-    draw();
-    setInterval(() => { if (!document.hidden) { if (still) t = 30; draw(); } }, 70);
   })();
   </script>
 </body>
