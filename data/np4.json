@@ -2412,12 +2412,12 @@
         ]
       },
       {
-        "stem": "Which cardiac biomarker rises earliest after myocardial injury?",
+        "stem": "Which cardiac biomarker is MOST specific for myocardial injury?",
         "choices": [
           {
             "text": "Cardiac troponin (high-sensitivity troponin)",
             "isCorrect": true,
-            "rationale": "Primary, most specific marker for myocardial infarction."
+            "rationale": "Troponin is the most specific marker. Myoglobin rises earlier but also rises with skeletal muscle injury."
           },
           {
             "text": "Serum uric acid",
