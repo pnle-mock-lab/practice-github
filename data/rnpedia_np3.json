@@ -135,12 +135,12 @@
     "stemTemplate": "A {age}-year-old male arrives at the ER with crushing substernal chest pain radiating to the left arm and diaphoresis.",
     "items": [
       {
-        "stem": "Which medication is given FIRST to improve oxygenation and reduce pain while obtaining a 12-lead ECG?",
+        "stem": "Which initial interventions are appropriate while obtaining a 12-lead ECG?",
         "choices": [
           {
-            "text": "Sublingual nitroglycerin and oxygen (if SpO2 <90% or dyspneic) plus aspirin",
+            "text": "Aspirin, nitroglycerin if BP allows, and oxygen if SpO2 is below 90%",
             "isCorrect": true,
-            "rationale": "Classic MONA-inspired protocol prioritizes aspirin (antiplatelet), nitrates (vasodilator), O2 for hypoxia, and morphine for refractory pain."
+            "rationale": "Aspirin limits platelet clumping, nitroglycerin reduces cardiac workload (not with low BP or recent PDE-5 inhibitor use), and oxygen treats hypoxemia."
           },
           {
             "text": "Oral ibuprofen",
@@ -213,9 +213,9 @@
         "stem": "A client receiving IV heparin infusion has an aPTT of 115 seconds (control: 30 sec). What is the priority?",
         "choices": [
           {
-            "text": "Stop the heparin infusion and prepare protamine sulfate",
+            "text": "Stop the heparin infusion and notify the provider",
             "isCorrect": true,
-            "rationale": "Therapeutic aPTT is 1.5–2.5× control (~45–75 sec). 115 sec poses severe bleeding risk."
+            "rationale": "Therapeutic aPTT is 1.5–2.5× control (~45–75 sec). 115 sec poses severe bleeding risk. Protamine is considered if there is significant bleeding."
           },
           {
             "text": "Increase the heparin rate",
@@ -946,7 +946,7 @@
         ]
       },
       {
-        "stem": "Which oxygen delivery device provides the HIGHEST fixed concentration (up to 90–100% FiO2)?",
+        "stem": "Which of these oxygen delivery devices provides the HIGHEST oxygen concentration?",
         "choices": [
           {
             "text": "Non-rebreather mask",
