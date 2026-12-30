@@ -300,29 +300,7 @@
 
   <!-- ==================== 1. AUTH SCREEN ==================== -->
   <div id="auth-screen" class="min-h-screen flex items-center justify-center p-4 sm:p-6">
-    <div class="cream-card rounded-3xl max-w-4xl w-full grid grid-cols-1 md:grid-cols-2 overflow-hidden shadow-xl animate-fade">
-      <div class="bg-[#DED5BA]/50 p-7 sm:p-10 flex flex-col justify-between border-b md:border-b-0 md:border-r border-[#D8CEAE]">
-        <div>
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FCFBF8] border border-[#E0A693] text-xs font-bold text-[#7F3B25] mb-5">
-            <span>🩺</span> PNLE Mock Board Reviewer
-          </div>
-          <h1 class="text-2xl sm:text-3xl font-extrabold text-[#2C3E50] leading-tight mb-3">
-            Nursing Licensure Practice Hub
-          </h1>
-          <p class="text-sm text-[#566573] leading-relaxed mb-6">
-            Warm ivory interface for <strong>Nursing Practice I–V</strong> drills and <strong>50-item exams</strong> with instant clinical rationales and cross-device score sync.
-          </p>
-          <ul class="space-y-2.5 text-sm text-[#2C3E50]">
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>100 items per NP exam</strong> — 20 clinical situations × 5 consecutive items</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>Quick 50-item exams</strong> — One for each of NP1–NP5</span></li>
-            <li class="flex items-start gap-2.5"><span class="mt-0.5 text-[#1E8449] font-bold">✓</span><span><strong>9-Dot Pattern Lock</strong> — Synced per username</span></li>
-          </ul>
-        </div>
-        <div class="mt-8 pt-4 border-t border-[#E0A693] text-xs text-[#823D26]">
-          Accounts and scores sync to Google Sheets with local backup.
-        </div>
-      </div>
-
+    <div class="cream-card rounded-3xl max-w-md w-full overflow-hidden shadow-xl animate-fade">
       <div class="p-7 sm:p-10 flex flex-col justify-center">
         <div class="flex rounded-2xl bg-[#EBE6D6] p-1 mb-6">
           <button id="auth-tab-signin" class="flex-1 py-2.5 text-sm font-bold rounded-xl transition bg-[#FCFBF8] text-[#2C3E50] shadow-sm">Sign In</button>
@@ -841,6 +819,28 @@
     const AGES_MATERNAL = [21, 24, 27, 29, 32, 35];
     const AGES_INFANT = [2, 4, 6, 9, 12];
 
+    // Picks an age that fits the wording of the case (infant, child, student, older adult, etc.)
+    function pickAge(tpl, npId) {
+      const text = tpl.stemTemplate || tpl.stem || '';
+      const has = (re) => re.test(text);
+      if (has(/\{age\}-minute/)) return 1;
+      if (has(/\{age\}-hour/)) return pickRandom([48, 60, 72]);
+      if (has(/\{age\}-day/)) return pickRandom([5, 7, 10, 14]);
+      if (has(/\{age\}-kg/)) return pickRandom([10, 12, 15, 18]);
+      if (has(/\{age\}-month/)) {
+        if (tpl.topic.includes('Immunization')) return pickRandom(AGES_INFANT);
+        if (has(/infant/i)) return pickRandom([3, 6, 9]);
+        if (has(/toddler|chok|seizure/i)) return pickRandom([18, 24, 30]);
+        return pickRandom([9, 12, 18]);
+      }
+      if (has(/adolescent/i)) return pickRandom([15, 16, 17]);
+      if (has(/student/i)) return pickRandom([9, 10, 11, 12]);
+      if (has(/\{age\}-year-old child/i)) return pickRandom([4, 5]);
+      if (has(/senior|older adult|falls this month/i)) return pickRandom([68, 72, 78, 81]);
+      if (has(/menses|pregnan/i)) return pickRandom(AGES_MATERNAL);
+      return pickRandom(npId === 'NP2' ? AGES_MATERNAL : AGES_ADULT);
+    }
+
     let usersDB = loadUsers();
     let currentUser = null;
     let activeTabId = 'NP1';
@@ -1110,7 +1110,7 @@
         nextSeen.add(tpl.topic);
         const variant = {
           barangay: pickRandom(BARANGAYS),
-          age: npId === 'NP1' && tpl.topic.includes('Immunization') ? pickRandom(AGES_INFANT) : npId === 'NP2' ? pickRandom(AGES_MATERNAL) : pickRandom(AGES_ADULT)
+          age: pickAge(tpl, npId)
         };
         const startItem = runningNum;
         const sitItems = [];
